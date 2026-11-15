@@ -16001,4 +16001,56 @@ This page uses a clear three-quarter image of a running Eurostar Class 373 itsel
 • Offered European high-speed rail a model for designing infrastructure differences into the background`,
     significance_en: `The Class 373 is elegant because it does not disguise engineering compromises as style. Each constraint shapes the product. It shows industrial design at its most consequential: not creating an isolated beautiful object, but rearranging policy, technology, safety, and human expectation so that worlds once separated can genuinely connect.`,
   },
+  {
+    id: '445',
+    date: '2026-11-15',
+    imageUrl: '/the-daily-object/images/intel-4004-microprocessor.jpg',
+    fullImageUrl: '/the-daily-object/images/full/intel-4004-microprocessor.jpg',
+    title: 'Intel 4004 Microprocessor',
+    title_en: 'Intel 4004 Microprocessor',
+    subtitle: 'Federico Faggin、Ted Hoff、Stan Mazor 与嶋正利，1971',
+    subtitle_en: 'Federico Faggin, Ted Hoff, Stan Mazor & Masatoshi Shima, 1971',
+    category: 'software' as const,
+    designer: 'Federico Faggin、Ted Hoff、Stan Mazor 与嶋正利',
+    year: '1971',
+    tags: ['把计算机装进掌心', '开启可编程产品时代', '硅谷系统设计原点'],
+    tags_en: ['Put Computing in Hand', 'Enabled Programmable Products', 'Origin of Silicon Systems'],
+
+    dateConnection: `1971 年 11 月 15 日，《Electronic News》刊出 Intel 4004 的广告——Computer History Museum 将它记为第一支微处理器广告。那一天重要的并不只是 Intel 宣布了一枚新芯片，而是“计算机的中央处理能力”第一次作为一个可被购买、嵌入、重新编程的独立部件，进入了产品设计者的想象。`,
+    designerBio: `Intel 4004 不是一位英雄的独角戏。它源于日本计算器公司 Busicom 的委托：原本需要为一台可编程打印计算器设计一组专用芯片。Ted Hoff 与 Stan Mazor 参与架构定义；Federico Faggin 在 Intel 领导实现，把硅栅 MOS 工艺与芯片版图、逻辑设计结合起来；Busicom 工程师嶋正利与团队协作完成设计。这个团队面对的不是“做一台电脑”，而是如何用当时有限的晶体管、封装和成本，替代一大批分立逻辑电路。
+
+Faggin 此前在 Fairchild 参与建立硅栅 MOS 技术。它让晶体管能更小、更快、更可靠地被做在同一片硅上，也使复杂逻辑真正能够被压缩为产品级组件。4004 因而是技术、版图、封装和商业需求共同塑造的结果：一块 16 引脚的陶瓷封装，装下了此前需要多块板卡才能承担的控制核心。`,
+    story: `4004 最初服务的对象很具体：Busicom 141-PF 打印计算器。传统方案会为每个功能做不同的专用逻辑；4004 团队换了一个思路——把运算与控制做成通用的中央处理器，再让程序决定机器该做什么。配合 ROM、RAM 和移位寄存器组成的 MCS-4 芯片组，计算器不再完全由硬连线定义。**同一套硬件可以因指令而表现不同，这就是后来“可编程产品”最关键的设计转折。**
+
+它的尺度今天看来近乎朴素：4 位数据宽度，约 2,300 个晶体管，时钟频率不到 1 MHz。Computer History Museum 记录它约每秒可执行 60,000 次操作。但这不是性能竞赛。真正改变产品世界的，是把 CPU 集成到单枚、可量产的芯片上。此前计算能力通常意味着机柜、昂贵主机或为单一任务制作的专用电路；4004 让设计师与工程师可以从一块小组件开始，设想计算器、仪表、终端、控制器，以及尚未被命名的数字产品。
+
+4004 的外观也诚实地保留了那个过渡时代。金色顶盖、灰白陶瓷、两排镀金引脚，像一件精密工业首饰；表面的 “C4004” 字样不是品牌包装，而是器件本身的身份。**图片中的芯片并非抽象的“科技氛围”，而是这件作品的本体：一个把无形指令、材料工艺与产品功能压缩到指甲大小的物件。** 这种物质性提醒我们，软件并不是飘在云端的概念，它始终依赖被设计、制造、测试和连接的硬件边界。
+
+1971 年 11 月的广告把 4004 从项目成果带进公开市场，也把“微处理器”变成一种可被行业采用的产品类别。之后的 8008、8080、个人电脑与嵌入式系统当然各有自己的历史，但 4004 提供了一个可复制的基本语法：通用处理器 + 存储 + 程序。设计的重心从一次性电路，移向可更新、可组合、可扩展的平台。`,
+    legacy: `• 将中央处理能力压缩为可采购、可嵌入的单枚组件
+• 以程序替代硬连线逻辑，打开可编程产品的设计空间
+• 把半导体工艺、芯片架构与产品需求整合为系统设计
+• 为个人计算、嵌入式控制与数字产品建立可复制的基本模块
+• 证明最深刻的产品形式变化，常发生在用户看不见的内部`,
+    significance: `4004 的价值不在于它比今天任何芯片更快，而在于它重写了“机器能被怎样设计”的边界。当计算能力从一台固定设备变成一枚可嵌入的通用部件，产品便开始获得行为、记忆与升级的可能。它让设计不再只安排物件的外形，也开始安排物件在时间中的反应方式。`,
+
+    dateConnection_en: `On 15 November 1971, Electronic News carried Intel’s advertisement for the 4004—the first microprocessor advertisement, according to the Computer History Museum. The moment mattered not simply because Intel announced a new chip, but because a computer’s central processing capability became a purchasable, embeddable, programmable component in the imagination of product makers.`,
+    designerBio_en: `The Intel 4004 was not a solo-hero story. It began with a commission from Japanese calculator maker Busicom for a programmable printing calculator. Ted Hoff and Stan Mazor shaped the architecture; Federico Faggin led implementation at Intel, joining silicon-gate MOS process knowledge to layout and logic design; Busicom engineer Masatoshi Shima worked with the team. Their challenge was not “make a computer,” but replace a large collection of dedicated logic with limited transistors, packaging, and cost.
+
+Faggin had previously helped establish silicon-gate MOS technology at Fairchild. It made transistors smaller, faster, and more reliable on one silicon surface, allowing complex logic to become a product component. The 4004 was therefore a joint outcome of process, layout, package, and commercial need: a 16-pin ceramic package containing a control core that had formerly demanded much more circuitry.`,
+    story_en: `The 4004 began with a specific object: Busicom’s 141-PF printing calculator. A conventional solution would give each function dedicated logic. The 4004 team chose a different structure: make computation and control a general-purpose processor, then let a program decide what the machine does. Together with ROM, RAM, and shift-register chips in the MCS-4 set, the calculator was no longer wholly defined by hardwired logic. **The same hardware could behave differently through instructions—the crucial turn toward programmable products.**
+
+Its scale now seems modest: four-bit data, about 2,300 transistors, and a clock below 1 MHz. The Computer History Museum records roughly 60,000 operations per second. This was not a race for speed. Its real consequence was concentrating a CPU into one manufacturable chip. Computing had usually meant cabinets, costly mainframes, or circuits made for one task. The 4004 let designers and engineers begin with a small component and imagine calculators, instruments, terminals, controllers, and digital products not yet named.
+
+Its appearance preserves that transitional era with unusual honesty. A gold top, pale ceramic body, and two rows of gold pins make it resemble precision industrial jewellery; “C4004” is not packaging but the device identifying itself. **The image here is not generic technology atmosphere but the work itself: an object that compresses instruction, material process, and product function into a fingernail-sized body.** It reminds us that software is never merely cloud-like abstraction; it depends on designed, manufactured, tested, connected hardware.
+
+The November 1971 advertisement moved the 4004 from project result into a public product category. Later processors, personal computers, and embedded systems each have their own histories, but the 4004 supplied a repeatable grammar: general processor, memory, program. Design shifted from one-off circuitry toward platforms that could be updated, combined, and extended.`,
+    legacy_en: `• Compressed central processing into a purchasable, embeddable single component
+• Replaced hardwired logic with programs, opening the design space of programmable products
+• Joined semiconductor process, chip architecture, and product need as one system-design problem
+• Established repeatable building blocks for personal computing, embedded control, and digital products
+• Showed that major changes in product form often happen inside what users cannot see`,
+    significance_en: `The 4004 matters not because it is faster than today’s chips, but because it rewrote the boundary of how machines could be designed. Once computing became an embeddable general component rather than one fixed machine, products could acquire behaviour, memory, and the possibility of change. Design no longer arranged only an object’s silhouette; it began arranging how that object responds over time.`,
+  },
+
 ]
