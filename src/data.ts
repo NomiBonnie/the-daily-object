@@ -7633,140 +7633,80 @@ It also rewrote the definition of the designer's role. After iPhone 4, "Chief De
     significance_en: 'The Walkman is one of the most important industrial designs of the 20th century. It proved that a product can change the world not by adding features, but by redefining the context of use. Morita\'s vision — that people needed not a better recorder, but music on the go — anticipated the entire personal electronics era. From Walkman to iPod to iPhone, the lineage is unmistakable.',
   },
   {
-    id: '165',
-    date: '2026-07-02',
-    imageUrl: '/the-daily-object/images/pierre-cardin-space-age.jpg',
-    fullImageUrl: '/the-daily-object/images/full/pierre-cardin-space-age.jpg',
-    title: 'Cosmos 系列',
-    title_en: 'Cosmos Collection',
-    subtitle: 'Pierre Cardin, 1964',
-    subtitle_en: 'Pierre Cardin, 1964',
-    category: 'fashion' as const,
-    designer: 'Pierre Cardin',
-    year: '1964',
-    tags: ['开创太空时代时尚', '第一个用塑料做时装', '打破高定与成衣界限'],
-    tags_en: ['Pioneered Space Age Fashion', 'First to Use Plastic in Couture', 'Broke Haute Couture Boundaries'],
-
-    dateConnection: '1922年7月2日，Pierre Cardin 出生于意大利威尼斯附近的小镇 San Biagio di Callalta。这位未来将彻底改变时装业规则的设计师，从出生地的名字就带着某种命运暗示——他注定不属于任何一个地方，而属于未来。',
-    designerBio: `Pierre Cardin（1922-2020），意大利裔法国时装设计师，20世纪最具颠覆性的时尚力量之一。二战期间在维希学习裁剪，1945年来到巴黎，先后在 Paquin 和 Schiaparelli 工作，1947年加入刚成立的 Christian Dior 工作室，参与了震惊世界的 New Look 首秀。
-
-1950年创立同名品牌。但真正让他名垂青史的不是精湛的裁剪（虽然他确实精湛），而是他对时装产业本身的重新定义：他是第一个推出高级成衣线的高定设计师，第一个将设计师品牌授权到各品类的人，第一个进入日本和中国市场的西方设计师。`,
-    story: `**1964年，Cardin 发布 Cosmos 系列，时尚界集体失语。**
-
-当时的高定还在痴迷于腰线和裙摆的微妙变化，Cardin 却直接把模特套进了几何体里。乙烯基短裙、金属色紧身衣、透明头盔、圆形镂空——这些造型不是在致敬太空竞赛，而是在宣告：时装可以不再模仿人体，而是重新发明人体。
-
-**他是第一个在高级时装中使用塑料和乙烯基的设计师。** 当同行还在用丝绸和羊毛时，Cardin 从工业材料中看到了未来。他的逻辑很简单：如果人类即将生活在太空里，为什么衣服还要像18世纪一样？
-
-这不只是一个系列，而是一次宣言。Cardin 证明了时装可以是建筑、是雕塑、是对未来的预言。他把身体变成了画布，把衣服变成了结构体。André Courrèges 和 Paco Rabanne 紧随其后，但 Cardin 是第一个跳下悬崖的人。
-
-**更激进的是他对商业模式的颠覆。** 1959年他推出成衣线，被法国高定工会除名。他的回应是把名字授权给从家具到汽车的一切产品——在Gucci、LV做同样事情的40年前。时尚界嘲笑他「稀释品牌」，但他实际上发明了现代奢侈品帝国的商业模型。`,
-    legacy: '• 开创太空时代时尚（Space Age Fashion），影响了此后60年的未来主义设计\n• 第一位推出高级成衣线的高定设计师（1959），被高定工会除名后反而证明了成衣的价值\n• 品牌授权模式的发明者——将设计师品牌扩展到900多种产品类别\n• 第一位进入日本（1957）和中国（1979）市场的西方高定设计师\n• 在全球140个国家拥有授权产品，证明了时尚可以真正全球化\n• V&A、Met、MoMA 永久收藏其 Space Age 系列作品',
-    significance: 'Pierre Cardin 对时尚的贡献是双重的：美学上，他让时装从「装饰身体」进化为「重新想象身体」；商业上，他发明了我们今天习以为常的设计师品牌运营模式。没有 Cardin 的品牌授权先例，就不会有今天的 LVMH 帝国。他证明了一个设计师可以同时是艺术家和企业家，而这两个身份并不矛盾。',
-
-    dateConnection_en: 'On July 2, 1922, Pierre Cardin was born in San Biagio di Callalta, a small town near Venice, Italy. The designer who would completely rewrite the rules of fashion carried a certain destiny from birth — he belonged not to any one place, but to the future.',
-    designerBio_en: `Pierre Cardin (1922–2020), Italian-born French fashion designer and one of the most disruptive forces in 20th-century fashion. He studied tailoring in Vichy during WWII, arrived in Paris in 1945, worked at Paquin and Schiaparelli, then joined the newly founded Christian Dior atelier in 1947, participating in the world-shaking New Look debut.
-
-He founded his eponymous house in 1950. But what secured his place in history wasn't his impeccable tailoring (though it was impeccable) — it was his fundamental redefinition of the fashion industry itself: first couturier to launch a ready-to-wear line, first to license a designer name across product categories, first Western designer to enter Japan and China.`,
-    story_en: `**In 1964, Cardin unveiled the Cosmos collection, and the fashion world fell silent.**
-
-While haute couture was still obsessing over subtle shifts in waistlines and hemlines, Cardin put his models inside geometric forms. Vinyl miniskirts, metallic bodysuits, transparent helmets, circular cutouts — these looks weren't paying homage to the space race; they were declaring that fashion could stop imitating the human body and start reinventing it.
-
-**He was the first designer to use plastic and vinyl in haute couture.** While his peers worked with silk and wool, Cardin saw the future in industrial materials. His logic was simple: if humanity would soon live in space, why should clothes still look like the 18th century?
-
-This wasn't just a collection — it was a manifesto. Cardin proved that fashion could be architecture, sculpture, prophecy. He turned the body into a canvas and clothes into structures. André Courrèges and Paco Rabanne followed, but Cardin was the first to leap off the cliff.
-
-**Even more radical was his disruption of the business model.** In 1959, he launched ready-to-wear and was expelled from the Chambre Syndicale. His response was to license his name to everything from furniture to cars — 40 years before Gucci and LV did the same. Fashion mocked him for "diluting his brand," but he had actually invented the business model of the modern luxury empire.`,
-    legacy_en: '• Pioneered Space Age Fashion, influencing 60 years of futuristic design\n• First couturier to launch a ready-to-wear line (1959) — expelled from the Chambre Syndicale, yet proved RTW\'s value\n• Inventor of the brand licensing model — expanded to 900+ product categories\n• First Western couturier to enter Japan (1957) and China (1979)\n• Licensed products in 140 countries, proving fashion could truly go global\n• Space Age pieces permanently collected by the V&A, Met, and MoMA',
-    significance_en: 'Pierre Cardin\'s contribution to fashion is dual: aesthetically, he evolved clothing from "decorating the body" to "reimagining the body"; commercially, he invented the designer brand operating model we take for granted today. Without Cardin\'s licensing precedent, there would be no LVMH empire. He proved that a designer can simultaneously be an artist and an entrepreneur — and that these identities are not contradictory.',
+    id: "165",
+    date: "2026-07-02",
+    imageUrl: "/the-daily-object/images/pierre-cardin-space-age.jpg",
+    fullImageUrl: "/the-daily-object/images/full/pierre-cardin-space-age.jpg",
+    title: "Cosmos 系列",
+    title_en: "Cosmos Collection",
+    subtitle: "Pierre Cardin, 1964",
+    subtitle_en: "Pierre Cardin, 1964",
+    category: "fashion" as const,
+    designer: "Pierre Cardin",
+    year: "1964",
+    tags: ["开创太空时代时尚", "第一个用塑料做时装", "打破高定与成衣界限"],
+    tags_en: ["Pioneered Space Age Fashion", "First to Use Plastic in Couture", "Broke Haute Couture Boundaries"],
+    dateConnection: "1922年7月2日，Pierre Cardin 出生于意大利威尼斯附近的小镇 San Biagio di Callalta。这位未来将彻底改变时装业规则的设计师，从出生地的名字就带着某种命运暗示，他注定不属于任何一个地方，而属于未来。",
+    designerBio: "Pierre Cardin（1922-2020），意大利裔法国时装设计师，20世纪最具颠覆性的时尚力量之一。二战期间在维希学习裁剪，1945年来到巴黎，先后在 Paquin 和 Schiaparelli 工作，1947年加入刚成立的 Christian Dior 工作室，参与了震惊世界的 New Look 首秀。\n\n1950年创立同名品牌。但真正让他名垂青史的不是精湛的裁剪（虽然他确实精湛），而是他对时装产业本身的重新定义：他是第一个推出高级成衣线的高定设计师，第一个将设计师品牌授权到各品类的人，第一个进入日本和中国市场的西方设计师。",
+    story: "**1964年，Cardin 发布 Cosmos 系列，时尚界集体失语。**\n\n当时的高定还在痴迷于腰线和裙摆的微妙变化，Cardin 却直接把模特套进了几何体里。乙烯基短裙、金属色紧身衣、透明头盔、圆形镂空，这些造型不是在致敬太空竞赛，而是在宣告：时装可以不再模仿人体，而是重新发明人体。\n\n**他是第一个在高级时装中使用塑料和乙烯基的设计师。** 当同行还在用丝绸和羊毛时，Cardin 从工业材料中看到了未来。他的逻辑很简单：如果人类即将生活在太空里，为什么衣服还要像18世纪一样？\n\n这不只是一个系列，而是一次宣言。Cardin 证明了时装可以是建筑、是雕塑、是对未来的预言。他把身体变成了画布，把衣服变成了结构体。André Courrèges 和 Paco Rabanne 紧随其后，但 Cardin 是第一个跳下悬崖的人。\n\n**更激进的是他对商业模式的颠覆。** 1959年他推出成衣线，被法国高定工会除名。他的回应是把名字授权给从家具到汽车的一切产品，在Gucci、LV做同样事情的40年前。时尚界嘲笑他「稀释品牌」，但他实际上发明了现代奢侈品帝国的商业模型。\n\n图示为皮尔·卡丹太空时代造型的全身照片：黑色紧身衣、蓝色几何裙片与透明头饰共同改变身体的轮廓。照片的拍摄年及所示单件与一九六四年系列的对应关系尚未独立确认，不能把这张照片当作当年首秀的现场记录。\n\n图片：沿用原站存图，摄影或复制者及开放授权未核；本批未新增该图的使用许可。",
+    legacy: "• 开创太空时代时尚（Space Age Fashion），影响了此后60年的未来主义设计\n• 第一位推出高级成衣线的高定设计师（1959），被高定工会除名后反而证明了成衣的价值\n• 品牌授权模式的发明者，将设计师品牌扩展到900多种产品类别\n• 第一位进入日本（1957）和中国（1979）市场的西方高定设计师\n• 在全球140个国家拥有授权产品，证明了时尚可以真正全球化\n• V&A、Met、MoMA 永久收藏其 Space Age 系列作品",
+    significance: "Pierre Cardin 对时尚的贡献是双重的：美学上，他让时装从「装饰身体」进化为「重新想象身体」；商业上，他发明了我们今天习以为常的设计师品牌运营模式。没有 Cardin 的品牌授权先例，就不会有今天的 LVMH 帝国。他证明了一个设计师可以同时是艺术家和企业家，而这两个身份并不矛盾。",
+    dateConnection_en: "On July 2, 1922, Pierre Cardin was born in San Biagio di Callalta, a small town near Venice, Italy. The designer who would completely rewrite the rules of fashion carried a certain destiny from birth ,  he belonged not to any one place, but to the future.",
+    designerBio_en: "Pierre Cardin (1922–2020), Italian-born French fashion designer and one of the most disruptive forces in 20th-century fashion. He studied tailoring in Vichy during WWII, arrived in Paris in 1945, worked at Paquin and Schiaparelli, then joined the newly founded Christian Dior atelier in 1947, participating in the world-shaking New Look debut.\n\nHe founded his eponymous house in 1950. But what secured his place in history wasn't his impeccable tailoring (though it was impeccable) ,  it was his fundamental redefinition of the fashion industry itself: first couturier to launch a ready-to-wear line, first to license a designer name across product categories, first Western designer to enter Japan and China.",
+    story_en: "**In 1964, Cardin unveiled the Cosmos collection, and the fashion world fell silent.**\n\nWhile haute couture was still obsessing over subtle shifts in waistlines and hemlines, Cardin put his models inside geometric forms. Vinyl miniskirts, metallic bodysuits, transparent helmets, circular cutouts ,  these looks weren't paying homage to the space race; they were declaring that fashion could stop imitating the human body and start reinventing it.\n\n**He was the first designer to use plastic and vinyl in haute couture.** While his peers worked with silk and wool, Cardin saw the future in industrial materials. His logic was simple: if humanity would soon live in space, why should clothes still look like the 18th century?\n\nThis wasn't just a collection ,  it was a manifesto. Cardin proved that fashion could be architecture, sculpture, prophecy. He turned the body into a canvas and clothes into structures. André Courrèges and Paco Rabanne followed, but Cardin was the first to leap off the cliff.\n\n**Even more radical was his disruption of the business model.** In 1959, he launched ready-to-wear and was expelled from the Chambre Syndicale. His response was to license his name to everything from furniture to cars ,  40 years before Gucci and LV did the same. Fashion mocked him for \"diluting his brand,\" but he had actually invented the business model of the modern luxury empire.\n\nThe photograph shows a Cardin space-age look with a black bodysuit, blue geometric skirt panels and transparent headwear. Its date and the pictured garment’s precise relationship to the 1964 collection remain unverified; it is not identified as a photograph of that collection’s original presentation.\n\nImage: existing site file retained. Photographer or reproducer and open permission remain unverified; this batch does not establish a new license for it.",
+    legacy_en: "• Pioneered Space Age Fashion, influencing 60 years of futuristic design\n• First couturier to launch a ready-to-wear line (1959) ,  expelled from the Chambre Syndicale, yet proved RTW's value\n• Inventor of the brand licensing model ,  expanded to 900+ product categories\n• First Western couturier to enter Japan (1957) and China (1979)\n• Licensed products in 140 countries, proving fashion could truly go global\n• Space Age pieces permanently collected by the V&A, Met, and MoMA",
+    significance_en: "Pierre Cardin's contribution to fashion is dual: aesthetically, he evolved clothing from \"decorating the body\" to \"reimagining the body\"; commercially, he invented the designer brand operating model we take for granted today. Without Cardin's licensing precedent, there would be no LVMH empire. He proved that a designer can simultaneously be an artist and an entrepreneur ,  and that these identities are not contradictory.",
   },
 
   {
-    id: '166',
-    date: '2026-07-03',
-    imageUrl: '/the-daily-object/images/tracey-emin-my-bed.jpg',
-    fullImageUrl: '/the-daily-object/images/full/tracey-emin-my-bed.jpg',
-    title: 'My Bed',
-    title_en: 'My Bed',
-    subtitle: 'Tracey Emin, 1998',
-    subtitle_en: 'Tracey Emin, 1998',
-    category: 'art' as const,
-    designer: 'Tracey Emin',
-    year: '1998',
-    tags: ['重新定义艺术边界', '自传式装置先驱', '震撼了整个英国艺术界'],
-    tags_en: ['Redefined Art\'s Boundaries', 'Pioneered Autobiographical Installation', 'Shook the British Art World'],
-
-    dateConnection: '1963年7月3日，Tracey Emin 出生于伦敦南部的克罗伊登。这位日后用一张凌乱的床震撼整个英国艺术界的女性，从出生起就注定要挑战一切既定规则。',
-    designerBio: `Tracey Emin（1963— ），英国当代艺术家，YBA（Young British Artists）运动核心人物之一。她在肯特郡马盖特的海滨小镇长大，童年经历了贫困、种族歧视和性暴力。这些创伤成为她毕生创作的原材料。
-
-1987年从梅德斯通艺术学院毕业后，她进入皇家艺术学院攻读硕士，但因个人危机销毁了所有早期作品。1993年重新开始创作，从此走上了将私密经历转化为公共艺术的道路。2007年代表英国参加威尼斯双年展，2011年被任命为皇家艺术学院绘画教授——自1768年建院以来首位女性教授。`,
-    story: `**1998年的某天，Emin 在床上躺了整整四天没有起来。**
-
-那是一次毁灭性的分手之后。她停止进食，只喝酒和吃安眠药，房间里堆满了空酒瓶、烟蒂、避孕套、带血迹的内裤、拖鞋和各种生活垃圾。当她终于挣扎着起身去厨房喝水，回头看向那张床时，她看到的不是耻辱——而是一幅自画像。
-
-**她决定不改变任何东西，直接把它变成艺术。**
-
-这个决定的激进程度在当时难以想象。杜尚用现成品（小便池）挑战了「什么是艺术」，而 Emin 用自己最私密、最难堪的生活现场挑战了「什么可以被展示」。床单上的体液痕迹、地上的伏特加空瓶、验孕棒——每一件物品都在说：这是一个真实的人在最脆弱时刻的证据。
-
-1999年，*My Bed* 入围特纳奖时引发了英国媒体的集体疯狂。有人认为这是天才之作，有人认为这是对艺术的亵渎。两名行为艺术家甚至跳上床，一个在上面蹦跶，另一个进行了一场枕头大战——试图证明「任何人都能做这件事」。但他们恰恰错了：不是任何人的床都是艺术，是 Emin 将脆弱本身转化为力量的勇气使它成为艺术。
-
-2014年，收藏家 Charles Saatchi 以 254 万英镑将 *My Bed* 售出，买家将其长期借给泰特现代美术馆。它从丑闻变成了经典——证明了真正的前卫从来都需要时间。`,
-    legacy: `• 被泰特现代美术馆永久收藏，2014年拍出254万英镑
-• 开创了「自传式装置艺术」的新范式，影响了整整一代年轻艺术家
-• 证明了女性的私密经验可以成为严肃的艺术语言
-• 1999年特纳奖入围引发的论战，重塑了英国公众对当代艺术的认知
-• 与 Duchamp 的《泉》并列为20世纪最具颠覆性的现成品艺术
-• 2026年泰特现代美术馆为 Emin 举办大型回顾展「A Second Life」，My Bed 仍是核心展品`,
-    significance: `*My Bed* 的意义在于它彻底模糊了艺术与生活的界限。它不是「关于」脆弱的作品——它就是脆弱本身。在一个女性身体和经验仍被视为禁忌的艺术世界里，Emin 拒绝了任何形式的美化和距离感。她证明了最私密的东西可以是最普世的：每个经历过心碎和绝望的人，在这张床前都会认出自己。`,
-
-    dateConnection_en: 'On July 3, 1963, Tracey Emin was born in Croydon, south London. The woman who would one day shock the entire British art world with an unmade bed was destined from birth to challenge every established rule.',
-    designerBio_en: `Tracey Emin (1963– ) is a British contemporary artist and one of the core figures of the YBA (Young British Artists) movement. She grew up in the seaside town of Margate, Kent, enduring childhood poverty, racial discrimination, and sexual violence — traumas that became the raw material for her life's work.
-
-After graduating from Maidstone College of Art in 1987, she entered the Royal College of Art for her MA but destroyed all her early work during a personal crisis. She started afresh in 1993, embarking on a path of transforming intimate experience into public art. In 2007, she represented Britain at the Venice Biennale; in 2011, she was appointed Professor of Drawing at the Royal Academy — the first woman to hold the position since its founding in 1768.`,
-    story_en: `**One day in 1998, Emin lay in bed for four straight days without getting up.**
-
-It followed a devastating breakup. She stopped eating, surviving on alcohol and sleeping pills. The room filled with empty vodka bottles, cigarette butts, condoms, blood-stained underwear, slippers, and assorted detritus. When she finally dragged herself to the kitchen for water and looked back at the bed, she saw not shame — but a self-portrait.
-
-**She decided to change nothing and simply make it art.**
-
-The radicalism of this decision was almost unimaginable at the time. Duchamp used a readymade (a urinal) to challenge "what is art"; Emin used the most intimate, most humiliating scene of her actual life to challenge "what can be shown." The bodily fluid stains on the sheets, the empty vodka bottles on the floor, the pregnancy test — every object testified: this is evidence of a real person at their most vulnerable.
-
-When *My Bed* was shortlisted for the Turner Prize in 1999, it triggered collective media frenzy across Britain. Some called it genius; others called it desecration. Two performance artists even jumped onto the bed — one bouncing, the other staging a pillow fight — attempting to prove "anyone could do this." But they were precisely wrong: not anyone's bed is art. It was Emin's courage in transforming vulnerability itself into power that made it so.
-
-In 2014, collector Charles Saatchi sold *My Bed* for £2.54 million; the buyer loaned it long-term to Tate Modern. It had gone from scandal to classic — proving that true avant-garde always needs time.`,
-    legacy_en: `• Permanently collected by Tate Modern; sold for £2.54 million in 2014
-• Pioneered a new paradigm of autobiographical installation art, influencing an entire generation
-• Proved that women's intimate experience could constitute serious artistic language
-• The 1999 Turner Prize controversy reshaped British public perception of contemporary art
-• Ranked alongside Duchamp's *Fountain* as one of the 20th century's most subversive readymades
-• In 2026, Tate Modern staged Emin's major retrospective "A Second Life," with My Bed as the centrepiece`,
-    significance_en: `*My Bed* matters because it completely dissolved the boundary between art and life. It is not a work "about" vulnerability — it IS vulnerability. In an art world where women's bodies and experiences were still treated as taboo, Emin refused all beautification and distance. She proved that the most private thing can be the most universal: everyone who has experienced heartbreak and despair recognizes themselves before this bed.`,
+    id: "166",
+    date: "2026-07-03",
+    imageUrl: "/the-daily-object/images/tracey-emin-my-bed.jpg",
+    fullImageUrl: "/the-daily-object/images/full/tracey-emin-my-bed.jpg",
+    title: "My Bed",
+    title_en: "My Bed",
+    subtitle: "Tracey Emin, 1998",
+    subtitle_en: "Tracey Emin, 1998",
+    category: "art" as const,
+    designer: "Tracey Emin",
+    year: "1998",
+    tags: ["重新定义艺术边界", "自传式装置先驱", "震撼了整个英国艺术界"],
+    tags_en: ["Redefined Art's Boundaries", "Pioneered Autobiographical Installation", "Shook the British Art World"],
+    dateConnection: "1963年7月3日，特蕾西·艾敏出生于伦敦的克罗伊登。今天借她的生日观看一九九八年的《我的床》，讨论私人生活物件怎样在展览中被重新组织为一件自传式装置。",
+    designerBio: "Tracey Emin（1963， ），英国当代艺术家，YBA（Young British Artists）运动核心人物之一。她在肯特郡马盖特的海滨小镇长大，童年经历了贫困、种族歧视和性暴力。这些创伤成为她毕生创作的原材料。\n\n1987年从梅德斯通艺术学院毕业后，她进入皇家艺术学院攻读硕士，但因个人危机销毁了所有早期作品。1993年重新开始创作，从此走上了将私密经历转化为公共艺术的道路。2007年代表英国参加威尼斯双年展，2011年被任命为皇家艺术学院绘画教授，自1768年建院以来首位女性教授。",
+    story: "**1998年的某天，Emin 在床上躺了整整四天没有起来。**\n\n那是一次毁灭性的分手之后。她停止进食，只喝酒和吃安眠药，房间里堆满了空酒瓶、烟蒂、避孕套、带血迹的内裤、拖鞋和各种生活垃圾。当她终于挣扎着起身去厨房喝水，回头看向那张床时，她看到的不是耻辱，而是一幅自画像。\n\n**她决定不改变任何东西，直接把它变成艺术。**\n\n这个决定的激进程度在当时难以想象。杜尚用现成品（小便池）挑战了「什么是艺术」，而 Emin 用自己最私密、最难堪的生活现场挑战了「什么可以被展示」。床单上的体液痕迹、地上的伏特加空瓶、验孕棒，每一件物品都在说：这是一个真实的人在最脆弱时刻的证据。\n\n1999年，*My Bed* 入围特纳奖时引发了英国媒体的集体疯狂。有人认为这是天才之作，有人认为这是对艺术的亵渎。两名行为艺术家甚至跳上床，一个在上面蹦跶，另一个进行了一场枕头大战，试图证明「任何人都能做这件事」。但他们恰恰错了：不是任何人的床都是艺术，是 Emin 将脆弱本身转化为力量的勇气使它成为艺术。\n\n作品在二〇一四年拍卖后进入私人收藏。泰特作品页面的馆藏元数据写作“Lent by The Duerckheim Collection 2015”，即德克海姆收藏于二〇一五年出借；作品在泰特出现，并不等于被泰特永久购藏。展览地点、所有权和借展关系需要分别理解。\n\n图片：沿用原站存图，摄影或复制者及开放授权未核；本批未新增该图的使用许可。",
+    legacy: "• 泰特记录为德克海姆收藏自二〇一五年出借，不能称为泰特永久收藏\n• 开创了「自传式装置艺术」的新范式，影响了整整一代年轻艺术家\n• 证明了女性的私密经验可以成为严肃的艺术语言\n• 1999年特纳奖入围引发的论战，重塑了英国公众对当代艺术的认知\n• 与 Duchamp 的《泉》并列为20世纪最具颠覆性的现成品艺术\n• 2026年泰特现代美术馆为 Emin 举办大型回顾展「A Second Life」，My Bed 仍是核心展品",
+    significance: "*My Bed* 的意义在于它彻底模糊了艺术与生活的界限。它不是「关于」脆弱的作品，它就是脆弱本身。在一个女性身体和经验仍被视为禁忌的艺术世界里，Emin 拒绝了任何形式的美化和距离感。她证明了最私密的东西可以是最普世的：每个经历过心碎和绝望的人，在这张床前都会认出自己。",
+    dateConnection_en: "Tracey Emin was born in Croydon on 3 July 1963. Her birthday introduces My Bed (1998), an autobiographical installation that brings private objects into a public exhibition.",
+    designerBio_en: "Tracey Emin (1963– ) is a British contemporary artist and one of the core figures of the YBA (Young British Artists) movement. She grew up in the seaside town of Margate, Kent, enduring childhood poverty, racial discrimination, and sexual violence ,  traumas that became the raw material for her life's work.\n\nAfter graduating from Maidstone College of Art in 1987, she entered the Royal College of Art for her MA but destroyed all her early work during a personal crisis. She started afresh in 1993, embarking on a path of transforming intimate experience into public art. In 2007, she represented Britain at the Venice Biennale; in 2011, she was appointed Professor of Drawing at the Royal Academy ,  the first woman to hold the position since its founding in 1768.",
+    story_en: "**One day in 1998, Emin lay in bed for four straight days without getting up.**\n\nIt followed a devastating breakup. She stopped eating, surviving on alcohol and sleeping pills. The room filled with empty vodka bottles, cigarette butts, condoms, blood-stained underwear, slippers, and assorted detritus. When she finally dragged herself to the kitchen for water and looked back at the bed, she saw not shame ,  but a self-portrait.\n\n**She decided to change nothing and simply make it art.**\n\nThe radicalism of this decision was almost unimaginable at the time. Duchamp used a readymade (a urinal) to challenge \"what is art\"; Emin used the most intimate, most humiliating scene of her actual life to challenge \"what can be shown.\" The bodily fluid stains on the sheets, the empty vodka bottles on the floor, the pregnancy test ,  every object testified: this is evidence of a real person at their most vulnerable.\n\nWhen *My Bed* was shortlisted for the Turner Prize in 1999, it triggered collective media frenzy across Britain. Some called it genius; others called it desecration. Two performance artists even jumped onto the bed ,  one bouncing, the other staging a pillow fight ,  attempting to prove \"anyone could do this.\" But they were precisely wrong: not anyone's bed is art. It was Emin's courage in transforming vulnerability itself into power that made it so.\n\nFollowing its 2014 auction, the work entered a private collection. The collection metadata on Tate’s artwork page records it as “Lent by The Duerckheim Collection 2015.” Display at Tate does not establish permanent ownership by the museum; location, ownership and loan status are distinct.\n\nImage: existing site file retained. Photographer or reproducer and open permission remain unverified; this batch does not establish a new license for it.",
+    legacy_en: "• Recorded at Tate as a loan from The Duerckheim Collection, dated 2015\n• Pioneered a new paradigm of autobiographical installation art, influencing an entire generation\n• Proved that women's intimate experience could constitute serious artistic language\n• The 1999 Turner Prize controversy reshaped British public perception of contemporary art\n• Ranked alongside Duchamp's *Fountain* as one of the 20th century's most subversive readymades\n• In 2026, Tate Modern staged Emin's major retrospective \"A Second Life,\" with My Bed as the centrepiece",
+    significance_en: "*My Bed* matters because it completely dissolved the boundary between art and life. It is not a work \"about\" vulnerability ,  it IS vulnerability. In an art world where women's bodies and experiences were still treated as taboo, Emin refused all beautification and distance. She proved that the most private thing can be the most universal: everyone who has experienced heartbreak and despair recognizes themselves before this bed.",
   },
   {
-    id: '167',
-    date: '2026-07-04',
-    imageUrl: '/the-daily-object/images/reid-miles-blue-note.jpg',
-    fullImageUrl: '/the-daily-object/images/full/reid-miles-blue-note.jpg',
-    title: 'Blue Note 唱片封面设计',
-    title_en: 'Blue Note Album Covers',
-    subtitle: 'Reid Miles, 1955–1967',
-    subtitle_en: 'Reid Miles, 1955–1967',
-    category: 'graphic' as const,
-    designer: 'Reid Miles',
-    year: '1956',
-    tags: ['定义了爵士乐视觉语言', '极简排版先驱', '改变了唱片封面设计'],
-    tags_en: ['Defined the Visual Language of Jazz', 'Pioneer of Minimalist Typography', 'Transformed Album Cover Design'],
-
-    dateConnection: '1927年7月4日，Reid Miles 出生于芝加哥。这位日后用大胆排版和极简构图重新定义唱片封面设计的平面设计师，将在 Blue Note Records 的十一年间创造出近500张封面，每一张都是一堂平面设计课。',
-    designerBio: `Reid Miles（1927–1993），美国平面设计师和摄影师，因其在 Blue Note Records 的工作而成为20世纪最具影响力的唱片封面设计师之一。大萧条后随母亲迁居加州长滩，1950年代初到纽约，先后在 Esquire 杂志和 John Hermansader 事务所工作。\n\n1956年前后，Blue Note 创始人之一 Francis Wolff 聘请 Miles 担任艺术总监。接下来的十一年成就了平面设计史上最伟大的合作之一：Wolff 提供黑白棚拍照片，Miles 将它们转化为视觉诗篇。讽刺的是，Miles 本人几乎不听爵士乐——他更喜欢古典音乐。`,
-    story: `**一个不听爵士乐的人，定义了爵士乐的视觉。**\n\nReid Miles 加入 Blue Note 时，爵士唱片封面的主流风格是密密麻麻的文字加上演奏者的全彩照片。Miles 做的第一件事就是把这一切推倒重来。他把 Francis Wolff 的黑白照片裁切到极致——有时只留半张脸、一只手、一个萨克斯管的弧线——然后用大胆的字体填满剩余空间。\n\n**他对排版的处理至今仍令设计师叹服。** 字母被拉伸、堆叠、旋转、切割。在 Eric Dolphy 的 *Out to Lunch!* 封面上，时钟的指针和扭曲的文字暗示着时间的解构；在 Joe Henderson 的 *In 'n Out* 上，标题文字在蓝白色块间穿梭，本身就是一段视觉即兴。Miles 把文字当作图形元素使用——这在1960年代是极为前卫的做法。\n\nBlue Note 每张封面的设计费只有50美元（后来涨到75美元），但 Miles 从未因此降低标准。他说这些封面是他的「实验场」——唱片公司给予他完全的创作自由，这在商业设计中极为罕见。他每周能完成一到两张封面，总共设计了近500张。\n\n**Blue Note 封面的统一视觉系统是品牌设计的教科书案例。** 蓝白双色调、Wolff 的高对比度摄影、Miles 的建筑感构图——三者结合形成了如此强烈的视觉识别，以至于在唱片店里，你不需要看标签就知道哪些是 Blue Note 出品。这是视觉品牌化（visual branding）概念被正式提出前最完美的实践之一。`,
-    legacy: '• 在 Blue Note 的11年间设计了近500张唱片封面，被公认为20世纪最重要的平面设计作品集之一\n• 开创了「字体即图形」的设计手法，影响了此后60年的平面设计和排版\n• 定义了爵士乐的视觉美学——至今「酷爵士」的视觉联想仍来自 Miles 的蓝白极简风格\n• Blue Note 封面成为品牌视觉一致性的经典案例，被哈佛商学院和各大设计院校引用\n• 被 AIGA 和众多设计出版物列为20世纪最具影响力的平面设计师之一\n• 启发了从 Peter Saville（Factory Records）到当代独立唱片厂牌的几代封面设计师',
-    significance: 'Reid Miles 证明了一件事：伟大的设计不需要昂贵的预算，只需要自由和才华。他用50美元一张的预算创造出了被无数设计教科书引用的经典。更重要的是，他让人们意识到唱片封面不只是包装——它是音乐的视觉延伸，是听觉体验的预告片。在 Spotify 时代，我们失去的不只是黑胶唱片，还有 Reid Miles 式的那种用设计讲故事的可能性。',
-
-    dateConnection_en: 'On July 4, 1927, Reid Miles was born in Chicago. The graphic designer who would redefine album cover design with bold typography and minimalist composition went on to create nearly 500 covers during his eleven years at Blue Note Records — each one a masterclass in graphic design.',
-    designerBio_en: `Reid Miles (1927–1993), American graphic designer and photographer, became one of the 20th century's most influential album cover designers through his work at Blue Note Records. After the Great Depression, he moved with his mother to Long Beach, California, and arrived in New York City in the early 1950s, working at Esquire magazine and John Hermansader's studio.\n\nAround 1956, Blue Note co-founder Francis Wolff hired Miles as art director. The next eleven years produced one of graphic design history's greatest collaborations: Wolff provided black-and-white studio photographs, and Miles transformed them into visual poetry. Ironically, Miles himself hardly listened to jazz — he preferred classical music.`,
-    story_en: `**A man who didn't listen to jazz defined how jazz looks.**\n\nWhen Reid Miles joined Blue Note, the prevailing style for jazz album covers was dense text over full-color performer photos. Miles' first move was to tear it all down. He cropped Francis Wolff's black-and-white photographs to extremes — sometimes leaving just half a face, a single hand, the curve of a saxophone — then filled the remaining space with bold typography.\n\n**His treatment of type still astounds designers today.** Letters were stretched, stacked, rotated, sliced. On Eric Dolphy's *Out to Lunch!*, clock hands and distorted text suggest the deconstruction of time; on Joe Henderson's *In 'n Out*, the title weaves between blue and white blocks like a visual improvisation. Miles used text as graphic elements — a radical approach in the 1960s.\n\nBlue Note paid just $50 per cover (later raised to $75), yet Miles never compromised. He called these covers his "laboratory" — the label granted him complete creative freedom, extraordinarily rare in commercial design. He completed one to two covers per week, nearly 500 in total.\n\n**The unified visual system of Blue Note covers is a textbook case in brand design.** The blue-white duotone palette, Wolff's high-contrast photography, Miles' architectural compositions — together they created such powerful visual identity that in record stores, you could spot a Blue Note release without reading the label. This was one of the most perfect implementations of visual branding before the concept was formally theorized.`,
-    legacy_en: '• Designed nearly 500 album covers in 11 years at Blue Note, recognized as one of the 20th century\'s most important bodies of graphic design work\n• Pioneered "type as graphic element," influencing 60 years of graphic design and typography\n• Defined the visual aesthetics of jazz — the "cool jazz" visual association still derives from Miles\' blue-white minimalism\n• Blue Note covers became the classic case study in brand visual consistency, cited by Harvard Business School and design schools worldwide\n• Listed by AIGA and numerous design publications as one of the most influential graphic designers of the 20th century\n• Inspired generations of cover designers from Peter Saville (Factory Records) to contemporary indie labels',
-    significance_en: `Reid Miles proved that great design doesn't require a big budget — just freedom and talent. He created textbook classics on a $50-per-cover budget. More importantly, he made people realize that an album cover isn't just packaging — it's a visual extension of the music, a trailer for the listening experience. In the Spotify era, what we've lost isn't just vinyl records, but the possibility of storytelling through design that Reid Miles embodied.`,
+    id: "167",
+    date: "2026-07-04",
+    imageUrl: "/the-daily-object/images/reid-miles-blue-note.jpg",
+    fullImageUrl: "/the-daily-object/images/full/reid-miles-blue-note.jpg",
+    title: "Blue Note 唱片封面设计",
+    title_en: "Blue Note Album Covers",
+    subtitle: "Reid Miles, 1955–1967",
+    subtitle_en: "Reid Miles, 1955–1967",
+    category: "graphic" as const,
+    designer: "Reid Miles",
+    year: "1956",
+    tags: ["定义了爵士乐视觉语言", "极简排版先驱", "改变了唱片封面设计"],
+    tags_en: ["Defined the Visual Language of Jazz", "Pioneer of Minimalist Typography", "Transformed Album Cover Design"],
+    dateConnection: "1927年7月4日，Reid Miles 出生于芝加哥。这位日后用大胆排版和极简构图重新定义唱片封面设计的平面设计师，将在 Blue Note Records 的十一年间创造出近500张封面，每一张都是一堂平面设计课。",
+    designerBio: "Reid Miles（1927–1993），美国平面设计师和摄影师，因其在 Blue Note Records 的工作而成为20世纪最具影响力的唱片封面设计师之一。大萧条后随母亲迁居加州长滩，1950年代初到纽约，先后在 Esquire 杂志和 John Hermansader 事务所工作。\n\n1956年前后，Blue Note 创始人之一 Francis Wolff 聘请 Miles 担任艺术总监。接下来的十一年成就了平面设计史上最伟大的合作之一：Wolff 提供黑白棚拍照片，Miles 将它们转化为视觉诗篇。讽刺的是，Miles 本人几乎不听爵士乐，他更喜欢古典音乐。",
+    story: "**一个不听爵士乐的人，定义了爵士乐的视觉。**\n\nReid Miles 加入 Blue Note 时，爵士唱片封面的主流风格是密密麻麻的文字加上演奏者的全彩照片。Miles 做的第一件事就是把这一切推倒重来。他把 Francis Wolff 的黑白照片裁切到极致，有时只留半张脸、一只手、一个萨克斯管的弧线，然后用大胆的字体填满剩余空间。\n\n**他对排版的处理至今仍令设计师叹服。** 字母被拉伸、堆叠、旋转、切割。在 Eric Dolphy 的 *Out to Lunch!* 封面上，时钟的指针和扭曲的文字暗示着时间的解构；在 Joe Henderson 的 *In 'n Out* 上，标题文字在蓝白色块间穿梭，本身就是一段视觉即兴。Miles 把文字当作图形元素使用，这在1960年代是极为前卫的做法。\n\nBlue Note 每张封面的设计费只有50美元（后来涨到75美元），但 Miles 从未因此降低标准。他说这些封面是他的「实验场」，唱片公司给予他完全的创作自由，这在商业设计中极为罕见。他每周能完成一到两张封面，总共设计了近500张。\n\n**Blue Note 封面的统一视觉系统是品牌设计的教科书案例。** 蓝白双色调、Wolff 的高对比度摄影、Miles 的建筑感构图，三者结合形成了如此强烈的视觉识别，以至于在唱片店里，你不需要看标签就知道哪些是 Blue Note 出品。这是视觉品牌化（visual branding）概念被正式提出前最完美的实践之一。\n\n图示是《Art Blakey and the Jazz Messengers》的一张 Blue Note 封套，可见照片、标题和厂牌信息的关系。它提供单张作品的阅读入口，不能代表数百张封面的所有版式；现存复制图带有来源网站的标记。\n\n图片：沿用原站存图，摄影或复制者及开放授权未核；本批未新增该图的使用许可。",
+    legacy: "• 在 Blue Note 的11年间设计了近500张唱片封面，被公认为20世纪最重要的平面设计作品集之一\n• 开创了「字体即图形」的设计手法，影响了此后60年的平面设计和排版\n• 定义了爵士乐的视觉美学，至今「酷爵士」的视觉联想仍来自 Miles 的蓝白极简风格\n• Blue Note 封面成为品牌视觉一致性的经典案例，被哈佛商学院和各大设计院校引用\n• 被 AIGA 和众多设计出版物列为20世纪最具影响力的平面设计师之一\n• 启发了从 Peter Saville（Factory Records）到当代独立唱片厂牌的几代封面设计师",
+    significance: "Reid Miles 证明了一件事：伟大的设计不需要昂贵的预算，只需要自由和才华。他用50美元一张的预算创造出了被无数设计教科书引用的经典。更重要的是，他让人们意识到唱片封面不只是包装，它是音乐的视觉延伸，是听觉体验的预告片。在 Spotify 时代，我们失去的不只是黑胶唱片，还有 Reid Miles 式的那种用设计讲故事的可能性。",
+    dateConnection_en: "On July 4, 1927, Reid Miles was born in Chicago. The graphic designer who would redefine album cover design with bold typography and minimalist composition went on to create nearly 500 covers during his eleven years at Blue Note Records ,  each one a masterclass in graphic design.",
+    designerBio_en: "Reid Miles (1927–1993), American graphic designer and photographer, became one of the 20th century's most influential album cover designers through his work at Blue Note Records. After the Great Depression, he moved with his mother to Long Beach, California, and arrived in New York City in the early 1950s, working at Esquire magazine and John Hermansader's studio.\n\nAround 1956, Blue Note co-founder Francis Wolff hired Miles as art director. The next eleven years produced one of graphic design history's greatest collaborations: Wolff provided black-and-white studio photographs, and Miles transformed them into visual poetry. Ironically, Miles himself hardly listened to jazz ,  he preferred classical music.",
+    story_en: "**A man who didn't listen to jazz defined how jazz looks.**\n\nWhen Reid Miles joined Blue Note, the prevailing style for jazz album covers was dense text over full-color performer photos. Miles' first move was to tear it all down. He cropped Francis Wolff's black-and-white photographs to extremes ,  sometimes leaving just half a face, a single hand, the curve of a saxophone ,  then filled the remaining space with bold typography.\n\n**His treatment of type still astounds designers today.** Letters were stretched, stacked, rotated, sliced. On Eric Dolphy's *Out to Lunch!*, clock hands and distorted text suggest the deconstruction of time; on Joe Henderson's *In 'n Out*, the title weaves between blue and white blocks like a visual improvisation. Miles used text as graphic elements ,  a radical approach in the 1960s.\n\nBlue Note paid just $50 per cover (later raised to $75), yet Miles never compromised. He called these covers his \"laboratory\" ,  the label granted him complete creative freedom, extraordinarily rare in commercial design. He completed one to two covers per week, nearly 500 in total.\n\n**The unified visual system of Blue Note covers is a textbook case in brand design.** The blue-white duotone palette, Wolff's high-contrast photography, Miles' architectural compositions ,  together they created such powerful visual identity that in record stores, you could spot a Blue Note release without reading the label. This was one of the most perfect implementations of visual branding before the concept was formally theorized.\n\nThe image shows one Art Blakey and the Jazz Messengers sleeve, offering a specific example of photography and typography. It does not represent every layout in the Blue Note catalogue, and the retained reproduction bears its source website’s mark.\n\nImage: existing site file retained. Photographer or reproducer and open permission remain unverified; this batch does not establish a new license for it.",
+    legacy_en: "• Designed nearly 500 album covers in 11 years at Blue Note, recognized as one of the 20th century's most important bodies of graphic design work\n• Pioneered \"type as graphic element,\" influencing 60 years of graphic design and typography\n• Defined the visual aesthetics of jazz ,  the \"cool jazz\" visual association still derives from Miles' blue-white minimalism\n• Blue Note covers became the classic case study in brand visual consistency, cited by Harvard Business School and design schools worldwide\n• Listed by AIGA and numerous design publications as one of the most influential graphic designers of the 20th century\n• Inspired generations of cover designers from Peter Saville (Factory Records) to contemporary indie labels",
+    significance_en: "Reid Miles proved that great design doesn't require a big budget ,  just freedom and talent. He created textbook classics on a $50-per-cover budget. More importantly, he made people realize that an album cover isn't just packaging ,  it's a visual extension of the music, a trailer for the listening experience. In the Spotify era, what we've lost isn't just vinyl records, but the possibility of storytelling through design that Reid Miles embodied.",
   },
   {
     id: '168',
@@ -7796,58 +7736,54 @@ In 2014, collector Charles Saatchi sold *My Bed* for £2.54 million; the buyer l
     significance_en: `The bikini isn't just a swimsuit — it's the 20th century's most successful "minimum viable product" in design history. Louis Réard proved with less than 200 square centimeters of fabric that design's power lies not in addition, but in subtraction. The bikini's 80-year journey from taboo to mainstream is also a microcosm of how design drives social change: the best design doesn't cater to the present — it defines the future.`,
   },
   {
-    id: '284',
-    date: '2026-07-06',
-    imageUrl: '/the-daily-object/images/frida-kahlo-self-portrait.jpg',
-    fullImageUrl: '/the-daily-object/images/full/frida-kahlo-self-portrait.jpg',
-    title: '荆棘项链与蜂鸟自画像',
-    title_en: 'Self-Portrait with Thorn Necklace and Hummingbird',
-    subtitle: 'Frida Kahlo, 1940',
-    subtitle_en: 'Frida Kahlo, 1940',
-    category: 'art' as const,
-    designer: 'Frida Kahlo',
-    year: '1940',
-    tags: ['重新定义自画像', '痛苦转化为美学', '拉美艺术全球化先驱'],
-    tags_en: ['Redefined Self-Portraiture', 'Pain Transformed into Aesthetics', 'Pioneer of Latin American Art Globally'],
-
-    dateConnection: '1907年7月6日，Frida Kahlo 出生于墨西哥城郊区科约阿坎（Coyoacán）的蓝房子（La Casa Azul）。这座房子后来成为她一生创作的核心场所，如今是全球访客量最大的艺术家故居博物馆之一。',
-    designerBio: `Frida Kahlo（1907–1954），墨西哥画家，父亲是德裔摄影师，母亲有原住民血统。6岁患小儿麻痹导致右腿萎缩，18岁遭遇严重车祸——脊椎断裂、锁骨粉碎、骨盆刺穿——此后一生经历超过30次手术。\n\n正是在病床上的漫长康复期，她开始作画。父亲为她定制了一面天花板镜子和一个床上画架，于是她画自己——因为「我最了解的主题就是我自己」。这个被迫的起点成就了艺术史上最具辨识度的视觉语言之一。`,
-    story: `**一面镜子、一副断裂的身体、55幅自画像——Frida Kahlo 如何把个人苦难变成了普世的视觉力量。**\n\n《荆棘项链与蜂鸟自画像》创作于1940年，正值 Kahlo 与 Diego Rivera 离婚之后（两人次年复婚）。画中，荆棘项链像基督受难的荆棘冠一样缠绕她的脖颈，刺入皮肤渗出血珠；一只死去的蜂鸟悬挂在项链上——在墨西哥民间信仰中，蜂鸟是爱情的护身符。\n\n**画面的构图极其精密。** Kahlo 正面凝视观者，身后是密集的热带植被，肩上停着一只黑猫和一只黑猴。每个元素都是象征：猫代表厄运，猴子（Rivera 曾送她的宠物）代表她失去的孩子，蝴蝶暗示重生的希望。这不是装饰性的民俗拼贴——这是一套完整的视觉修辞系统。\n\n**Kahlo 对自画像的贡献在于：她证明了「自我」可以成为一种设计材料。** 她的143幅作品中有55幅是自画像，但没有两幅是重复的。每一幅都是对身份、痛苦、文化归属的不同切面的视觉编码。连眉毛（她标志性的一字眉）都被有意设计为反抗欧洲审美标准的符号。\n\n从设计视角看，Kahlo 建立了一套完整的个人品牌系统：特瓦纳（Tehuana）传统服饰、鲜花头饰、Pre-Columbian 珠宝、浓烈的色彩对比。这套视觉系统的一致性和辨识度，放在今天就是教科书级的品牌设计。`,
-    legacy: '• 143幅作品中55幅自画像，重新定义了自画像这一体裁的可能性\n• 将墨西哥民间艺术（retablo/ex-voto 传统）提升为世界级艺术语言\n• 成为女性主义艺术运动的精神图腾，影响了此后80年的女性创作者\n• 其个人形象系统（服饰+妆容+符号）成为品牌设计的经典案例研究\n• 2022年《Diego y yo》以3490万美元成交，创拉美艺术拍卖纪录\n• La Casa Azul 年接待超80万游客，证明艺术家的空间设计同样是作品',
-    significance: 'Frida Kahlo 对设计界的意义超越了画框。她证明了一个人可以把自己的整个存在——面孔、身体、服饰、空间——设计成一件完整的作品。她的视觉语言融合了Pre-Columbian 图腾、天主教圣像画、超现实主义和墨西哥民间艺术，创造了一种前所未有的混合美学。今天的时尚、平面设计和品牌构建中处处可见她的影子——从 Jean Paul Gaultier 到 Dolce & Gabbana，从 Beyoncé 到无数独立设计师，Kahlo 的遗产证明：最强大的设计源于最真实的自我表达。',
-
-    dateConnection_en: 'On July 6, 1907, Frida Kahlo was born in La Casa Azul (The Blue House) in Coyoacán, Mexico City. This house became the epicenter of her lifelong creative work and is now one of the most-visited artist house museums in the world.',
-    designerBio_en: `Frida Kahlo (1907–1954), Mexican painter, was the daughter of a German-born photographer and a mother of indigenous descent. She contracted polio at age 6, leaving her right leg withered, and at 18 suffered a catastrophic bus accident — broken spine, shattered collarbone, pierced pelvis — leading to over 30 surgeries throughout her life.\n\nIt was during the long months of bedbound recovery that she began to paint. Her father built her a ceiling-mounted mirror and a bed-mounted easel, and so she painted herself — because "I am the subject I know best." This forced starting point gave rise to one of art history's most recognizable visual languages.`,
-    story_en: `**A mirror, a broken body, 55 self-portraits — how Frida Kahlo transformed personal suffering into universal visual power.**\n\n*Self-Portrait with Thorn Necklace and Hummingbird* was painted in 1940, shortly after Kahlo's divorce from Diego Rivera (they remarried the following year). In the painting, a thorn necklace wraps around her neck like Christ's crown of thorns, piercing her skin and drawing blood; a dead hummingbird hangs from it — in Mexican folk belief, hummingbirds are love charms.\n\n**The composition is meticulously designed.** Kahlo gazes directly at the viewer, backed by dense tropical foliage, with a black cat and a black monkey perched on her shoulders. Every element is symbolic: the cat represents bad luck, the monkey (a pet gifted by Rivera) represents her lost children, butterflies suggest the hope of rebirth. This isn't decorative folk collage — it's a complete visual rhetoric system.\n\n**Kahlo's contribution to self-portraiture was proving that "the self" can be treated as a design material.** Of her 143 works, 55 are self-portraits, yet no two are alike. Each is a visual encoding of a different facet of identity, pain, and cultural belonging. Even her eyebrows — that signature unibrow — were deliberately designed as a symbol of defiance against European beauty standards.\n\nFrom a design perspective, Kahlo built a complete personal brand system: Tehuana traditional dress, floral headdresses, Pre-Columbian jewelry, bold color contrasts. The consistency and recognizability of this visual system would be considered textbook brand design today.`,
-    legacy_en: '• 55 self-portraits out of 143 works redefined the possibilities of self-portraiture as a genre\n• Elevated Mexican folk art traditions (retablo/ex-voto) to a world-class artistic language\n• Became the spiritual icon of feminist art movements, influencing 80 years of women creators\n• Her personal image system (dress + makeup + symbols) became a classic brand design case study\n• In 2022, *Diego y yo* sold for $34.9 million, setting the record for Latin American art at auction\n• La Casa Azul receives over 800,000 visitors annually, proving an artist\'s spatial design is also their work',
-    significance_en: `Frida Kahlo's significance to design extends far beyond the picture frame. She proved that a person can design their entire existence — face, body, clothing, space — into a complete work of art. Her visual language fused Pre-Columbian iconography, Catholic santo imagery, Surrealism, and Mexican folk art into an unprecedented hybrid aesthetic. Her influence is everywhere in today's fashion, graphic design, and branding — from Jean Paul Gaultier to Dolce & Gabbana, from Beyoncé to countless independent designers. Kahlo's legacy proves that the most powerful design springs from the most authentic self-expression.`,
+    id: "284",
+    date: "2026-07-06",
+    imageUrl: "/the-daily-object/images/frida-kahlo-self-portrait.jpg",
+    fullImageUrl: "/the-daily-object/images/full/frida-kahlo-self-portrait.jpg",
+    title: "荆棘项链与蜂鸟自画像",
+    title_en: "Self-Portrait with Thorn Necklace and Hummingbird",
+    subtitle: "Frida Kahlo, 1940",
+    subtitle_en: "Frida Kahlo, 1940",
+    category: "art" as const,
+    designer: "Frida Kahlo",
+    year: "1940",
+    tags: ["凝视组织画面", "象征连接身体", "密集背景的层次"],
+    tags_en: ["A Gaze Organises the Frame", "Symbols Around the Body", "Layers in Dense Foliage"],
+    dateConnection: "1907年7月6日，Frida Kahlo 出生于墨西哥城郊区科约阿坎（Coyoacán）的蓝房子（La Casa Azul）。这座房子后来成为她一生创作的核心场所，如今是全球访客量最大的艺术家故居博物馆之一。",
+    designerBio: "Frida Kahlo（1907–1954），墨西哥画家，父亲是德裔摄影师，母亲有原住民血统。6岁患小儿麻痹导致右腿萎缩，18岁遭遇严重车祸，脊椎断裂、锁骨粉碎、骨盆刺穿，此后一生经历超过30次手术。\n\n正是在病床上的漫长康复期，她开始作画。父亲为她定制了一面天花板镜子和一个床上画架，于是她画自己，因为「我最了解的主题就是我自己」。这个被迫的起点成就了艺术史上最具辨识度的视觉语言之一。",
+    story: "**一面镜子、一副断裂的身体、55幅自画像，Frida Kahlo 如何把个人苦难变成了普世的视觉力量。**\n\n《荆棘项链与蜂鸟自画像》创作于1940年，正值 Kahlo 与 Diego Rivera 离婚之后（两人于一九四〇年复婚）。画中，荆棘项链像基督受难的荆棘冠一样缠绕她的脖颈，刺入皮肤渗出血珠；一只死去的蜂鸟悬挂在项链上，在墨西哥民间信仰中，蜂鸟是爱情的护身符。\n\n**画面的构图极其精密。** Kahlo 正面凝视观者，身后是密集的热带植被，肩上停着一只黑猫和一只黑猴。每个元素都是象征：猫代表厄运，猴子（Rivera 曾送她的宠物）代表她失去的孩子，蝴蝶暗示重生的希望。这不是装饰性的民俗拼贴，这是一套完整的视觉修辞系统。\n\n**Kahlo 对自画像的贡献在于：她证明了「自我」可以成为一种设计材料。** 她的143幅作品中有55幅是自画像，但没有两幅是重复的。每一幅都是对身份、痛苦、文化归属的不同切面的视觉编码。连眉毛（她标志性的一字眉）都被有意设计为反抗欧洲审美标准的符号。\n\n就这幅画而言，真正可见的是正面面孔、颈部荆棘、两侧动物与密集叶片之间的组织。人物与背景几乎贴在一起，浅色衣服和皮肤从深绿中显出，目光成为稳定中心。卡罗在时装中的总体影响属于另一层讨论，不能都作为这张具体自画像造成的结果。\n\n图片：沿用原站存图，摄影或复制者及开放授权未核；本批未新增该图的使用许可。",
+    legacy: "• 正面凝视使观者与人物建立直接关系，形成画面稳定的视觉中心\n• 荆棘、蜂鸟与动物将身体经验组织成相互关联的图像，具体寓意仍有不同解释\n• 浅色面孔与衣服从密集叶片中显出，色彩对比帮助观看者阅读层次\n• 收藏于得克萨斯大学奥斯汀分校哈里·兰塞姆中心，作品本身具有明确的保存与研究基础\n• 可以作为肖像构图与象征阅读的实例，不将艺术家的全部文化影响都归给本作",
+    significance: "这幅自画像的力量，首先存在于画面内部。一个稳定的面孔与许多带有张力的细节相处，观者可以先感到凝视，再慢慢辨认颈部、肩侧和背景的变化。把它作为视觉组织来阅读，比笼统称为个人品牌系统更准确。它也提醒设计爱好者，象征不只有固定的字典式含义；位置、比例、对比和观看顺序，会共同决定一个图像怎样被理解。",
+    dateConnection_en: "On July 6, 1907, Frida Kahlo was born in La Casa Azul (The Blue House) in Coyoacán, Mexico City. This house became the epicenter of her lifelong creative work and is now one of the most-visited artist house museums in the world.",
+    designerBio_en: "Frida Kahlo (1907–1954), Mexican painter, was the daughter of a German-born photographer and a mother of indigenous descent. She contracted polio at age 6, leaving her right leg withered, and at 18 suffered a catastrophic bus accident ,  broken spine, shattered collarbone, pierced pelvis ,  leading to over 30 surgeries throughout her life.\n\nIt was during the long months of bedbound recovery that she began to paint. Her father built her a ceiling-mounted mirror and a bed-mounted easel, and so she painted herself ,  because \"I am the subject I know best.\" This forced starting point gave rise to one of art history's most recognizable visual languages.",
+    story_en: "**A mirror, a broken body, 55 self-portraits ,  how Frida Kahlo transformed personal suffering into universal visual power.**\n\n*Self-Portrait with Thorn Necklace and Hummingbird* was painted in 1940, shortly after Kahlo's divorce from Diego Rivera (they remarried in 1940). In the painting, a thorn necklace wraps around her neck like Christ's crown of thorns, piercing her skin and drawing blood; a dead hummingbird hangs from it ,  in Mexican folk belief, hummingbirds are love charms.\n\n**The composition is meticulously designed.** Kahlo gazes directly at the viewer, backed by dense tropical foliage, with a black cat and a black monkey perched on her shoulders. Every element is symbolic: the cat represents bad luck, the monkey (a pet gifted by Rivera) represents her lost children, butterflies suggest the hope of rebirth. This isn't decorative folk collage ,  it's a complete visual rhetoric system.\n\n**Kahlo's contribution to self-portraiture was proving that \"the self\" can be treated as a design material.** Of her 143 works, 55 are self-portraits, yet no two are alike. Each is a visual encoding of a different facet of identity, pain, and cultural belonging. Even her eyebrows ,  that signature unibrow ,  were deliberately designed as a symbol of defiance against European beauty standards.\n\nThis particular painting can be read through the frontal face, thorns, flanking animals and dense foliage. Pale skin and clothing emerge from the green, while the gaze stabilises the composition. Kahlo’s wider reception in fashion should not all be attributed to this one canvas.\n\nImage: existing site file retained. Photographer or reproducer and open permission remain unverified; this batch does not establish a new license for it.",
+    legacy_en: "• Established a direct encounter through a frontal gaze\n• Organised thorns, a hummingbird and animals around bodily experience; interpretations differ\n• Separated pale figure and dense foliage through contrast\n• Preserved in the Harry Ransom Center at the University of Texas at Austin\n• Offers a specific study of portrait composition without absorbing the artist’s entire influence",
+    significance_en: "The painting works first through relationships within its frame. A stable face holds together a tense set of details, allowing recognition to precede interpretation. Reading that organisation is more precise than calling the work a complete personal branding system. Position, proportion, contrast and viewing sequence all contribute to what a symbol can mean.",
   },
   {
-    id: '285',
-    date: '2026-07-07',
-    imageUrl: '/the-daily-object/images/mahler-symphony-2.jpg',
-    fullImageUrl: '/the-daily-object/images/full/mahler-symphony-2.jpg',
-    title: '第二交响曲「复活」',
-    title_en: 'Symphony No. 2 "Resurrection"',
-    subtitle: 'Gustav Mahler, 1895',
-    subtitle_en: 'Gustav Mahler, 1895',
-    category: 'music' as const,
-    designer: 'Gustav Mahler',
-    year: '1895',
-    tags: ['重新定义交响曲形式', '古典音乐最伟大终曲', '声音建筑学先驱'],
-    tags_en: ['Redefined the Symphony Form', 'Classical Music\'s Greatest Finale', 'Pioneer of Sonic Architecture'],
-
-    dateConnection: '1860年7月7日，Gustav Mahler 出生于波希米亚的卡利什特（今属捷克）。这位日后将交响曲从四乐章传统中解放出来的作曲家兼指挥家，用「复活」交响曲向世界宣告：交响乐可以容纳整个宇宙——从死亡到重生、从虚无到永恒。',
-    designerBio: `Gustav Mahler（1860–1911），奥地利作曲家与指挥家，出生于一个犹太家庭，14个孩子中排行第二（多数早夭）。童年被父亲的暴力和兄弟姐妹的死亡所笼罩，这种对死亡与存在的深刻焦虑贯穿了他全部作品。\n\n1878年从维也纳音乐学院毕业后，他以指挥为生，从小剧院一路攀升到欧洲歌剧界的巅峰——1897年出任维也纳宫廷歌剧院（Hofoper）总监。为获得这一职位，身为犹太人的他被迫皈依天主教。作为指挥家，他以近乎暴君般的完美主义著称；作为作曲家，他只能在夏季休假时创作——每年在阿尔卑斯山湖畔的小木屋中，将一整个冬天积蓄的音乐倾泻而出。`,
-    story: `**一部从葬礼开始、以复活终结的交响曲，用了六年才找到自己的结局。**\n\n1888年，28岁的 Mahler 写下一个单乐章管弦乐作品《葬礼仪式》（Todtenfeier）——一场宏大的、充满愤怒与哀悼的音乐葬礼。他把它寄给当时最受尊崇的指挥家 Hans von Bülow，后者听完后说：「如果这也算音乐，那我就完全不懂什么是音乐了。」\n\nMahler 没有放弃这个乐章。接下来五年，他陆续写出第二、三、四乐章，但始终无法找到终曲——一个能回答第一乐章提出的终极问题（「死后有生命吗？」）的结局。\n\n**转折来自一场真正的葬礼。** 1894年2月，Hans von Bülow 去世。Mahler 出席葬礼时，听到合唱团唱起 Friedrich Klopstock 的赞美诗《复活》（Aufersteh'n）。他后来写道：「就像闪电击中了我——一切突然清晰而明亮地出现在我的灵魂面前。」那个拒绝他音乐的人，在死后反而给了他音乐的答案。\n\n终曲长达35分钟，动用了完整管弦乐团、管风琴、场外铜管、两位独唱和大型合唱团。从黑暗中的号角齐鸣到最终的 C 大调狂喜爆发，Mahler 构建了一座纯粹由声音建造的大教堂。合唱唱出：「你并非徒然活过！你并非徒然受苦！你所诞生的，你所追求的，都不会消逝。」\n\n**从声音设计的角度看，第二交响曲是空间音响设计的先驱。** Mahler 要求铜管和打击乐在主舞台之外的不同位置演奏——有些在走廊，有些在阳台——创造出三维的声音景观。这种「远距离音响」（Fernmusik）手法比环绕声概念早了半个世纪。他还精确标注了每个乐器组从 pppp 到 ffff 的动态范围，将八十分钟的音乐塑造成一条从最微弱的低语到宇宙级轰鸣的巨大弧线。`,
-    legacy: '• 首演于1895年12月13日柏林，被认为是音乐史上最伟大的交响曲首演之一\n• 开创了"超级交响曲"的传统——大编制、长时间、混合声乐与器乐\n• Fernmusik（远距离音响）手法直接启发了20世纪空间音乐和环绕声设计\n• 影响了从勋伯格到伯恩斯坦、从肖斯塔科维奇到 John Williams 的数代作曲家\n• 唱片史上被录制超过200次，是古典音乐最常被录制的交响曲之一\n• 2016年 Gilbert Kaplan 收藏的原始手稿以450万英镑售出，创交响曲手稿拍卖纪录',
-    significance: 'Mahler 的「复活」交响曲是音响空间设计的先驱——远在建筑声学和环绕声成为独立学科之前，他已经在用乐队的物理位置、从 pppp 到 ffff 的动态对比、和80分钟的时间跨度来「设计」听众的沉浸式体验。他把交响曲从一种抽象形式变成了一座声音建筑：有大厅、有走廊、有从地面到穹顶的垂直维度。这种「为体验而设计」的思维，和今天最好的空间设计、沉浸式展览、声音装置的逻辑完全一致。',
-
-    dateConnection_en: 'On July 7, 1860, Gustav Mahler was born in Kaliště, Bohemia (now Czech Republic). The composer and conductor who would liberate the symphony from its four-movement tradition used his "Resurrection" Symphony to declare that orchestral music could contain an entire universe — from death to rebirth, from nothingness to eternity.',
-    designerBio_en: `Gustav Mahler (1860–1911), Austrian composer and conductor, was born into a Jewish family as the second of fourteen children (most of whom died young). His childhood was shadowed by his father's violence and the deaths of his siblings — a profound anxiety about death and existence that permeates his entire body of work.\n\nAfter graduating from the Vienna Conservatory in 1878, he made his living as a conductor, rising from small theaters to the pinnacle of European opera — appointed director of the Vienna Court Opera (Hofoper) in 1897. To secure this position, he was forced to convert from Judaism to Catholicism. As a conductor, he was known for near-tyrannical perfectionism; as a composer, he could only write during summer holidays — pouring out an entire winter's accumulated music in a small cabin by an Alpine lake each year.`,
-    story_en: `**A symphony that begins with a funeral and ends with resurrection — one that took six years to find its ending.**\n\nIn 1888, 28-year-old Mahler wrote a single-movement orchestral work called "Todtenfeier" (Funeral Rites) — a massive, furious musical funeral. He sent it to Hans von Bülow, the most revered conductor of the era, who replied: "If that is music, then I no longer understand anything about music."\n\nMahler didn't abandon the movement. Over the next five years, he composed the second, third, and fourth movements, but couldn't find the finale — an ending capable of answering the ultimate question posed by the first movement: "Is there life after death?"\n\n**The breakthrough came at an actual funeral.** In February 1894, Hans von Bülow died. Attending the memorial service, Mahler heard a choir sing Friedrich Klopstock's hymn "Aufersteh'n" (Resurrection). He later wrote: "It struck me like lightning — everything appeared clearly and plainly before my soul." The man who had rejected his music gave him, in death, the answer to that music.\n\nThe finale spans 35 minutes, deploying full orchestra, organ, offstage brass, two soloists, and a massive chorus. From the dark trumpet calls to the final ecstatic C-major explosion, Mahler constructed a cathedral built entirely of sound. The chorus sings: "You were not born in vain! You have not suffered in vain! What you were born for, what you strived for, shall not perish."\n\n**From a sound design perspective, the Second Symphony pioneered spatial audio design.** Mahler required brass and percussion to play from different positions outside the main stage — some in corridors, some on balconies — creating a three-dimensional soundscape. This "Fernmusik" (distant music) technique preceded the concept of surround sound by half a century. He also precisely notated dynamic ranges from pppp to ffff for each instrumental group, sculpting eighty minutes of music into a vast arc from the faintest whisper to cosmic thunder.`,
-    legacy_en: '• Premiered December 13, 1895 in Berlin, considered one of the greatest symphony premieres in music history\n• Pioneered the "mega-symphony" tradition — massive forces, extended duration, combining vocal and instrumental elements\n• Fernmusik (distant music) technique directly inspired 20th-century spatial music and surround sound design\n• Influenced generations of composers from Schoenberg to Bernstein, Shostakovich to John Williams\n• Recorded over 200 times, making it one of the most frequently recorded symphonies in classical music\n• In 2016, the original manuscript from the Gilbert Kaplan collection sold for £4.5 million, setting a record for symphonic manuscript auctions',
-    significance_en: `Mahler's "Resurrection" Symphony pioneered spatial sound design — long before architectural acoustics and surround sound became independent disciplines, he was already "designing" an immersive listener experience through the physical positioning of musicians, dynamic contrasts from pppp to ffff, and an 80-minute temporal span. He transformed the symphony from an abstract form into a sonic building: with halls, corridors, and vertical dimensions from floor to vault. This "design for experience" thinking is perfectly aligned with today's best spatial design, immersive exhibitions, and sound installations.`,
+    id: "285",
+    date: "2026-07-07",
+    imageUrl: "/the-daily-object/images/opportunity-spirit-test-2003-c.jpg",
+    fullImageUrl: "/the-daily-object/images/full/opportunity-spirit-test-2003-c.jpg",
+    title: "机遇号：为火星行走设计的身体",
+    title_en: "Opportunity: A Body Designed for Mars",
+    subtitle: "NASA / Jet Propulsion Laboratory team，2003",
+    subtitle_en: "NASA / Jet Propulsion Laboratory team, 2003",
+    category: "industrial" as const,
+    designer: "NASA / Jet Propulsion Laboratory team",
+    year: "2003",
+    tags: ["把探索变成行动", "六轮适应陌生地面", "让远方可以操作"],
+    tags_en: ["Exploration in Motion", "Six Wheels for Unfamiliar Ground", "Making Distance Operable"],
+    dateConnection: "2003年7月7日，机遇号从佛罗里达州卡纳维拉尔角发射。这里采用发射地的美国东部夏令时间，当晚十一时十八分已经对应世界协调时次日。选择今天观看火星车，关联的是实际发射事件，并非把新闻发表日或后来登陆火星的日期移到七月。",
+    designerBio: "机遇号由美国国家航空航天局和喷气推进实验室团队开发，与勇气号构成同一计划的双车。它需要在无法随时维修的环境工作，机械、能源、导航和科学仪器不能各自独立优化，必须共享一副能够携带、展开并移动的身体。\n\n团队将它看作能够行动的地质考察工具。相机提供观察，机械臂把仪器送向岩石，轮组负责接近目标，太阳能板提供持续工作的条件。设计因此不能只追求某一项性能：看得到却走不过去，或到达以后没有足够电力，都不能完成一次可靠的考察。",
+    story: "火星车的轮廓很容易让人想到动物：桅杆抬高视点，六只轮子分担与地面的接触，前方的机械臂伸向目标。但这些相似来自任务安排，不能把它理解成单纯模仿人的外形。每个部件都要在观察、行走与采样之间找到位置。\n\n**六轮与摇臂式悬架把不平整地面纳入设计。** 车身不需要为每块石头都维持绝对水平，轮组通过相互配合保持接触，让较高的障碍不至于立刻终止行进。速度也不是首要指标，抵达目标且保有操作能力更重要。\n\n宽展的太阳能板决定了上部面积，仪器与电子设备则集中在受到保护的机体中。它的外观没有一层统一的漂亮外壳，而是把能量获取、热环境和机械动作的需要直接呈现出来。观看这些零件的位置，比只把它当作太空英雄的肖像更能理解设计。\n\n机遇号原计划在火星表面执行九十个火星日的主要任务，最终工作了多年，直到二〇一八年失联。寿命延长来自系统、操作团队与环境条件的共同作用，不能只归功于某个零件。照片呈现双车在地面测试的真实场景，展示的是出发前的制造与检验，而非火星上的合成想象图。\n\n图为二〇〇三年二月十日勇气号与机遇号的地面测试，照片本身不逐一标示左右身份；不是火星地表自拍。\n\n图片：NASA/JPL-Caltech；JPL image-use permission；[来源](https://commons.wikimedia.org/wiki/File:PIA23244-MER-Rovers-AssemblyRoom-20030210.jpg)。从下载源缩放/压缩。",
+    legacy: "• 将观察、移动与仪器操作放进同一副身体，使远距离科学工作可以逐步执行\n• 通过多轮悬架适应未知地形，让可靠接触成为比速度更重要的设计条件\n• 把能源获取直接表现为车身形态，使太阳能板与活动范围互相约束\n• 地面测试和长期远程操作显示产品表现依赖完整系统，超越单件硬件指标\n• 将复杂工程以可见轮廓传达给公众，让探索任务获得容易理解的物质形象",
+    significance: "机遇号适合提醒我们，外形往往是条件协商的结果。没有人能够在现场替它扶正一只轮子，很多普通产品可以交给用户补救的问题，在这里必须提前处理。它的美感因此来自清楚的分工和相互支持：看、走、触碰与获得能源，都能在身体上找到对应的位置。理解这套关系，也是在理解设计如何面对距离。",
+    dateConnection_en: "Opportunity launched from Cape Canaveral on 7 July 2003, at 11:18 p.m. Eastern Daylight Time. It was already 8 July in UTC. The date marks the actual local launch, not a news article or the later Mars landing.",
+    designerBio_en: "NASA and the Jet Propulsion Laboratory developed Opportunity alongside its twin, Spirit. Mobility, energy, navigation and instruments had to share a body that could be transported, deployed and operated without routine physical repair.\n\nThe rover functions as a mobile geological toolkit. Cameras observe, wheels approach a target and an arm brings instruments to it. None of those abilities is useful alone if the others cannot support the operation.",
+    story_en: "The raised mast, six wheels and reaching arm suggest a creature, but their arrangement follows a set of tasks. Observation, movement and investigation each need a physical location.\n\n**The wheel and suspension system incorporates uneven ground into the design.** Maintaining contact and reaching a target safely matter more than speed. The body can negotiate obstacles without demanding a perfectly level surface.\n\nSolar panels establish much of the upper silhouette. Protected equipment, moving mechanisms and exposed energy-gathering surfaces organise the rest. The result is a visible account of constraints rather than a uniform decorative shell.\n\nA primary mission planned for ninety Martian days became years of work, ending with loss of contact in 2018. That longevity depended on the system, operations and conditions together. The photograph shows the real twin rovers undergoing terrestrial testing, not an imagined scene on Mars.\n\nThe image shows Spirit and Opportunity being tested on 10 February 2003. The caption does not identify the individual vehicles by position; this is not a photograph on Mars.\n\nImage: NASA/JPL-Caltech; JPL image-use permission; [source](https://commons.wikimedia.org/wiki/File:PIA23244-MER-Rovers-AssemblyRoom-20030210.jpg). display resized/recompressed from the downloaded source.",
+    legacy_en: "• Joined observation, mobility and instrument use in one body\n• Prioritised reliable ground contact over speed\n• Made energy requirements visible in the silhouette\n• Demonstrated the importance of testing and continuing operations\n• Gave a complex exploration mission an understandable physical form",
+    significance_en: "Opportunity makes remote operation tangible. Problems that an ordinary product might leave for its user to resolve must be anticipated when nobody can reach over and help. Its form shows how seeing, moving, touching and gathering energy can support one another under that constraint.",
   },
   {
     id: '286',
@@ -7916,31 +7852,29 @@ His answer was a small bird perched on the spout. When water boils, steam pushes
     significance_en: `The 9093 kettle\'s significance transcends a water-boiling tool. It answered the central design debate of the 1980s: could postmodernism exist beyond architecture and academia? Graves proved with 2 million sales — yes. Good design needn\'t be cold or hide behind "function first." A bird on a spout can simultaneously be function (whistle), decoration (color), and narrative (a daily morning ritual). This is precisely why Don Norman repeatedly cited it in "The Design of Everyday Things": **the emotional connection between people and objects matters as much as function.**`,
   },
   {
-    id: '288',
-    date: '2026-07-10',
-    imageUrl: '/the-daily-object/images/app-store-2008.jpg',
-    fullImageUrl: '/the-daily-object/images/full/app-store-2008.jpg',
-    title: 'App Store',
-    title_en: 'App Store',
-    subtitle: 'Apple, 2008',
-    subtitle_en: 'Apple, 2008',
-    category: 'software' as const,
-    designer: 'Apple',
-    year: '2008',
-    tags: ['催生百万设计师职业', '重新定义软件分发', '移动体验设计元年'],
-    tags_en: ['Created a Million Design Careers', 'Reinvented Software Distribution', 'Year Zero of Mobile UX'],
-
-    dateConnection: '2008年7月10日，Apple 正式上线 App Store，与 iPhone 3G 同步发售。这一天，500个应用出现在一个前所未有的数字商店里——没人知道，这个看似简单的「软件货架」将在接下来的十八年里彻底重塑设计行业的面貌。',
-    designerBio: `App Store 没有单一的「设计师」——它是 Apple 软件工程副总裁 Scott Forstall 团队的集体作品，从 Steve Jobs 2007年宣布 iPhone SDK 到2008年7月正式上线，整个开发周期不到一年。\n\n但 App Store 真正的设计突破不在于技术，而在于它创造了一个全新的设计生态系统。在它之前，「UI 设计师」「UX 设计师」「移动端设计师」这些职业几乎不存在——软件界面是工程师顺手画的。App Store 让「为3.5英寸屏幕设计完美体验」变成了一个值得全职投入的专业领域。`,
-    story: `**从500个应用到今天的超过200万个——App Store 不只是一个商店，它是人类历史上最大规模的设计实验场。**\n\n2007年 iPhone 发布时，Jobs 坚持不开放第三方应用——他认为 Web App 就够了。是 Forstall 和外部开发者的持续施压，让他改变了主意。2008年3月，Apple 发布 iPhone SDK；四个月后，App Store 上线，首批500个应用中包括了后来改变世界的名字：Facebook、Yelp、MLB At Bat。\n\n**App Store 对设计行业的冲击是地震级的。** 它创造了一套全新的设计语言——圆角矩形图标、44pt 触控热区、从底部弹出的 Action Sheet、下拉刷新手势——这些交互范式在2008年之前不存在，如今却成了全球数十亿人每天的肌肉记忆。\n\nApple 的人机界面指南（HIG）从一份几十页的内部文档，演变成了移动设计的「宪法」。它规定了字号、间距、动画时长、触控面积的最小值——第一次让「手机上的设计」有了可量化的标准。无数设计师的职业生涯从研读 HIG 开始。\n\n**经济层面同样颠覆性。** 在 App Store 之前，一个独立开发者想让软件触达百万用户，需要经过出版商、零售商、分销商的层层关卡。App Store 把分发成本降到几乎为零——一个人、一台电脑、一个好创意，就能在24小时内触达全球。这直接催生了 Instagram、Uber、TikTok 等改变社会的产品，也让「独立应用设计师」成为一种可行的职业选择。`,
-    legacy: '• 2008年7月10日上线，首批500个应用，第一周下载量突破1000万次\n• 截至2026年，App Store 累计为开发者创造超过3200亿美元收入\n• 直接催生了 UI/UX 设计行业——全球估计有超过100万专职移动端设计师\n• Apple Human Interface Guidelines 成为移动设计事实标准，影响了 Android Material Design 等后来者\n• 44pt 触控热区、圆角矩形图标、手势交互等范式从此成为全球数十亿人的日常\n• 开创了应用经济（App Economy），被 Progressive Policy Institute 评为21世纪最重要的经济创新之一',
-    significance: 'App Store 对设计行业的意义，类似于古登堡印刷术对出版业的意义——它把「为人设计数字体验」从一种附属工作变成了一个独立的、有尊严的、有标准的专业领域。在它之前，界面设计是工程的附庸；在它之后，一个图标的圆角半径、一个按钮的触控反馈、一个页面转场的动画曲线，都值得被认真对待。它让设计变得可以被衡量（下载量、评分、留存率），也让设计师第一次拥有了直接面对用户的渠道。',
-
-    dateConnection_en: 'On July 10, 2008, Apple officially launched the App Store alongside the iPhone 3G. That day, 500 applications appeared in an unprecedented digital marketplace — no one could have predicted that this seemingly simple "software shelf" would completely reshape the design industry over the next eighteen years.',
-    designerBio_en: `The App Store has no single "designer" — it was a collective creation of Scott Forstall\'s software engineering team at Apple, developed in under a year from Steve Jobs\' 2007 iPhone SDK announcement to its July 2008 launch.\n\nBut the App Store\'s true design breakthrough wasn\'t technical — it created an entirely new design ecosystem. Before it, job titles like "UI designer," "UX designer," and "mobile designer" barely existed — software interfaces were something engineers sketched as an afterthought. The App Store made "designing perfect experiences for a 3.5-inch screen" a profession worth pursuing full-time.`,
-    story_en: `**From 500 apps to over 2 million today — the App Store isn\'t just a store. It\'s the largest design experiment in human history.**\n\nWhen the iPhone launched in 2007, Jobs insisted on keeping third-party apps out — he believed Web Apps would suffice. It was persistent pressure from Forstall and external developers that changed his mind. In March 2008, Apple released the iPhone SDK; four months later, the App Store went live with 500 apps, including names that would change the world: Facebook, Yelp, MLB At Bat.\n\n**The App Store\'s impact on design was seismic.** It created an entirely new design language — rounded rectangle icons, 44pt touch targets, bottom-sheet Action Sheets, pull-to-refresh gestures — interaction paradigms that didn\'t exist before 2008 but are now muscle memory for billions of people worldwide.\n\nApple\'s Human Interface Guidelines (HIG) evolved from a slim internal document into the "constitution" of mobile design. It specified font sizes, spacing, animation durations, minimum touch areas — for the first time giving "design on phones" quantifiable standards. Countless designers\' careers began with studying the HIG.\n\n**The economic disruption was equally radical.** Before the App Store, an independent developer who wanted to reach millions needed publishers, retailers, and distributors. The App Store reduced distribution costs to nearly zero — one person, one computer, one good idea could reach the entire world within 24 hours. This directly spawned Instagram, Uber, TikTok, and made "independent app designer" a viable career.`,
-    legacy_en: '• Launched July 10, 2008 with 500 apps; exceeded 10 million downloads in its first week\n• As of 2026, the App Store has generated over $320 billion in developer revenue\n• Directly created the UI/UX design industry — an estimated 1 million+ full-time mobile designers globally\n• Apple Human Interface Guidelines became the de facto standard for mobile design, influencing Android Material Design and others\n• 44pt touch targets, rounded rectangle icons, and gesture interactions became daily habits for billions\n• Pioneered the App Economy, rated by the Progressive Policy Institute as one of the 21st century\'s most important economic innovations',
-    significance_en: `The App Store\'s significance to design is analogous to Gutenberg\'s printing press for publishing — it transformed "designing digital experiences for people" from a subsidiary task into an independent, dignified, standards-driven professional field. Before it, interface design was subservient to engineering; after it, an icon\'s corner radius, a button\'s haptic feedback, a page transition\'s animation curve all deserved serious attention. It made design measurable (downloads, ratings, retention) and gave designers, for the first time, a direct channel to users.`,
+    id: "288",
+    date: "2026-07-10",
+    imageUrl: "/the-daily-object/images/app-store-era-iphone-3g-keyboard-c.jpg",
+    fullImageUrl: "/the-daily-object/images/full/app-store-era-iphone-3g-keyboard-c.jpg",
+    title: "App Store",
+    title_en: "App Store",
+    subtitle: "Apple, 2008",
+    subtitle_en: "Apple, 2008",
+    category: "software" as const,
+    designer: "Apple",
+    year: "2008",
+    tags: ["催生百万设计师职业", "重新定义软件分发", "移动体验设计元年"],
+    tags_en: ["Created a Million Design Careers", "Reinvented Software Distribution", "Year Zero of Mobile UX"],
+    dateConnection: "2008年7月10日，Apple 上线 App Store，最初提供五百款应用。iPhone 3G 于次日七月十一日发售，两件事并非同一天发生。这个统一的软件入口，将发现、购买、下载与更新带入手机使用的日常流程。",
+    designerBio: "App Store 没有单一的「设计师」，它是 Apple 软件工程副总裁 Scott Forstall 团队的集体作品，从 Steve Jobs 2007年宣布 iPhone SDK 到2008年7月正式上线，整个开发周期不到一年。\n\n但 App Store 真正的设计突破不在于技术，而在于它创造了一个全新的设计生态系统。在它之前，「UI 设计师」「UX 设计师」「移动端设计师」这些职业几乎不存在，软件界面是工程师顺手画的。App Store 让「为3.5英寸屏幕设计完美体验」变成了一个值得全职投入的专业领域。",
+    story: "**从500个应用到今天的超过200万个，App Store 不只是一个商店，它是人类历史上最大规模的设计实验场。**\n\n2007年 iPhone 发布时，Jobs 坚持不开放第三方应用，他认为 Web App 就够了。是 Forstall 和外部开发者的持续施压，让他改变了主意。2008年3月，Apple 发布 iPhone SDK；四个月后，App Store 上线，首批500个应用中包括了后来改变世界的名字：Facebook、Yelp、MLB At Bat。\n\n**统一分发也让界面规范获得更广的传播。** 图标、触控目标、导航与反馈需要在许多独立应用中保持可学习的秩序。它们并非都在商店上线当天被发明；商店提供的是持续分发和迭代的平台，后来的交互惯例在这个环境里逐步形成。\n\nApple 的人机界面指南（HIG）从一份几十页的内部文档，演变成了移动设计的「宪法」。它规定了字号、间距、动画时长、触控面积的最小值，第一次让「手机上的设计」有了可量化的标准。无数设计师的职业生涯从研读 HIG 开始。\n\n**经济层面同样颠覆性。** 在 App Store 之前，一个独立开发者想让软件触达百万用户，需要经过出版商、零售商、分销商的层层关卡。App Store 把分发成本降到几乎为零，一个人、一台电脑、一个好创意，就能在24小时内触达全球。这直接催生了 Instagram、Uber、TikTok 等改变社会的产品，也让「独立应用设计师」成为一种可行的职业选择。\n\n图示为初期 iPhone 3G 的亮屏实物，屏幕显示短信与虚拟键盘，软件拍摄版本未核定；它说明承载应用的设备，不是二〇〇八年商店界面。\n\n图片：Feureau；[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)；[来源](https://commons.wikimedia.org/wiki/File:A_White_iPhone_3G_displaying_virtual_keyboard_in_portrait_mode.jpg)。从下载源缩放/压缩。 展示衍生版沿用同一许可。",
+    legacy: "• 2008年7月10日上线，首批500个应用，第一周下载量突破1000万次\n• 截至2026年，App Store 累计为开发者创造超过3200亿美元收入\n• 直接催生了 UI/UX 设计行业，全球估计有超过100万专职移动端设计师\n• Apple Human Interface Guidelines 成为移动设计事实标准，影响了 Android Material Design 等后来者\n• 44pt 触控热区、圆角矩形图标、手势交互等范式从此成为全球数十亿人的日常\n• 开创了应用经济（App Economy），被 Progressive Policy Institute 评为21世纪最重要的经济创新之一",
+    significance: "App Store 对设计行业的意义，类似于古登堡印刷术对出版业的意义，它把「为人设计数字体验」从一种附属工作变成了一个独立的、有尊严的、有标准的专业领域。在它之前，界面设计是工程的附庸；在它之后，一个图标的圆角半径、一个按钮的触控反馈、一个页面转场的动画曲线，都值得被认真对待。它让设计变得可以被衡量（下载量、评分、留存率），也让设计师第一次拥有了直接面对用户的渠道。",
+    dateConnection_en: "Apple opened the App Store on 10 July 2008 with 500 applications. The iPhone 3G went on sale the following day, 11 July. The store brought discovery, purchase, download and updating into a common mobile workflow.",
+    designerBio_en: "The App Store has no single \"designer\" ,  it was a collective creation of Scott Forstall's software engineering team at Apple, developed in under a year from Steve Jobs' 2007 iPhone SDK announcement to its July 2008 launch.\n\nBut the App Store's true design breakthrough wasn't technical ,  it created an entirely new design ecosystem. Before it, job titles like \"UI designer,\" \"UX designer,\" and \"mobile designer\" barely existed ,  software interfaces were something engineers sketched as an afterthought. The App Store made \"designing perfect experiences for a 3.5-inch screen\" a profession worth pursuing full-time.",
+    story_en: "**From 500 apps to over 2 million today ,  the App Store isn't just a store. It's the largest design experiment in human history.**\n\nWhen the iPhone launched in 2007, Jobs insisted on keeping third-party apps out ,  he believed Web Apps would suffice. It was persistent pressure from Forstall and external developers that changed his mind. In March 2008, Apple released the iPhone SDK; four months later, the App Store went live with 500 apps, including names that would change the world: Facebook, Yelp, MLB At Bat.\n\n**Common distribution also helped interface conventions spread.** Icons, touch targets, navigation and feedback needed a learnable order across independent apps. These patterns were not all invented at the store’s launch; the platform supported their continuing development.\n\nApple's Human Interface Guidelines (HIG) evolved from a slim internal document into the \"constitution\" of mobile design. It specified font sizes, spacing, animation durations, minimum touch areas ,  for the first time giving \"design on phones\" quantifiable standards. Countless designers' careers began with studying the HIG.\n\n**The economic disruption was equally radical.** Before the App Store, an independent developer who wanted to reach millions needed publishers, retailers, and distributors. The App Store reduced distribution costs to nearly zero ,  one person, one computer, one good idea could reach the entire world within 24 hours. This directly spawned Instagram, Uber, TikTok, and made \"independent app designer\" a viable career.\n\nThe photograph shows an iPhone 3G displaying a message composer and keyboard. The software version is unverified. It illustrates the device that hosted apps, not the 2008 App Store interface.\n\nImage: Feureau; [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/); [source](https://commons.wikimedia.org/wiki/File:A_White_iPhone_3G_displaying_virtual_keyboard_in_portrait_mode.jpg). display resized/recompressed from the downloaded source. The display derivative is offered under the same license.",
+    legacy_en: "• Launched July 10, 2008 with 500 apps; exceeded 10 million downloads in its first week\n• As of 2026, the App Store has generated over $320 billion in developer revenue\n• Directly created the UI/UX design industry ,  an estimated 1 million+ full-time mobile designers globally\n• Apple Human Interface Guidelines became the de facto standard for mobile design, influencing Android Material Design and others\n• 44pt touch targets, rounded rectangle icons, and gesture interactions became daily habits for billions\n• Pioneered the App Economy, rated by the Progressive Policy Institute as one of the 21st century's most important economic innovations",
+    significance_en: "The App Store's significance to design is analogous to Gutenberg's printing press for publishing ,  it transformed \"designing digital experiences for people\" from a subsidiary task into an independent, dignified, standards-driven professional field. Before it, interface design was subservient to engineering; after it, an icon's corner radius, a button's haptic feedback, a page transition's animation curve all deserved serious attention. It made design measurable (downloads, ratings, retention) and gave designers, for the first time, a direct channel to users.",
   },
   {
     id: '289',
@@ -7970,70 +7904,54 @@ His answer was a small bird perched on the spout. When water boils, steam pushes
     significance_en: 'The Armani Power Suit\'s design significance extends far beyond fashion itself — it proved that subtraction can be more powerful than addition. In an era celebrating ornate decoration, Armani redefined "elegance" by removing structure, simplifying lines, and blurring gender boundaries. He transformed the suit from a symbol of class and gender into a vehicle for personal attitude. This "less is more" philosophy shares DNA with modernist architecture and minimalist design — Armani is fashion\'s Mies van der Rohe.',
   },
   {
-    id: '143',
-    date: '2026-07-12',
-    imageUrl: '/the-daily-object/images/christinas-world.jpg',
-    fullImageUrl: '/the-daily-object/images/full/christinas-world.jpg',
-    title: 'Christina\'s World',
-    title_en: 'Christina\'s World',
-    subtitle: 'Andrew Wyeth, 1948',
-    subtitle_en: 'Andrew Wyeth, 1948',
-    category: 'art' as const,
-    designer: 'Andrew Wyeth',
-    year: '1948',
-    tags: ['美国画坛标志', '写实主义巅峰', '改变了艺术叙事'],
-    tags_en: ['American Art Icon', 'Realism at Its Peak', 'Transformed Visual Narrative'],
-
-    dateConnection: '1917年7月12日，Andrew Wyeth 出生于宾夕法尼亚州查兹福德。他是美国20世纪最重要的写实主义画家之一，一生创作了大量以缅因州和宾夕法尼亚乡村为背景的蛋彩画和水彩画。',
-    designerBio: `Andrew Wyeth 出生于一个艺术世家——他的父亲 N.C. Wyeth 是美国最著名的插画家之一。与大多数画家不同，Andrew 从未进入正规艺术学校，所有绘画技法均由父亲亲授。
-
-15岁那年，父亲对他说了一句影响一生的话："Andy，你必须用自己的方式去看世界。"从此，Wyeth 放弃了父亲的浪漫插画风格，转向对身边世界的精微观察——枯草的纹理、风化的木板、冬日田野的褐色调。
-
-在抽象表现主义统治画坛的年代，Wyeth 坚持写实。批评家们嘲笑他"过时"，但公众用脚投票——他的作品成为美国人心中乡村记忆与情感的寄托。`,
-    story: `**1948年夏天，Wyeth 在缅因州库欣镇的奥尔森农庄望向窗外，看到邻居 Christina Olson 正用手臂拖着身体穿过一片枯黄的草地，向山坡上的灰色农舍爬去。**
-
-Christina 患有退行性肌肉疾病（可能是 Charcot-Marie-Tooth 综合征），双腿无法行走，但她拒绝使用轮椅。她坚持用双臂在农庄的土地上移动，年复一年。
-
-Wyeth 被这个场景击中了。他没有画怜悯，没有画悲剧——他画的是一种倔强到近乎壮烈的生命力。画面中，Christina 背对观众，瘦削的身体倾斜在广袤的褐色草地上，远处灰色的奥尔森农舍静静伫立在天际线上。
-
-**技法上，这幅画堪称蛋彩画的极致。** Wyeth 用极细的画笔，一根一根地画出草地中每一株干草的纹理。整幅画的色调被严格控制在褐色、土黄和灰绿之间，没有任何鲜艳色彩，却传递出一种几乎令人窒息的辽阔与孤独。
-
-**画中的透视也极为独特。** 地平线被推到画面最上方，使得草地占据了将近四分之三的画面空间，给人一种无限延伸的压迫感。Christina 的身体是画面中唯一的人类存在，她与农舍之间的距离看似不远，却因为她的身体状况而变得遥不可及。`,
-    legacy: '• 1948年被纽约现代艺术博物馆（MoMA）收购，至今仍是该馆最受欢迎的藏品之一\n• 与 Grant Wood 的《American Gothic》并列为美国最具辨识度的两幅画作\n• 成为无数电影、音乐、文学作品的视觉参照——从《阿甘正传》到《行尸走肉》\n• 奥尔森农舍现已成为国家历史地标，每年吸引数万访客\n• 2014年，另一幅 Wyeth 作品在佳士得拍出 2310 万美元',
-    significance: 'Christina\'s World 的设计意义远超绘画本身。它证明了"写实"不等于"保守"——通过构图、色调和透视的精心设计，一幅看似简单的乡村场景可以传递出比任何抽象画更强烈的情感张力。Wyeth 对画面空间的极端处理（地平线上推、人物缩小、空间压缩）本质上是一种视觉设计思维。这幅画影响了后来的摄影构图、电影镜头语言，甚至平面设计中"留白"概念的运用。',
-
-    dateConnection_en: 'On July 12, 1917, Andrew Wyeth was born in Chadds Ford, Pennsylvania. He became one of America\'s most important realist painters, creating an extraordinary body of tempera and watercolor works set in the rural landscapes of Maine and Pennsylvania.',
-    designerBio_en: `Andrew Wyeth was born into an artistic dynasty — his father N.C. Wyeth was one of America\'s most celebrated illustrators. Unlike most painters, Andrew never attended formal art school; every technique was taught by his father at home.\n\nAt fifteen, his father told him something that would shape his entire career: "Andy, you must learn to see the world in your own way." From that moment, Wyeth abandoned his father\'s romantic illustration style and turned to meticulous observation of his immediate surroundings — the texture of dried grass, weathered wooden boards, the brown tones of winter fields.\n\nIn an era when Abstract Expressionism dominated the art world, Wyeth stubbornly persisted with realism. Critics dismissed him as "outdated," but the public voted with their feet — his work became a vessel for Americans\' deepest memories of rural life and quiet emotion.`,
-    story_en: `**In the summer of 1948, Wyeth looked out a window at the Olson farmstead in Cushing, Maine, and saw his neighbor Christina Olson dragging herself across a field of dry grass toward the gray farmhouse on the hill.**\n\nChristina suffered from a degenerative muscular disease (likely Charcot-Marie-Tooth syndrome) that left her unable to walk. Yet she refused to use a wheelchair. Year after year, she pulled herself across the farm\'s land using only her arms.\n\nWyeth was struck by the scene. He painted neither pity nor tragedy — he painted a tenacity so fierce it bordered on the heroic. In the painting, Christina faces away from the viewer, her thin body angled across a vast brown field, while the gray Olson farmhouse sits quietly on the horizon.\n\n**Technically, the painting represents the pinnacle of egg tempera.** Wyeth used extremely fine brushes to render every individual stalk of dried grass. The entire palette is rigorously confined to browns, ochres, and muted greens — no bright colors whatsoever — yet it conveys an almost suffocating sense of vastness and solitude.\n\n**The perspective is equally extraordinary.** The horizon line is pushed to the very top of the canvas, so the grassland occupies nearly three-quarters of the picture plane, creating an overwhelming sense of endless space. Christina\'s body is the sole human presence; the distance between her and the farmhouse appears short, yet given her condition, it is an unbridgeable gulf.`,
-    legacy_en: '• Acquired by MoMA in 1948; remains one of the museum\'s most visited works to this day\n• Alongside Grant Wood\'s *American Gothic*, considered one of the two most recognizable American paintings\n• Referenced in countless films, TV shows, and novels — from *Forrest Gump* to *The Walking Dead*\n• The Olson House is now a National Historic Landmark, attracting tens of thousands of visitors annually\n• In 2014, another Wyeth work sold at Christie\'s for $23.1 million',
-    significance_en: 'Christina\'s World\'s significance transcends painting. It proved that "realism" does not mean "conservative" — through deliberate compositional design, tonal control, and radical perspective, a seemingly simple rural scene can generate emotional tension more powerful than any abstract work. Wyeth\'s extreme manipulation of pictorial space (raised horizon, diminished figure, compressed depth) is fundamentally a visual design strategy. This painting went on to influence photographic composition, cinematic framing language, and even the use of negative space in graphic design.',
+    id: "143",
+    date: "2026-07-12",
+    imageUrl: "/the-daily-object/images/montreal-biosphere-winter-2012-c.jpg",
+    fullImageUrl: "/the-daily-object/images/full/montreal-biosphere-winter-2012-c.jpg",
+    title: "蒙特利尔生物圈：世博会美国馆",
+    title_en: "Montreal Biosphere: The Expo 67 US Pavilion",
+    subtitle: "R. Buckminster Fuller & Shoji Sadao，1967",
+    subtitle_en: "R. Buckminster Fuller & Shoji Sadao, 1967",
+    category: "architecture" as const,
+    designer: "R. Buckminster Fuller & Shoji Sadao",
+    year: "1967",
+    tags: ["用网格撑起天空", "轻量结构的尺度", "旧馆舍的新生命"],
+    tags_en: ["A Dome of Triangles", "Lightness at Civic Scale", "A Pavilion Reused"],
+    dateConnection: "1895年7月12日，巴克敏斯特·富勒出生于美国马萨诸塞州米尔顿。今天借他的生日，观看他与贞夫昭二合作的蒙特利尔世博会美国馆。球形馆舍在一九六七年迎接观众；生日与建筑开放是两个不同节点，不能把今天写成穹顶落成纪念日。",
+    designerBio: "富勒把建筑看成材料、能量与生活条件之间的协调。他不满足于为既有房屋换一种外观，而常从重量、运输和装配重新提问：有限的资源怎样容纳更多人的活动？测地穹顶成为他长期推广的一种回答。\n\n这座馆舍也需要准确的合作署名。建筑师贞夫昭二与富勒共同发展设计，工程与施工团队将几何研究落实为钢构件，展览空间另有专业团队参与。一个清楚的球形轮廓，背后包含结构、围护和参观组织的不同工作；把它全称作某个人的一瞬灵感，会抹掉这些协作。",
+    story: "从远处看，它像一只轻放在岛上的透明球。走近以后，圆润外形分解成密密的三角网格：直杆彼此连接，以许多小尺度单元逼近大尺度曲面。线条的重复让人能看懂结构，巨大体量却没有变成一堵厚重的墙。\n\n**三角形把庞大的空间变成可以逐件制作与装配的系统。** 与一般房屋先围墙再加屋顶的经验不同，穹顶把边界与覆盖合成连续外壳。内部展台可以在这层壳之下组织，观众看见的是展览、天空与构架互相穿插的景象。\n\n世博会时期，钢网格外还有透明的丙烯酸围护，并非今天常见的空透骨架。一九七六年的火灾烧毁了外皮，钢结构留下。失去包覆后，连接和分格反而格外显眼，但不能因此把后来的外观倒写成设计师最初准备交付的形态。\n\n建筑后来转作环境教育场所，使一座短期博览会的国家展馆获得新的公共用途。它的变化提示我们同时看两种寿命：结构能够保留多久，内部的活动又能怎样更新。球形并没有独自保证成功，持续修缮和重新使用同样参与了它的生命。\n\n图为二〇一二年冬季现存穹顶，钢结构已没有世博会时期的透明外皮；不是一九六七年的同期照片。\n\n图片：Alex Faris；[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)；[来源](https://commons.wikimedia.org/wiki/File:Montreal_Biosphere.JPG)。直接复制。 展示衍生版沿用同一许可。",
+    legacy: "• 以重复的三角单元组织巨大曲面，让公众直接看见结构构成的逻辑\n• 将轻量外壳与内部展台分开考虑，为展示与参观活动提供开放尺度\n• 让世博会建筑在活动结束后继续被使用，延长公共投资的空间寿命\n• 火灾前后的差异提供明确的材料教育，提醒外皮与承重结构并不相同\n• 将保存的钢穹顶用于环境教育，使旧建筑成为讨论资源与城市的场所",
+    significance: "生物圈最值得观看的，是几何如何在人的尺度与城市尺度之间工作。一个三角单元容易理解，成千上万个单元连接后却能围出令人惊讶的空间。这种可分解的秩序，也让建筑的变化有迹可循：外皮可以消失，用途可以改变，结构仍能被辨认。观看经典建筑时，分清原设计与今日遗存，才可能理解它实际经历过的选择。",
+    dateConnection_en: "Buckminster Fuller was born in Milton, Massachusetts, on 12 July 1895. His birthday introduces the Montreal pavilion he designed with Shoji Sadao for Expo 67. It is an anniversary of the designer, not the pavilion’s opening.",
+    designerBio_en: "Fuller treated shelter as a question of resources, weight, transport and assembly. The geodesic dome was one of his sustained attempts to enclose substantial space with an economical structural system.\n\nShoji Sadao shared the architectural design. Engineers, fabricators and exhibition designers translated the proposal into a functioning pavilion. Its apparently simple outline contains several distinct kinds of expertise.",
+    story_en: "At a distance the pavilion looks like a transparent sphere resting on the island. Up close, the curve resolves into straight members and repeated triangles. A large enclosure becomes legible as a collection of smaller parts.\n\n**The triangular network connects monumental scale to fabrication and assembly.** The continuous shell covers and encloses at once, while exhibition platforms occupy the space within. Structure, exhibits and views can remain visible together.\n\nThe 1967 pavilion had transparent acrylic cladding. A fire in 1976 destroyed that skin while leaving the steel framework. Today’s open lattice reveals the construction particularly clearly, but it should not be mistaken for the original completed envelope.\n\nIts later use for environmental education gave a temporary exposition building a continuing civic role. The enduring sphere is only part of that story: maintenance and changes of programme have also sustained it.\n\nThe winter 2012 photograph shows the surviving dome without its Expo-era acrylic skin; it is not a contemporary 1967 photograph.\n\nImage: Alex Faris; [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/); [source](https://commons.wikimedia.org/wiki/File:Montreal_Biosphere.JPG). unchanged copy. The display derivative is offered under the same license.",
+    legacy_en: "• Made a large curved enclosure readable through repeated triangles\n• Separated the structural shell from the arrangement of exhibits\n• Extended the useful life of an exposition pavilion\n• Made the distinction between cladding and structure unusually visible\n• Gave a retained building a new role in environmental education",
+    significance_en: "The Biosphere shows geometry working at both human and civic scales. Individual parts are comprehensible, while their assembly produces an extraordinary enclosure. Reading it accurately means distinguishing the 1967 design from what survived and what came later. That distinction makes its continuing life more interesting, rather than less.",
   },
   {
-    id: '144',
-    date: '2026-07-13',
-    imageUrl: '/the-daily-object/images/the-two-fridas.jpg',
-    fullImageUrl: '/the-daily-object/images/full/the-two-fridas.jpg',
-    title: 'The Two Fridas',
-    title_en: 'The Two Fridas',
-    subtitle: 'Frida Kahlo, 1939',
-    subtitle_en: 'Frida Kahlo, 1939',
-    category: 'art' as const,
-    designer: 'Frida Kahlo',
-    year: '1939',
-    tags: ['自画像美学先驱', '痛苦化为视觉语言', '拉美艺术的全球符号'],
-    tags_en: ['Pioneer of Self-Portrait Aesthetics', 'Pain Transformed into Visual Language', 'Global Symbol of Latin American Art'],
-
-    dateConnection: '1954年7月13日，Frida Kahlo 在墨西哥城蓝房子（Casa Azul）中去世，终年47岁。她留下的不只是200多幅画作，而是一整套将个人痛苦转化为视觉力量的方法论——从时尚界的"Frida风格"到平面设计中无处不在的花冠与浓眉符号，她的美学遗产至今仍在生长。',
-    designerBio: `Frida Kahlo 1907年出生于墨西哥城科约阿坎区的蓝房子，6岁患小儿麻痹症导致右腿萎缩，18岁遭遇严重车祸——钢管贯穿骨盆，脊柱三处骨折，锁骨和肋骨断裂。在漫长的卧床康复期，父亲为她支起画架，她开始对着天花板上的镜子画自己。\n\n1929年她嫁给壁画巨匠 Diego Rivera，两人的关系充满激情与背叛——结婚、离婚、复婚，Rivera 的外遇甚至牵涉到 Frida 的亲妹妹。这些极端的情感经历成为她创作最重要的燃料。她一生经历了超过30次手术，在画布上记录每一次身体的崩溃与修复。`,
-    story: `**1939年，Frida 与 Diego Rivera 离婚。同年，她画了职业生涯中尺幅最大的作品——173×173厘米的《两个弗里达》。两个她并肩坐着，一个穿欧式白裙，一个穿墨西哥传统服装，各自胸腔敞开，暴露的心脏之间由一条动脉相连。**\n\n这不是一幅简单的双重自画像。白裙Frida代表被Rivera抛弃的那个自我——她手中的止血钳未能阻止血液滴落在裙上；而穿Tehuana服装的Frida手握Rivera的微型肖像照，心脏完整、血管畅通。两个自我之间的动脉连接是画面的视觉核心：被爱的那个自我在为被弃的那个输血。\n\n**从视觉设计角度看，这幅画的构图策略极其精密。** 严格的中轴对称打破了西方肖像画的常规——两个等大的人物并列，既非主次关系也非叙事递进，而是同时性的并置。阴沉翻涌的云层背景取消了空间纵深，将观者的注意力完全锁定在两个身体和它们之间的红色管道上。\n\n**Frida 对身体内部结构的呈现方式——解剖学般精确又带有超现实色彩——开创了一种全新的视觉词汇。** 她不回避血管、器官、骨骼，而是将它们作为构成画面的设计元素来使用。这种将"私密的痛苦"转化为"公共的视觉符号"的能力，直接影响了后来从 Cindy Sherman 到 Marina Abramović 的整代艺术家。\n\n**在时尚与设计领域，Frida 的影响力或许比在纯艺术界更为深远。** Jean Paul Gaultier 2008年春夏系列直接致敬了她的花冠和刺绣裙；Dolce & Gabbana 多个系列从她的色彩和图案中取材；她的浓眉、花冠、墨西哥刺绣的组合已经成为一套可被识别的"品牌视觉系统"——可能是艺术史上第一位无意中创造了完整视觉识别体系的画家。`,
-    legacy: '• 《两个弗里达》现藏墨西哥城现代艺术博物馆（Museo de Arte Moderno），是该馆最重要的馆藏\n• 2021年，Frida 的自画像《Diego y yo》以3480万美元成交，刷新拉美艺术品拍卖纪录\n• 蓝房子（Casa Azul）现为 Frida Kahlo 博物馆，年访客量超过50万\n• 她的视觉符号（花冠、浓眉、Tehuana服装）被广泛应用于时尚、平面设计、街头艺术\n• 2002年电影《Frida》获奥斯卡最佳化妆奖，进一步固化了她作为流行文化符号的地位',
-    significance: '《两个弗里达》的设计史意义在于：它证明了"自我"可以作为一种设计素材被反复拆解、重组和视觉化。Frida 在自画像中建立的那套视觉语法——对称构图、暴露内部结构、身份的二元并置——深刻影响了后来的平面设计、时尚摄影和品牌视觉传达。她可能是历史上第一位将个人形象系统化为一套完整视觉识别的艺术家，这种"个人即品牌"的策略比现代 personal branding 的概念早了半个世纪。',
-
-    dateConnection_en: 'On July 13, 1954, Frida Kahlo died at the Casa Azul in Mexico City at the age of 47. She left behind not just over 200 paintings, but an entire methodology for transforming personal pain into visual power — from the "Frida style" in fashion to the ubiquitous floral crown and unibrow symbols in graphic design, her aesthetic legacy continues to grow.',
-    designerBio_en: `Frida Kahlo was born in 1907 in the Blue House (Casa Azul) in the Coyoacán district of Mexico City. She contracted polio at age 6, leaving her right leg atrophied, and at 18 suffered a devastating bus accident — a steel handrail pierced her pelvis, her spine fractured in three places, and her collarbone and ribs were broken. During the long bedridden recovery, her father set up an easel for her, and she began painting herself using a mirror mounted on the ceiling.\n\nIn 1929 she married muralist Diego Rivera. Their relationship was marked by passion and betrayal — marriage, divorce, remarriage, with Rivera\'s affairs even involving Frida\'s own sister. These extreme emotional experiences became the primary fuel for her art. She underwent more than 30 surgeries in her lifetime, documenting every bodily collapse and repair on canvas.`,
-    story_en: `**In 1939, Frida divorced Diego Rivera. That same year, she painted the largest work of her career — the 173×173 cm *The Two Fridas*. Two versions of herself sit side by side: one in a European white dress, the other in traditional Mexican clothing, each with an exposed heart connected by a single artery.**\n\nThis is not a simple double self-portrait. The white-dressed Frida represents the self rejected by Rivera — the surgical clamp in her hand fails to stop blood from dripping onto her skirt. The Frida in Tehuana dress holds a miniature portrait of Rivera, her heart intact, blood vessels flowing freely. The artery connecting the two selves is the visual heart of the composition: the loved self is transfusing blood to the abandoned one.\n\n**From a visual design perspective, the painting\'s compositional strategy is remarkably precise.** The strict central symmetry breaks with Western portraiture conventions — two equal-sized figures placed side by side, with neither hierarchy nor narrative progression, but simultaneous juxtaposition. The dark, turbulent cloud backdrop eliminates spatial depth, locking the viewer\'s attention entirely on the two bodies and the red conduit between them.\n\n**Frida\'s approach to depicting internal body structures — anatomically precise yet surreally inflected — created an entirely new visual vocabulary.** She did not shy away from blood vessels, organs, and bones, instead deploying them as compositional design elements. This ability to transform "private pain" into "public visual symbols" directly influenced an entire generation of artists from Cindy Sherman to Marina Abramović.\n\n**In fashion and design, Frida\'s influence may be even more profound than in fine art.** Jean Paul Gaultier\'s Spring/Summer 2008 collection directly paid homage to her floral crowns and embroidered dresses; Dolce & Gabbana drew from her colors and patterns across multiple seasons. Her combination of unibrow, floral crown, and Mexican embroidery has become a recognizable "brand visual system" — she may be the first artist in history to have inadvertently created a complete visual identity.`,
-    legacy_en: `• *The Two Fridas* is housed at the Museo de Arte Moderno in Mexico City and is the museum's most important holding\n• In 2021, her self-portrait *Diego y yo* sold for $34.8 million, setting the auction record for Latin American art\n• The Blue House (Casa Azul) is now the Frida Kahlo Museum, welcoming over 500,000 visitors annually\n• Her visual symbols (floral crown, unibrow, Tehuana dress) are widely used in fashion, graphic design, and street art\n• The 2002 film *Frida* won the Academy Award for Best Makeup, further cementing her status as a pop culture icon`,
-    significance_en: `The design significance of *The Two Fridas* lies in its proof that the "self" can be used as a design material — repeatedly deconstructed, reassembled, and visualized. The visual grammar Frida established in her self-portraits — symmetrical composition, exposed internal structures, binary juxtaposition of identity — profoundly influenced subsequent graphic design, fashion photography, and brand visual communication. She may have been the first artist in history to systematize her personal image into a complete visual identity, a "personal as brand" strategy that predated the modern concept of personal branding by half a century.`,
+    id: "144",
+    date: "2026-07-13",
+    imageUrl: "/the-daily-object/images/rubiks-cube-keqs-2007-c.jpg",
+    fullImageUrl: "/the-daily-object/images/full/rubiks-cube-keqs-2007-c.jpg",
+    title: "魔方：标准三阶的转动秩序",
+    title_en: "Rubik’s Cube: The Standard 3×3",
+    subtitle: "Ernő Rubik，1974",
+    subtitle_en: "Ernő Rubik, 1974",
+    category: "industrial" as const,
+    designer: "Ernő Rubik",
+    year: "1974",
+    tags: ["把空间握在手里", "规则藏进转动中", "六色连接全世界"],
+    tags_en: ["Space in Your Hands", "Rules in Every Turn", "Six Colours Worldwide"],
+    dateConnection: "1944年7月13日，厄尔诺·鲁比克出生于布达佩斯。三十年后，他制作出后来成为魔方的立体转动装置。今天纪念的是发明者生日；一九七四年的研究原型、七十年代后期的匈牙利商品和一九八〇年的国际推广，属于不同阶段。",
+    designerBio: "鲁比克接受建筑与造型训练，也在教学中思考学生怎样理解空间。对他来说，形体并非只有正面轮廓，部分之间的连接、移动后仍然保持的关系，同样值得亲手研究。一个能拿起来反复转动的物件，能让抽象问题变得具体。\n\n最初的木制实验经历了连接方式的探索，后来发展成塑料量产结构。国际商业传播扩大了它的影响，但核心设计仍是机械与视觉编码的配合。不能只把魔方归结为一道数学难题：它首先需要让小块可以转、整体不会散、手指知道下一步可以做什么。",
+    story: "标准三阶魔方的外表非常规整：六个面，每面九个色块。转动一层，局部颜色交换位置，方正的整体却依然成立。这种稳定与变化同时发生的体验，让人几乎不必阅读长篇说明，就愿意开始尝试。\n\n**每次转动都在改变状态，同时保留同一套规则。** 中心块标示各面的颜色关系，边块与角块在机械约束下移动。使用者追逐的是颜色，手里实际操作的却是一个相互连接的空间系统；一个面整理好了，下一步仍可能打乱已经完成的部分。\n\n六色使结果容易观察，方块使握持和转向清楚。玩具没有额外的显示屏，也不需要语言指令反馈，手指受到的阻力、转动后的停位与眼前的色块共同构成界面。它将复杂性放在组合之中，把入门动作压缩为最容易理解的旋转。\n\n一九八〇年前后的国际推广，让这件掌中物进入不同语言的日常生活。此后竞速玩法、解法教学和改良机构继续发展，但标准三阶仍可凭外形识别。本页选择标准三阶实物，呈现的是商品化后的颜色与外壳，并非最初木制模型的复原。\n\n图为二〇〇七年拍摄的标准三阶实物，颜色处于打乱状态；实物生产年未核，不将其称为一九七四年木制原型。\n\n图片：Lars Karlsson (Keqs)；[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)；[来源](https://commons.wikimedia.org/wiki/File:Rubiks_cube_by_keqs.jpg)。从下载源缩放/压缩。 展示衍生版沿用同一许可。",
+    legacy: "• 让立体关系通过手部操作显现，把空间学习变成可反复试验的体验\n• 以六色承担状态反馈，使产品能够跨越语言环境被迅速理解\n• 将有限动作与丰富组合放在一起，形成易入门而难精通的结构\n• 让机械连接承担规则，减少对说明文字和外部计分设备的依赖\n• 保持标准三阶的明确身份，同时容纳竞速、教学与机构改良等用途",
+    significance: "魔方说明，好用的交互不必让任务变得简单。它可以让动作清楚、反馈直接，却保留足够深的挑战。使用者每一次失败，都能在同一件物体上看见结果，并马上再试。对产品设计而言，这种透明的因果关系很有价值：复杂系统可以通过几种稳定、可感知的操作交到人的手里，让学习在使用中发生。",
+    dateConnection_en: "Ernő Rubik was born in Budapest on 13 July 1944. His 1974 experiments eventually became the Rubik’s Cube. The inventor’s birthday is distinct from the Hungarian product’s introduction and its international promotion around 1980.",
+    designerBio_en: "Trained in architecture and form, Rubik explored how people understand spatial relationships. A manipulable object could demonstrate connections and movement more directly than a static drawing.\n\nExperiments with wooden parts developed into a mass-produced plastic mechanism. The puzzle depended on more than mathematics: parts had to move without separating, and the hands needed to understand what could happen next.",
+    story_en: "Six faces, nine coloured squares on each: the standard cube looks orderly. A turn redistributes the colours while preserving the solid outline. Stability and change arrive together, inviting experimentation before much explanation is needed.\n\n**Every turn changes the state while keeping the rules intact.** Centres establish the faces’ colour relationships; edges and corners move within mechanical constraints. What the eyes read as colour is a connected spatial system in the hands.\n\nThe cube provides its own interface. Resistance, alignment and visible colour changes supply feedback without a separate display. The first gesture is simple, even when the combinations are difficult.\n\nInternational promotion around 1980 took the puzzle across languages. Speed solving, teaching methods and improved mechanisms followed without erasing its identity. The standard 3×3 example pictured here represents the commercial object, not Rubik’s original wooden experiment.\n\nThe standard 3×3 cube was photographed in 2007 in a scrambled state. Its manufacture date is unverified; it is not the 1974 wooden prototype.\n\nImage: Lars Karlsson (Keqs); [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/); [source](https://commons.wikimedia.org/wiki/File:Rubiks_cube_by_keqs.jpg). display resized/recompressed from the downloaded source. The display derivative is offered under the same license.",
+    legacy_en: "• Made spatial relationships tangible through repeated manipulation\n• Used colour to communicate state across languages\n• Combined a small action vocabulary with a rich problem space\n• Embedded rules in the mechanism rather than a separate interface\n• Sustained an identifiable form through teaching and technical development",
+    significance_en: "Clear interaction need not make a task easy. The cube makes actions and consequences legible while preserving a demanding challenge. Each attempt produces visible evidence and another chance to learn. That combination of stable rules and immediate feedback remains useful far beyond toys.",
   },
   {
     id: '145',
@@ -8089,83 +8007,55 @@ Studebaker was on the brink of bankruptcy, its market share crushed by Detroit's
 
 
   {
-    id: '137',
-    date: '2026-07-15',
-    imageUrl: '/the-daily-object/images/florence-knoll-sofa.jpg',
-    fullImageUrl: '/the-daily-object/images/full/florence-knoll-sofa.jpg',
-    title: 'Florence Knoll Sofa',
-    title_en: 'Florence Knoll Sofa',
-    subtitle: 'Florence Knoll, 1954',
-    subtitle_en: 'Florence Knoll, 1954',
-    category: 'industrial' as const,
-    designer: 'Florence Knoll',
-    year: '1954',
-    tags: ['定义企业现代主义', '空间规划先驱', '改变办公室美学'],
-    tags_en: ['Defined Corporate Modernism', 'Space Planning Pioneer', 'Transformed Office Aesthetics'],
-
-    dateConnection: '1917年7月15日，Florence Schust（后来的 Florence Knoll）出生于密歇根州萨吉诺。这个12岁丧父、被 Eliel Saarinen 收养并在 Cranbrook Academy 长大的女孩，日后将彻底改变美国企业空间的面貌——从沉闷的木质办公室转变为开放、明亮、充满现代家具的全新工作环境。',
-    designerBio: `Florence Knoll 的人生轨迹本身就是一部现代设计史的缩影。12岁进入 Cranbrook Academy，师从 Eliel Saarinen；后赴伊利诺伊理工学院跟随 Mies van der Rohe 学习建筑；1946年与丈夫 Hans Knoll 共同将一家小型家具公司改造为美国最具影响力的现代家具帝国。\n\n她拒绝被称为"装饰师"，坚持自己是建筑师。她的 Planning Unit 团队为 CBS、IBM、通用汽车等巨头设计总部空间——不是选几把椅子那么简单，而是从建筑结构到一只烟灰缸，全部重新思考。`,
-    story: `Florence Knoll Sofa 诞生于一个务实的需求：她在为客户规划空间时，需要一件"能填充建筑空间但不抢戏"的家具——她称之为"meat and potatoes"设计。不是明星单品，而是让整个空间成立的基础。\n\n这把沙发的设计哲学极为克制：方正的几何轮廓、纤细的钢管腿、精准的簇绒（button-tufting）、完美的比例。它不试图成为房间的焦点，而是为 Eero Saarinen 的郁金香椅、Harry Bertoia 的钻石椅这样的"明星"提供舞台。\n\n**这种"配角哲学"恰恰是它伟大的原因。** 在一个设计师都想做英雄单品的时代，Florence Knoll 选择设计"建筑性家具"——服务于空间，而非服务于自我。70年后，这把沙发仍在生产，仍是全球建筑师和室内设计师的首选。`,
-    legacy: '• 1961年获 AIA（美国建筑师协会）金奖——首位获此殊荣的女性\n• Knoll Planning Unit 为超过100家世界500强企业设计总部空间\n• Florence Knoll Sofa、Bench、Credenza 至今仍在 Knoll 产品线中，持续生产超过70年\n• 她发明的"paste-up"展示方法（用布料样品和家具剪影做空间拼贴）成为室内设计行业标准\n• 2003年获国家艺术勋章（National Medal of Arts），由小布什总统颁发\n• MoMA、费城艺术博物馆永久收藏其作品',
-    significance: 'Florence Knoll 证明了一件看似矛盾的事：最伟大的设计可以是最不显眼的设计。她的沙发不是为了被拍照、被崇拜，而是为了让空间"work"。这种建筑师思维——把家具视为空间的一部分而非独立物件——从根本上改变了现代办公空间设计。今天我们习以为常的开放式办公室、简洁现代的企业大堂、设计师家具进入日常工作空间，全部始于她。',
-
-    dateConnection_en: 'On July 15, 1917, Florence Schust (later Florence Knoll) was born in Saginaw, Michigan. Orphaned by age 12 and taken under the wing of Eliel Saarinen at Cranbrook Academy, she would grow up to completely transform the American corporate landscape — turning dreary wood-paneled offices into open, light-filled spaces furnished with modern design.',
-    designerBio_en: `Florence Knoll\'s life trajectory reads like a condensed history of modern design. She entered Cranbrook Academy at 12, studied under Eliel Saarinen; later trained at IIT under Mies van der Rohe; and in 1946, together with her husband Hans Knoll, transformed a small furniture company into America\'s most influential modern furniture empire.\n\nShe refused to be called a "decorator," insisting she was an architect. Her Planning Unit designed headquarters for CBS, IBM, General Motors — not just selecting chairs, but rethinking everything from building structure to ashtrays.`,
-    story_en: `The Florence Knoll Sofa was born from a practical need: while planning spaces for clients, she needed furniture that could "fill architectural space without competing for attention" — what she called "meat and potatoes" design. Not a star piece, but the foundation that makes an entire space work.\n\nThe design philosophy is supremely restrained: squared geometric silhouette, slender steel tube legs, precise button-tufting, perfect proportions. It doesn\'t try to be the room\'s focal point — instead, it provides the stage for "stars" like Eero Saarinen\'s Tulip Chair or Harry Bertoia\'s Diamond Chair.\n\n**This "supporting role philosophy" is precisely what makes it great.** In an era when every designer wanted to create hero pieces, Florence Knoll chose to design "architectural furniture" — serving the space, not the ego. Seventy years later, this sofa is still in production, still the first choice of architects and interior designers worldwide.`,
-    legacy_en: '• Won the AIA Gold Medal in 1961 — the first woman to receive this honor\n• The Knoll Planning Unit designed headquarters for over 100 Fortune 500 companies\n• Florence Knoll Sofa, Bench, and Credenza remain in the Knoll product line, continuously produced for over 70 years\n• Her "paste-up" presentation method (space collages using fabric swatches and furniture cutouts) became an industry standard in interior design\n• Received the National Medal of Arts in 2003, presented by President George W. Bush\n• Works in permanent collections at MoMA and the Philadelphia Museum of Art',
-    significance_en: 'Florence Knoll proved something seemingly paradoxical: the greatest design can be the least conspicuous design. Her sofa wasn\'t made to be photographed or worshipped — it was made to make spaces work. This architectural thinking — treating furniture as part of the space rather than independent objects — fundamentally changed modern office design. The open-plan offices, sleek corporate lobbies, and designer furniture in everyday workspaces we take for granted today all began with her.',
+    id: "137",
+    date: "2026-07-15",
+    imageUrl: "/the-daily-object/images/florence-knoll-sofa.jpg",
+    fullImageUrl: "/the-daily-object/images/full/florence-knoll-sofa.jpg",
+    title: "Florence Knoll Sofa",
+    title_en: "Florence Knoll Sofa",
+    subtitle: "Florence Knoll, 1954",
+    subtitle_en: "Florence Knoll, 1954",
+    category: "industrial" as const,
+    designer: "Florence Knoll",
+    year: "1954",
+    tags: ["定义企业现代主义", "空间规划先驱", "改变办公室美学"],
+    tags_en: ["Defined Corporate Modernism", "Space Planning Pioneer", "Transformed Office Aesthetics"],
+    dateConnection: "弗洛伦斯·诺尔实际出生于1917年5月24日，七月十五日不是她的生日。这里保留既有日历位置，将这一天作为对一九五四年沙发的设计回顾；目前没有核成与七月十五日直接相连的发布或展览节点，不将编辑排期冒充作品纪念日。",
+    designerBio: "Florence Knoll 的人生轨迹本身就是一部现代设计史的缩影。12岁进入 Cranbrook Academy，师从 Eliel Saarinen；后赴伊利诺伊理工学院跟随 Mies van der Rohe 学习建筑；1946年与丈夫 Hans Knoll 共同将一家小型家具公司改造为美国最具影响力的现代家具帝国。\n\n她拒绝被称为\"装饰师\"，坚持自己是建筑师。她的 Planning Unit 团队为 CBS、IBM、通用汽车等巨头设计总部空间，不是选几把椅子那么简单，而是从建筑结构到一只烟灰缸，全部重新思考。",
+    story: "Florence Knoll Sofa 诞生于一个务实的需求：她在为客户规划空间时，需要一件\"能填充建筑空间但不抢戏\"的家具，她称之为\"meat and potatoes\"设计。不是明星单品，而是让整个空间成立的基础。\n\n这把沙发的设计哲学极为克制：方正的几何轮廓、纤细的钢管腿、精准的簇绒（button-tufting）、完美的比例。它不试图成为房间的焦点，而是为 Eero Saarinen 的郁金香椅、Harry Bertoia 的钻石椅这样的\"明星\"提供舞台。\n\n**这种\"配角哲学\"恰恰是它伟大的原因。** 在一个设计师都想做英雄单品的时代，Florence Knoll 选择设计\"建筑性家具\"，服务于空间，而非服务于自我。70年后，这把沙发仍在生产，仍是全球建筑师和室内设计师的首选。\n\n图片：沿用原站存图，摄影或复制者及开放授权未核；本批未新增该图的使用许可。",
+    legacy: "• 1961年获 AIA（美国建筑师协会）金奖，首位获此殊荣的女性\n• Knoll Planning Unit 为超过100家世界500强企业设计总部空间\n• Florence Knoll Sofa、Bench、Credenza 至今仍在 Knoll 产品线中，持续生产超过70年\n• 她发明的\"paste-up\"展示方法（用布料样品和家具剪影做空间拼贴）成为室内设计行业标准\n• 2003年获国家艺术勋章（National Medal of Arts），由小布什总统颁发\n• MoMA、费城艺术博物馆永久收藏其作品",
+    significance: "Florence Knoll 证明了一件看似矛盾的事：最伟大的设计可以是最不显眼的设计。她的沙发不是为了被拍照、被崇拜，而是为了让空间\"work\"。这种建筑师思维，把家具视为空间的一部分而非独立物件，从根本上改变了现代办公空间设计。今天我们习以为常的开放式办公室、简洁现代的企业大堂、设计师家具进入日常工作空间，全部始于她。",
+    dateConnection_en: "Florence Knoll was born on 24 May 1917, not 15 July. This existing calendar slot is retained as a design retrospective on the 1954 sofa. No direct release or exhibition event on 15 July has been established; the editorial placement is not presented as an anniversary.",
+    designerBio_en: "Florence Knoll's life trajectory reads like a condensed history of modern design. She entered Cranbrook Academy at 12, studied under Eliel Saarinen; later trained at IIT under Mies van der Rohe; and in 1946, together with her husband Hans Knoll, transformed a small furniture company into America's most influential modern furniture empire.\n\nShe refused to be called a \"decorator,\" insisting she was an architect. Her Planning Unit designed headquarters for CBS, IBM, General Motors ,  not just selecting chairs, but rethinking everything from building structure to ashtrays.",
+    story_en: "The Florence Knoll Sofa was born from a practical need: while planning spaces for clients, she needed furniture that could \"fill architectural space without competing for attention\" ,  what she called \"meat and potatoes\" design. Not a star piece, but the foundation that makes an entire space work.\n\nThe design philosophy is supremely restrained: squared geometric silhouette, slender steel tube legs, precise button-tufting, perfect proportions. It doesn't try to be the room's focal point ,  instead, it provides the stage for \"stars\" like Eero Saarinen's Tulip Chair or Harry Bertoia's Diamond Chair.\n\n**This \"supporting role philosophy\" is precisely what makes it great.** In an era when every designer wanted to create hero pieces, Florence Knoll chose to design \"architectural furniture\" ,  serving the space, not the ego. Seventy years later, this sofa is still in production, still the first choice of architects and interior designers worldwide.\n\nImage: existing site file retained. Photographer or reproducer and open permission remain unverified; this batch does not establish a new license for it.",
+    legacy_en: "• Won the AIA Gold Medal in 1961 ,  the first woman to receive this honor\n• The Knoll Planning Unit designed headquarters for over 100 Fortune 500 companies\n• Florence Knoll Sofa, Bench, and Credenza remain in the Knoll product line, continuously produced for over 70 years\n• Her \"paste-up\" presentation method (space collages using fabric swatches and furniture cutouts) became an industry standard in interior design\n• Received the National Medal of Arts in 2003, presented by President George W. Bush\n• Works in permanent collections at MoMA and the Philadelphia Museum of Art",
+    significance_en: "Florence Knoll proved something seemingly paradoxical: the greatest design can be the least conspicuous design. Her sofa wasn't made to be photographed or worshipped ,  it was made to make spaces work. This architectural thinking ,  treating furniture as part of the space rather than independent objects ,  fundamentally changed modern office design. The open-plan offices, sleek corporate lobbies, and designer furniture in everyday workspaces we take for granted today all began with her.",
   },
 
   {
-    id: '146',
-    date: '2026-07-16',
-    imageUrl: '/the-daily-object/images/versace-medusa.jpg',
-    fullImageUrl: '/the-daily-object/images/full/versace-medusa.jpg',
-    title: 'Versace Medusa 标识',
-    title_en: 'Versace Medusa Logo',
-    subtitle: 'Gianni Versace, 1993',
-    subtitle_en: 'Gianni Versace, 1993',
-    category: 'fashion' as const,
-    designer: 'Gianni Versace',
-    year: '1993',
-    tags: ['定义奢侈时尚美学', '神话与时装的融合', '改变了品牌视觉语言'],
-    tags_en: ['Defined Luxury Fashion Aesthetics', 'Fused Mythology with Fashion', 'Transformed Brand Visual Language'],
-
-    dateConnection: '1997年7月16日，Gianni Versace 在迈阿密南海滩自家宅邸门前遭枪杀，终年50岁。这位将古希腊神话融入高级时装的意大利设计师，用一颗美杜莎的头颅创造了时尚史上最具辨识度的品牌标识——一个关于权力、美丽与凝视的永恒符号。',
-    designerBio: `Gianni Versace 1946年出生于意大利南部卡拉布里亚大区的雷焦卡拉布里亚。母亲是裁缝，他从小在布料和缝纫机之间长大。1972年移居米兰，为多个品牌做自由设计师；1978年在米兰 Via della Spiga 发布了以自己名字命名的第一个女装系列。
-
-从一开始，Versace 就打破了意大利时尚的含蓄传统。他用大胆的色彩、裸露的肌肤、摇滚的态度和古典主义的装饰，创造了一种前所未有的时尚语言——既性感又强势，既古典又前卫。他是第一个把超模变成全球巨星的设计师，Naomi Campbell、Cindy Crawford、Linda Evangelista、Claudia Schiffer 组成的"超模帮"就是他一手打造的。`,
-    story: `**Medusa 美杜莎标识的故事始于 Versace 的童年记忆。**
-
-雷焦卡拉布里亚曾是古希腊殖民地大希腊（Magna Graecia）的一部分，遍布古罗马遗迹。年幼的 Gianni 在家乡废墟的地板马赛克上第一次看到了美杜莎的脸——那个让凝视者化为石头的女妖。这个形象从此留在了他的脑海里。
-
-1993年，Versace 正式将美杜莎头像确立为品牌核心标识。他选择美杜莎的理由出人意料地私密："她代表了致命的吸引力——你无法从她身上移开目光，一旦看到就再也无法忘记。我希望我的设计也能产生同样的效果。"
-
-**这个选择在设计层面极为精妙。** 美杜莎的头像天然具有正面对称性，非常适合作为标识使用；蛇发形成自然的装饰纹样；周围环绕的希腊回纹（Greek key/Meander）边框让整体呈现硬币/勋章的形态。金色与黑色的配色方案直接引用了古希腊陶器的视觉传统。
-
-**更深层的是品牌哲学与符号的完美统一。** Versace 的设计本身就是关于"被看见"的——大胆、张扬、让人无法忽视。美杜莎那"石化凝视"的神话寓意，恰好是 Versace 时装效果的隐喻：穿上它，你就是房间里所有目光的焦点。
-
-标识设计完成后，Versace 将美杜莎头像应用到了一切——从服装上的金属配件、丝巾印花到家居系列的瓷砖和餐具。它不仅是一个Logo，更成为了一套完整的视觉系统和生活方式符号。`,
-    legacy: '• Versace Medusa 是全球辨识度最高的时尚标识之一，与 Chanel 双C、LV Monogram 并列\n• 1991年"那条裙子"——超模们穿着金色美杜莎别针礼服的秀场，重新定义了时尚秀的文化影响力\n• 2000年 Jennifer Lopez 在格莱美颁奖典礼穿的那件绿色丛林印花裙直接促使 Google 发明了图片搜索\n• Versace 品牌 2018年被 Michael Kors（后更名 Capri Holdings）以21亿美元收购，美杜莎标识保持不变\n• 2021年 Fendi x Versace "Fendace" 联名系列引发全球抢购热潮\n• Versace 对 90 年代超模文化、名人红毯文化、时尚与流行音乐融合的影响至今无人超越',
-    significance: 'Versace Medusa 标识代表了品牌视觉设计中极为罕见的成就：一个符号同时承载了创始人的个人记忆、品牌的设计哲学、和一整套文化价值观。它不是设计公司画出来的抽象图形，而是设计师生命经历的结晶。在一个时尚品牌标识日益趋同化（无衬线大写字母）的时代，Medusa 以其古典装饰性和叙事深度，证明了品牌标识可以同时是商业工具和文化符号。',
-
-    dateConnection_en: 'On July 16, 1997, Gianni Versace was shot dead on the steps of his Miami Beach mansion, Casa Casuarina. He was 50 years old. The Italian designer who fused ancient Greek mythology with haute couture created one of fashion\'s most recognizable brand identities with a single Medusa head — an eternal symbol of power, beauty, and the gaze.',
-    designerBio_en: `Gianni Versace was born in 1946 in Reggio Calabria, southern Italy. His mother was a dressmaker, and he grew up surrounded by fabrics and sewing machines. He moved to Milan in 1972 as a freelance designer for several labels, and in 1978 launched his eponymous women's collection on Via della Spiga.
-
-From the start, Versace shattered Italian fashion's tradition of restraint. He used bold colors, exposed skin, rock-and-roll attitude, and classical ornamentation to create an unprecedented fashion language — simultaneously sexy and powerful, classical and avant-garde. He was the first designer to turn supermodels into global celebrities; the "supermodel gang" of Naomi Campbell, Cindy Crawford, Linda Evangelista, and Claudia Schiffer was his creation.`,
-    story_en: `**The story of the Medusa logo begins with Versace's childhood memories.**
-
-Reggio Calabria was part of ancient Magna Graecia, scattered with Greco-Roman ruins. Young Gianni first encountered Medusa's face on floor mosaics among his hometown's archaeological remains — the Gorgon whose gaze turned onlookers to stone. The image stayed with him forever.
-
-In 1993, Versace formally established the Medusa head as the brand's core identity. His reason for choosing Medusa was surprisingly intimate: "She represents fatal attraction — you cannot look away from her, and once you've seen her, you can never forget. I want my designs to have the same effect."
-
-**The choice is brilliantly calculated in design terms.** The Medusa head has natural frontal symmetry, making it ideal as a logo; the snake hair forms organic decorative patterns; the surrounding Greek key (Meander) border gives it a coin/medallion form. The gold-and-black color scheme directly references ancient Greek pottery traditions.
-
-**At a deeper level, it achieves perfect unity between brand philosophy and symbol.** Versace's design is fundamentally about being seen — bold, unapologetic, impossible to ignore. Medusa's mythological "petrifying gaze" is a perfect metaphor for the effect of Versace fashion: wear it, and you become the focal point of every gaze in the room.
-
-Once the logo was finalized, Versace applied the Medusa head to everything — from metal hardware on clothing to silk scarf prints to tiles and tableware in the home collection. It became not merely a logo but a complete visual system and lifestyle symbol.`,
-    legacy_en: '• One of the most recognizable fashion logos globally, alongside Chanel\'s interlocking Cs and LV\'s Monogram\n• The 1991 gold Medusa-pin gowns on supermodels redefined fashion show cultural impact\n• Jennifer Lopez\'s 2000 Grammy green jungle-print dress directly inspired Google to invent Image Search\n• Versace acquired by Michael Kors (later Capri Holdings) in 2018 for $2.1 billion; the Medusa logo remained unchanged\n• The 2021 Fendi x Versace "Fendace" collaboration triggered a global buying frenzy\n• Versace\'s influence on 1990s supermodel culture, celebrity red carpet culture, and fashion-music fusion remains unmatched',
-    significance_en: 'The Versace Medusa logo represents an extraordinarily rare achievement in brand visual design: a single symbol that simultaneously carries the founder\'s personal memories, the brand\'s design philosophy, and an entire set of cultural values. It wasn\'t an abstract graphic drawn by a design agency — it was the crystallization of a designer\'s lived experience. In an era when fashion brand logos increasingly converge toward sameness (sans-serif capitals), the Medusa\'s classical ornamentation and narrative depth prove that a brand identity can function simultaneously as a commercial tool and a cultural symbol.',
+    id: "146",
+    date: "2026-07-16",
+    imageUrl: "/the-daily-object/images/jay-pritzker-pavilion-delso-2012-c.jpg",
+    fullImageUrl: "/the-daily-object/images/full/jay-pritzker-pavilion-delso-2012-c.jpg",
+    title: "杰伊·普利兹克露天音乐亭",
+    title_en: "Jay Pritzker Pavilion",
+    subtitle: "Frank Gehry & acoustic engineering team，2004",
+    subtitle_en: "Frank Gehry & acoustic engineering team, 2004",
+    category: "architecture" as const,
+    designer: "Frank Gehry & acoustic engineering team",
+    year: "2004",
+    tags: ["让草坪成为观众席", "把声场延伸到户外", "钢网格划出公共空间"],
+    tags_en: ["A Lawn Becomes an Auditorium", "Concert Sound Outdoors", "A Canopy of Shared Space"],
+    dateConnection: "2004年7月16日，芝加哥千禧公园开放，杰伊·普利兹克音乐亭也在这一节点启用。它为露天演出提供舞台、固定座席与草坪聆听空间。这个开放节点让表演设施与公共公园共同进入城市日常；音乐亭与同园的云门雕塑是两个独立项目。",
+    designerBio: "弗兰克·盖里以善于组织复杂曲面著称，但这座音乐亭的任务不能只用雕塑感概括。舞台要容纳表演者，观众要看得见、听得清，开放公园又需要允许人自由进入和停留。建筑外形必须与这些公共活动发生实际关系。\n\n声学与工程团队参与解决室外演出的难题。室内音乐厅可以利用墙壁和天花板组织声音，草地上却缺少这些边界。设计于是把扬声器与跨越座席、草坪的钢管网格联系起来，让视觉上的覆盖与听觉上的服务范围彼此对应。",
+    story: "舞台上方的金属片像被展开的带状曲面，围合出表演发生的焦点。向观众一侧望去，建筑突然变得轻：弯曲钢管在空中交织，越过固定座位，延伸到可以坐卧的草坪上。它没有把整个场地封成房间，却让人感觉进入了一个共同聆听的区域。\n\n**头顶的网格同时组织空间与声音。** 扬声器沿着结构布置，把扩声送向远离舞台的人群。技术不必全部藏起来，公共设施的范围可以被清楚看见。观众理解的不是一栋远处建筑，而是自己身处其中的一套系统。\n\n固定席位与草坪提供不同的观看姿态。有人专注于舞台，有人带着日常散步的节奏停下来；城市天际线仍在周围，公园并没有退出画面。这样的开放也带来噪声、天气与使用管理的问题，不能把户外音乐说成毫无限制的室内体验。\n\n从草坪向舞台看的照片，能同时呈现钢网格和金属声罩。舞台在远处只占一部分，正说明作品的尺度不能只由那团醒目的曲面代表。建筑的公共价值还在于它怎样把一大片地面连接起来，让不同位置的人共享一场演出。\n\n图为二〇一二年的音乐亭与草坪空间；完整的钢网格与远处声罩共同构成观看对象，不是二〇〇四年开放当天的记录。\n\n图片：Diego Delso；[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)；[来源](https://commons.wikimedia.org/wiki/File:Jay_Pritzker_Pavilion,_Chicago,_Illinois,_Estados_Unidos,_2012-10-20,_DD_08.jpg)。直接复制。 展示衍生版沿用同一许可。",
+    legacy: "• 将舞台、座席与草坪组织为连续场地，使观看音乐不只有一种身体姿态\n• 用可见的钢网格标示空间范围，在没有实体屋顶时形成共同的场所感\n• 将扩声系统与结构结合，让技术服务延伸到远离舞台的公众区域\n• 保留城市景观与公园活动的联系，使文化设施成为日常路径的一部分\n• 提供区别于室内音乐厅的公共体验，同时让天气、噪声与管理成为设计条件",
+    significance: "这座音乐亭值得注意的并不只有盖里的曲面语言。它更具体地展示了建筑如何决定谁能舒服地参与一件事：座位以外的人能否听清，经过公园的人是否愿意停留，技术服务能否覆盖同一个公共空间。把视线从舞台移到头顶网格和脚下草坪，才会看到这套设计如何把演出变成城市生活的一部分。",
+    dateConnection_en: "The Jay Pritzker Pavilion opened with Chicago’s Millennium Park on 16 July 2004. The date is an actual opening event. The pavilion is a separate project from Cloud Gate, the sculpture elsewhere in the park.",
+    designerBio_en: "Frank Gehry’s sculptural surfaces address a practical public programme: a stage, fixed seats and a lawn audience. An open park must support people arriving, passing through and staying to listen.\n\nAcoustic and structural engineers helped address the absence of an indoor hall’s walls and ceiling. Loudspeakers and a steel trellis work together across the audience area.",
+    story_en: "Folded metal surfaces focus attention on the stage. Towards the audience, the architecture becomes a network of curved steel members extending over seats and lawn. It suggests a shared enclosure without turning the park into a room.\n\n**The trellis organises both space and sound.** Distributed speakers reach listeners farther from the stage. Technical infrastructure also makes the extent of the venue visible.\n\nFixed seats and grass permit different ways of attending. The surrounding skyline remains part of the experience. Weather, noise and management still matter; openness does not make these constraints disappear.\n\nThe photograph looks from the lawn towards the stage, keeping the canopy in view. The distant bandshell is only one part of a design that connects a much larger audience space.\n\nThe 2012 view includes the lawn, steel trellis and distant bandshell. It is not a photograph of the 2004 opening.\n\nImage: Diego Delso; [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/); [source](https://commons.wikimedia.org/wiki/File:Jay_Pritzker_Pavilion,_Chicago,_Illinois,_Estados_Unidos,_2012-10-20,_DD_08.jpg). unchanged copy. The display derivative is offered under the same license.",
+    legacy_en: "• Connected stage, seats and lawn into a continuous venue\n• Defined a shared place without a solid roof\n• Integrated sound distribution with structure\n• Kept performance connected to everyday park use\n• Developed an outdoor experience around its real environmental constraints",
+    significance_en: "The pavilion asks who can participate comfortably. Can listeners beyond the formal seats hear? Can someone walking through the park pause and join? Following the design from the bandshell to the trellis and lawn reveals how an architectural system can make performance part of civic life.",
   },
 
 
@@ -8263,59 +8153,55 @@ Saville's design approach was radically restrained. No band name. No album title
   },
 
   {
-    id: '150',
-    date: '2026-07-19',
-    imageUrl: '/the-daily-object/images/entartete-kunst-1937.jpg',
-    fullImageUrl: '/the-daily-object/images/full/entartete-kunst-1937.jpg',
-    title: '"堕落艺术"展览图录',
-    title_en: 'Entartete Kunst Exhibition Guide',
-    subtitle: 'Nazi Propaganda Ministry, 1937',
-    subtitle_en: 'Nazi Propaganda Ministry, 1937',
-    category: 'graphic' as const,
-    designer: '纳粹宣传部',
-    year: '1937',
-    tags: ['现代设计的至暗时刻', '艺术自由的反面教材', '改变了设计史走向'],
-    tags_en: ['Darkest Hour of Modern Design', 'Cautionary Tale for Art Freedom', 'Altered the Course of Design History'],
-
-    dateConnection: '1937年7月19日，纳粹党在慕尼黑开幕了臭名昭著的"堕落艺术"展览（Entartete Kunst）。这场展览从德国各博物馆没收了650件现代艺术作品进行公开羞辱，却意外成为20世纪参观人数最多的现代艺术展——超过200万人在四个月内涌入。它是对整个现代设计运动的宣战，也是设计史上最黑暗的一页。',
-    designerBio: `这份展览图录的封面设计者已不可考，但它本身就是一件精心策划的宣传设计作品。封面使用了 Otto Freundlich 1912年的雕塑《Der neue Mensch》（新人类）的照片——一件表现主义铜雕被刻意选为"堕落"的代表。\n\n红色哥特体大字"KUNST"（艺术）被打上引号，暗示这些作品根本不配被称为艺术。整个版面用粗粝的排版和低角度摄影制造出压迫感和荒诞感。讽刺的是，这份旨在摧毁现代艺术的出版物，本身却使用了它所攻击的那些现代平面设计手法——蒙太奇、不对称排版、大胆的字体对比。`,
-    story: `**1937年的慕尼黑同时举办了两场展览。** 一场是希特勒亲自主持开幕的"大德意志艺术展"，展出纳粹认可的古典写实作品，布置在崭新的德意志艺术之家里；另一场就是"堕落艺术"展，被故意安排在拥挤、破旧的考古研究所，作品歪斜悬挂、墙上涂满嘲讽性标语。\n\n**被"审判"的名单读起来就是一部现代设计史的花名册。** Paul Klee、Wassily Kandinsky、Ernst Ludwig Kirchner、Max Beckmann、Otto Dix、Marc Chagall、Piet Mondrian——包豪斯的教师们、表现主义的先驱们、抽象艺术的开创者们，全部被贴上"精神病患者的涂鸦"或"犹太-布尔什维克阴谋"的标签。\n\n**但纳粹没有预见到的是：人们蜂拥而至。** "堕落艺术"展每天接待的观众是隔壁"正确"展览的五倍。四个月内超过200万人参观，随后又在德国和奥地利12个城市巡展，总参观人数超过300万。很多人是第一次看到这些作品，反而被深深吸引。\n\n**展览结束后，纳粹将约5000件没收作品出售给外国买家换取外汇，另有约5000件在1939年柏林消防局院子里被焚毁。** Otto Freundlich——他的雕塑被用作展览图录封面——1943年在波兰马伊达内克集中营被杀害。他的《新人类》原作至今下落不明。`,
-    legacy: '"堕落艺术"展的直接后果是现代主义在欧洲的短暂断裂——包豪斯1933年已被关闭，大批设计师、建筑师、艺术家流亡美国，反而将现代主义种子播撒到全世界。Gropius 去了哈佛、Mies 去了芝加哥、Moholy-Nagy 创办了新包豪斯。纳粹试图消灭的东西，最终在大西洋彼岸蓬勃生长。这份展览图录如今被各大博物馆收藏——从V&A到MoMA——不再作为宣传品，而是作为一份关于权力试图定义"什么是好设计"的永恒警示。',
-    significance: '这场展览揭示了一个至今仍然相关的命题：当权力试图定义审美标准时会发生什么？纳粹不仅攻击了具体的艺术家和作品，更试图建立一套"正确的"视觉语言——古典的、写实的、服务于国家叙事的。他们失败了，但这个教训并未过时。从审查到算法推荐，"谁来决定什么是好设计"的问题从未消失。这份图录封面上被打上引号的"KUNST"，至今仍是对所有设计师最有力的提醒：艺术自由不是理所当然的。',
-
-    dateConnection_en: 'On July 19, 1937, the Nazi Party opened the infamous "Degenerate Art" exhibition (*Entartete Kunst*) in Munich. The show displayed 650 modern artworks confiscated from German museums, intended to publicly humiliate them — yet it accidentally became the most-visited modern art exhibition of the 20th century, with over 2 million visitors in four months. It was a declaration of war against the entire modernist design movement, and the darkest chapter in design history.',
-    designerBio_en: `The designer of this exhibition guide cover remains unknown, but the publication itself is a carefully crafted piece of propaganda design. The cover features a photograph of Otto Freundlich's 1912 sculpture *Der neue Mensch* (The New Man) — an Expressionist bronze deliberately chosen to represent "degeneracy."\n\nThe red Gothic lettering spelling "KUNST" (Art) is placed in quotation marks, implying these works don't deserve to be called art. The entire layout uses rough typography and low-angle photography to create a sense of menace and absurdity. Ironically, this publication designed to destroy modern art employs the very modern graphic design techniques it attacks — montage, asymmetric typography, bold typographic contrast.`,
-    story_en: `**Munich hosted two exhibitions simultaneously in 1937.** One was the "Great German Art Exhibition," personally opened by Hitler, showcasing Nazi-approved classical realist works in the brand-new House of German Art; the other was "Degenerate Art," deliberately staged in a cramped, dilapidated archaeological institute, with artworks hung crookedly and walls covered in mocking slogans.\n\n**The list of artists put on "trial" reads like a who's who of modern design history.** Paul Klee, Wassily Kandinsky, Ernst Ludwig Kirchner, Max Beckmann, Otto Dix, Marc Chagall, Piet Mondrian — Bauhaus teachers, Expressionist pioneers, founders of abstract art — all branded as "the scribblings of the insane" or part of a "Jewish-Bolshevik conspiracy."\n\n**What the Nazis didn't anticipate: people came in droves.** The "Degenerate Art" show drew five times more visitors per day than the "correct" exhibition next door. Over 2 million people visited in four months; it then toured 12 cities across Germany and Austria, reaching over 3 million total. For many, it was their first encounter with these works — and they were captivated.\n\n**After the exhibition closed, the Nazis sold approximately 5,000 confiscated works to foreign buyers for currency, and burned roughly 5,000 more in the courtyard of the Berlin Fire Department in 1939.** Otto Freundlich — whose sculpture graced the exhibition guide cover — was murdered at Majdanek concentration camp in Poland in 1943. His original *New Man* sculpture remains missing to this day.`,
-    legacy_en: 'The immediate consequence of the "Degenerate Art" exhibition was a brief rupture in European modernism — the Bauhaus had already been shut down in 1933, and waves of designers, architects, and artists fled to America, inadvertently scattering modernist seeds worldwide. Gropius went to Harvard, Mies to Chicago, Moholy-Nagy founded the New Bauhaus. What the Nazis tried to extinguish ultimately flourished across the Atlantic. This exhibition guide is now held in museum collections from the V&A to MoMA — no longer as propaganda, but as an enduring warning about what happens when power attempts to define "what good design is."',
-    significance_en: 'This exhibition exposed a question that remains relevant today: what happens when power attempts to dictate aesthetic standards? The Nazis attacked not just specific artists and works, but tried to establish a "correct" visual language — classical, realist, serving the state narrative. They failed, but the lesson hasn\'t expired. From censorship to algorithmic recommendation, the question of "who decides what good design is" has never gone away. The word "KUNST" in quotation marks on this guide\'s cover remains the most powerful reminder to every designer: artistic freedom is never guaranteed.',
+    id: "150",
+    date: "2026-07-19",
+    imageUrl: "/the-daily-object/images/red-special-bmg-super-detail-c.jpg",
+    fullImageUrl: "/the-daily-object/images/full/red-special-bmg-super-detail-c.jpg",
+    title: "Red Special：从演奏者手中长出的吉他",
+    title_en: "Red Special: A Guitar Built Around Its Player",
+    subtitle: "Brian May & Harold May，1963–1965",
+    subtitle_en: "Brian May & Harold May, 1963–1965",
+    category: "industrial" as const,
+    designer: "Brian May & Harold May",
+    year: "1963–1965",
+    tags: ["让手感决定结构", "拾音组合塑造声音", "一把自制琴的延续"],
+    tags_en: ["Feel Shapes the Instrument", "Switching Shapes the Sound", "A Handmade Design Endures"],
+    dateConnection: "1947年7月19日，布赖恩·梅出生于英国汉普顿。他后来与父亲哈罗德共同制作的 Red Special，成为皇后乐队声音与舞台形象的一部分。今天纪念的是共同制作者兼使用者的生日；琴的制作发生在六十年代前半期，不能把这个日期写成量产型号的发布日。",
+    designerBio: "梅在音乐之外也接受科学训练，父亲则帮助他将手工构想变成能够长期演奏的物件。买不起心仪的名牌吉他，使他们选择从材料和结构做起。琴颈使用旧壁炉架的木料，这段来历应当解释具体的制造选择，而不是被讲成所有部件都来自废物的传奇。\n\n琴的设计持续围绕梅自己的手和耳朵展开。演奏者与制作者是同一个人，使试验能够直接回到使用感受：琴颈怎样握持，弦在推拉后的音高是否稳定，不同拾音组合有什么表现，都可以在反复演奏中调整。父子合作比单独的天才署名更接近这件物品的实际起点。",
+    story: "红褐色琴身有两个不完全对称的切角，黑色护板将拾音器与控制件组织成一块清楚的操作区域。外形保留电吉他的熟悉轮廓，却没有照搬某一款现成产品的全部比例。形体首先需要配合手臂、手指与站立演奏的姿态。\n\n**声音的选择被落实为一排可以触碰的开关。** 三只拾音器各有通断与相位控制，演奏者能够组合不同的声音关系。视觉上密集的控制件并非任意装饰，它们对应实际可重复的动作，使个人偏好成为可以操作的结构。\n\n颤音装置与琴桥也是这项自制设计的重要部分。弦在改变张力后需要尽量回到稳定位置，演奏动作、摩擦与机械配合因此连在一起。这把琴的故事不只在于材料从哪里来，更在于材料和机构最后怎样接受手的检验。\n\n它随后在长期录音与演出中使用，并衍生出授权商品和复刻版本。观看今天的实物照片时，要分清原琴、量产款与个人复制品。现代版本能够说明基本造型和控制布局，却不能证明自己就是梅从六十年代一直使用的那把原件；本文保留这一身份边界。\n\n图为二〇二六年拍摄的两把现代实例：左侧 BMG Brian May Super 量产版本，右侧私人复刻。它们都不是布赖恩·梅的六十年代原琴。\n\n图片：Micks Guitar Center / Auge=mit；[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)；[来源](https://commons.wikimedia.org/wiki/File:Red_Special_noBG.jpg)。从下载源缩放/压缩。 展示衍生版沿用同一许可。",
+    legacy: "• 由演奏者直接参与制造，让握持、触感与声音判断进入结构设计的起点\n• 将拾音组合转化为清楚的开关系统，使复杂声音选择可以被反复操作\n• 以具体材料和机构回应预算限制，展示个人制作如何发展成持续使用的产品\n• 长期舞台使用使外形与声音共同形成识别，设计记忆来自实际演奏经验\n• 后续授权与复刻延续基本布局，也提示研究者必须准确区别不同实物的身份",
+    significance: "Red Special 的价值不在于证明每个人都该自己造琴，而在于把使用者的判断放得足够近。当提出问题的人也要亲手使用答案，很多看似微小的阻力、距离与触感都会变得重要。它让我们看见工业设计中的一种个人尺度：产品不必先追求适合所有人，也可能从非常明确的需求出发，形成可以被更多人理解的完整语言。",
+    dateConnection_en: "Brian May was born in Hampton on 19 July 1947. His birthday introduces the Red Special, built with his father Harold in the early 1960s. It is not the launch date of a commercial guitar model.",
+    designerBio_en: "May and his father developed the instrument when buying a desired commercial guitar was beyond their means. Wood from a fireplace mantel became the neck, but the history should not be reduced to the claim that every part was discarded material.\n\nThe maker and player were the same person. Grip, pitch stability and pickup combinations could be judged through repeated use, keeping construction close to musical requirements.",
+    story_en: "A reddish-brown body with unequal cutaways surrounds a dark control area. The silhouette belongs recognisably to the electric guitar while retaining its own proportions.\n\n**Sound choices become a row of physical switches.** The three pickups have individual on/off and phase controls. Dense-looking hardware corresponds to specific, repeatable actions.\n\nThe bridge and tremolo bring playing gestures into contact with friction, tension and mechanical return. The important story is how the parts behave in the hands, as well as where their materials came from.\n\nDecades of recording and performance were followed by licensed products and replicas. A modern example can demonstrate the layout without being May’s original instrument. The photograph’s exact version is identified separately; no replica is presented as the historic original.\n\nThe 2026 photograph shows a BMG Brian May Super production instrument at left and a private replica at right. Neither is May’s original 1960s guitar.\n\nImage: Micks Guitar Center / Auge=mit; [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); [source](https://commons.wikimedia.org/wiki/File:Red_Special_noBG.jpg). display resized/recompressed from the downloaded source. The display derivative is offered under the same license.",
+    legacy_en: "• Brought the player’s judgement directly into construction\n• Made pickup combinations physically repeatable\n• Turned constrained resources into a coherent working instrument\n• Connected visual identity to sustained musical use\n• Established a design continued through licensed products and replicas",
+    significance_en: "The Red Special keeps the user’s judgement close to the design process. When the person proposing a solution must also perform with it, small differences in resistance, spacing and feel become consequential. A highly specific need can generate a language that other people recognise and value.",
   },
 
   {
-    id: '151',
-    date: '2026-07-20',
-    imageUrl: '/the-daily-object/images/apollo-lunar-module.jpg',
-    fullImageUrl: '/the-daily-object/images/full/apollo-lunar-module.jpg',
-    title: 'Apollo Lunar Module',
-    title_en: 'Apollo Lunar Module',
-    subtitle: 'Grumman Aircraft / Thomas J. Kelly, 1969',
-    subtitle_en: 'Grumman Aircraft / Thomas J. Kelly, 1969',
-    category: 'industrial' as const,
-    designer: 'Thomas J. Kelly / Grumman',
-    year: '1969',
-    tags: ['人类工程学巅峰', '极限轻量化设计', '改变了人类文明'],
-    tags_en: ['Peak Human Engineering', 'Extreme Lightweight Design', 'Changed Human Civilization'],
-
-    dateConnection: '1969年7月20日，阿波罗11号登月舱「鹰」号在月球静海着陆。这是人类第一次踏上另一个天体——而承载这一刻的，是一台被工程师们称为「有史以来最精密的飞行器」的机器。它不漂亮，甚至有些丑陋，但它的每一寸表面都是功能与生存之间的极限博弈。',
-    designerBio: `Thomas J. Kelly，Grumman Aircraft 的首席工程师，被称为「登月舱之父」。1960年他带领团队赢得NASA合同时，没人知道如何建造一台能在月球上着陆的飞行器——因为从没有人做过。\n\nKelly 和他的团队面对的设计约束是人类工程史上最极端的：每多一克重量都意味着需要更多燃料，而更多燃料又意味着更多重量。最终，登月舱的外壳薄到可以用螺丝刀戳穿——仅0.012英寸，比三层铝箔厚不了多少。Kelly 后来说：「我们不是在设计一架飞机，我们是在设计一个能让人活着回来的信封。」`,
-    story: `**登月舱的设计哲学可以用一个词概括：减法。**\n\n最初的方案有窗户、座椅、甚至着陆缓冲气囊。一个个被砍掉。宇航员站着驾驶——因为站着的人比坐着的人占空间小，省掉座椅还能减重68公斤。三角形窗户向下倾斜——不是为了美观，而是为了让宇航员能看到着陆点。外表面那些皱巴巴的金色锡箔不是粗制滥造，而是精密的多层隔热材料，每一层都有不同功能。\n\n**它是反审美的，却创造了一种新审美。** 登月舱看起来像一只巨大的金色昆虫，与同时代流线型、光滑的航天器想象完全相反。它证明了一件事：当功能约束足够极端时，形式会自然生长为某种奇异而诚实的美。没有任何装饰性元素——每一个凸起、每一片箔纸、每一根天线都有明确的生存理由。\n\n**整个登月舱项目有超过7,000家供应商参与，包含数百万个零件。** 但最终产品重量仅14,700公斤（包括燃料），其中着陆级干重仅2,034公斤——比一辆现代SUV还轻，却要承载两个人在38万公里外的真空中生存。`,
-    legacy: '登月舱开创的极限轻量化设计哲学深刻影响了后来的工业设计思维。从笔记本电脑到碳纤维自行车，「每一克都要有理由存在」的理念可以追溯到Kelly团队。它也是「诚实设计」的终极案例——形式完全由功能决定，没有任何伪装或装饰，却因此获得了一种超越时代的视觉力量。登月舱的残骸至今仍留在月球表面，是人类在另一个天体上的第一件「设计作品」。',
-    significance: '在设计史上，登月舱代表着一个极端命题的回答：当失败意味着死亡、每一克重量都是生死攸关时，设计会变成什么样子？答案是：它会变得极度诚实。登月舱证明了功能主义的终极承诺——纯粹的功能约束可以产生纯粹的美。它不是被「设计」出来的美，而是从约束中「生长」出来的美。对每一位工业设计师来说，这都是最有力的提醒：约束不是创造力的敌人，而是它的催化剂。',
-
-    dateConnection_en: 'On July 20, 1969, the Apollo 11 Lunar Module "Eagle" landed on the Moon\'s Sea of Tranquility. It was the first time humans set foot on another celestial body — and the vessel that carried them there was what engineers called "the most complex flying machine ever built." It wasn\'t beautiful in any conventional sense, yet every square inch of its surface represented the ultimate negotiation between function and survival.',
-    designerBio_en: `Thomas J. Kelly, chief engineer at Grumman Aircraft, was known as the "Father of the Lunar Module." When his team won the NASA contract in 1962, no one knew how to build a spacecraft that could land on the Moon — because no one had ever done it.\n\nThe design constraints Kelly\'s team faced were the most extreme in engineering history: every additional gram of weight meant more fuel, and more fuel meant more weight. The final hull was thin enough to puncture with a screwdriver — just 0.012 inches, barely thicker than three layers of aluminum foil. Kelly later said: "We weren\'t designing an aircraft. We were designing an envelope that could bring people back alive."`,
-    story_en: `**The Lunar Module\'s design philosophy can be summed up in one word: subtraction.**\n\nEarly designs included windows, seats, even landing airbags. One by one, they were eliminated. Astronauts flew standing up — because a standing person takes less space than a seated one, and removing seats saved 150 pounds. The triangular windows tilted downward — not for aesthetics, but so pilots could see the landing site. The crinkled gold foil covering the exterior wasn\'t sloppy construction but precision-engineered multi-layer insulation, each layer serving a different function.\n\n**It was anti-aesthetic, yet it created a new aesthetic.** The Lunar Module looked like a giant golden insect, the complete opposite of the sleek, streamlined spacecraft of popular imagination. It proved something profound: when functional constraints are extreme enough, form grows naturally into something strange and honest. No decorative elements — every protrusion, every sheet of foil, every antenna existed for one reason: survival.\n\n**Over 7,000 suppliers contributed to the program, with millions of individual parts.** Yet the final product weighed only 32,000 pounds fully fueled, with the descent stage dry weight at just 4,484 pounds — lighter than a modern SUV, yet designed to keep two humans alive 240,000 miles from home in the vacuum of space.`,
-    legacy_en: 'The Lunar Module\'s extreme lightweight design philosophy profoundly influenced subsequent industrial design thinking. From laptops to carbon fiber bicycles, the principle that "every gram must justify its existence" traces back to Kelly\'s team. It remains the ultimate case study in honest design — form entirely determined by function, with no disguise or decoration, yet possessing a visual power that transcends its era. The LM descent stages remain on the lunar surface to this day — humanity\'s first "design objects" on another world.',
-    significance_en: 'In design history, the Lunar Module answers an extreme question: what does design become when failure means death and every gram is a matter of life or death? The answer: it becomes radically honest. The LM proved functionalism\'s ultimate promise — that pure functional constraints can produce pure beauty. Not beauty that was "designed," but beauty that "grew" from constraints. For every industrial designer, it remains the most powerful reminder: constraints are not the enemy of creativity — they are its catalyst.',
+    id: "151",
+    date: "2026-07-20",
+    imageUrl: "/the-daily-object/images/apollo-eagle-as11-40-5927-c.jpg",
+    fullImageUrl: "/the-daily-object/images/full/apollo-eagle-as11-40-5927-c.jpg",
+    title: "Apollo Lunar Module",
+    title_en: "Apollo Lunar Module",
+    subtitle: "Grumman Aircraft / Thomas J. Kelly, 1969",
+    subtitle_en: "Grumman Aircraft / Thomas J. Kelly, 1969",
+    category: "industrial" as const,
+    designer: "Thomas J. Kelly / Grumman",
+    year: "1969",
+    tags: ["人类工程学巅峰", "极限轻量化设计", "改变了人类文明"],
+    tags_en: ["Peak Human Engineering", "Extreme Lightweight Design", "Changed Human Civilization"],
+    dateConnection: "1969年7月20日，阿波罗十一号登月舱“鹰”号在月球静海着陆。这里纪念的是着陆事件；阿姆斯特朗首次踏上月面时，世界协调时已经进入七月二十一日。登月舱把载人、观察、着陆与起飞压缩进一台为真空环境工作的机器。",
+    designerBio: "Thomas J. Kelly，Grumman Aircraft 的首席工程师，被称为「登月舱之父」。1960年他带领团队赢得NASA合同时，没人知道如何建造一台能在月球上着陆的飞行器，因为从没有人做过。\n\nKelly 和他的团队面对的设计约束是人类工程史上最极端的：每多一克重量都意味着需要更多燃料，而更多燃料又意味着更多重量。最终，登月舱的外壳薄到可以用螺丝刀戳穿，仅0.012英寸，比三层铝箔厚不了多少。Kelly 后来说：「我们不是在设计一架飞机，我们是在设计一个能让人活着回来的信封。」",
+    story: "**登月舱的设计哲学可以用一个词概括：减法。**\n\n最初的方案有窗户、座椅、甚至着陆缓冲气囊。一个个被砍掉。宇航员站着驾驶，因为站着的人比坐着的人占空间小，省掉座椅还能减重68公斤。三角形窗户向下倾斜，不是为了美观，而是为了让宇航员能看到着陆点。外表面那些皱巴巴的金色锡箔不是粗制滥造，而是精密的多层隔热材料，每一层都有不同功能。\n\n**它是反审美的，却创造了一种新审美。** 登月舱看起来像一只巨大的金色昆虫，与同时代流线型、光滑的航天器想象完全相反。它证明了一件事：当功能约束足够极端时，形式会自然生长为某种奇异而诚实的美。没有任何装饰性元素，每一个凸起、每一片箔纸、每一根天线都有明确的生存理由。\n\n**整个登月舱项目有超过7,000家供应商参与，包含数百万个零件。** 但最终产品重量仅14,700公斤（包括燃料），其中着陆级干重仅2,034公斤，比一辆现代SUV还轻，却要承载两个人在38万公里外的真空中生存。\n\n图为阿姆斯特朗拍摄的 AS11-40-5927：奥尔德林从鹰号着陆级取出科学设备，完整舱体与着陆支架可见。\n\n图片：Neil A. Armstrong / NASA；US government public domain；[来源](https://images.nasa.gov/details/as11-40-5927)。从下载源缩放/压缩。",
+    legacy: "登月舱开创的极限轻量化设计哲学深刻影响了后来的工业设计思维。从笔记本电脑到碳纤维自行车，「每一克都要有理由存在」的理念可以追溯到Kelly团队。它也是「诚实设计」的终极案例，形式完全由功能决定，没有任何伪装或装饰，却因此获得了一种超越时代的视觉力量。登月舱的残骸至今仍留在月球表面，是人类在另一个天体上的第一件「设计作品」。",
+    significance: "在设计史上，登月舱代表着一个极端命题的回答：当失败意味着死亡、每一克重量都是生死攸关时，设计会变成什么样子？答案是：它会变得极度诚实。登月舱证明了功能主义的终极承诺，纯粹的功能约束可以产生纯粹的美。它不是被「设计」出来的美，而是从约束中「生长」出来的美。对每一位工业设计师来说，这都是最有力的提醒：约束不是创造力的敌人，而是它的催化剂。",
+    dateConnection_en: "Eagle landed in the Sea of Tranquility on 20 July 1969. The anniversary marks the landing; Armstrong’s first step occurred on 21 July in UTC. The lunar module combined habitation, observation, landing and ascent in a vehicle designed for a vacuum.",
+    designerBio_en: "Thomas J. Kelly, chief engineer at Grumman Aircraft, was known as the \"Father of the Lunar Module.\" When his team won the NASA contract in 1962, no one knew how to build a spacecraft that could land on the Moon ,  because no one had ever done it.\n\nThe design constraints Kelly's team faced were the most extreme in engineering history: every additional gram of weight meant more fuel, and more fuel meant more weight. The final hull was thin enough to puncture with a screwdriver ,  just 0.012 inches, barely thicker than three layers of aluminum foil. Kelly later said: \"We weren't designing an aircraft. We were designing an envelope that could bring people back alive.\"",
+    story_en: "**The Lunar Module's design philosophy can be summed up in one word: subtraction.**\n\nEarly designs included windows, seats, even landing airbags. One by one, they were eliminated. Astronauts flew standing up ,  because a standing person takes less space than a seated one, and removing seats saved 150 pounds. The triangular windows tilted downward ,  not for aesthetics, but so pilots could see the landing site. The crinkled gold foil covering the exterior wasn't sloppy construction but precision-engineered multi-layer insulation, each layer serving a different function.\n\n**It was anti-aesthetic, yet it created a new aesthetic.** The Lunar Module looked like a giant golden insect, the complete opposite of the sleek, streamlined spacecraft of popular imagination. It proved something profound: when functional constraints are extreme enough, form grows naturally into something strange and honest. No decorative elements ,  every protrusion, every sheet of foil, every antenna existed for one reason: survival.\n\n**Over 7,000 suppliers contributed to the program, with millions of individual parts.** Yet the final product weighed only 32,000 pounds fully fueled, with the descent stage dry weight at just 4,484 pounds ,  lighter than a modern SUV, yet designed to keep two humans alive 240,000 miles from home in the vacuum of space.\n\nAS11-40-5927 was photographed by Neil Armstrong and shows Aldrin removing scientific equipment from Eagle’s descent stage.\n\nImage: Neil A. Armstrong / NASA; US government public domain; [source](https://images.nasa.gov/details/as11-40-5927). display resized/recompressed from the downloaded source.",
+    legacy_en: "The Lunar Module's extreme lightweight design philosophy profoundly influenced subsequent industrial design thinking. From laptops to carbon fiber bicycles, the principle that \"every gram must justify its existence\" traces back to Kelly's team. It remains the ultimate case study in honest design ,  form entirely determined by function, with no disguise or decoration, yet possessing a visual power that transcends its era. The LM descent stages remain on the lunar surface to this day ,  humanity's first \"design objects\" on another world.",
+    significance_en: "In design history, the Lunar Module answers an extreme question: what does design become when failure means death and every gram is a matter of life or death? The answer: it becomes radically honest. The LM proved functionalism's ultimate promise ,  that pure functional constraints can produce pure beauty. Not beauty that was \"designed,\" but beauty that \"grew\" from constraints. For every industrial designer, it remains the most powerful reminder: constraints are not the enemy of creativity ,  they are its catalyst.",
   },
 
   {
@@ -8480,515 +8366,287 @@ In 1971, the 38-year-old Rogers partnered with Italian architect Renzo Piano to 
   },
 
   {
-    id: '184',
-    date: '2026-07-24',
-    imageUrl: '/the-daily-object/images/mucha-champenois.jpg',
-    fullImageUrl: '/the-daily-object/images/full/mucha-champenois.jpg',
-    title: 'F. Champenois 印刷商海报',
-    title_en: 'F. Champenois Imprimeur-Éditeur',
-    subtitle: 'Alphonse Mucha, 1897',
-    subtitle_en: 'Alphonse Mucha, 1897',
-    category: 'graphic' as const,
-    designer: 'Alphonse Mucha',
-    year: '1897',
-    tags: ['定义新艺术运动美学', '海报艺术之父', '改变商业视觉语言'],
-    tags_en: ['Defined Art Nouveau Aesthetics', 'Father of Poster Art', 'Transformed Commercial Visual Language'],
-
-    dateConnection: '1860年7月24日，Alphonse Mucha出生于奥地利帝国摩拉维亚省（今捷克）的小镇伊万契采。他后来成为新艺术运动（Art Nouveau）最具代表性的视觉艺术家，用海报设计将"美"从画廊带入了每一条街道。',
-    designerBio: `Alphonse Mucha出生于一个收入微薄的家庭，父亲是法院杂务员。他从小痴迷绘画，但家境无法支撑正规艺术教育。靠着教堂唱诗班的收入念完中学后，他申请布拉格美术学院被拒——回信说他"缺乏天赋"。
-
-27岁时，赞助人Khuen-Belasi伯爵资助他赴慕尼黑和巴黎求学。但1889年赞助突然中断，Mucha陷入赤贫，靠画杂志插图和教科书配图勉强糊口。这段底层经历让他深刻理解了"为大众创作"的意义——艺术不该只属于买得起油画的人。
-
-1894年圣诞夜，命运转折降临。Sarah Bernhardt的剧院急需一张《吉斯蒙达》的宣传海报，所有知名画家都在度假，印刷厂只找到了Mucha。他一夜之间完成的作品让Bernhardt本人惊叹不已，当场签下6年独家合约。Mucha从无名插画师一跃成为巴黎最抢手的设计师。`,
-    story: `这张为巴黎印刷商F. Champenois创作的广告海报，是"穆夏风格"(le style Mucha)最纯粹的体现——没有任何戏剧或产品的束缚，纯粹展现他对女性美与装饰艺术的终极想象。
-
-**Mucha的视觉语言有一套精密的"公式"：** 中心是理想化的女性形象，头发如瀑布般流淌成有机曲线；背景是几何化的光环或拱形装饰框；植物纹样（花卉、藤蔓、果实）编织出繁复但有序的边界。每一根线条都经过精确计算——他用圆规和直尺打底稿，再用自由曲线赋予生命感。这是工程师的精确与诗人的感性的完美结合。
-
-**色彩同样是设计系统的一部分。** Mucha偏爱柔和的粉彩色调——淡金、玫瑰粉、鼠尾草绿、薰衣草紫。这些颜色在石版印刷中特别稳定，能大量复制而不失真。他不是在"画画"，他在设计一个可复制的视觉系统。
-
-**最具革命性的是他对"商业"与"艺术"边界的消解。** 在Mucha之前，海报是粗糙的信息传递工具；在他之后，海报成为值得收藏的艺术品。巴黎人会在清晨守在街头，等着工人贴出新海报，然后趁浆糊未干就撕走收藏。这是人类历史上第一次，"广告"本身成为了人们主动追求的美学体验。`,
-    legacy: `• 直接定义了整个新艺术运动（Art Nouveau）的视觉语言，影响了建筑、家具、珠宝、玻璃器皿等所有装饰艺术领域
-• 开创了"艺术海报"这一全新媒介，让平面设计从匠人手艺升级为独立的艺术门类
-• 他的装饰系统（有机曲线+几何框架+自然母题）至今仍是平面设计教育的基础课程
-• 1960年代迷幻摇滚海报、日本少女漫画、当代塔罗牌设计都能追溯到Mucha的视觉DNA
-• 作品被MoMA、V&A、国家美术馆等全球顶级博物馆永久收藏
-• 捷克共和国将他视为国家文化英雄，布拉格穆夏博物馆是游客必到之地`,
-    significance: 'Alphonse Mucha证明了一个至今仍在设计界回响的真理：美不需要稀缺才有价值。他用可以无限复制的石版印刷海报，让艺术走出沙龙、走上街头、走进普通人的生活。在他之前，"为大众设计美"这个概念几乎不存在；在他之后，这成为了平面设计这个职业存在的根本理由。',
-
-    dateConnection_en: 'On July 24, 1860, Alphonse Mucha was born in the small town of Ivančice in Moravia, then part of the Austrian Empire (now Czech Republic). He would become the most iconic visual artist of the Art Nouveau movement, using poster design to bring beauty from the gallery onto every street.',
-    designerBio_en: `Alphonse Mucha was born into a modest family — his father was a court usher. Obsessed with drawing from childhood, he lacked the means for formal art education. After being rejected by the Prague Academy of Fine Arts (told he "lacked talent"), he scraped by on church choir income.
-
-At 27, Count Khuen-Belasi sponsored his studies in Munich and Paris. When funding abruptly ended in 1889, Mucha fell into poverty, surviving on magazine illustrations and textbook drawings. This period of hardship taught him the meaning of "creating for the people" — art shouldn't belong only to those who can afford oil paintings.
-
-On Christmas Eve 1894, fate intervened. Sarah Bernhardt's theatre urgently needed a poster for Gismonda, but every established artist was on holiday. The printer could only find Mucha. His overnight creation so astonished Bernhardt that she signed him to an exclusive six-year contract on the spot, catapulting him from obscure illustrator to Paris's most sought-after designer.`,
-    story_en: `This advertising poster for Parisian printer F. Champenois is the purest expression of "le style Mucha" — unburdened by any theatrical or product constraints, it is his ultimate vision of feminine beauty and decorative art.
-
-**Mucha's visual language followed a precise "formula":** at center, an idealized female figure with hair cascading in organic curves; behind, a geometricized halo or arched decorative frame; botanical motifs (flowers, vines, fruits) weaving elaborate yet orderly borders. Every line was precisely calculated — he drafted foundations with compass and ruler, then brought them to life with freehand curves. It was the perfect marriage of engineering precision and poetic sensibility.
-
-**Color was equally systematic.** Mucha favored soft pastels — pale gold, rose pink, sage green, lavender purple. These hues were particularly stable in lithographic reproduction, maintaining fidelity across large print runs. He wasn't "painting" — he was designing a reproducible visual system.
-
-**Most revolutionary was his dissolution of the boundary between "commerce" and "art."** Before Mucha, posters were crude information-delivery tools; after him, they became collectible artworks. Parisians would gather at dawn, waiting for workers to paste up new posters, then peel them off before the glue dried. For the first time in history, "advertising" itself became an aesthetic experience people actively sought out.`,
-    legacy_en: `• Directly defined the visual language of the entire Art Nouveau movement, influencing architecture, furniture, jewelry, glassware, and all decorative arts
-• Created "art poster" as an entirely new medium, elevating graphic design from craft to independent art form
-• His decorative system (organic curves + geometric frames + natural motifs) remains foundational in graphic design education today
-• 1960s psychedelic rock posters, Japanese shōjo manga, and contemporary tarot card design all trace their visual DNA to Mucha
-• Works held in permanent collections at MoMA, V&A, National Gallery, and major museums worldwide
-• Regarded as a national cultural hero in the Czech Republic; the Mucha Museum in Prague is a must-visit destination`,
-    significance_en: 'Alphonse Mucha proved a truth that still resonates in design: beauty does not need scarcity to have value. Using infinitely reproducible lithographic posters, he brought art out of the salon, onto the street, and into ordinary lives. Before him, the concept of "designing beauty for the masses" barely existed; after him, it became the fundamental reason the profession of graphic design exists at all.',
+    id: "184",
+    date: "2026-07-24",
+    imageUrl: "/the-daily-object/images/mucha-champenois.jpg",
+    fullImageUrl: "/the-daily-object/images/full/mucha-champenois.jpg",
+    title: "F. Champenois 印刷商海报",
+    title_en: "F. Champenois Imprimeur-Éditeur",
+    subtitle: "Alphonse Mucha, 1897",
+    subtitle_en: "Alphonse Mucha, 1897",
+    category: "graphic" as const,
+    designer: "Alphonse Mucha",
+    year: "1897",
+    tags: ["装饰承托商业信息", "花环组织观看顺序", "字图共同服务印刷"],
+    tags_en: ["Ornament Serves the Client", "Flowers Guide Attention", "Image and Type Advertise Printing"],
+    dateConnection: "1860年7月24日，Alphonse Mucha出生于奥地利帝国摩拉维亚省（今捷克）的小镇伊万契采。他后来成为新艺术运动（Art Nouveau）最具代表性的视觉艺术家，用海报设计将\"美\"从画廊带入了每一条街道。",
+    designerBio: "Alphonse Mucha出生于一个收入微薄的家庭，父亲是法院杂务员。他从小痴迷绘画，但家境无法支撑正规艺术教育。靠着教堂唱诗班的收入念完中学后，他申请布拉格美术学院被拒，回信说他\"缺乏天赋\"。\n\n27岁时，赞助人Khuen-Belasi伯爵资助他赴慕尼黑和巴黎求学。但1889年赞助突然中断，Mucha陷入赤贫，靠画杂志插图和教科书配图勉强糊口。这段底层经历让他深刻理解了\"为大众创作\"的意义，艺术不该只属于买得起油画的人。\n\n1894年圣诞夜，命运转折降临。Sarah Bernhardt的剧院急需一张《吉斯蒙达》的宣传海报，所有知名画家都在度假，印刷厂只找到了Mucha。他一夜之间完成的作品让Bernhardt本人惊叹不已，当场签下6年独家合约。Mucha从无名插画师一跃成为巴黎最抢手的设计师。",
+    story: "这张为印刷商 F. Champenois 制作的广告，把委托方名称直接放在画面上缘。女性、花卉和装饰框并没有与商业任务分开：它们共同吸引观看者停留，然后把注意力带向印刷商的名字。它是一件具体广告，不是没有产品约束的纯装饰画。\n\n**画面把圆形装饰与竖向人物互相扣在一起。** 花环围绕头部展开，衣服上的长线将视线向下引导，顶部的文字又提供清楚的横向停顿。繁复细节并没有均匀铺满每个角落，面孔和衣服的浅色区域仍为眼睛留下休息的位置。\n\n颜色同样参与分层。深绿色边缘、浅色衣服和花朵的暖色彼此区别，轮廓线让重叠形状仍然可读。这些关系可以通过眼前的印刷图像讨论，不需要声称某种颜料天然适合所有石版工艺，或每条曲线都经过精密数学计算。\n\n本图上缘两侧可见一八九八年的字样，说明所示印刷应用的年份与原构图常记的一八九七年需要区别。本文聚焦这张广告的字图关系与复制传播，不将穆夏全部作品在建筑、时装和后世海报中的影响都算作本作的直接后果。\n\n图片：沿用原站存图，摄影或复制者及开放授权未核；本批未新增该图的使用许可。",
+    legacy: "• 将印刷商名称与装饰构图联系，使商业信息拥有清楚的观看位置\n• 以面孔、花环与衣服线条组织阅读顺序，让复杂图案仍然维持层次\n• 利用深浅与冷暖色差区分图形，使重复印刷的平面有明确的视觉节奏\n• 展示同一构图能够进入不同印刷应用，研究时需保留具体版本的年份\n• 为理解穆夏的商业图像提供一个实例，不将整场艺术运动都归因于此作",
+    significance: "这张广告的价值，可以从一次很普通的观看开始：先看见什么，随后读到什么，最后记住谁的名字。印刷商需要展示自身的制作能力，图像的细节与文字的位置因此共同服务于传播。它提醒我们，商业目的与装饰并非天然对立；一幅复杂图案是否有效，要看它能否让信息获得位置，并在复制之后仍然保持清楚的整体。",
+    dateConnection_en: "On July 24, 1860, Alphonse Mucha was born in the small town of Ivančice in Moravia, then part of the Austrian Empire (now Czech Republic). He would become the most iconic visual artist of the Art Nouveau movement, using poster design to bring beauty from the gallery onto every street.",
+    designerBio_en: "Alphonse Mucha was born into a modest family ,  his father was a court usher. Obsessed with drawing from childhood, he lacked the means for formal art education. After being rejected by the Prague Academy of Fine Arts (told he \"lacked talent\"), he scraped by on church choir income.\n\nAt 27, Count Khuen-Belasi sponsored his studies in Munich and Paris. When funding abruptly ended in 1889, Mucha fell into poverty, surviving on magazine illustrations and textbook drawings. This period of hardship taught him the meaning of \"creating for the people\" ,  art shouldn't belong only to those who can afford oil paintings.\n\nOn Christmas Eve 1894, fate intervened. Sarah Bernhardt's theatre urgently needed a poster for Gismonda, but every established artist was on holiday. The printer could only find Mucha. His overnight creation so astonished Bernhardt that she signed him to an exclusive six-year contract on the spot, catapulting him from obscure illustrator to Paris's most sought-after designer.",
+    story_en: "This advertisement places the printer F. Champenois’s name at the top. The figure, flowers and border support that commercial task, attracting attention before directing it towards the client’s name.\n\n**A circular ornamental field locks into a vertical figure.** Flowers surround the head, long garment lines lead downwards, and the lettering provides a horizontal pause. Pale areas around the face and clothing give the eye room within the density.\n\nDark green edges, pale clothing and warm flowers separate layers. Outlines preserve the readability of overlapping shapes. These visible relationships do not require claims that every curve was mathematically calculated.\n\nThe pictured application carries 1898 at the upper corners, distinct from the composition’s commonly recorded 1897 date. The subject is this advertisement’s relationship between image, lettering and reproduction, not the entire subsequent influence of Mucha’s work.\n\nImage: existing site file retained. Photographer or reproducer and open permission remain unverified; this batch does not establish a new license for it.",
+    legacy_en: "• Connected a printer’s name to an ornamental composition\n• Organised attention through face, flowers and garment lines\n• Used colour and outlines to maintain layers\n• Showed why different printed applications require version labels\n• Provides a specific commercial example within Mucha’s wider practice",
+    significance_en: "The advertisement can be approached through a simple sequence: what appears first, what is read next, and whose name remains? Image and lettering demonstrate the printer’s capabilities together. Ornament serves communication when it gives information a place and maintains a coherent whole through reproduction.",
   },
 
   {
-    id: '206',
-    date: '2026-07-25',
-    imageUrl: '/the-daily-object/images/concorde.jpg',
-    fullImageUrl: '/the-daily-object/images/full/concorde.jpg',
-    title: '协和式客机',
-    title_en: 'Concorde',
-    subtitle: 'Aérospatiale/BAC, 1969',
-    subtitle_en: 'Aérospatiale/BAC, 1969',
-    category: 'industrial' as const,
-    designer: 'Aérospatiale / British Aircraft Corporation',
-    year: '1969',
-    tags: ['超音速美学先驱', '改变了航空设计', '速度与优雅的极致'],
-    tags_en: ['Supersonic Aesthetics Pioneer', 'Transformed Aviation Design', 'Ultimate Speed & Elegance'],
-    dateConnection: '2000年7月25日，法国航空4590号班机从巴黎戴高乐机场起飞时坠毁，113人遇难。这场灾难直接加速了协和式客机的永久停飞，人类超音速民航时代在三年后正式落幕。',
-    designerBio: `协和式客机是英法两国联合研制的产物。1962年两国政府签署协议，将各自的超音速客机项目合并。法国南方航空公司（后来的Aérospatiale）和英国飞机公司（BAC）的工程师团队面临前所未有的设计挑战：如何让一架以两倍音速飞行的飞机既安全又优雅。
-
-首席设计师 Pierre Satre（法方）和 Archibald Russell（英方）带领的团队，用七年时间从草图走到首飞。他们必须解决超音速飞行带来的热膨胀、气动力学和噪音等一系列工程问题，同时创造出一个在视觉上令人屏息的形态。`,
-    story: `协和式客机的设计是20世纪航空工程与工业美学的巅峰之作。
-
-**那个标志性的三角翼（ogival delta wing）不是装饰，而是纯粹的功能之美。** 它的曲线经过精密计算，在亚音速和超音速两种状态下都能产生升力。机翼前缘的弯曲角度从翼根到翼尖渐变，这种"哥特式三角翼"设计让协和能在起飞时以低速安全爬升，又能在巡航时以2马赫的速度切割大气。
-
-**可下垂的机鼻是另一个天才设计。** 飞行时机鼻水平伸展以减少阻力，着陆时下垂12.5度让飞行员看到跑道。这个机械装置让协和在停机坪上就有一种"昂首挺胸"的姿态——像一只正在俯冲的猎隼。
-
-**速度带来了材料革命。** 2马赫巡航时机身表面温度达到127°C，铝合金会在高温下蠕变变形。工程师选择了特殊的RR58铝合金，并接受了一个惊人的事实：飞行中的协和比停在地面时长了15-25厘米，因为热膨胀。机身上专门留有膨胀缝来适应这种变化。
-
-从巴黎到纽约只需3小时20分钟——你到达的当地时间比出发时还早。这不只是交通工具，是人类用设计挑战时间本身。`,
-    legacy: `• 人类唯一成功运营的超音速民用客机，服役27年（1976-2003）
-• 三角翼设计直接影响了此后所有超音速飞行器的气动布局
-• 可下垂机鼻成为航空设计史上最具辨识度的特征之一
-• 全球多架退役协和在博物馆永久展出（伦敦、巴黎、纽约、巴巴多斯等）
-• 2020年代超音速复兴（Boom Supersonic 等）明确致敬协和的设计遗产
-• 至今仍是"速度与优雅"的终极视觉符号`,
-    significance: '协和式客机证明了工业设计可以同时满足极端性能需求和极致美学追求。它的每一条曲线都由空气动力学决定，却恰恰因此成为20世纪最优美的人造物之一。在一个追求效率和经济性的时代，协和代表了另一种价值观：人类可以不计代价地追求极致，而极致本身就是美。',
-    dateConnection_en: 'On July 25, 2000, Air France Flight 4590 crashed on takeoff from Paris Charles de Gaulle Airport, killing all 113 people on board. This disaster directly accelerated the permanent retirement of Concorde, bringing the era of supersonic civil aviation to a close three years later.',
-    designerBio_en: `Concorde was a joint Anglo-French creation. In 1962, the two governments signed a treaty merging their separate supersonic transport programs. Engineering teams from Sud Aviation (later Aérospatiale) and the British Aircraft Corporation faced an unprecedented design challenge: making an aircraft that flew at twice the speed of sound both safe and beautiful.
-
-Lead designers Pierre Satre (French side) and Archibald Russell (British side) guided their teams through seven years from sketch to first flight, solving thermal expansion, aerodynamics, and noise problems while creating a form that took the world's breath away.`,
-    story_en: `Concorde's design represents the pinnacle of 20th-century aerospace engineering and industrial aesthetics.
-
-**The iconic ogival delta wing was not decoration — it was pure functional beauty.** Its curves were precisely calculated to generate lift at both subsonic and supersonic speeds. The leading edge swept progressively from root to tip, allowing Concorde to climb safely at low speeds during takeoff while slicing through the atmosphere at Mach 2 during cruise.
-
-**The droop nose was another stroke of genius.** In flight, the nose extended horizontally to minimize drag; during landing, it drooped 12.5 degrees so pilots could see the runway. This mechanism gave Concorde a distinctive "head held high" posture on the tarmac — like a falcon in its dive.
-
-**Speed demanded a materials revolution.** At Mach 2 cruise, skin temperatures reached 127°C, causing conventional aluminum to creep and deform. Engineers selected special RR58 aluminum alloy and accepted an astonishing fact: Concorde in flight was 15-25 cm longer than on the ground due to thermal expansion. Expansion joints were built into the fuselage to accommodate this transformation.
-
-Paris to New York in just 3 hours 20 minutes — you arrived at a local time earlier than when you departed. This was not merely transport; it was humanity using design to challenge time itself.`,
-    legacy_en: `• The only supersonic civil aircraft to achieve successful commercial operation, serving 27 years (1976–2003)
-• Its delta wing design directly influenced all subsequent supersonic aircraft aerodynamics
-• The droop nose became one of the most recognizable features in aviation design history
-• Retired Concordes are permanently displayed in museums worldwide (London, Paris, New York, Barbados)
-• The 2020s supersonic revival (Boom Supersonic, etc.) explicitly pays homage to Concorde's design legacy
-• Remains the ultimate visual symbol of speed meeting elegance`,
-    significance_en: 'Concorde proved that industrial design can simultaneously satisfy extreme performance requirements and supreme aesthetic ambitions. Every curve was dictated by aerodynamics, yet precisely because of this, it became one of the most beautiful human-made objects of the 20th century. In an era obsessed with efficiency and economics, Concorde represented an alternative value system: humanity can pursue the ultimate without compromise, and the ultimate itself is beauty.',
+    id: "206",
+    date: "2026-07-25",
+    imageUrl: "/the-daily-object/images/concorde-g-boac-flight-marmet-c.jpg",
+    fullImageUrl: "/the-daily-object/images/full/concorde-g-boac-flight-marmet-c.jpg",
+    title: "协和式客机",
+    title_en: "Concorde",
+    subtitle: "Aérospatiale/BAC, 1969",
+    subtitle_en: "Aérospatiale/BAC, 1969",
+    category: "industrial" as const,
+    designer: "Aérospatiale / British Aircraft Corporation",
+    year: "1969",
+    tags: ["超音速美学先驱", "改变了航空设计", "速度与优雅的极致"],
+    tags_en: ["Supersonic Aesthetics Pioneer", "Transformed Aviation Design", "Ultimate Speed & Elegance"],
+    dateConnection: "2000年7月25日，法国航空4590号班机在巴黎戴高乐机场起飞后坠毁，机上一百零九人和地面四人遇难。今天以这一使用史事件回看协和式客机的设计，不能把事故日称作首飞日。该机型在改进后曾恢复载客，最终于二〇〇三年退出商业服务。",
+    designerBio: "协和式客机是英法两国联合研制的产物。1962年两国政府签署协议，将各自的超音速客机项目合并。法国南方航空公司（后来的Aérospatiale）和英国飞机公司（BAC）的工程师团队面临前所未有的设计挑战：如何让一架以两倍音速飞行的飞机既安全又优雅。\n\n首席设计师 Pierre Satre（法方）和 Archibald Russell（英方）带领的团队，用七年时间从草图走到首飞。他们必须解决超音速飞行带来的热膨胀、气动力学和噪音等一系列工程问题，同时创造出一个在视觉上令人屏息的形态。",
+    story: "协和式客机的设计是20世纪航空工程与工业美学的巅峰之作。\n\n**那个标志性的三角翼（ogival delta wing）不是装饰，而是纯粹的功能之美。** 它的曲线经过精密计算，在亚音速和超音速两种状态下都能产生升力。机翼前缘的弯曲角度从翼根到翼尖渐变，这种\"哥特式三角翼\"设计让协和能在起飞时以低速安全爬升，又能在巡航时以2马赫的速度切割大气。\n\n**可下垂的机鼻是另一个天才设计。** 飞行时机鼻水平伸展以减少阻力，着陆时下垂12.5度让飞行员看到跑道。这个机械装置让协和在停机坪上就有一种\"昂首挺胸\"的姿态，像一只正在俯冲的猎隼。\n\n**速度带来了材料革命。** 2马赫巡航时机身表面温度达到127°C，铝合金会在高温下蠕变变形。工程师选择了特殊的RR58铝合金，并接受了一个惊人的事实：飞行中的协和比停在地面时长了15-25厘米，因为热膨胀。机身上专门留有膨胀缝来适应这种变化。\n\n从巴黎到纽约只需3小时20分钟，你到达的当地时间比出发时还早。这不只是交通工具，是人类用设计挑战时间本身。\n\n图示英国航空 G-BOAC 实机，不是二〇〇〇年事故中的法国航空 F-BTSC；整机轮廓与机翼可以直接比较。\n\n图片：Eduard Marmet；[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)；[来源](https://commons.wikimedia.org/wiki/File:British_Airways_Concorde_G-BOAC_03.jpg)。直接复制。 展示衍生版沿用同一许可。",
+    legacy: "• 人类唯一成功运营的超音速民用客机，服役27年（1976-2003）\n• 三角翼设计直接影响了此后所有超音速飞行器的气动布局\n• 可下垂机鼻成为航空设计史上最具辨识度的特征之一\n• 全球多架退役协和在博物馆永久展出（伦敦、巴黎、纽约、巴巴多斯等）\n• 2020年代超音速复兴（Boom Supersonic 等）明确致敬协和的设计遗产\n• 至今仍是\"速度与优雅\"的终极视觉符号",
+    significance: "协和式客机证明了工业设计可以同时满足极端性能需求和极致美学追求。它的每一条曲线都由空气动力学决定，却恰恰因此成为20世纪最优美的人造物之一。在一个追求效率和经济性的时代，协和代表了另一种价值观：人类可以不计代价地追求极致，而极致本身就是美。",
+    dateConnection_en: "Air France Flight 4590 crashed after take-off from Paris Charles de Gaulle on 25 July 2000, killing 109 people aboard and four on the ground. This is an event in Concorde’s operational history, not its first flight. The type returned to passenger service after modifications before commercial retirement in 2003.",
+    designerBio_en: "Concorde was a joint Anglo-French creation. In 1962, the two governments signed a treaty merging their separate supersonic transport programs. Engineering teams from Sud Aviation (later Aérospatiale) and the British Aircraft Corporation faced an unprecedented design challenge: making an aircraft that flew at twice the speed of sound both safe and beautiful.\n\nLead designers Pierre Satre (French side) and Archibald Russell (British side) guided their teams through seven years from sketch to first flight, solving thermal expansion, aerodynamics, and noise problems while creating a form that took the world's breath away.",
+    story_en: "Concorde's design represents the pinnacle of 20th-century aerospace engineering and industrial aesthetics.\n\n**The iconic ogival delta wing was not decoration ,  it was pure functional beauty.** Its curves were precisely calculated to generate lift at both subsonic and supersonic speeds. The leading edge swept progressively from root to tip, allowing Concorde to climb safely at low speeds during takeoff while slicing through the atmosphere at Mach 2 during cruise.\n\n**The droop nose was another stroke of genius.** In flight, the nose extended horizontally to minimize drag; during landing, it drooped 12.5 degrees so pilots could see the runway. This mechanism gave Concorde a distinctive \"head held high\" posture on the tarmac ,  like a falcon in its dive.\n\n**Speed demanded a materials revolution.** At Mach 2 cruise, skin temperatures reached 127°C, causing conventional aluminum to creep and deform. Engineers selected special RR58 aluminum alloy and accepted an astonishing fact: Concorde in flight was 15-25 cm longer than on the ground due to thermal expansion. Expansion joints were built into the fuselage to accommodate this transformation.\n\nParis to New York in just 3 hours 20 minutes ,  you arrived at a local time earlier than when you departed. This was not merely transport; it was humanity using design to challenge time itself.\n\nThe aircraft pictured is British Airways G-BOAC, not Air France F-BTSC involved in the 2000 accident.\n\nImage: Eduard Marmet; [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/); [source](https://commons.wikimedia.org/wiki/File:British_Airways_Concorde_G-BOAC_03.jpg). unchanged copy. The display derivative is offered under the same license.",
+    legacy_en: "• The only supersonic civil aircraft to achieve successful commercial operation, serving 27 years (1976–2003)\n• Its delta wing design directly influenced all subsequent supersonic aircraft aerodynamics\n• The droop nose became one of the most recognizable features in aviation design history\n• Retired Concordes are permanently displayed in museums worldwide (London, Paris, New York, Barbados)\n• The 2020s supersonic revival (Boom Supersonic, etc.) explicitly pays homage to Concorde's design legacy\n• Remains the ultimate visual symbol of speed meeting elegance",
+    significance_en: "Concorde proved that industrial design can simultaneously satisfy extreme performance requirements and supreme aesthetic ambitions. Every curve was dictated by aerodynamics, yet precisely because of this, it became one of the most beautiful human-made objects of the 20th century. In an era obsessed with efficiency and economics, Concorde represented an alternative value system: humanity can pursue the ultimate without compromise, and the ultimate itself is beauty.",
   },
 
 
   {
-    id: '207',
-    date: '2026-07-26',
-    imageUrl: '/the-daily-object/images/rolling-stones-tongue-logo.jpg',
-    fullImageUrl: '/the-daily-object/images/full/rolling-stones-tongue-logo.jpg',
-    title: '滚石乐队「舌唇」标志',
-    title_en: 'The Rolling Stones Tongue and Lips Logo',
-    subtitle: 'John Pasche, 1971',
-    subtitle_en: 'John Pasche, 1971',
-    category: 'music' as const,
-    designer: 'John Pasche',
-    year: '1971',
-    tags: ['史上最iconic音乐标志', '反叛精神的视觉化', '改变了乐队品牌设计'],
-    tags_en: ['Most Iconic Music Logo Ever', 'Visual Rebellion Personified', 'Transformed Band Branding'],
-
-    dateConnection: `1943年7月26日，Mick Jagger 出生于英格兰达特福德。这个日后成为摇滚史上最具辨识度面孔的男人，也拥有摇滚史上最具辨识度的嘴唇——正是这双嘴唇，启发了平面设计史上最伟大的音乐标志之一。`,
-    designerBio: `John Pasche 是英国皇家艺术学院的研究生，1970年被导师推荐给 Mick Jagger 设计巡演海报。当时他只有24岁，报酬是50英镑。Jagger 给他看了一张印度女神迦梨的图片——伸出的舌头象征着神力与反叛。Pasche 从 Jagger 那张标志性的大嘴中提炼出一个极度简洁的图形：鲜红的厚唇、伸出的舌头、纯黑的轮廓。没有文字，没有乐队名，什么都不需要——这张嘴就是滚石。`,
-    story: `1971年4月，滚石乐队即将推出自己的唱片厂牌 Rolling Stones Records。他们需要一个能印在唱片内袋上的标志，既要代表乐队的叛逆精神，又要在黑胶唱片旋转时依然可辨。Pasche 交出的设计完美达标：鲜红色在任何背景上都跳出来，流畅的曲线在缩小到邮票大小时依然清晰，而那条伸出的舌头——既是 Jagger 的标志性动作，也是对整个保守社会竖起的中指。
-
-最惊人的是它的报酬：Pasche 最初只拿到50英镑（约今天的800英镑）。1972年他又收到200英镑的追加酬劳。直到2008年，他以92,500英镑将原稿卖给了 V&A 博物馆。这个价格仍然远低于这个标志为滚石创造的数十亿美元商业价值。`,
-    legacy: `这个标志彻底改变了音乐产业对视觉品牌的认知。在此之前，乐队标志要么是花体字名字，要么是简单几何图形。Pasche 证明了一个乐队可以被一个完全抽象于文字之外的图形所代表——就像耐克的勾、苹果的苹果一样。此后每一个试图设计"乐队logo"的设计师，都活在这张嘴的阴影里。V&A 博物馆将原稿永久收藏，确认其为20世纪最重要的平面设计作品之一。`,
-    significance: `它是少数几个能脱离文字独立存在的品牌标志之一，与可口可乐瓶身、耐克 Swoosh 并列为20世纪最伟大的商业设计。更重要的是，它证明了"态度"可以被设计——一个图形能传递反叛、性感、危险、自由，而不需要任何文字解释。`,
-
-    dateConnection_en: `On July 26, 1943, Mick Jagger was born in Dartford, England. The man who would become rock's most recognizable face also possessed rock's most recognizable lips — the very lips that inspired one of graphic design history's greatest music logos.`,
-    designerBio_en: `John Pasche was a postgraduate student at the Royal College of Art when his tutor recommended him to Mick Jagger for a tour poster in 1970. He was just 24 years old, and the fee was £50. Jagger showed him an image of the Hindu goddess Kali — her protruding tongue symbolizing divine power and rebellion. Pasche distilled Jagger's iconic mouth into a supremely simple graphic: bold red lips, a protruding tongue, pure black outline. No text, no band name, nothing else needed — that mouth IS the Stones.`,
-    story_en: `In April 1971, the Rolling Stones were launching their own record label, Rolling Stones Records. They needed a logo for the inner sleeve — something that embodied the band's rebellious spirit while remaining legible even as a vinyl record spun. Pasche's design delivered perfectly: the vivid red popped against any background, the fluid curves remained clear even at stamp size, and that protruding tongue was simultaneously Jagger's signature move and a middle finger to conservative society.
-
-The most staggering detail is the fee: Pasche initially received just £50 (roughly £800 today). In 1972, he received an additional £200. It wasn't until 2008 that he sold the original artwork to the V&A Museum for £92,500 — still a fraction of the billions in commercial value the logo generated for the Stones.`,
-    legacy_en: `This logo fundamentally changed how the music industry thinks about visual branding. Before it, band logos were either ornate lettering or simple geometric shapes. Pasche proved that a band could be represented by a graphic completely independent of text — like Nike's swoosh or Apple's apple. Every designer who has attempted a "band logo" since lives in the shadow of this mouth. The V&A Museum acquired the original artwork for its permanent collection, confirming it as one of the most important graphic design works of the 20th century.`,
-    significance_en: `It is one of the rare brand marks that exists entirely independent of text, standing alongside the Coca-Cola bottle silhouette and the Nike Swoosh as the greatest commercial designs of the 20th century. More importantly, it proved that "attitude" can be designed — a single graphic can communicate rebellion, sexuality, danger, and freedom without a single word of explanation.`,
+    id: "207",
+    date: "2026-07-26",
+    imageUrl: "/the-daily-object/images/rolling-stones-tongue-logo.jpg",
+    fullImageUrl: "/the-daily-object/images/full/rolling-stones-tongue-logo.jpg",
+    title: "滚石乐队「舌唇」标志",
+    title_en: "The Rolling Stones Tongue and Lips Logo",
+    subtitle: "John Pasche, 1971",
+    subtitle_en: "John Pasche, 1971",
+    category: "music" as const,
+    designer: "John Pasche",
+    year: "1971",
+    tags: ["舌唇成为音乐符号", "反叛精神的视觉化", "跨媒介延续轮廓"],
+    tags_en: ["A Musical Identity in Lips", "Visualising Rebellion", "An Outline Across Media"],
+    dateConnection: "1943年7月26日，Mick Jagger 出生于英格兰达特福德。这个日后成为摇滚史上最具辨识度面孔的男人，也拥有摇滚史上最具辨识度的嘴唇，正是这双嘴唇，启发了平面设计史上最伟大的音乐标志之一。",
+    designerBio: "John Pasche 是英国皇家艺术学院的研究生，1970年被导师推荐给 Mick Jagger 设计巡演海报。当时他只有24岁，报酬是50英镑。Jagger 给他看了一张印度女神迦梨的图片，伸出的舌头象征着神力与反叛。Pasche 从 Jagger 那张标志性的大嘴中提炼出一个极度简洁的图形：鲜红的厚唇、伸出的舌头、纯黑的轮廓。没有文字，没有乐队名，什么都不需要，这张嘴就是滚石。",
+    story: "1971年4月，滚石乐队即将推出自己的唱片厂牌 Rolling Stones Records。他们需要一个能印在唱片内袋上的标志，既要代表乐队的叛逆精神，又要在黑胶唱片旋转时依然可辨。Pasche 交出的设计完美达标：鲜红色在任何背景上都跳出来，流畅的曲线在缩小到邮票大小时依然清晰，而那条伸出的舌头，既是 Jagger 的标志性动作，也是对整个保守社会竖起的中指。\n\n最惊人的是它的报酬：Pasche 最初只拿到50英镑（约今天的800英镑）。1972年他又收到200英镑的追加酬劳。直到2008年，他以92,500英镑将原稿卖给了 V&A 博物馆。这个价格仍然远低于这个标志为滚石创造的数十亿美元商业价值。\n\n图示是舌唇标志的后期霓虹灯应用。灯管与发光材料把平面轮廓转成空间物件，能够说明标志的再使用，却不是一九七一年原稿、当年印刷样张或帕舍亲手制作霓虹灯的证据。\n\n图片：沿用原站存图，摄影或复制者及开放授权未核；本批未新增该图的使用许可。",
+    legacy: "这个标志彻底改变了音乐产业对视觉品牌的认知。在此之前，乐队标志要么是花体字名字，要么是简单几何图形。Pasche 证明了一个乐队可以被一个完全抽象于文字之外的图形所代表，就像耐克的勾、苹果的苹果一样。此后每一个试图设计\"乐队logo\"的设计师，都活在这张嘴的阴影里。V&A 博物馆将原稿永久收藏，确认其为20世纪最重要的平面设计作品之一。",
+    significance: "它是少数几个能脱离文字独立存在的品牌标志之一，与可口可乐瓶身、耐克 Swoosh 并列为20世纪最伟大的商业设计。更重要的是，它证明了\"态度\"可以被设计，一个图形能传递反叛、性感、危险、自由，而不需要任何文字解释。",
+    dateConnection_en: "On July 26, 1943, Mick Jagger was born in Dartford, England. The man who would become rock's most recognizable face also possessed rock's most recognizable lips ,  the very lips that inspired one of graphic design history's greatest music logos.",
+    designerBio_en: "John Pasche was a postgraduate student at the Royal College of Art when his tutor recommended him to Mick Jagger for a tour poster in 1970. He was just 24 years old, and the fee was £50. Jagger showed him an image of the Hindu goddess Kali ,  her protruding tongue symbolizing divine power and rebellion. Pasche distilled Jagger's iconic mouth into a supremely simple graphic: bold red lips, a protruding tongue, pure black outline. No text, no band name, nothing else needed ,  that mouth IS the Stones.",
+    story_en: "In April 1971, the Rolling Stones were launching their own record label, Rolling Stones Records. They needed a logo for the inner sleeve ,  something that embodied the band's rebellious spirit while remaining legible even as a vinyl record spun. Pasche's design delivered perfectly: the vivid red popped against any background, the fluid curves remained clear even at stamp size, and that protruding tongue was simultaneously Jagger's signature move and a middle finger to conservative society.\n\nThe most staggering detail is the fee: Pasche initially received just £50 (roughly £800 today). In 1972, he received an additional £200. It wasn't until 2008 that he sold the original artwork to the V&A Museum for £92,500 ,  still a fraction of the billions in commercial value the logo generated for the Stones.\n\nThe photograph shows a later neon application of the tongue-and-lips mark. It demonstrates reuse of the outline in light and space, not the 1971 drawing or an original printed proof, and it does not establish that Pasche made the neon object.\n\nImage: existing site file retained. Photographer or reproducer and open permission remain unverified; this batch does not establish a new license for it.",
+    legacy_en: "This logo fundamentally changed how the music industry thinks about visual branding. Before it, band logos were either ornate lettering or simple geometric shapes. Pasche proved that a band could be represented by a graphic completely independent of text ,  like Nike's swoosh or Apple's apple. Every designer who has attempted a \"band logo\" since lives in the shadow of this mouth. The V&A Museum acquired the original artwork for its permanent collection, confirming it as one of the most important graphic design works of the 20th century.",
+    significance_en: "It is one of the rare brand marks that exists entirely independent of text, standing alongside the Coca-Cola bottle silhouette and the Nike Swoosh as the greatest commercial designs of the 20th century. More importantly, it proved that \"attitude\" can be designed ,  a single graphic can communicate rebellion, sexuality, danger, and freedom without a single word of explanation.",
   },
   {
-    id: '178',
-    date: '2026-07-27',
-    imageUrl: '/the-daily-object/images/bugs-bunny-wild-hare.jpg',
-    fullImageUrl: '/the-daily-object/images/full/bugs-bunny-wild-hare.jpg',
-    title: '兔八哥',
-    title_en: 'Bugs Bunny',
-    subtitle: 'Tex Avery / Chuck Jones, 1940',
-    subtitle_en: 'Tex Avery / Chuck Jones, 1940',
-    category: 'film' as const,
-    designer: 'Tex Avery / Chuck Jones',
-    year: '1940',
-    tags: ['定义了动画角色设计', '史上最具辨识度卡通形象', '改变了美国流行文化'],
-    tags_en: ['Defined Animation Character Design', 'Most Recognizable Cartoon Ever', 'Transformed American Pop Culture'],
-
-    dateConnection: `1940年7月27日，华纳兄弟发行了动画短片《A Wild Hare》。在这部由 Tex Avery 执导的7分钟短片中，一只灰色兔子第一次从洞里探出头，嚼着胡萝卜对猎人说出了那句永载史册的台词："What's up, Doc?" 这一天，Bugs Bunny 正式诞生。`,
-    designerBio: `Bugs Bunny 的视觉形象是集体创作的结晶。最初由 Ben "Bugs" Hardaway 在1938年画出草稿，经 Charlie Thorson 规范化设计，最终由 Tex Avery 在《A Wild Hare》中确立了性格基调，而后由 Chuck Jones、Friz Freleng、Robert McKimson 等动画大师在数十年间不断精炼。Chuck Jones 对角色设计的贡献尤为关键——他将 Bugs 的体态比例、面部表情系统和动作节奏提升到了前所未有的精密程度，建立了一套完整的"角色设计圣经"。`,
-    story: `在 Bugs Bunny 之前，动画角色的设计逻辑是"可爱"——米老鼠的圆耳朵、Betty Boop 的大眼睛，一切服务于讨好观众。Bugs Bunny 打破了这个范式：他不讨好任何人。他的设计语言传递的是自信、机智、从容——一只会在枪口下淡定啃胡萝卜的兔子。
-
-Chuck Jones 后来将 Bugs 的设计原则总结为一套严格的几何规则：头部是一个完美的梨形，耳朵的长度精确等于身体高度的三分之一，白色手套让手部动作在任何背景下都清晰可辨。每一根线条都经过数十年的迭代优化。这种对角色设计的工程化思维，直接影响了后来迪士尼、皮克斯、吉卜力的所有角色开发流程。
-
-更深远的影响在于性格与造型的统一。Bugs 那半闭的眼睛、微扬的嘴角、永远前倾的姿态——每一个视觉元素都在传递同一个信息："我比你聪明，而且我知道。" 这种"性格即设计"的理念，成为此后所有成功动画角色的基本方法论。`,
-    legacy: `Bugs Bunny 是动画史上第一个真正意义上的"设计系统"角色。Chuck Jones 为他建立的比例规则、表情库、动作语法，成为了整个行业的标准参照。从辛普森一家到瑞克和莫蒂，从皮克斯的角色开发文档到日本动画的角色设定集，所有后来者都在沿用 Jones 开创的方法论。2002年，TV Guide 将 Bugs Bunny 评为"史上最伟大的50个卡通角色"第一名。他的形象被史密森尼学会永久收藏。`,
-    significance: `Bugs Bunny 证明了一个角色的视觉设计可以承载完整的人格。在他之前，卡通角色的性格靠剧情展现；在他之后，最好的角色只需站在那里，观众就已经知道他是谁。这种"设计即叙事"的理念，是现代角色设计的基石。`,
-
-    dateConnection_en: `On July 27, 1940, Warner Bros. released the animated short "A Wild Hare." In this seven-minute film directed by Tex Avery, a gray rabbit popped out of his hole for the first time, munched a carrot, and uttered the immortal line: "What's up, Doc?" On this day, Bugs Bunny was officially born.`,
-    designerBio_en: `Bugs Bunny's visual identity was a collective masterwork. Initially sketched by Ben "Bugs" Hardaway in 1938, formalized by Charlie Thorson, given his personality by Tex Avery in "A Wild Hare," and then refined over decades by animation masters Chuck Jones, Friz Freleng, and Robert McKimson. Jones's contribution to the character design was paramount — he elevated Bugs's proportions, facial expression system, and movement rhythm to unprecedented precision, establishing a complete "character design bible."`,
-    story_en: `Before Bugs Bunny, the design logic of animated characters was "cute" — Mickey Mouse's round ears, Betty Boop's big eyes, everything designed to please the audience. Bugs shattered this paradigm: he doesn't try to please anyone. His design language communicates confidence, wit, and nonchalance — a rabbit who calmly munches a carrot while staring down the barrel of a gun.
-
-Chuck Jones later codified Bugs's design into strict geometric rules: the head is a perfect pear shape, ear length equals precisely one-third of body height, white gloves ensure hand gestures read clearly against any background. Every line was iteratively optimized over decades. This engineering approach to character design directly influenced all subsequent character development pipelines at Disney, Pixar, and Studio Ghibli.
-
-The deeper impact lies in the unity of personality and form. Bugs's half-lidded eyes, slightly upturned mouth, perpetually forward-leaning posture — every visual element communicates the same message: "I'm smarter than you, and I know it." This "personality as design" philosophy became the foundational methodology for every successful animated character that followed.`,
-    legacy_en: `Bugs Bunny was animation history's first true "design system" character. The proportion rules, expression library, and motion grammar Chuck Jones established for him became the industry's standard reference. From The Simpsons to Rick and Morty, from Pixar's character development documents to Japanese anime character sheets, all successors follow the methodology Jones pioneered. In 2002, TV Guide ranked Bugs Bunny #1 on its list of the "50 Greatest Cartoon Characters of All Time." His image is permanently preserved in the Smithsonian Institution.`,
-    significance_en: `Bugs Bunny proved that a character's visual design can carry a complete personality. Before him, cartoon characters revealed personality through plot; after him, the best characters need only stand there for audiences to already know who they are. This "design as narrative" philosophy is the cornerstone of modern character design.`,
+    id: "178",
+    date: "2026-07-27",
+    imageUrl: "/the-daily-object/images/bugs-bunny-falling-hare-1943-c.png",
+    fullImageUrl: "/the-daily-object/images/full/bugs-bunny-falling-hare-1943-c.png",
+    title: "兔八哥",
+    title_en: "Bugs Bunny",
+    subtitle: "Tex Avery / Chuck Jones, 1940",
+    subtitle_en: "Tex Avery / Chuck Jones, 1940",
+    category: "film" as const,
+    designer: "Tex Avery / Chuck Jones",
+    year: "1940",
+    tags: ["定义了动画角色设计", "史上最具辨识度卡通形象", "改变了美国流行文化"],
+    tags_en: ["Defined Animation Character Design", "Most Recognizable Cartoon Ever", "Transformed American Pop Culture"],
+    dateConnection: "1940年7月27日，华纳发行特克斯·艾弗里执导的《A Wild Hare》。这部短片通常被视为成熟兔八哥形象的重要首次亮相，灰兔、胡萝卜与从容的问候形成角色组合；此前仍有实验性的兔子角色，不能说动画史上到这一天才第一次出现类似形象。",
+    designerBio: "Bugs Bunny 的视觉形象是集体创作的结晶。最初由 Ben \"Bugs\" Hardaway 在1938年画出草稿，经 Charlie Thorson 规范化设计，最终由 Tex Avery 在《A Wild Hare》中确立了性格基调，而后由 Chuck Jones、Friz Freleng、Robert McKimson 等动画大师在数十年间不断精炼。Chuck Jones 对角色设计的贡献尤为关键，他将 Bugs 的体态比例、面部表情系统和动作节奏提升到了前所未有的精密程度，建立了一套完整的\"角色设计圣经\"。",
+    story: "在 Bugs Bunny 之前，动画角色的设计逻辑是\"可爱\"，米老鼠的圆耳朵、Betty Boop 的大眼睛，一切服务于讨好观众。Bugs Bunny 打破了这个范式：他不讨好任何人。他的设计语言传递的是自信、机智、从容，一只会在枪口下淡定啃胡萝卜的兔子。\n\n后续动画师不断调整兔八哥的头部、耳朵、手套和表情，使姿态在运动中仍然清楚。角色造型要同时适应夸张与一致性：动作可以变化，观众却仍需认出同一只兔子。不能把未经原始设定稿证明的身体比例当成严格的通用公式。\n\n更深远的影响在于性格与造型的统一。Bugs 那半闭的眼睛、微扬的嘴角、永远前倾的姿态，每一个视觉元素都在传递同一个信息：\"我比你聪明，而且我知道。\" 这种\"性格即设计\"的理念，成为此后所有成功动画角色的基本方法论。\n\n图取自一九四三年《Falling Hare》约一分四十三秒处，属于早期角色时期；它不是一九四〇年《A Wild Hare》的画面。\n\n图片：Warner Bros. / Robert Clampett studio team；PD-US-not-renewed；[来源](https://commons.wikimedia.org/wiki/File:Falling_Hare_(Bugs_as_Donkey).jpg)。直接复制。",
+    legacy: "Bugs Bunny 是动画史上第一个真正意义上的\"设计系统\"角色。Chuck Jones 为他建立的比例规则、表情库、动作语法，成为了整个行业的标准参照。从辛普森一家到瑞克和莫蒂，从皮克斯的角色开发文档到日本动画的角色设定集，所有后来者都在沿用 Jones 开创的方法论。2002年，TV Guide 将 Bugs Bunny 评为\"史上最伟大的50个卡通角色\"第一名。他的形象被史密森尼学会永久收藏。",
+    significance: "Bugs Bunny 证明了一个角色的视觉设计可以承载完整的人格。在他之前，卡通角色的性格靠剧情展现；在他之后，最好的角色只需站在那里，观众就已经知道他是谁。这种\"设计即叙事\"的理念，是现代角色设计的基石。",
+    dateConnection_en: "Warner Bros. released Tex Avery’s A Wild Hare on 27 July 1940. It is widely treated as the debut of the mature Bugs Bunny character, bringing together the grey rabbit, carrot and relaxed greeting. Earlier experimental rabbit characters preceded it.",
+    designerBio_en: "Bugs Bunny's visual identity was a collective masterwork. Initially sketched by Ben \"Bugs\" Hardaway in 1938, formalized by Charlie Thorson, given his personality by Tex Avery in \"A Wild Hare,\" and then refined over decades by animation masters Chuck Jones, Friz Freleng, and Robert McKimson. Jones's contribution to the character design was paramount ,  he elevated Bugs's proportions, facial expression system, and movement rhythm to unprecedented precision, establishing a complete \"character design bible.\"",
+    story_en: "Before Bugs Bunny, the design logic of animated characters was \"cute\" ,  Mickey Mouse's round ears, Betty Boop's big eyes, everything designed to please the audience. Bugs shattered this paradigm: he doesn't try to please anyone. His design language communicates confidence, wit, and nonchalance ,  a rabbit who calmly munches a carrot while staring down the barrel of a gun.\n\nLater animators refined the head, ears, gloves and expressions so that the character remained readable in motion. Exaggeration had to coexist with recognition. Unverified numerical proportions should not be presented as universal rules from a model sheet.\n\nThe deeper impact lies in the unity of personality and form. Bugs's half-lidded eyes, slightly upturned mouth, perpetually forward-leaning posture ,  every visual element communicates the same message: \"I'm smarter than you, and I know it.\" This \"personality as design\" philosophy became the foundational methodology for every successful animated character that followed.\n\nThe frame is from Falling Hare (1943), approximately 1:43 into this source copy. It shows the early character period, not A Wild Hare (1940).\n\nImage: Warner Bros. / Robert Clampett studio team; PD-US-not-renewed; [source](https://commons.wikimedia.org/wiki/File:Falling_Hare_(Bugs_as_Donkey).jpg). unchanged copy.",
+    legacy_en: "Bugs Bunny was animation history's first true \"design system\" character. The proportion rules, expression library, and motion grammar Chuck Jones established for him became the industry's standard reference. From The Simpsons to Rick and Morty, from Pixar's character development documents to Japanese anime character sheets, all successors follow the methodology Jones pioneered. In 2002, TV Guide ranked Bugs Bunny #1 on its list of the \"50 Greatest Cartoon Characters of All Time.\" His image is permanently preserved in the Smithsonian Institution.",
+    significance_en: "Bugs Bunny proved that a character's visual design can carry a complete personality. Before him, cartoon characters revealed personality through plot; after him, the best characters need only stand there for audiences to already know who they are. This \"design as narrative\" philosophy is the cornerstone of modern character design.",
   },
   {
-    id: '208',
-    date: '2026-07-28',
-    imageUrl: '/the-daily-object/images/city-arts-sciences-valencia.jpg',
-    fullImageUrl: '/the-daily-object/images/full/city-arts-sciences-valencia.jpg',
-    title: '艺术科学城',
-    title_en: 'City of Arts and Sciences',
-    subtitle: 'Santiago Calatrava, 1998–2005',
-    subtitle_en: 'Santiago Calatrava, 1998–2005',
-    category: 'architecture' as const,
-    designer: 'Santiago Calatrava',
-    year: '1998',
-    tags: ['建筑与雕塑的融合', '重新定义城市天际线', '结构工程即美学'],
-    tags_en: ['Fusing Architecture with Sculpture', 'Redefining City Skylines', 'Structural Engineering as Aesthetics'],
-
-    dateConnection: `1951年7月28日，Santiago Calatrava 出生于西班牙瓦伦西亚附近的贝尼马梅特。这位集建筑师、结构工程师和雕塑家于一身的设计天才，日后在自己的故乡建造了他最宏伟的作品——艺术科学城（Ciudad de las Artes y las Ciencias），一座让整个城市从此拥有了全新天际线的白色梦境。`,
-    designerBio: `Santiago Calatrava 是当代建筑界最具争议也最具辨识度的人物之一。他在瓦伦西亚理工大学学习建筑，又在苏黎世联邦理工学院（ETH）攻读土木工程博士，这种双重训练让他成为极少数能同时驾驭结构力学和建筑美学的设计师。
-
-他的设计语言根植于自然——骨骼、翅膀、眼睛、贝壳。他会从人体解剖学和动物运动中提取结构逻辑，再将它们转化为混凝土和钢铁的诗篇。这种方法让他的建筑看起来不像是被"建造"的，而像是从地面"生长"出来的。`,
-    story: `艺术科学城是 Calatrava 送给故乡的一份建筑献礼。整个项目占地35万平方米，建在瓦伦西亚旧图里亚河床上——这条河在1957年大洪水后被改道，留下一片狭长的城市空地。
-
-建筑群由五座主要建筑组成，每一座都有独立的有机形态：**半球影院**（L'Hemisfèric）像一只巨大的眼睛，眼睑可以开合；**科学博物馆**（Museu de les Ciències）像一具鲸鱼骨架；**海洋馆**（L'Oceanogràfic）如同一朵水莲花；**歌剧院**（Palau de les Arts）则像一艘正要起航的未来战舰。
-
-**争议同样巨大。** 项目最初预算2.4亿欧元，最终花费超过12亿欧元，超支近五倍。歌剧院的外立面瓷砖曾大面积脱落，引发公共安全危机。Calatrava 因此面临诉讼，也让"Calatrava 式超支"成为建筑界的一个专有名词。
-
-但批评者也不得不承认：艺术科学城彻底改变了瓦伦西亚的城市形象。一个曾经被游客忽略的西班牙中等城市，因为这组建筑群成为全球建筑朝圣地。每年超过400万游客专程前来，城市旅游收入翻了数倍。这是建筑设计改变城市命运的教科书案例。`,
-    legacy: `Calatrava 开创了一种独特的建筑语言：结构即装饰，工程即美学。他证明了桥梁可以像竖琴一样优美（阿拉米洛大桥），火车站可以像鸟翼一样展开（里斯本东方车站、纽约世贸交通枢纽）。艺术科学城则是这种哲学的集大成之作——整座建筑群本身就是一件城市尺度的雕塑。`,
-    significance: `在"方盒子"主导现代建筑的时代，Calatrava 用结构工程师的严谨和雕塑家的自由，证明了建筑可以同时满足力学逻辑和有机美学。他与 Zaha Hadid、Frank Gehry 一起，构成了当代曲线建筑三巨头，但 Calatrava 是其中唯一一位自己计算结构的建筑师。`,
-
-    dateConnection_en: `On July 28, 1951, Santiago Calatrava was born in Benimamet, near Valencia, Spain. This architect-engineer-sculptor would later build his most ambitious masterpiece in his own hometown — the City of Arts and Sciences, a white dreamscape that gave an entire city a new skyline.`,
-    designerBio_en: `Santiago Calatrava is one of contemporary architecture's most recognizable and controversial figures. He studied architecture at the Polytechnic University of Valencia, then earned a PhD in civil engineering at ETH Zurich — a dual training that made him one of the rare designers equally fluent in structural mechanics and architectural aesthetics.
-
-His design language is rooted in nature — bones, wings, eyes, shells. He extracts structural logic from human anatomy and animal locomotion, then translates them into poems of concrete and steel. This approach makes his buildings look not "built" but "grown" from the ground.`,
-    story_en: `The City of Arts and Sciences is Calatrava's architectural gift to his hometown. The complex spans 350,000 square meters, built on the old Turia riverbed — a river that was diverted after the devastating 1957 flood, leaving a long strip of urban void.
-
-The complex comprises five main structures, each with its own organic form: **L'Hemisfèric** resembles a giant eye with an opening-and-closing eyelid; **Museu de les Ciències** looks like a whale skeleton; **L'Oceanogràfic** blooms like a water lily; and **Palau de les Arts** rises like a futuristic warship about to set sail.
-
-**The controversy was equally monumental.** The original budget was €240 million; the final cost exceeded €1.2 billion — nearly five times over budget. The opera house's façade tiles fell off en masse, triggering a public safety crisis. Calatrava faced lawsuits, and "Calatrava-style cost overruns" became an industry term.
-
-Yet even critics concede: the City of Arts and Sciences utterly transformed Valencia's urban identity. A mid-tier Spanish city once overlooked by tourists became a global architectural pilgrimage site thanks to this complex. Over 4 million visitors come annually, and tourism revenue has multiplied several times over. It is a textbook case of architectural design changing a city's destiny.`,
-    legacy_en: `Calatrava pioneered a unique architectural language: structure as ornament, engineering as aesthetics. He proved that bridges can be as graceful as harps (Alamillo Bridge), train stations can unfold like bird wings (Lisbon's Gare do Oriente, New York's Oculus). The City of Arts and Sciences is the magnum opus of this philosophy — an entire complex that functions as a city-scale sculpture.`,
-    significance_en: `In an era dominated by "glass boxes" in modern architecture, Calatrava used a structural engineer's rigor and a sculptor's freedom to prove that buildings can simultaneously satisfy mechanical logic and organic beauty. Alongside Zaha Hadid and Frank Gehry, he forms the trio of contemporary curvilinear architecture's greatest practitioners — but Calatrava is the only one among them who calculates his own structures.`,
+    id: "208",
+    date: "2026-07-28",
+    imageUrl: "/the-daily-object/images/city-arts-sciences-valencia.jpg",
+    fullImageUrl: "/the-daily-object/images/full/city-arts-sciences-valencia.jpg",
+    title: "艺术科学城",
+    title_en: "City of Arts and Sciences",
+    subtitle: "Santiago Calatrava, 1998–2005",
+    subtitle_en: "Santiago Calatrava, 1998–2005",
+    category: "architecture" as const,
+    designer: "Santiago Calatrava",
+    year: "1998",
+    tags: ["建筑与雕塑的融合", "重新定义城市天际线", "结构工程即美学"],
+    tags_en: ["Fusing Architecture with Sculpture", "Redefining City Skylines", "Structural Engineering as Aesthetics"],
+    dateConnection: "1951年7月28日，Santiago Calatrava 出生于西班牙瓦伦西亚附近的贝尼马梅特。这位集建筑师、结构工程师和雕塑家于一身的设计天才，日后在自己的故乡建造了他最宏伟的作品，艺术科学城（Ciudad de las Artes y las Ciencias），一座让整个城市从此拥有了全新天际线的白色梦境。",
+    designerBio: "Santiago Calatrava 是当代建筑界最具争议也最具辨识度的人物之一。他在瓦伦西亚理工大学学习建筑，又在苏黎世联邦理工学院（ETH）攻读土木工程博士，这种双重训练让他成为极少数能同时驾驭结构力学和建筑美学的设计师。\n\n他的设计语言根植于自然，骨骼、翅膀、眼睛、贝壳。他会从人体解剖学和动物运动中提取结构逻辑，再将它们转化为混凝土和钢铁的诗篇。这种方法让他的建筑看起来不像是被\"建造\"的，而像是从地面\"生长\"出来的。",
+    story: "艺术科学城是 Calatrava 送给故乡的一份建筑献礼。整个项目占地35万平方米，建在瓦伦西亚旧图里亚河床上，这条河在1957年大洪水后被改道，留下一片狭长的城市空地。\n\n建筑群由五座主要建筑组成，每一座都有独立的有机形态：**半球影院**（L'Hemisfèric）像一只巨大的眼睛，眼睑可以开合；**科学博物馆**（Museu de les Ciències）像一具鲸鱼骨架；**海洋馆**（L'Oceanogràfic）如同一朵水莲花；**歌剧院**（Palau de les Arts）则像一艘正要起航的未来战舰。\n\n**争议同样巨大。** 项目最初预算2.4亿欧元，最终花费超过12亿欧元，超支近五倍。歌剧院的外立面瓷砖曾大面积脱落，引发公共安全危机。Calatrava 因此面临诉讼，也让\"Calatrava 式超支\"成为建筑界的一个专有名词。\n\n但批评者也不得不承认：艺术科学城彻底改变了瓦伦西亚的城市形象。一个曾经被游客忽略的西班牙中等城市，因为这组建筑群成为全球建筑朝圣地。每年超过400万游客专程前来，城市旅游收入翻了数倍。这是建筑设计改变城市命运的教科书案例。\n\n艺术科学城分期开放，一九九八年对应半球影院等早期节点。照片中招牌可辨的建筑是索菲亚王后艺术宫，二〇〇五年十月八日揭幕；它不是一九九八年完成的同一单体。建筑群中的海洋馆还涉及费利克斯·坎德拉等人的设计，不能将全部单体统一署给卡拉特拉瓦。\n\n图片：沿用原站存图，摄影或复制者及开放授权未核；本批未新增该图的使用许可。",
+    legacy: "Calatrava 开创了一种独特的建筑语言：结构即装饰，工程即美学。他证明了桥梁可以像竖琴一样优美（阿拉米洛大桥），火车站可以像鸟翼一样展开（里斯本东方车站、纽约世贸交通枢纽）。艺术科学城则是这种哲学的集大成之作，整座建筑群本身就是一件城市尺度的雕塑。",
+    significance: "在\"方盒子\"主导现代建筑的时代，Calatrava 用结构工程师的严谨和雕塑家的自由，证明了建筑可以同时满足力学逻辑和有机美学。他与 Zaha Hadid、Frank Gehry 一起，构成了当代曲线建筑三巨头，但 Calatrava 是其中唯一一位自己计算结构的建筑师。",
+    dateConnection_en: "On July 28, 1951, Santiago Calatrava was born in Benimamet, near Valencia, Spain. This architect-engineer-sculptor would later build his most ambitious masterpiece in his own hometown ,  the City of Arts and Sciences, a white dreamscape that gave an entire city a new skyline.",
+    designerBio_en: "Santiago Calatrava is one of contemporary architecture's most recognizable and controversial figures. He studied architecture at the Polytechnic University of Valencia, then earned a PhD in civil engineering at ETH Zurich ,  a dual training that made him one of the rare designers equally fluent in structural mechanics and architectural aesthetics.\n\nHis design language is rooted in nature ,  bones, wings, eyes, shells. He extracts structural logic from human anatomy and animal locomotion, then translates them into poems of concrete and steel. This approach makes his buildings look not \"built\" but \"grown\" from the ground.",
+    story_en: "The City of Arts and Sciences is Calatrava's architectural gift to his hometown. The complex spans 350,000 square meters, built on the old Turia riverbed ,  a river that was diverted after the devastating 1957 flood, leaving a long strip of urban void.\n\nThe complex comprises five main structures, each with its own organic form: **L'Hemisfèric** resembles a giant eye with an opening-and-closing eyelid; **Museu de les Ciències** looks like a whale skeleton; **L'Oceanogràfic** blooms like a water lily; and **Palau de les Arts** rises like a futuristic warship about to set sail.\n\n**The controversy was equally monumental.** The original budget was €240 million; the final cost exceeded €1.2 billion ,  nearly five times over budget. The opera house's façade tiles fell off en masse, triggering a public safety crisis. Calatrava faced lawsuits, and \"Calatrava-style cost overruns\" became an industry term.\n\nYet even critics concede: the City of Arts and Sciences utterly transformed Valencia's urban identity. A mid-tier Spanish city once overlooked by tourists became a global architectural pilgrimage site thanks to this complex. Over 4 million visitors come annually, and tourism revenue has multiplied several times over. It is a textbook case of architectural design changing a city's destiny.\n\nThe City of Arts and Sciences opened in phases: 1998 refers to early elements including the Hemisfèric. The pictured building is the Palau de les Arts Reina Sofía, inaugurated on 8 October 2005. It is not a building completed in 1998. The Oceanogràfic also involved Félix Candela and other designers; the entire complex should not be given a single authorship.\n\nImage: existing site file retained. Photographer or reproducer and open permission remain unverified; this batch does not establish a new license for it.",
+    legacy_en: "Calatrava pioneered a unique architectural language: structure as ornament, engineering as aesthetics. He proved that bridges can be as graceful as harps (Alamillo Bridge), train stations can unfold like bird wings (Lisbon's Gare do Oriente, New York's Oculus). The City of Arts and Sciences is the magnum opus of this philosophy ,  an entire complex that functions as a city-scale sculpture.",
+    significance_en: "In an era dominated by \"glass boxes\" in modern architecture, Calatrava used a structural engineer's rigor and a sculptor's freedom to prove that buildings can simultaneously satisfy mechanical logic and organic beauty. Alongside Zaha Hadid and Frank Gehry, he forms the trio of contemporary curvilinear architecture's greatest practitioners ,  but Calatrava is the only one among them who calculates his own structures.",
   },
   {
-    id: '160',
-    date: '2026-07-29',
-    imageUrl: '/the-daily-object/images/the-starry-night.jpg',
-    fullImageUrl: '/the-daily-object/images/full/the-starry-night.jpg',
-    title: '星月夜',
-    title_en: 'The Starry Night',
-    subtitle: '文森特·梵高, 1889',
-    subtitle_en: 'Vincent van Gogh, 1889',
-    category: 'art' as const,
-    designer: '文森特·梵高',
-    year: '1889',
-    tags: ['改变了西方艺术史', '后印象派巅峰', '设计界永恒图腾'],
-    tags_en: ['Transformed Western Art', 'Post-Impressionism Pinnacle', 'Eternal Design Icon'],
-
-    dateConnection: `1890年7月29日，文森特·梵高在法国瓦兹河畔奥维尔逝世，年仅37岁。两天前他在麦田里开枪射击了自己，被人扶回旅馆后，弟弟提奥赶到他身边。他留下的最后一句话据说是："悲伤将永存。"但他不知道的是，他画下的那片旋转星空将永存得更久——成为人类视觉史上被引用最多的图像之一。`,
-    designerBio: `梵高1853年生于荷兰，27岁才决定成为画家。此前他做过画商、教师和传教士，每一段经历都以失败告终。他的绘画生涯只有短短十年（1880-1890），却创作了超过2100件作品，包括约860幅油画。生前他只卖出过一幅画《红色葡萄园》，售价400法郎。
-
-梵高没有受过系统的学院训练，他的画法来自对色彩理论的狂热研究和对日本浮世绘的痴迷。他在阿尔勒的黄房子里用纯色和粗犷笔触创造了一种前所未有的表现力——颜料不再是描绘现实的工具，而是情感的直接载体。`,
-    story: `1889年6月，梵高在法国南部圣雷米精神病院的窗前画下了《星月夜》。他当时正经历严重的精神崩溃，耳朵已经被自己割掉了一部分。但透过铁栏窗户，他看到的不是绝望的夜空——而是一片充满能量的宇宙。
-
-那些旋涡状的星云不是写实，而是梵高用肉眼"看到"的夜空的力量。2004年，哈勃望远镜拍摄到的一颗恒星周围的尘埃云与《星月夜》中的漩涡惊人相似，天体物理学家发现梵高的笔触精确地捕捉到了湍流的数学结构——这位精神崩溃的画家，竟然直觉性地描绘出了科学家直到半个世纪后才能用方程式表达的物理现象。
-
-**梵高本人不喜欢这幅画。**他在给弟弟提奥的信中轻描淡写地提到它，觉得这只是一幅"习作"，远不如他基于现实观察完成的作品。他甚至没有给它正式命名。但历史证明，正是这幅他最不看好的画，成为了他最伟大的杰作。`,
-    legacy: `《星月夜》对设计界的影响远超纯艺术范畴。那些旋涡状的笔触开创了一种全新的视觉语言——用线条的运动来传递情感和能量。从Art Nouveau的曲线装饰到当代平面设计中的流体动态图形，梵高的漩涡美学无处不在。
-
-这幅画现藏于纽约现代艺术博物馆（MoMA），是全世界被复制最多的画作之一。它出现在无数产品设计、服装面料、建筑装饰和数字界面中。2023年的沉浸式梵高展览在全球40多个城市巡展，将《星月夜》投射到整个空间，让观众置身于旋转的星空之中。`,
-    significance: `梵高证明了艺术不需要精确描绘现实也能触及真实。他用变形、夸张和纯粹的情感力量创造的视觉语言，直接影响了20世纪的表现主义，并为现代设计中"情感优先于功能"的理念奠定了基础。在他之后，设计师们开始理解：一条线不只是轮廓，一种颜色不只是填充——它们本身就是意义。`,
-
-    dateConnection_en: `On July 29, 1890, Vincent van Gogh died in Auvers-sur-Oise, France, at the age of 37. Two days earlier, he had shot himself in a wheat field. His brother Theo rushed to his side, and Vincent's reputed last words were: "The sadness will last forever." What he could not know was that the swirling night sky he had painted would last even longer — becoming one of the most reproduced images in human visual history.`,
-    designerBio_en: `Van Gogh was born in the Netherlands in 1853 and did not decide to become a painter until age 27. Before that, he had failed as an art dealer, a teacher, and a missionary. His painting career spanned just ten years (1880–1890), yet he produced over 2,100 works, including roughly 860 oil paintings. He sold only one painting during his lifetime — The Red Vineyard — for 400 francs.
-
-Largely self-taught, Van Gogh drew from obsessive study of color theory and Japanese ukiyo-e woodblock prints. In his Yellow House in Arles, he developed an unprecedented expressive power through pure colors and bold brushwork — paint was no longer a tool for depicting reality but a direct vessel for emotion.`,
-    story_en: `In June 1889, Van Gogh painted The Starry Night from his window at the Saint-Paul-de-Mausole asylum in southern France. He was recovering from a severe mental breakdown and had already mutilated his own ear. Yet through the barred window, he saw not a sky of despair but a cosmos pulsing with energy.
-
-Those swirling nebulae were not realistic — they were the night sky's force as Van Gogh's eyes perceived it. In 2004, a Hubble Space Telescope image of dust clouds around a distant star bore a striking resemblance to the painting's whorls. Astrophysicists discovered that Van Gogh's brushstrokes precisely captured the mathematical structure of turbulence — a phenomenon scientists could not express in equations until half a century after his death.
-
-**Van Gogh himself disliked the painting.** In letters to his brother Theo, he dismissed it as a mere "study," far inferior to works painted from direct observation. He never even gave it a proper title. History proved him spectacularly wrong: the painting he valued least became his greatest masterpiece.`,
-    legacy_en: `The Starry Night's influence on design extends far beyond fine art. Its swirling brushstrokes pioneered a new visual language — using the movement of line to convey emotion and energy. From Art Nouveau's curvilinear ornamentation to contemporary fluid motion graphics, Van Gogh's vortex aesthetic is everywhere.
-
-The painting hangs at the Museum of Modern Art (MoMA) in New York and is one of the most reproduced artworks in the world. It appears on countless products, textiles, architectural surfaces, and digital interfaces. Immersive Van Gogh exhibitions touring over 40 cities since 2023 project The Starry Night across entire rooms, placing viewers inside the spinning cosmos.`,
-    significance_en: `Van Gogh proved that art need not accurately depict reality to touch truth. The visual language he created through distortion, exaggeration, and raw emotional force directly influenced 20th-century Expressionism and laid the groundwork for modern design's principle that emotion can take precedence over function. After Van Gogh, designers began to understand: a line is not just a contour, a color is not just a fill — they are meaning itself.`,
+    id: "160",
+    date: "2026-07-29",
+    imageUrl: "/the-daily-object/images/nasa-worm-1975-square-c.png",
+    fullImageUrl: "/the-daily-object/images/full/nasa-worm-1975-square-c.png",
+    title: "NASA 蠕虫字标",
+    title_en: "NASA Worm Logotype",
+    subtitle: "Richard Danne & Bruce Blackburn，1975",
+    subtitle_en: "Richard Danne & Bruce Blackburn, 1975",
+    category: "graphic" as const,
+    designer: "Richard Danne & Bruce Blackburn",
+    year: "1975",
+    tags: ["用四个字母起飞", "曲线统一视觉语言", "跨载体保持识别"],
+    tags_en: ["Four Letters in Motion", "A Continuous Visual Language", "Recognition Across Scales"],
+    dateConnection: "1958年7月29日，美国总统艾森豪威尔签署《国家航空航天法》，为成立美国国家航空航天局建立法律依据。机构于同年十月开始运行。本页借这个制度节点观看一九七五年的蠕虫字标，既不把七月二十九日说成运营首日，也不冒称字标在当天发布。",
+    designerBio: "理查德·丹尼与布鲁斯·布莱克本组成的设计事务所承担了这套视觉识别工作。面对庞大的技术机构，设计师需要考虑的远不止一张漂亮标志：文件、建筑、车辆与飞行器如何让公众认出同一个组织，是这项工作的日常问题。\n\n设计团队用一本规范手册把字标和应用联系起来。线条粗细、留白、配色以及在不同表面上的位置，都需要能够传递给其他执行者。字标因此既是一个图形，也是共同工作的约定；它的价值要在不断复制时仍然清楚，才能离开设计师的画桌。",
+    story: "红色线条以均匀的粗细穿过四个字母。两个字母省去了通常用来辨认字形的横杠，斜线和圆弧承担了更多工作。字母之间没有复杂的装饰，观众却仍能顺着熟悉的拼写读出机构名称。\n\n**连续的笔画把阅读变成一种近乎流动的观看。** 字标没有画火箭、星球或轨道，形体中的方向与节奏已经足够提供运动感。它减少具体图像，使标志在技术文件的小角落与飞行器的大表面之间有了伸缩的余地。\n\n这不意味着旧有徽章失去价值。蓝色圆形徽章与红色字标提供的是不同的识别方式，各自在机构历史中经历使用、停用与回归。蠕虫字标在一九九二年退出主要官方使用，二〇二〇年又出现在载人航天任务相关的运载火箭上，显示旧设计仍能适应新的传播环境。\n\n观看它时，留白和完整字形与红色同样重要。若把横向字标硬裁成方块，就会破坏字母之间的连续关系。本页保留全部轮廓，让画布承担版面比例的调整；背景没有补造新的笔画，也没有把字标伪装成某次历史发射的现场照片。\n\n完整字标按源矢量渲染在白色画布上，留白只调整展示比例，未改变字形。\n\n图片：Danne & Blackburn / NASA；PD-USGov-NASA；[来源](https://commons.wikimedia.org/wiki/File:NASA_Worm_logo.svg)。源矢量完整渲染于白色方画布，矢量另存。",
+    legacy: "• 用少量而稳定的笔画建立机构识别，使名称本身承担图形的主要工作\n• 将标志与应用规范结合，让不同团队能够在共同规则下持续执行\n• 让识别系统跨越纸面、建筑和运载工具，适应相差很大的观看尺度\n• 以字形而非复杂插画提供运动感，留下清楚而容易记忆的视觉节奏\n• 后来的重新使用显示现代标志可以延续价值，同时保留准确的历史区分",
+    significance: "蠕虫字标的力量来自压缩后的准确性。四个字母里有足够的差异供人阅读，也有足够的一致性让它们成为一个整体。这样的设计需要在简化与辨认之间反复判断，删去横杠并不自动等于进步。真正经得起使用的是那组经过协调的曲线、转角与空隙，以及让它们在不同环境里保持完整的规范。",
+    dateConnection_en: "On 29 July 1958, President Eisenhower signed the National Aeronautics and Space Act. NASA began operations that October. This legislative anniversary introduces the 1975 worm logotype; it is not the date the logo was launched.",
+    designerBio_en: "Richard Danne and Bruce Blackburn’s studio developed an identity for a large technical organisation. The task connected documents, buildings, vehicles and spacecraft rather than stopping at a single mark.\n\nTheir standards manual made the identity usable by other people. Weight, spacing, colour and placement became instructions that could travel beyond the studio.",
+    story_en: "A consistent red stroke joins the four letters into a flowing sequence. The A forms dispense with conventional crossbars, relying on angled lines, curves and the familiar name to remain readable.\n\n**The lettering communicates movement without drawing a rocket or a planet.** Its reduced vocabulary can survive the distance between a small document heading and a large vehicle marking.\n\nNASA’s circular blue insignia tells a different visual story. The two marks have their own histories of use. The worm ceased to be the principal identity in 1992 and returned conspicuously on a launch vehicle associated with a crewed mission in 2020.\n\nThe complete outline and its surrounding space matter. Here the horizontal artwork sits intact on a proportionate canvas. No letters have been cropped or invented, and the image is a presentation of the mark rather than a purported historical launch photograph.\n\nThe complete source vector is rendered on a white square; margins change the presentation ratio without altering the lettering.\n\nImage: Danne & Blackburn / NASA; PD-USGov-NASA; [source](https://commons.wikimedia.org/wiki/File:NASA_Worm_logo.svg). complete source vector rendered on a white square; SVG retained.",
+    legacy_en: "• Let the institution’s name carry the identity\n• Connected a mark to repeatable application rules\n• Worked across documents, architecture and vehicles\n• Conveyed motion through lettering rather than illustration\n• Demonstrated how an older identity can return without losing its historical context",
+    significance_en: "The worm balances difference and consistency: enough distinction to read the letters, enough shared structure to see one mark. Removing elements is useful only when the resulting curves, angles and spaces remain precise. The standards that preserve those relationships are part of the design’s achievement.",
   },
 {
-    id: '165',
-    date: '2026-07-30',
-    imageUrl: '/the-daily-object/images/volkswagen-beetle.jpg',
-    fullImageUrl: '/the-daily-object/images/full/volkswagen-beetle.jpg',
-    title: '大众甲壳虫',
-    title_en: 'Volkswagen Beetle',
-    subtitle: 'Ferdinand Porsche, 1938',
-    subtitle_en: 'Ferdinand Porsche, 1938',
-    category: 'industrial' as const,
-    designer: 'Ferdinand Porsche',
-    year: '1938',
-    tags: ['改变了大众出行方式', '最长寿的汽车设计', '反文化运动符号'],
-    tags_en: ['Democratized Personal Mobility', 'Longest-Running Car Design', 'Counterculture Icon'],
-
-    dateConnection: `2003年7月30日，最后一辆经典大众甲壳虫从墨西哥普埃布拉工厂缓缓驶出。这辆浅蓝色的"Última Edición"是第21,529,464辆甲壳虫——一个跨越65年、横贯五大洲的汽车设计传奇，在这一天正式画上句号。工人们在流水线旁鼓掌，墨西哥乐队演奏着《Cielito Lindo》，这辆车随后被送往沃尔夫斯堡的大众博物馆永久收藏。`,
-    designerBio: `甲壳虫的设计源头可以追溯到Ferdinand Porsche在1930年代的构想：一辆普通工薪家庭也买得起的汽车。后置风冷发动机、流线型车身、极简的机械结构——每一个设计决策都指向同一个目标：把成本压到最低，把可靠性拉到最高。
-
-Porsche并非从零开始。他借鉴了捷克Tatra T97的流线型设计理念和后置发动机布局，也受到了匈牙利工程师Béla Barényi早期概念的影响。但Porsche的天才在于工程整合——他把这些分散的想法融合成一个可以大规模量产的完整方案。那个圆润的甲壳虫造型不是为了好看，而是为了降低风阻系数、减少钣金模具数量、简化生产流程。`,
-    story: `甲壳虫的一生是一部20世纪的缩影。它诞生于1938年的纳粹德国，作为"人民之车"（Volkswagen）的政治工具；二战中工厂转产军用车辆；战后被英国军官Ivan Hirst从废墟中拯救，重新启动生产线；1950年代成为德国经济奇迹的象征；1960年代跨越大西洋，在DDB广告公司"Think Small"系列广告的加持下，成为美国反主流文化的图腾。
-
-"Think Small"是广告史上最伟大的campaign之一。在底特律车厂拼命把车造得更大更闪亮的年代，DDB用大量留白和自嘲式文案把这辆小得可笑的德国车变成了一种态度宣言。甲壳虫不再只是一辆车，它是对消费主义的温柔反叛。
-
-1972年2月17日，第15,007,034辆甲壳虫下线，超越福特Model T成为世界上产量最高的单一车型。但到了1970年代末，排放和安全法规让它退出了美国市场。生产线逐渐从欧洲撤到巴西，最后退守墨西哥。在墨西哥城，甲壳虫作为出租车"Vocho"服役到21世纪初，成为城市街景的一部分。`,
-    legacy: `甲壳虫对工业设计的影响远超汽车领域。它证明了好设计不需要奢华——简洁的形态、诚实的材料、为真实需求服务的功能主义，这些原则后来成为现代设计的核心信条。Dieter Rams的"少即是多"、无印良品的"这样就好"、甚至苹果早期的设计哲学，都能在甲壳虫身上找到精神源头。
-
-它的圆润造型成为汽车设计中最具辨识度的轮廓之一。1998年大众推出的New Beetle刻意致敬了这个经典造型，证明好的设计语言可以跨越半个世纪依然动人。超过2150万辆的总产量，至今仍是单一设计平台的世界纪录。`,
-    significance: `甲壳虫是20世纪"为所有人设计"理念最成功的实践。它从政治工具变成文化符号，从经济奇迹的载体变成反文化运动的旗帜，从实用交通工具变成情感寄托——这种多重身份的转变在设计史上绝无仅有。它告诉设计师：真正伟大的设计不是设计师赋予它意义，而是使用者在漫长的时间里为它注入了超越功能的灵魂。`,
-
-    dateConnection_en: `On July 30, 2003, the very last classic Volkswagen Beetle rolled off the production line at Volkswagen's plant in Puebla, Mexico. This baby-blue "Última Edición" was the 21,529,464th Beetle ever built — closing the chapter on a 65-year, five-continent automotive design legend. Workers applauded along the assembly line as a mariachi band played "Cielito Lindo," and the car was shipped to the Volkswagen museum in Wolfsburg for permanent display.`,
-    designerBio_en: `The Beetle's design traces back to Ferdinand Porsche's 1930s vision: a car that ordinary working families could afford. Rear-mounted air-cooled engine, streamlined body, minimal mechanical complexity — every design decision pointed toward one goal: minimize cost, maximize reliability.
-
-Porsche did not start from scratch. He drew on the streamlined design philosophy and rear-engine layout of the Czech Tatra T97, as well as early concepts by Hungarian engineer Béla Barényi. But Porsche's genius lay in engineering integration — fusing these scattered ideas into a complete, mass-producible package. The rounded beetle shape was not about aesthetics; it was about reducing drag coefficient, minimizing body panel tooling, and simplifying production.`,
-    story_en: `The Beetle's life story is a condensed history of the 20th century. Born in 1938 Nazi Germany as the political instrument of the "People's Car" (Volkswagen); repurposed for military vehicles during WWII; rescued from rubble by British Army officer Ivan Hirst, who restarted the production line; a symbol of Germany's Wirtschaftswunder in the 1950s; then, crossing the Atlantic in the 1960s, transformed into a totem of American counterculture — powered by DDB's legendary "Think Small" advertising campaign.
-
-"Think Small" remains one of the greatest ad campaigns in history. In an era when Detroit automakers competed to build bigger, flashier cars, DDB used vast white space and self-deprecating copy to turn this absurdly small German car into an attitude statement. The Beetle was no longer just a car — it was a gentle rebellion against consumerism.
-
-On February 17, 1972, the 15,007,034th Beetle rolled off the line, surpassing the Ford Model T as the world's most-produced single-model car. But by the late 1970s, emission and safety regulations forced it out of the American market. Production gradually retreated from Europe to Brazil, then to Mexico. In Mexico City, the Beetle served as the ubiquitous "Vocho" taxi well into the 21st century, becoming part of the urban landscape itself.`,
-    legacy_en: `The Beetle's influence on industrial design extends far beyond automobiles. It proved that good design needs no luxury — clean form, honest materials, and functionalism serving real needs became core tenets of modern design. Dieter Rams's "less but better," Muji's "this is enough," even Apple's early design philosophy — all find a spiritual ancestor in the Beetle.
-
-Its rounded silhouette became one of the most recognizable profiles in automotive design. Volkswagen's 1998 New Beetle deliberately paid homage to this classic form, proving that great design language can remain compelling across half a century. With over 21.5 million units produced, it still holds the world record for a single design platform.`,
-    significance_en: `The Beetle is the 20th century's most successful realization of "design for everyone." It transformed from political tool to cultural symbol, from economic miracle vehicle to counterculture banner, from practical transport to emotional vessel — a metamorphosis of identity unmatched in design history. It taught designers that truly great design is not defined by its creator's intent, but by the soul that users pour into it over the long arc of time.`,
+    id: "165",
+    date: "2026-07-30",
+    imageUrl: "/the-daily-object/images/zx-spectrum-48k-bertram-c.jpg",
+    fullImageUrl: "/the-daily-object/images/full/zx-spectrum-48k-bertram-c.jpg",
+    title: "辛克莱 ZX Spectrum 48K",
+    title_en: "Sinclair ZX Spectrum 48K",
+    subtitle: "Rick Dickinson, Richard Altwasser & Sinclair Research，1982",
+    subtitle_en: "Rick Dickinson, Richard Altwasser & Sinclair Research, 1982",
+    category: "industrial" as const,
+    designer: "Rick Dickinson, Richard Altwasser & Sinclair Research",
+    year: "1982",
+    tags: ["把电脑缩成键盘", "让编程走进客厅", "低成本留下个性"],
+    tags_en: ["A Computer in a Keyboard", "Programming Comes Home", "Character from Constraints"],
+    dateConnection: "1940年7月30日，克莱夫·辛克莱出生于英国。他推动的公司在一九八二年推出 ZX Spectrum，把彩色家用计算带到更广的人群。今天使用的是产品推动者生日，工业造型作者里克·迪金森与电子工程师理查德·阿尔特瓦瑟仍须分别署名，不能把产品全归成创办人的手作。",
+    designerBio: "迪金森为辛克莱产品建立了紧凑而克制的外形语言。预算、体积和制造方式都是造型的起点：怎样用少量零件组织键盘、外壳与标示，让一件便宜的机器仍有明确身份？他面对的是必须量产并被普通家庭使用的设备。\n\n电子工程与软件同样决定了使用经验。阿尔特瓦瑟参与硬件开发，键盘上的多重指令则与系统输入方式相互配合。辛克莱提供产品与商业方向，这些分工共同形成机器。设计史中有名的企业家，不能替代对具体工程和造型工作的认识。",
+    story: "黑色小盒子的表面几乎全部让给了键盘。右下角的彩虹条带与机身名称，在大片深色之间形成一个清晰的停顿。机器没有为了表示彩色能力而铺满图案，一小块颜色就足以成为记忆中的位置标记。\n\n**每个键的工作量都比它的体积大。** 数字、字母和程序关键词挤在有限表面上，配合不同模式调用。这样的安排降低了输入完整指令时的按键次数，却也要求使用者学习模式关系。它不是毫无代价的简洁，而是预算与操作之间有意识的交换。\n\n橡胶按键带来很特别的触感，也说明家用电脑不一定要沿用办公室打字机的形态。使用者把机器接到电视，用磁带保存和读取程序；屏幕、存储和键盘主机因此组成一套由家庭已有设备参与的系统，而不是一个昂贵的自足箱体。\n\n软件和游戏让这种开放的使用方式持续生长。本页所示为一九八二年造型的四十八千字节键盘机，可见橡胶键、密集键面信息和彩虹角标。它与后来的加号版及更大机壳的型号不同，不能用系列的统称抹平这些具体差别。\n\n图示早期四十八千字节橡胶键盘机，属于一九八二年的造型，不是后续 Spectrum+ 或一二八型号。\n\n图片：Bill Bertram / Pixel8；[CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/)；[来源](https://commons.wikimedia.org/wiki/File:ZXSpectrum48k.jpg)。直接复制。 展示衍生版沿用同一许可。",
+    legacy: "• 将主机与输入部件收进小体积外壳，让家用电脑获得不同于办公设备的姿态\n• 用少量色彩和固定位置建立识别，使廉价产品也有清楚而稳定的个性\n• 多重键面编码把软件模式带到硬件表面，呈现成本与学习负担的权衡\n• 借用电视与磁带设备降低系统门槛，使计算进入更多家庭的现有环境\n• 围绕编程与游戏形成持续使用的文化，产品的影响超出单次硬件销售",
+    significance: "这台电脑的局限几乎都写在表面上：有限的键数、密集的标示与不寻常的触感。也正因为如此，它适合讨论真实的设计选择。低成本不会自动产生好设计，压缩零件也可能把负担转交给使用者。频谱机留下的经验，是让这些条件形成可辨认的整体，并给愿意学习的人保留足够多的试验空间。",
+    dateConnection_en: "Clive Sinclair was born on 30 July 1940. His company introduced the ZX Spectrum in 1982. The birthday belongs to the product’s business champion; industrial designer Rick Dickinson and hardware engineer Richard Altwasser retain their distinct credits.",
+    designerBio_en: "Dickinson developed compact forms around manufacturing and cost constraints. A cheap computer still needed a coherent case, usable input and a recognisable face.\n\nAltwasser’s hardware and the system’s input modes shaped the experience alongside the casing. Entrepreneurship, engineering and industrial design contributed different decisions; the founder’s fame should not absorb them all.",
+    story_en: "The keyboard occupies almost the entire black case. A small rainbow at the lower right gives colour a memorable address without covering the machine in decoration.\n\n**The keys do more work than their size suggests.** Letters, numbers and programming keywords share limited space and depend on operating modes. This can reduce keystrokes while increasing the learning required. Compactness involves a trade-off.\n\nRubber keys give the machine a distinctive feel. A household television supplies the display, and a cassette recorder handles storage. The computer therefore belongs to a wider domestic system rather than containing every function in one expensive enclosure.\n\nProgramming and games sustained that system. The pictured 48K keyboard computer shows the original style of case, rubber keys and rainbow marking. Later Spectrum models changed the physical design and should not be treated as interchangeable illustrations.\n\nThe pictured 48K rubber-keyboard computer has the original 1982 case design, not the later Spectrum+ or 128 styling.\n\nImage: Bill Bertram / Pixel8; [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/); [source](https://commons.wikimedia.org/wiki/File:ZXSpectrum48k.jpg). unchanged copy. The display derivative is offered under the same license.",
+    legacy_en: "• Combined computing and input in a compact domestic object\n• Established an identity with restrained colour and placement\n• Exposed software modes through dense key legends\n• Reduced the entry cost by using existing household equipment\n• Supported a culture of programming and games beyond the hardware sale",
+    significance_en: "The Spectrum makes its compromises visible. Limited keys, dense legends and unusual feel show what had to be negotiated. Low cost is not automatically good design; savings can create work for the user. This machine is valuable because its constraints became a coherent object with room for exploration.",
   },
 
 {
-    id: '166',
-    date: '2026-07-31',
-    imageUrl: '/the-daily-object/images/harry-potter-cover.jpg',
-    fullImageUrl: '/the-daily-object/images/full/harry-potter-cover.jpg',
-    title: '哈利·波特初版封面',
-    title_en: "Harry Potter and the Philosopher's Stone — First Edition Cover",
-    subtitle: 'Thomas Taylor, 1997',
-    subtitle_en: 'Thomas Taylor, 1997',
-    category: 'graphic' as const,
-    designer: 'Thomas Taylor',
-    year: '1997',
-    tags: ['定义了一代人的视觉记忆', '书籍封面设计里程碑', '改变了出版业插画标准'],
-    tags_en: ["Defined a Generation's Visual Memory", 'Book Cover Design Milestone', 'Transformed Publishing Illustration'],
-
-    dateConnection: `7月31日是 J.K. Rowling 的生日（1965年），也是她笔下主角 Harry Potter 的生日。1997年6月26日，Bloomsbury 出版社发行了《Harry Potter and the Philosopher's Stone》初版，封面上那幅水彩画——一个戴圆框眼镜的男孩站在9¾站台前，身后是红色的霍格沃茨特快列车——出自一位23岁的书店店员之手。这幅画后来在2024年苏富比拍卖会上以192万美元成交，成为有史以来最昂贵的书籍封面插画。`,
-    designerBio: `Thomas Taylor 1973年出生于英格兰，在 Anglia Ruskin University 学习插画。毕业后，他在剑桥一家名为 Dobbins 的书店打工，同时接一些自由插画工作。1997年初，Bloomsbury 出版社的艺术总监通过 Taylor 的经纪人找到他，委托他为一本新人作家的儿童小说画封面。
-
-那时候没人知道这本书会变成什么。Taylor 拿到的是一份手稿和一笔几百英镑的标准稿费。他在自己狭小的公寓里用水彩完成了这幅画——霍格沃茨特快列车的大红色车头占据画面中心，Harry 裹着格兰芬多围巾站在一旁，9¾站台的路牌悬在蒸汽之上。整个构图有一种孩童般的温暖和好奇，和后来电影系列的黑暗美学形成鲜明对比。`,
-    story: `Taylor 画这幅封面时只有23岁，是他职业生涯中最早的商业委托之一。Bloomsbury 给了他很大的自由度——出版社自己也不确定这本书的市场定位，首印只有500册（其中300册给了图书馆）。
-
-封面上有一个有趣的细节：背景中那个穿红色斗篷的神秘人物，既不是书中的任何角色，Taylor 自己也说不清这个人是谁。这个"意外的陌生人"成了哈利·波特收藏界的经典谜题。另一个细节是，Taylor 画的 Harry 没有他标志性的闪电形伤疤——这个细节后来才被加到角色设定中。
-
-**这500本首版书如今每本价值超过10万美元。** 而那幅水彩原画在2024年6月26日——出版27周年纪念日——在苏富比纽约以192万美元落槌，创下书籍封面艺术的世界拍卖纪录。Taylor 当年拿到的稿费？据他回忆，大约在500英镑左右。
-
-有趣的是，Taylor 后来成为了一名成功的儿童文学作家，出版了多部自己写、自己画的小说。但每次被人认出，话题总会回到那幅改变了一切的水彩画上。`,
-    legacy: `这幅封面的影响力远超一本书的范畴。它确立了一种全新的儿童文学视觉语言——温暖、充满细节、邀请读者走进画面的叙事性插画风格。在它之前，英国儿童文学封面以简洁的图案设计为主；在它之后，出版社开始投入大量资源在封面插画上，因为 Harry Potter 证明了一幅好封面可以成为品牌本身。
-
-Bloomsbury 后来为 Harry Potter 系列推出了多个版本的封面——成人版、15周年纪念版、Jonny Duddle 的新插画版——但 Taylor 的原版始终是最具辨识度的那一个。它被复制在无数衍生品上，从T恤到马克杯到主题乐园的装饰墙。在全球卖出超过6亿册的 Harry Potter 系列中，这幅画是一切的视觉起点。`,
-    significance: `Thomas Taylor 的这幅封面插画证明了一件事：在正确的时刻，一幅看似普通的商业插画可以成为文化史上的标志性图像。它不是什么技法革命或风格突破，而是一种朴素的、恰到好处的叙事力量——让一个从未听说过霍格沃茨的孩子拿起这本书时，已经开始想象站台上的蒸汽和火车汽笛的声音。这就是好的封面设计应该做到的事。`,
-
-    dateConnection_en: `July 31 is J.K. Rowling's birthday (1965) — and the birthday she gave her protagonist Harry Potter. On June 26, 1997, Bloomsbury published the first edition of Harry Potter and the Philosopher's Stone, featuring a watercolor cover illustration — a boy in round glasses standing before Platform 9¾ with the scarlet Hogwarts Express behind him — painted by a 23-year-old bookshop clerk. That painting sold at Sotheby's in 2024 for $1.92 million, making it the most expensive book cover illustration ever auctioned.`,
-    designerBio_en: `Thomas Taylor was born in England in 1973 and studied illustration at Anglia Ruskin University. After graduating, he worked at a Cambridge bookshop called Dobbins while taking freelance illustration jobs. In early 1997, Bloomsbury's art director found him through his agent and commissioned him to create a cover for a debut children's novel by an unknown author.
-
-No one knew what the book would become. Taylor received a manuscript and a standard fee of a few hundred pounds. In his small apartment, he completed the watercolor painting — the great red front of the Hogwarts Express dominating the center, Harry in his Gryffindor scarf standing beside it, the Platform 9¾ sign hanging above the steam. The composition radiates a childlike warmth and curiosity that stands in stark contrast to the darker aesthetic of the later film franchise.`,
-    story_en: `Taylor was just 23 when he painted the cover — one of his earliest commercial commissions. Bloomsbury gave him considerable creative freedom; the publisher itself was uncertain of the book's market position, with a first print run of only 500 copies (300 of which went to libraries).
-
-The cover contains a fascinating detail: a mysterious figure in a red cloak in the background who is not any character from the book. Taylor himself has never been able to explain who this person is. This "accidental stranger" became a classic puzzle among Harry Potter collectors. Another detail: Taylor's Harry lacks the character's signature lightning-bolt scar — a detail that was added to the character design later.
-
-**Those 500 first-edition copies are now worth over $100,000 each.** And the original watercolor painting sold at Sotheby's New York on June 26, 2024 — the 27th anniversary of publication — for $1.92 million, setting a world auction record for book cover art. Taylor's fee at the time? He recalls it was around £500.
-
-Interestingly, Taylor went on to become a successful children's author, publishing several novels he both wrote and illustrated. But every time he is recognized, the conversation invariably returns to the watercolor that changed everything.`,
-    legacy_en: `This cover's influence extends far beyond a single book. It established a new visual language for children's literature — warm, richly detailed, narrative illustration that invites readers into the scene. Before it, British children's book covers favored clean graphic design; after it, publishers began investing heavily in cover illustration, because Harry Potter proved that a great cover can become a brand unto itself.
-
-Bloomsbury later released multiple cover versions for the Harry Potter series — adult editions, 15th anniversary editions, Jonny Duddle's re-illustrated versions — but Taylor's original remains the most recognizable of all. It has been reproduced on countless products, from T-shirts to mugs to theme park walls. Across the Harry Potter series' 600 million copies sold worldwide, this painting is where the entire visual legacy began.`,
-    significance_en: `Thomas Taylor's cover illustration proves that at the right moment, a seemingly ordinary commercial illustration can become an iconic image in cultural history. It was not a technical revolution or a stylistic breakthrough — it was a simple, perfectly calibrated narrative force that made a child who had never heard of Hogwarts pick up the book and already begin imagining the steam on the platform and the sound of the train whistle. That is exactly what great cover design should do.`,
+    id: "166",
+    date: "2026-07-31",
+    imageUrl: "/the-daily-object/images/harry-potter-cover.jpg",
+    fullImageUrl: "/the-daily-object/images/full/harry-potter-cover.jpg",
+    title: "《哈利·波特与魔法石》初版封面插画",
+    title_en: "Harry Potter and the Philosopher’s Stone: First-Edition Cover Illustration",
+    subtitle: "Thomas Taylor, 1997",
+    subtitle_en: "Thomas Taylor, 1997",
+    category: "graphic" as const,
+    designer: "Thomas Taylor",
+    year: "1997",
+    tags: ["定义了一代人的视觉记忆", "书籍封面设计里程碑", "改变了出版业插画标准"],
+    tags_en: ["Defined a Generation's Visual Memory", "Book Cover Design Milestone", "Transformed Publishing Illustration"],
+    dateConnection: "7月31日是 J.K. Rowling 的生日（1965年），也是她笔下主角 Harry Potter 的生日。1997年6月26日，Bloomsbury 出版社发行了《Harry Potter and the Philosopher's Stone》初版，封面上那幅水彩画，一个戴圆框眼镜的男孩站在9¾站台前，身后是红色的霍格沃茨特快列车，出自一位23岁的书店店员之手。这幅画后来在2024年苏富比拍卖会上以192万美元成交，成为有史以来最昂贵的书籍封面插画。",
+    designerBio: "Thomas Taylor 1973年出生于英格兰，在 Anglia Ruskin University 学习插画。毕业后，他在剑桥一家名为 Dobbins 的书店打工，同时接一些自由插画工作。1997年初，Bloomsbury 出版社的艺术总监通过 Taylor 的经纪人找到他，委托他为一本新人作家的儿童小说画封面。\n\n那时候没人知道这本书会变成什么。Taylor 拿到的是一份手稿和一笔几百英镑的标准稿费。他在自己狭小的公寓里用水彩完成了这幅画，霍格沃茨特快列车的大红色车头占据画面中心，Harry 裹着格兰芬多围巾站在一旁，9¾站台的路牌悬在蒸汽之上。整个构图有一种孩童般的温暖和好奇，和后来电影系列的黑暗美学形成鲜明对比。",
+    story: "Taylor 画这幅封面时只有23岁，是他职业生涯中最早的商业委托之一。Bloomsbury 给了他很大的自由度，出版社自己也不确定这本书的市场定位，首印只有500册（其中300册给了图书馆）。\n\n封面上有一个有趣的细节：背景中那个穿红色斗篷的神秘人物，既不是书中的任何角色，Taylor 自己也说不清这个人是谁。这个\"意外的陌生人\"成了哈利·波特收藏界的经典谜题。另一个细节是，Taylor 画的 Harry 没有他标志性的闪电形伤疤，这个细节后来才被加到角色设定中。\n\n**这500本首版书如今每本价值超过10万美元。** 而那幅水彩原画在2024年6月26日，出版27周年纪念日，在苏富比纽约以192万美元落槌，创下书籍封面艺术的世界拍卖纪录。Taylor 当年拿到的稿费？据他回忆，大约在500英镑左右。\n\n有趣的是，Taylor 后来成为了一名成功的儿童文学作家，出版了多部自己写、自己画的小说。但每次被人认出，话题总会回到那幅改变了一切的水彩画上。\n\n图为泰勒的初版封面水彩插画，可见哈利、红色列车和站台标志；没有书名、作者及出版社排版，故称封面插画原作。\n\n图片：沿用原站存图，摄影或复制者及开放授权未核；本批未新增该图的使用许可。",
+    legacy: "这幅封面的影响力远超一本书的范畴。它确立了一种全新的儿童文学视觉语言，温暖、充满细节、邀请读者走进画面的叙事性插画风格。在它之前，英国儿童文学封面以简洁的图案设计为主；在它之后，出版社开始投入大量资源在封面插画上，因为 Harry Potter 证明了一幅好封面可以成为品牌本身。\n\nBloomsbury 后来为 Harry Potter 系列推出了多个版本的封面，成人版、15周年纪念版、Jonny Duddle 的新插画版，但 Taylor 的原版始终是最具辨识度的那一个。它被复制在无数衍生品上，从T恤到马克杯到主题乐园的装饰墙。在全球卖出超过6亿册的 Harry Potter 系列中，这幅画是一切的视觉起点。",
+    significance: "Thomas Taylor 的这幅封面插画证明了一件事：在正确的时刻，一幅看似普通的商业插画可以成为文化史上的标志性图像。它不是什么技法革命或风格突破，而是一种朴素的、恰到好处的叙事力量，让一个从未听说过霍格沃茨的孩子拿起这本书时，已经开始想象站台上的蒸汽和火车汽笛的声音。这就是好的封面设计应该做到的事。",
+    dateConnection_en: "July 31 is J.K. Rowling's birthday (1965) ,  and the birthday she gave her protagonist Harry Potter. On June 26, 1997, Bloomsbury published the first edition of Harry Potter and the Philosopher's Stone, featuring a watercolor cover illustration ,  a boy in round glasses standing before Platform 9¾ with the scarlet Hogwarts Express behind him ,  painted by a 23-year-old bookshop clerk. That painting sold at Sotheby's in 2024 for $1.92 million, making it the most expensive book cover illustration ever auctioned.",
+    designerBio_en: "Thomas Taylor was born in England in 1973 and studied illustration at Anglia Ruskin University. After graduating, he worked at a Cambridge bookshop called Dobbins while taking freelance illustration jobs. In early 1997, Bloomsbury's art director found him through his agent and commissioned him to create a cover for a debut children's novel by an unknown author.\n\nNo one knew what the book would become. Taylor received a manuscript and a standard fee of a few hundred pounds. In his small apartment, he completed the watercolor painting ,  the great red front of the Hogwarts Express dominating the center, Harry in his Gryffindor scarf standing beside it, the Platform 9¾ sign hanging above the steam. The composition radiates a childlike warmth and curiosity that stands in stark contrast to the darker aesthetic of the later film franchise.",
+    story_en: "Taylor was just 23 when he painted the cover ,  one of his earliest commercial commissions. Bloomsbury gave him considerable creative freedom; the publisher itself was uncertain of the book's market position, with a first print run of only 500 copies (300 of which went to libraries).\n\nThe cover contains a fascinating detail: a mysterious figure in a red cloak in the background who is not any character from the book. Taylor himself has never been able to explain who this person is. This \"accidental stranger\" became a classic puzzle among Harry Potter collectors. Another detail: Taylor's Harry lacks the character's signature lightning-bolt scar ,  a detail that was added to the character design later.\n\n**Those 500 first-edition copies are now worth over $100,000 each.** And the original watercolor painting sold at Sotheby's New York on June 26, 2024 ,  the 27th anniversary of publication ,  for $1.92 million, setting a world auction record for book cover art. Taylor's fee at the time? He recalls it was around £500.\n\nInterestingly, Taylor went on to become a successful children's author, publishing several novels he both wrote and illustrated. But every time he is recognized, the conversation invariably returns to the watercolor that changed everything.\n\nThe image is Taylor’s original cover watercolour, showing Harry, the red train and platform sign, without the printed title, author or publisher’s layout.\n\nImage: existing site file retained. Photographer or reproducer and open permission remain unverified; this batch does not establish a new license for it.",
+    legacy_en: "This cover's influence extends far beyond a single book. It established a new visual language for children's literature ,  warm, richly detailed, narrative illustration that invites readers into the scene. Before it, British children's book covers favored clean graphic design; after it, publishers began investing heavily in cover illustration, because Harry Potter proved that a great cover can become a brand unto itself.\n\nBloomsbury later released multiple cover versions for the Harry Potter series ,  adult editions, 15th anniversary editions, Jonny Duddle's re-illustrated versions ,  but Taylor's original remains the most recognizable of all. It has been reproduced on countless products, from T-shirts to mugs to theme park walls. Across the Harry Potter series' 600 million copies sold worldwide, this painting is where the entire visual legacy began.",
+    significance_en: "Thomas Taylor's cover illustration proves that at the right moment, a seemingly ordinary commercial illustration can become an iconic image in cultural history. It was not a technical revolution or a stylistic breakthrough ,  it was a simple, perfectly calibrated narrative force that made a child who had never heard of Hogwarts pick up the book and already begin imagining the steam on the platform and the sound of the train whistle. That is exactly what great cover design should do.",
   },
 
 
   {
-    id: '167',
-    date: '2026-08-01',
-    imageUrl: '/the-daily-object/images/ysl-le-smoking.jpg',
-    fullImageUrl: '/the-daily-object/images/full/ysl-le-smoking.jpg',
-    title: 'Le Smoking',
-    title_en: 'Le Smoking',
-    subtitle: 'Yves Saint Laurent, 1966',
-    subtitle_en: 'Yves Saint Laurent, 1966',
-    category: 'fashion' as const,
-    designer: 'Yves Saint Laurent',
-    year: '1966',
-    tags: ['打破性别着装壁垒', '定义女性权力美学', '时尚史永恒经典'],
-    tags_en: ['Shattered Gender Dress Codes', 'Defined Power Femininity', 'Timeless Fashion Icon'],
-
-    dateConnection: `1936年8月1日，Yves Saint Laurent 出生于法属阿尔及利亚的奥兰。这个瘦弱、敏感的男孩日后将成为20世纪最具革命性的时装设计师——不是因为他让女人更"美"，而是因为他让女人更"强"。1966年，他从男装衣橱中取出那套黑色吸烟装，重新剪裁，交到女人手中。从那一刻起，时尚的权力结构永远改变了。`,
-    designerBio: `Yves Saint Laurent 17岁离开阿尔及利亚前往巴黎，参加国际羊毛局设计比赛获奖后被 Christian Dior 相中，21岁时 Dior 猝逝，他被推上 Dior 首席设计师的位置——成为当时全球最年轻的高级定制时装屋掌门人。1960年他因被征召入伍导致精神崩溃，出院后发现自己已被 Dior 解雇。
-
-1961年，他与伴侣 Pierre Bergé 共同创立了以自己名字命名的品牌。如果说 Dior 时期的 Saint Laurent 是一个天才少年，那么独立后的他才真正成为革命者。他从街头文化、艺术运动和社会变革中汲取灵感，将高级时装从贵族沙龙带向真实世界。`,
-    story: `1966年秋冬系列，Saint Laurent 展示了一件看似简单的作品：一套黑色羊毛吸烟装（Le Smoking）。缎面翻领、修身剪裁、高腰长裤——每一个细节都借自男性晚礼服的语法，但经过重新比例调整后，它属于女性的身体。
-
-这不是第一次有女性穿裤装。Marlene Dietrich 在1930年代就这样做过，Coco Chanel 也推广过女性长裤。但 Le Smoking 的颠覆性在于它的场合：这是一套**正式晚装**。Saint Laurent 不是在说"女人可以穿得舒服"，他是在说"女人可以穿着男人的权力符号走进最庄重的场合"。
-
-现实给了他一记耳光。Le Smoking 发布后，穿着它的女性被高级餐厅拒之门外。纽约社交名媛 Nan Kempner 穿 Le Smoking 去 Le Côte Basque 餐厅，被告知"女士不能穿裤装用餐"。她当场脱掉裤子，只穿上衣当迷你裙走了进去。这个故事后来成为时尚史上最著名的反抗时刻之一。
-
-1975年，摄影师 Helmut Newton 在巴黎 Rue Aubriot 拍摄了那张改变一切的照片：一个短发女人站在昏暗的巷子里，穿着 Le Smoking，嘴里叼着烟，姿态慵懒而强势。这张照片为 Le Smoking 注入了一种新的性感——不是暴露的性感，而是隐藏的、暗示的、由权力感催生的性感。从此，Le Smoking 不再只是一件衣服，它成为一种态度。`,
-    legacy: `Le Smoking 此后几乎出现在 Saint Laurent 的每一季系列中，跨越40年不断演变。它被 MoMA、大都会艺术博物馆、维多利亚与阿尔伯特博物馆永久收藏。2002年 Saint Laurent 退休时，他选择穿着 Le Smoking 走完最后一场秀。Pierre Bergé 说过一句被反复引用的话："Chanel 给了女性自由，Saint Laurent 给了她们权力。"Le Smoking 正是这句话最精准的注脚。`,
-    significance: `Le Smoking 的意义远超时尚本身。它证明了设计可以是一种社会声明——不需要标语和游行，一件剪裁精准的黑色外套就够了。它改变了"女性正装"的定义，让裤装从"不得体"变成"有权力"。在 Saint Laurent 之后，每一位设计女性力量装的设计师——从 Giorgio Armani 的权力套装到 Phoebe Philo 的 Céline——都站在 Le Smoking 的肩膀上。`,
-
-    dateConnection_en: `On August 1, 1936, Yves Saint Laurent was born in Oran, French Algeria. This frail, sensitive boy would grow up to become the most revolutionary fashion designer of the 20th century — not because he made women more beautiful, but because he made them more powerful. In 1966, he took the black tuxedo from the men's wardrobe, recut it, and handed it to women. From that moment, the power structure of fashion was permanently altered.`,
-    designerBio_en: `Yves Saint Laurent left Algeria for Paris at 17, winning a prize at the International Wool Secretariat competition that caught the eye of Christian Dior. When Dior died suddenly in 1957, the 21-year-old was thrust into the role of head designer — making him the youngest person ever to lead a major couture house. In 1960, he was drafted into the French army during the Algerian War, suffered a nervous breakdown, and upon his release discovered he had been replaced at Dior.
-
-In 1961, he and his partner Pierre Bergé founded the house that bore his name. If the Dior years revealed a prodigy, independence forged a revolutionary. Drawing from street culture, art movements, and social upheaval, he pulled haute couture out of aristocratic salons and into the real world.`,
-    story_en: `In his Autumn/Winter 1966 collection, Saint Laurent presented a deceptively simple piece: a black wool tuxedo suit he called Le Smoking. Satin lapels, a tailored silhouette, high-waisted trousers — every detail was borrowed from the grammar of men's evening wear, but re-proportioned for a woman's body.
-
-This was not the first time a woman had worn trousers. Marlene Dietrich had done so in the 1930s, and Coco Chanel had championed women's pants. But Le Smoking's subversion lay in its context: this was **formal evening wear**. Saint Laurent was not saying "women can dress comfortably." He was saying "women can wear the symbols of male power into the most solemn occasions."
-
-Reality pushed back. Women wearing Le Smoking were turned away from upscale restaurants. New York socialite Nan Kempner arrived at Le Côte Basque in Le Smoking and was told "ladies may not dine in trousers." She promptly removed the pants and walked in wearing only the jacket as a mini-dress. The incident became one of fashion history's most celebrated acts of defiance.
-
-In 1975, photographer Helmut Newton shot the image that changed everything: a short-haired woman standing in a dim Parisian alley on Rue Aubriot, wearing Le Smoking, cigarette in mouth, posture languid yet commanding. The photograph injected Le Smoking with a new kind of sensuality — not the sensuality of exposure, but of concealment, suggestion, and power. From that moment, Le Smoking transcended clothing to become an attitude.`,
-    legacy_en: `Le Smoking appeared in nearly every Saint Laurent collection for over 40 years, continuously evolving. It has been acquired by MoMA, the Metropolitan Museum of Art, and the Victoria and Albert Museum. When Saint Laurent retired in 2002, he chose to wear Le Smoking for his final show. Pierre Bergé's often-quoted words capture its place in history: "Chanel gave women freedom; Saint Laurent gave them power." Le Smoking is the most precise embodiment of that statement.`,
-    significance_en: `Le Smoking's significance extends far beyond fashion. It proved that design can be a social declaration — no slogans or marches required, just one perfectly tailored black jacket. It redefined "women's formalwear," transforming trousers from "improper" to "empowering." Every designer who has since dressed women in power — from Giorgio Armani's power suits to Phoebe Philo's Céline — stands on the shoulders of Le Smoking.`,
+    id: "167",
+    date: "2026-08-01",
+    imageUrl: "/the-daily-object/images/ysl-le-smoking.jpg",
+    fullImageUrl: "/the-daily-object/images/full/ysl-le-smoking.jpg",
+    title: "Le Smoking",
+    title_en: "Le Smoking",
+    subtitle: "Yves Saint Laurent, 1966",
+    subtitle_en: "Yves Saint Laurent, 1966",
+    category: "fashion" as const,
+    designer: "Yves Saint Laurent",
+    year: "1966",
+    tags: ["打破性别着装壁垒", "定义女性权力美学", "时尚史永恒经典"],
+    tags_en: ["Shattered Gender Dress Codes", "Defined Power Femininity", "Timeless Fashion Icon"],
+    dateConnection: "1936年8月1日，Yves Saint Laurent 出生于法属阿尔及利亚的奥兰。这个瘦弱、敏感的男孩日后将成为20世纪最具革命性的时装设计师，不是因为他让女人更\"美\"，而是因为他让女人更\"强\"。1966年，他从男装衣橱中取出那套黑色吸烟装，重新剪裁，交到女人手中。从那一刻起，时尚的权力结构永远改变了。",
+    designerBio: "Yves Saint Laurent 17岁离开阿尔及利亚前往巴黎，参加国际羊毛局设计比赛获奖后被 Christian Dior 相中，21岁时 Dior 猝逝，他被推上 Dior 首席设计师的位置，成为当时全球最年轻的高级定制时装屋掌门人。1960年他因被征召入伍导致精神崩溃，出院后发现自己已被 Dior 解雇。\n\n1961年，他与伴侣 Pierre Bergé 共同创立了以自己名字命名的品牌。如果说 Dior 时期的 Saint Laurent 是一个天才少年，那么独立后的他才真正成为革命者。他从街头文化、艺术运动和社会变革中汲取灵感，将高级时装从贵族沙龙带向真实世界。",
+    story: "1966年秋冬系列，Saint Laurent 展示了一件看似简单的作品：一套黑色羊毛吸烟装（Le Smoking）。缎面翻领、修身剪裁、高腰长裤，每一个细节都借自男性晚礼服的语法，但经过重新比例调整后，它属于女性的身体。\n\n这不是第一次有女性穿裤装。Marlene Dietrich 在1930年代就这样做过，Coco Chanel 也推广过女性长裤。但 Le Smoking 的颠覆性在于它的场合：这是一套**正式晚装**。Saint Laurent 不是在说\"女人可以穿得舒服\"，他是在说\"女人可以穿着男人的权力符号走进最庄重的场合\"。\n\n现实给了他一记耳光。Le Smoking 发布后，穿着它的女性被高级餐厅拒之门外。纽约社交名媛 Nan Kempner 穿 Le Smoking 去 Le Côte Basque 餐厅，被告知\"女士不能穿裤装用餐\"。她当场脱掉裤子，只穿上衣当迷你裙走了进去。这个故事后来成为时尚史上最著名的反抗时刻之一。\n\n1975年，摄影师 Helmut Newton 在巴黎 Rue Aubriot 拍摄了那张改变一切的照片：一个短发女人站在昏暗的巷子里，穿着 Le Smoking，嘴里叼着烟，姿态慵懒而强势。这张照片为 Le Smoking 注入了一种新的性感，不是暴露的性感，而是隐藏的、暗示的、由权力感催生的性感。从此，Le Smoking 不再只是一件衣服，它成为一种态度。\n\n图示为馆藏女式吸烟装的人台摄影，具体藏品记录为约一九八二年的 Saint Laurent Rive Gauche 晚装。它可以展示后来版本的轮廓，不能冒称一九六六年首版原件；图片仍带有 FIT 馆方水印。\n\n图片：Eileen Costa／© The Museum at FIT；[CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)；[文件页](https://commons.wikimedia.org/wiki/File:Saint_Laurent_Rive_Gauche_smoking_evening_suit.jpg)。沿用未改，水印仍在；摄影许可不含服装设计权。",
+    legacy: "Le Smoking 此后几乎出现在 Saint Laurent 的每一季系列中，跨越40年不断演变。它被 MoMA、大都会艺术博物馆、维多利亚与阿尔伯特博物馆永久收藏。2002年 Saint Laurent 退休时，他选择穿着 Le Smoking 走完最后一场秀。Pierre Bergé 说过一句被反复引用的话：\"Chanel 给了女性自由，Saint Laurent 给了她们权力。\"Le Smoking 正是这句话最精准的注脚。",
+    significance: "Le Smoking 的意义远超时尚本身。它证明了设计可以是一种社会声明，不需要标语和游行，一件剪裁精准的黑色外套就够了。它改变了\"女性正装\"的定义，让裤装从\"不得体\"变成\"有权力\"。在 Saint Laurent 之后，每一位设计女性力量装的设计师，从 Giorgio Armani 的权力套装到 Phoebe Philo 的 Céline，都站在 Le Smoking 的肩膀上。",
+    dateConnection_en: "On August 1, 1936, Yves Saint Laurent was born in Oran, French Algeria. This frail, sensitive boy would grow up to become the most revolutionary fashion designer of the 20th century ,  not because he made women more beautiful, but because he made them more powerful. In 1966, he took the black tuxedo from the men's wardrobe, recut it, and handed it to women. From that moment, the power structure of fashion was permanently altered.",
+    designerBio_en: "Yves Saint Laurent left Algeria for Paris at 17, winning a prize at the International Wool Secretariat competition that caught the eye of Christian Dior. When Dior died suddenly in 1957, the 21-year-old was thrust into the role of head designer ,  making him the youngest person ever to lead a major couture house. In 1960, he was drafted into the French army during the Algerian War, suffered a nervous breakdown, and upon his release discovered he had been replaced at Dior.\n\nIn 1961, he and his partner Pierre Bergé founded the house that bore his name. If the Dior years revealed a prodigy, independence forged a revolutionary. Drawing from street culture, art movements, and social upheaval, he pulled haute couture out of aristocratic salons and into the real world.",
+    story_en: "In his Autumn/Winter 1966 collection, Saint Laurent presented a deceptively simple piece: a black wool tuxedo suit he called Le Smoking. Satin lapels, a tailored silhouette, high-waisted trousers ,  every detail was borrowed from the grammar of men's evening wear, but re-proportioned for a woman's body.\n\nThis was not the first time a woman had worn trousers. Marlene Dietrich had done so in the 1930s, and Coco Chanel had championed women's pants. But Le Smoking's subversion lay in its context: this was **formal evening wear**. Saint Laurent was not saying \"women can dress comfortably.\" He was saying \"women can wear the symbols of male power into the most solemn occasions.\"\n\nReality pushed back. Women wearing Le Smoking were turned away from upscale restaurants. New York socialite Nan Kempner arrived at Le Côte Basque in Le Smoking and was told \"ladies may not dine in trousers.\" She promptly removed the pants and walked in wearing only the jacket as a mini-dress. The incident became one of fashion history's most celebrated acts of defiance.\n\nIn 1975, photographer Helmut Newton shot the image that changed everything: a short-haired woman standing in a dim Parisian alley on Rue Aubriot, wearing Le Smoking, cigarette in mouth, posture languid yet commanding. The photograph injected Le Smoking with a new kind of sensuality ,  not the sensuality of exposure, but of concealment, suggestion, and power. From that moment, Le Smoking transcended clothing to become an attitude.\n\nThe museum photograph depicts a Saint Laurent Rive Gauche evening suit dated about 1982 in the collection record. It illustrates a later version, not the original 1966 garment. The FIT watermark remains visible.\n\nImage: Eileen Costa / © The Museum at FIT; [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/); [file page](https://commons.wikimedia.org/wiki/File:Saint_Laurent_Rive_Gauche_smoking_evening_suit.jpg). Retained unchanged with watermark; the photographic license does not cover garment-design rights.",
+    legacy_en: "Le Smoking appeared in nearly every Saint Laurent collection for over 40 years, continuously evolving. It has been acquired by MoMA, the Metropolitan Museum of Art, and the Victoria and Albert Museum. When Saint Laurent retired in 2002, he chose to wear Le Smoking for his final show. Pierre Bergé's often-quoted words capture its place in history: \"Chanel gave women freedom; Saint Laurent gave them power.\" Le Smoking is the most precise embodiment of that statement.",
+    significance_en: "Le Smoking's significance extends far beyond fashion. It proved that design can be a social declaration ,  no slogans or marches required, just one perfectly tailored black jacket. It redefined \"women's formalwear,\" transforming trousers from \"improper\" to \"empowering.\" Every designer who has since dressed women in power ,  from Giorgio Armani's power suits to Phoebe Philo's Céline ,  stands on the shoulders of Le Smoking.",
   },
 
   {
-    id: '215',
-    date: '2026-08-02',
-    imageUrl: '/the-daily-object/images/lenfant-plan-washington-dc.jpg',
-    fullImageUrl: '/the-daily-object/images/full/lenfant-plan-washington-dc.jpg',
+    id: "215",
+    date: "2026-08-02",
+    imageUrl: "/the-daily-object/images/lenfant-plan-washington-dc.jpg",
+    fullImageUrl: "/the-daily-object/images/full/lenfant-plan-washington-dc.jpg",
     title: "L'Enfant Plan",
     title_en: "L'Enfant Plan",
     subtitle: "Pierre Charles L'Enfant, 1791",
     subtitle_en: "Pierre Charles L'Enfant, 1791",
-    category: 'architecture' as const,
+    category: "architecture" as const,
     designer: "Pierre Charles L'Enfant",
-    year: '1791',
-    tags: ['城市设计的圣经', '启发三座世界首都', '几何秩序与民主理想'],
-    tags_en: ['Bible of Urban Design', 'Inspired Three World Capitals', 'Geometry Meets Democracy'],
-
-    dateConnection: '1754年8月2日，Pierre Charles L\'Enfant 在巴黎出生。37年后，他为美国新生的联邦首都绘制了那张改变城市设计史的蓝图。',
-    designerBio: `Pierre Charles L'Enfant 出生于巴黎一个宫廷画家家庭，从小在凡尔赛宫的花园与轴线中长大。1777年，23岁的他随法国志愿军远渡大西洋参加美国独立战争，在战场上负伤后获得华盛顿将军的赏识。
-
-战后他留在美国，以建筑师和工程师身份活跃于纽约——改造联邦大厅（Federal Hall）使其成为美国第一座国会大厦。1789年华盛顿就任总统后，L'Enfant 主动请缨设计新联邦首都，这成为他一生最伟大也最悲剧性的项目。`,
-    story: `1791年春天，L'Enfant 骑马勘察波托马克河畔那片沼泽与丘陵交错的土地。他的脑中没有网格——那是殖民地城镇的思维。他想的是凡尔赛、罗马和巴黎，是放射状林荫大道将权力中心连成星座。
-
-**L'Enfant Plan 的天才在于双重系统的叠加。** 一层是实用的网格街道（南北用数字、东西用字母），另一层是斜切的对角大道（以各州命名），两者交汇处形成圆形广场和纪念性节点。国会山与总统府之间的 Pennsylvania Avenue 成为权力的可视化轴线——行政与立法的对话被建筑化为一条1.2英里的直线。
-
-**更激进的是他对尺度的野心。** 这座城市的规划面积是当时巴黎的两倍，街道宽达160英尺（约49米），而当时费城最宽的街道不过50英尺。批评者嘲笑这是"荒野中的妄想"，但 L'Enfant 坚持——一个民主共和国的首都必须在物理空间上宣示它的抱负。
-
-然而 L'Enfant 的完美主义和不妥协毁了他。他拒绝提交图纸、擅自拆除一位议员建在规划道路上的房屋、与三位城市专员全面冲突。1792年华盛顿不得不解除他的职务。L'Enfant 拒绝接受报酬，余生在贫困中度过，1825年去世时身无分文。`,
-    legacy: `• 1901年麦克米兰委员会（McMillan Commission）重新发现 L'Enfant Plan，以此为基础完成了国家广场（National Mall）的现代化改造
-• 直接启发了巴西利亚（1960）、新德里（1911）、堪培拉（1913）三座世界首都的城市规划
-• L'Enfant 的遗骸于1909年迁葬阿灵顿国家公墓，墓碑俯瞰他设计的那座城市
-• 华盛顿特区至今严格执行的建筑限高令（不得超过国会大厦穹顶）源于 L'Enfant 对天际线的原始设想
-• 2022年美国城市规划协会将 L'Enfant Plan 列为"美国最具影响力的城市设计文件"`,
-    significance: `L'Enfant Plan 证明了城市设计不只是街道的排列——它是政治理想的空间表达。放射状大道连接权力节点、超人尺度宣示共和国抱负、网格与对角的叠加创造层次——这些手法从1791年延续至今，定义了"首都应该长什么样"这个问题的标准答案。`,
-
-    dateConnection_en: `On August 2, 1754, Pierre Charles L'Enfant was born in Paris. Thirty-seven years later, he would draft the blueprint that defined how a democratic capital should look — and inspired world capitals for the next two centuries.`,
-    designerBio_en: `Pierre Charles L'Enfant was born into an artistic family — his father was a court painter at Versailles. Growing up among the palace's grand axes and formal gardens shaped his spatial imagination profoundly. In 1777, at age 23, he sailed to America as a French volunteer in the Revolutionary War, where he was wounded in battle and earned George Washington's lasting respect.
-
-After the war, he stayed in America and worked as an architect in New York, most notably redesigning Federal Hall as the nation's first Capitol. When Washington became president in 1789, L'Enfant volunteered to design the new federal capital — the commission that would become both his masterpiece and his tragedy.`,
-    story_en: `In the spring of 1791, L'Enfant rode on horseback across the marshy, hilly terrain along the Potomac River. He wasn't thinking in grids — that was colonial-town thinking. He was thinking of Versailles, Rome, and Paris: radiating boulevards connecting centers of power like constellations.
-
-**The genius of the L'Enfant Plan lies in its dual-system overlay.** One layer is a practical grid (numbered streets north-south, lettered streets east-west). The other is a network of diagonal avenues (named after states) slicing across the grid, creating circular plazas and monumental nodes at their intersections. Pennsylvania Avenue — the 1.2-mile straight line between the Capitol and the President's House — became the spatial visualization of the dialogue between legislative and executive power.
-
-**Even more radical was his ambition of scale.** The planned city was twice the size of contemporary Paris. Streets were 160 feet wide (49 meters) when Philadelphia's widest was barely 50 feet. Critics mocked it as "delusions in the wilderness," but L'Enfant insisted — a democratic republic's capital must physically declare its ambitions.
-
-Yet L'Enfant's perfectionism destroyed him. He refused to submit drawings, demolished a senator's house that stood in the path of a planned avenue, and clashed with all three city commissioners. Washington dismissed him in 1792. L'Enfant refused payment, spent his remaining years in poverty, and died penniless in 1825.`,
-    legacy_en: `• The 1901 McMillan Commission rediscovered the L'Enfant Plan and used it as the basis for modernizing the National Mall
-• Directly inspired the urban plans of Brasília (1960), New Delhi (1911), and Canberra (1913)
-• L'Enfant's remains were moved to Arlington National Cemetery in 1909, with his grave overlooking the city he designed
-• Washington D.C.'s building height restrictions (no structure may exceed the Capitol dome) trace back to L'Enfant's original vision for the skyline
-• In 2022, the American Planning Association named the L'Enfant Plan the most influential urban design document in American history`,
-    significance_en: `The L'Enfant Plan proved that urban design is not merely the arrangement of streets — it is the spatial expression of political ideals. Radiating avenues connecting nodes of power, superhuman scale declaring republican ambition, the overlay of grid and diagonal creating hierarchy — these techniques have defined what a national capital "should look like" from 1791 to this day.`,
+    year: "1791",
+    tags: ["城市设计的圣经", "启发三座世界首都", "几何秩序与民主理想"],
+    tags_en: ["Bible of Urban Design", "Inspired Three World Capitals", "Geometry Meets Democracy"],
+    dateConnection: "1754年8月2日，Pierre Charles L'Enfant 在巴黎出生。37年后，他为美国新生的联邦首都绘制了那张改变城市设计史的蓝图。",
+    designerBio: "Pierre Charles L'Enfant 出生于巴黎一个宫廷画家家庭，从小在凡尔赛宫的花园与轴线中长大。1777年，23岁的他随法国志愿军远渡大西洋参加美国独立战争，在战场上负伤后获得华盛顿将军的赏识。\n\n战后他留在美国，以建筑师和工程师身份活跃于纽约，改造联邦大厅（Federal Hall）使其成为美国第一座国会大厦。1789年华盛顿就任总统后，L'Enfant 主动请缨设计新联邦首都，这成为他一生最伟大也最悲剧性的项目。",
+    story: "1791年春天，L'Enfant 骑马勘察波托马克河畔那片沼泽与丘陵交错的土地。他把规则网格与放射状大道叠在一起，让日常通行和纪念性轴线在同一张图上工作。\n\n**L'Enfant Plan 的天才在于双重系统的叠加。** 一层是实用的网格街道（南北用数字、东西用字母），另一层是斜切的对角大道（以各州命名），两者交汇处形成圆形广场和纪念性节点。国会山与总统府之间的 Pennsylvania Avenue 成为权力的可视化轴线，行政与立法的对话被建筑化为一条1.2英里的直线。\n\n**更激进的是他对尺度的野心。** 这座城市的规划面积是当时巴黎的两倍，街道宽达160英尺（约49米），而当时费城最宽的街道不过50英尺。批评者嘲笑这是\"荒野中的妄想\"，但 L'Enfant 坚持，一个民主共和国的首都必须在物理空间上宣示它的抱负。\n\n然而 L'Enfant 的完美主义和不妥协毁了他。他拒绝提交图纸、擅自拆除一位议员建在规划道路上的房屋、与三位城市专员全面冲突。1792年华盛顿不得不解除他的职务。L'Enfant 拒绝接受报酬，余生在贫困中度过，1825年去世时身无分文。\n\n图示是题为《华盛顿城市规划》的黑白印刷地图，呈现街网、斜向大道与公共节点的叠加。现有图源尚未独立核定具体印本年份，故不把它叫作朗方一七九一年亲笔原稿。规划理念、后来的测绘整理和印刷图版，应当分别标识。\n\n斜向大道穿过方格街区，在交叉处形成不同尺度的节点。图中的河岸又给整齐街网划出不规则边界。把这些关系放在一起看，才能理解规划怎样协调日常通行与城市象征。\n\n图片：沿用原站存图，摄影或复制者及开放授权未核；本批未新增该图的使用许可。",
+    legacy: "• 1901年麦克米兰委员会（McMillan Commission）重新发现 L'Enfant Plan，以此为基础完成了国家广场（National Mall）的现代化改造\n• 直接启发了巴西利亚（1960）、新德里（1911）、堪培拉（1913）三座世界首都的城市规划\n• L'Enfant 的遗骸于1909年迁葬阿灵顿国家公墓，墓碑俯瞰他设计的那座城市\n• 2022年美国城市规划协会将 L'Enfant Plan 列为\"美国最具影响力的城市设计文件\"",
+    significance: "L'Enfant Plan 证明了城市设计不只是街道的排列，它是政治理想的空间表达。放射状大道连接权力节点、超人尺度宣示共和国抱负、网格与对角的叠加创造层次，这些手法从1791年延续至今，定义了\"首都应该长什么样\"这个问题的标准答案。",
+    dateConnection_en: "On August 2, 1754, Pierre Charles L'Enfant was born in Paris. Thirty-seven years later, he would draft the blueprint that defined how a democratic capital should look ,  and inspired world capitals for the next two centuries.",
+    designerBio_en: "Pierre Charles L'Enfant was born into an artistic family ,  his father was a court painter at Versailles. Growing up among the palace's grand axes and formal gardens shaped his spatial imagination profoundly. In 1777, at age 23, he sailed to America as a French volunteer in the Revolutionary War, where he was wounded in battle and earned George Washington's lasting respect.\n\nAfter the war, he stayed in America and worked as an architect in New York, most notably redesigning Federal Hall as the nation's first Capitol. When Washington became president in 1789, L'Enfant volunteered to design the new federal capital ,  the commission that would become both his masterpiece and his tragedy.",
+    story_en: "In the spring of 1791, L'Enfant rode on horseback across the marshy, hilly terrain along the Potomac River. He wasn't thinking in grids ,  that was colonial-town thinking. He was thinking of Versailles, Rome, and Paris: radiating boulevards connecting centers of power like constellations.\n\n**The genius of the L'Enfant Plan lies in its dual-system overlay.** One layer is a practical grid (numbered streets north-south, lettered streets east-west). The other is a network of diagonal avenues (named after states) slicing across the grid, creating circular plazas and monumental nodes at their intersections. Pennsylvania Avenue ,  the 1.2-mile straight line between the Capitol and the President's House ,  became the spatial visualization of the dialogue between legislative and executive power.\n\n**Even more radical was his ambition of scale.** The planned city was twice the size of contemporary Paris. Streets were 160 feet wide (49 meters) when Philadelphia's widest was barely 50 feet. Critics mocked it as \"delusions in the wilderness,\" but L'Enfant insisted ,  a democratic republic's capital must physically declare its ambitions.\n\nYet L'Enfant's perfectionism destroyed him. He refused to submit drawings, demolished a senator's house that stood in the path of a planned avenue, and clashed with all three city commissioners. Washington dismissed him in 1792. L'Enfant refused payment, spent his remaining years in poverty, and died penniless in 1825.\n\nThe black-and-white printed Plan of the City of Washington shows a street grid overlaid with diagonal avenues and public nodes. The edition represented by this file has not been independently established, so it is not described as L’Enfant’s autograph plan of 1791. Planning, later surveying and printed editions require separate labels.\n\nDiagonal avenues cross the grid to create nodes of different scales, while the river gives the regular streets an irregular edge. Together they show how the plan relates everyday movement to civic symbolism.\n\nImage: existing site file retained. Photographer or reproducer and open permission remain unverified; this batch does not establish a new license for it.",
+    legacy_en: "• The 1901 McMillan Commission rediscovered the L'Enfant Plan and used it as the basis for modernizing the National Mall\n• Directly inspired the urban plans of Brasília (1960), New Delhi (1911), and Canberra (1913)\n• L'Enfant's remains were moved to Arlington National Cemetery in 1909, with his grave overlooking the city he designed\n• In 2022, the American Planning Association named the L'Enfant Plan the most influential urban design document in American history",
+    significance_en: "The L'Enfant Plan proved that urban design is not merely the arrangement of streets ,  it is the spatial expression of political ideals. Radiating avenues connecting nodes of power, superhuman scale declaring republican ambition, the overlay of grid and diagonal creating hierarchy ,  these techniques have defined what a national capital \"should look like\" from 1791 to this day.",
   },
 
   {
-    id: '216',
-    date: '2026-08-03',
-    imageUrl: '/the-daily-object/images/hysteria-def-leppard.jpg',
-    fullImageUrl: '/the-daily-object/images/full/hysteria-def-leppard.jpg',
-    title: 'Hysteria',
-    title_en: 'Hysteria',
-    subtitle: 'Andie Airfix / Sator, 1987',
-    subtitle_en: 'Andie Airfix / Sator, 1987',
-    category: 'music' as const,
-    designer: 'Andie Airfix',
-    year: '1987',
-    tags: ['唱片封面设计经典', '视觉传达里程碑', '80年代美学符号'],
-    tags_en: ['Iconic Album Art', 'Visual Communication Landmark', '80s Aesthetic Icon'],
-
-    dateConnection: `1987年8月3日，Def Leppard 的第四张录音室专辑《Hysteria》正式发行。这张历时三年半制作的专辑最终全球销量超过2500万张，其封面设计成为80年代视觉文化最具辨识度的符号之一。`,
-    designerBio: `Andie Airfix（本名 Andie Earl）是80年代英国最活跃的唱片封面设计师之一，与设计工作室 Sator 合作完成了 Hysteria 的视觉系统。她的设计哲学强调"用最少的元素传达最强的情绪"——Hysteria 封面上没有乐队照片、没有复杂排版，只有一个三角棱镜将光线折射成彩虹光谱，在纯黑背景上创造出神秘而优雅的视觉张力。
-
-Airfix 后来为众多摇滚乐队设计封面，但 Hysteria 始终是她最具代表性的作品。这个设计的灵感部分来自 Pink Floyd 的 Dark Side of the Moon（1973），但 Airfix 将棱镜从"科学图解"提升为"情绪符号"——折射出的不是物理光谱，而是这张专辑从创伤到重生的情感光谱。`,
-    story: `Hysteria 的封面设计必须放在这张专辑的传奇制作背景下理解。
-
-1984年除夕，鼓手 Rick Allen 在谢菲尔德遭遇严重车祸，失去了左臂。对任何乐队来说这意味着终结——但 Allen 用一年时间学会了使用定制电子鼓组：左脚踩踏板替代左手，重新定义了鼓手的身体极限。
-
-**制作人 Mutt Lange 对完美的执着近乎疯狂。** 整张专辑录制了三年半，每首歌的人声层叠多达上百轨。录音预算从原本的100万美元飙升到450万（1987年的450万相当于今天的1200万），一度成为史上最贵的摇滚专辑。Mercury 唱片几乎放弃了这个项目。
-
-封面设计承担了一个微妙的任务：如何视觉化"浴火重生"？Airfix 选择了极简主义路径——三角形（乐队标志性的三角 logo 的变体）折射出的光谱，从黑暗中绽放。没有伤疤、没有戏剧化的叙事，只有纯粹的光与美。
-
-**这个设计决策是天才的。** 在80年代那个充斥着过度设计、霓虹色彩和性感女郎的金属乐封面潮流中，Hysteria 的极简黑底 + 光线折射显得异常优雅和克制。它让这张专辑在唱片店货架上"安静地闪光"——恰如专辑本身：在喧嚣的80年代摇滚中，Hysteria 是被精心雕琢的、每个音符都恰到好处的作品。`,
-    legacy: `• Hysteria 封面成为80年代唱片设计极简主义的代表作，证明"少即是多"在商业摇滚领域同样有效
-• 专辑全球销量超过2500万张，是史上最畅销的摇滚专辑之一
-• 棱镜+光谱的视觉语言被无数后续唱片、演唱会舞台和merchandise设计引用
-• Rick Allen 用定制电子鼓组继续演奏的故事，推动了辅助技术在音乐领域的发展
-• 2017年专辑30周年纪念版重新发行，封面设计未做任何改动——30年后依然现代`,
-    significance: `Hysteria 的封面设计证明了唱片美术不只是"给音乐配张好看的图"——它是音乐精神的视觉翻译。在一个鼓手失去手臂、制作耗时近四年、预算超支四倍的疯狂项目最终诞生出完美之作时，封面上那束从黑暗中折射出的光，成为了关于"从创伤中绽放"最优雅的视觉隐喻。`,
-
-    dateConnection_en: `On August 3, 1987, Def Leppard released their fourth studio album Hysteria — a record that took three and a half years to make, survived a drummer losing his arm, and went on to sell over 25 million copies worldwide. Its cover art became one of the most recognizable visual symbols of the 1980s.`,
-    designerBio_en: `Andie Airfix (born Andie Earl) was one of the most prolific album cover designers in 1980s Britain, collaborating with design studio Sator to create Hysteria's complete visual identity. Her design philosophy emphasized "maximum emotion from minimum elements" — the Hysteria cover features no band photos, no complex typography, just a triangular prism refracting light into a rainbow spectrum against pure black, creating a tension between mystery and elegance.
-
-Airfix went on to design covers for numerous rock acts, but Hysteria remains her defining work. The design drew partial inspiration from Pink Floyd's Dark Side of the Moon (1973), but Airfix elevated the prism from a "scientific diagram" into an "emotional symbol" — the refracted light representing not a physical spectrum, but the emotional journey from trauma to rebirth.`,
-    story_en: `The Hysteria cover design must be understood in the context of the album's legendary production.
-
-On New Year's Eve 1984, drummer Rick Allen was in a devastating car accident in Sheffield that cost him his left arm. For any band, this would mean the end — but Allen spent a year learning to play a custom-built electronic drum kit, using foot pedals to replace his left hand, redefining the physical limits of drumming.
-
-**Producer Mutt Lange's obsession with perfection bordered on madness.** The album took three and a half years to record, with vocal layers stacked over a hundred tracks deep per song. The budget ballooned from $1 million to $4.5 million (equivalent to $12 million today), briefly making it the most expensive rock album ever produced. Mercury Records nearly abandoned the project.
-
-The cover design carried a subtle brief: how do you visualize "rising from the ashes"? Airfix chose the minimalist path — a triangle (a variant of the band's iconic delta logo) refracting light from darkness. No scars, no dramatic narrative, just pure light and beauty.
-
-**This design decision was genius.** In the 1980s landscape of over-designed, neon-colored, pin-up-laden metal album covers, Hysteria's minimal black background with refracted light appeared remarkably elegant and restrained. It made the album "quietly glow" on record store shelves — much like the album itself: in the noisy world of 80s rock, Hysteria was a meticulously sculpted work where every note was precisely placed.`,
-    legacy_en: `• The Hysteria cover became the definitive example of minimalist album art in the 1980s, proving "less is more" works even in commercial rock
-• The album sold over 25 million copies worldwide, making it one of the best-selling rock albums in history
-• The prism-and-spectrum visual language has been referenced by countless subsequent album covers, concert stages, and merchandise designs
-• Rick Allen's continued performance with a custom electronic drum kit advanced assistive technology in music
-• The 2017 30th anniversary reissue kept the cover design completely unchanged — still modern after three decades`,
-    significance_en: `The Hysteria cover proves that album art is not merely "putting a nice picture on music" — it is the visual translation of musical spirit. When a project that saw a drummer lose his arm, took nearly four years to complete, and ran four times over budget finally produced a perfect record, the beam of light refracting from darkness on its cover became the most elegant visual metaphor for "beauty emerging from trauma."`,
+    id: "216",
+    date: "2026-08-03",
+    imageUrl: "/the-daily-object/images/hysteria-def-leppard.jpg",
+    fullImageUrl: "/the-daily-object/images/full/hysteria-def-leppard.jpg",
+    title: "Hysteria：叠合的人脸与三角框",
+    title_en: "Hysteria: Faces Inside the Triangle",
+    subtitle: "Andie Airfix / Satori，1987",
+    subtitle_en: "Andie Airfix / Satori, 1987",
+    category: "music" as const,
+    designer: "Andie Airfix / Satori",
+    year: "1987",
+    tags: ["把情绪压进封套", "密集图像中的秩序", "字标连接专辑身份"],
+    tags_en: ["Emotion on the Sleeve", "Order Within Visual Density", "Lettering Holds the Identity"],
+    dateConnection: "1987年8月3日，英国乐队 Def Leppard 发行第四张录音室专辑《Hysteria》。今天讨论的是这张专辑的具体封套，日期直接对应唱片发行。画面由叠合面孔、三角框、尖锐字标与高饱和线条构成，不能借另一张唱片的黑底棱镜图案来解释它。",
+    designerBio: "英国平面设计师安迪·艾尔菲克通过自己的公司 Satori 从事唱片视觉工作。该专辑的制作署名将插画、封面美术和设计归于他。设计师的工作需要把乐队名称、专辑主题和商业包装连在一起，使一张唱片在货架上有自己的面孔。\n\nSatori 是艾尔菲克自己的公司，唱片上的美术署名让个人作者与制作机构之间的关系可以被辨认。理解本作不必编造一套极简主义宣言，也不必将封面说成某件名作的改写。从实际图像出发，才看得见他怎样让拥挤元素仍然维持强烈的整体识别。",
+    story: "首先抓住视线的是面孔：放大的眼睛、张开的嘴和深色阴影形成不稳定的表情。它们被一个红黄相间的三角框圈住，脸部的曲线与几何边界交错。三角形在这里承担的是框架和方向感，并没有表现光线进入玻璃再折射成连续光谱的过程。\n\n**画面的密度受到几个清楚的层级约束。** 乐队名称位于顶部，尖锐字形与大三角的上端呼应；专辑名在底部以手写感笔触横过边界。中间的人脸提供情绪焦点，四周的蓝绿线条、点状符号与弧线则构成密集背景。\n\n红黄与蓝绿之间的冷热差异，使框架和字标向前跳出。黑色主要作为阴影与间隙，帮助高亮部分彼此分离，不能因此把整个封面称为黑底极简。眼睛会在字、脸与线条之间往返，躁动和紧张来自多层信息同时争取注意。\n\n专辑经历漫长制作，鼓手里克·艾伦也在受伤后重新发展演奏方式；这些背景可以帮助理解作品所处的情绪环境，却不能证明画中每个形状都对应某个真实事件。封套的具体贡献，是用可辨的字标与几何边界承托一幅不安的图像，使强烈表情仍属于同一张唱片。\n\n图片：Andie Airfix／Satori 封套美术；沿用原站封面复制图，复制来源与开放授权未核，未宣称公版。",
+    legacy: "• 以三角框将密集面孔与背景组织起来，为高强度图像提供稳定边界\n• 让乐队字标、专辑名称和中心肖像分别占据位置，使信息层级仍可辨认\n• 利用冷热色与明暗差异分离元素，显示复杂封面也需要具体的阅读秩序\n• 将专辑作为完整视觉对象延续传播，音乐背景与封套图像彼此联系但不互相替代\n• 为讨论八十年代唱片包装提供明确实例，评价应落在本作可见的图形关系上",
+    significance: "这张封套适合说明，密集并不必然等于失控。图像可以拥挤、尖锐甚至令人不安，只要观看者仍然能找到几个稳定的抓手。它的设计价值应从这些具体安排中讨论，而不需要用销量替代视觉分析。先认清眼前的脸、文字、颜色与边框，再联系音乐背景，能够让对一张流行唱片的理解更准确，也更有趣。",
+    dateConnection_en: "Def Leppard released Hysteria on 3 August 1987. The object here is its particular sleeve: overlapping faces, a triangular border, sharp lettering and dense coloured lines. It should not be described through another album’s prism-and-spectrum image.",
+    designerBio_en: "British graphic designer Andie Airfix worked through his company Satori. The album credits him with illustration, artwork and design. His task connected the band’s name and the album’s character to a distinctive package.\n\nSatori was Airfix’s own company, connecting the individual designer to the production credit. Neither an invented minimalist manifesto nor a supposed derivation from a different famous sleeve is needed to explain this work. Its visible organisation provides the evidence.",
+    story_en: "Large eyes, an open mouth and deep shadows produce an unsettled expression. A red-and-yellow triangle frames the faces, intersecting their curves. It acts as a boundary and directional device, not a depiction of optical refraction.\n\n**A few clear hierarchies hold the density together.** The pointed band name occupies the top; the handwritten-looking album title crosses the lower edge. The face supplies a centre while blue-green lines and small symbols crowd the surrounding space.\n\nWarm lettering and borders advance against the cooler background. Black separates bright elements and deepens the shadows. This is a densely layered composition, not a minimalist black field.\n\nThe album’s long production and Rick Allen’s return to playing after injury provide context. They do not prove that every shape illustrates a biographical event. The sleeve’s achievement can be discussed through its actual organisation: a stable identity around an unstable expression.\n\nImage: cover artwork by Andie Airfix / Satori. Existing site reproduction retained; its reproduction source and open permission remain unverified. No public-domain claim is made.",
+    legacy_en: "• Contained dense imagery within a recognisable triangular frame\n• Gave the band name, album title and face distinct roles\n• Used colour temperature and contrast to separate layers\n• Sustained an identifiable album image without reducing it to sales figures\n• Offered a concrete example for discussing 1980s record packaging",
+    significance_en: "Visual density need not mean a loss of control. A restless image can remain readable when it offers a few dependable anchors. Looking closely at faces, lettering, colours and borders gives a more useful account of this sleeve than borrowing the reputation or imagery of another work.",
   },
   {
     id: '347',
@@ -9254,55 +8912,29 @@ The image used here is Getty Museum's collection photograph by William Claxton f
     significance_en: `Monokini matters not because it asked people to wear less, but because it made subtraction into a design language. With only a few lines of black knit, Gernreich reorganised the relationship between body, gaze, and public rules. It is a reminder that fashion never merely decorates the body; when a cut is precise enough, it can expose an entire set of social habits.`,
   },
   {
-    id: '350',
-    date: '2026-08-09',
-    imageUrl: '/the-daily-object/images/netscape-navigator-1-22.png',
-    fullImageUrl: '/the-daily-object/images/full/netscape-navigator-1-22.png',
-    title: 'Netscape Navigator',
-    title_en: 'Netscape Navigator',
-    subtitle: 'Netscape Communications, 1994',
-    subtitle_en: 'Netscape Communications, 1994',
-    category: 'software' as const,
-    designer: 'Netscape Communications',
-    year: '1994',
-    tags: ['让互联网变得可用', '定义浏览器交互原型', '点燃网络商业时代'],
-    tags_en: ['Made the Web Usable', 'Defined Browser Interaction', 'Ignited the Internet Economy'],
-
-    dateConnection: `1995年8月9日，Netscape Communications 在纳斯达克上市。开盘前发行价从14美元上调至28美元，首日一度冲到75美元、收于58.25美元。这场轰动的上市让世界意识到：浏览器不只是技术人员的工具，它正在成为一扇通往大众互联网的门。`,
-    designerBio: `Netscape Communications 由 Marc Andreessen 与 Jim Clark 于1994年共同创立。Andreessen 曾参与开发 NCSA Mosaic——第一批真正把图文、链接和鼠标点击带给普通用户的图形浏览器；Clark 则看见了它走出大学实验室、成为大众产品的可能。两人聚集了一支极小而极快的团队，把这个想法做成了 Netscape Navigator。
-
-Navigator 的设计并非由一位单独署名的设计师完成，而是产品、工程与交互共同塑造的结果。这恰好是软件设计的本质：工具栏、地址栏、状态提示、超链接和加载反馈，各自都很普通；组合起来，却首次让非技术用户能直觉地在万维网中移动。`,
-    story: `1994年的网页并不缺少信息，缺少的是一个让人愿意进入的界面。拨号网络缓慢，页面由文字、图片和链接构成；如果软件要求人们理解协议、命令和下载过程，互联网就很难离开校园。Navigator 的关键贡献，是把复杂的网络行为压缩成少数可学习的动作：输入地址、点蓝色链接、按 Back 返回、看右上角的流星动画确认页面仍在加载。
-
-**它最聪明的设计，是没有要求用户等待。** Navigator 可以在文件尚未全部到达时，先把文字与图像逐步显示出来。今天这像是理所当然的性能策略；在低速调制解调器时代，它改变了人对“网页正在工作”的感受。内容先出现，等待便不再只是等待。
-
-这张 Navigator 1.22 的原始界面截图保存了那套早期语法：灰色窗口、成排的导航按钮、地址输入框、状态栏和左上角的 N 标志。它并不精致，却已建立了后来浏览器的骨架。浏览并非“打开一个文件”，而是沿着链接前进、退回、再次定位——一套让信息空间像现实空间一样可探索的交互模型。
-
-1995年8月9日的上市，把这种界面体验推入更大的文化叙事。Netscape 上市仅16个月后，首日市值就达到约29亿美元；“Netscape moment”也成为新产业突然被资本与公众同时看见的代称。随后与 Internet Explorer 的浏览器战争让 Navigator 失去领先地位，但它留下的前台逻辑、JavaScript 的技术遗产与 Mozilla 的开源血脉，仍在今天的网页里继续运作。`,
-    legacy: `• 将网页浏览从专业活动变成普通用户可学习的日常行为
-• 固化了地址栏、前进后退、超链接与加载反馈等浏览器交互原型
-• 通过渐进式渲染，让低速网络中的等待变成可见、可理解的过程
-• 推动 JavaScript 走向标准化，影响此后几乎所有现代网页的交互方式
-• 其上市成为互联网商业化的标志事件，并促成 Mozilla 与 Firefox 的开源传承`,
-    significance: `Netscape Navigator 的价值，不在于它是第一个浏览器，而在于它把一项网络技术做成了人人都敢打开的界面。好的软件设计往往不靠“解释技术”，而靠把技术的复杂性藏在可预测的动作之后。Navigator 让人们第一次真正感觉到：网络不是远处的机器，而是可以自己走进去的空间。`,
-
-    dateConnection_en: `On August 9, 1995, Netscape Communications went public on NASDAQ. Its offering price was raised from $14 to $28 before trading; the stock briefly reached $75 and closed at $58.25. The spectacular IPO told the world that a browser was no longer a specialist’s tool—it was becoming the public doorway to the internet.`,
-    designerBio_en: `Netscape Communications was founded in 1994 by Marc Andreessen and Jim Clark. Andreessen had helped create NCSA Mosaic, one of the first graphical browsers to bring text, images, links, and mouse clicks to ordinary users; Clark saw the opportunity to move that experience beyond a university lab and into a mass-market product. Together they assembled a small, fast-moving team and turned that premise into Netscape Navigator.
-
-Navigator was not the work of one credited designer. Its product, engineering, and interaction choices formed a whole—precisely the nature of software design. A toolbar, address field, status message, hyperlink, and loading indicator are individually unremarkable. Together they gave nontechnical people an intuitive way to move through the World Wide Web.`,
-    story_en: `The web of 1994 did not lack information; it lacked an interface people wanted to enter. Dial-up connections were slow, pages were mixtures of text, images, and links, and software that demanded an understanding of protocols, commands, and downloads would keep the internet inside campuses. Navigator compressed that complexity into a small set of learnable actions: type an address, click a blue link, press Back, and watch the animated N to know that a page was still arriving.
-
-**Its smartest decision was not making people wait.** Navigator could display text and images progressively before the whole file had arrived. That now feels like an ordinary performance technique; over dial-up modems, it changed the emotional experience of loading. Content appeared first, so waiting became evidence of progress rather than a blank interruption.
-
-This original screenshot of Navigator 1.22 preserves that early grammar: grey window chrome, a row of navigation controls, an address field, status bar, and the N mark at the upper left. It is not polished, but its skeleton is recognisable. Browsing was no longer “opening a file”; it was moving forward through links, stepping back, and locating yourself again—a model that made an information space navigable like a physical one.
-
-The August 9, 1995 IPO placed that interface inside a much larger cultural story. Only sixteen months after the company’s founding, Netscape’s first-day valuation reached roughly $2.9 billion; “Netscape moment” became shorthand for the public and capital markets simultaneously recognising a new industry. Navigator later lost its lead in the browser wars with Internet Explorer, but its front-end logic, JavaScript legacy, and Mozilla open-source lineage remain active in today’s web.`,
-    legacy_en: `• Turned web browsing from a specialist activity into an everyday, learnable behavior
-• Established browser interaction patterns including the address bar, Back/Forward, hyperlinks, and loading feedback
-• Made slow networks feel legible through progressive rendering
-• Helped move JavaScript toward standardisation, shaping interaction on nearly every modern web page
-• Its IPO became a landmark of internet commercialisation and seeded the open-source lineage of Mozilla and Firefox`,
-    significance_en: `Netscape Navigator matters not because it was the first browser, but because it turned network technology into an interface people felt confident opening. Strong software design does not explain every technical detail; it places complexity behind predictable actions. Navigator made people feel, for the first time, that the network was not a distant machine but a space they could enter and explore themselves.`,
+    id: "350",
+    date: "2026-08-09",
+    imageUrl: "/the-daily-object/images/netscape-navigator-1-22.png",
+    fullImageUrl: "/the-daily-object/images/full/netscape-navigator-1-22.png",
+    title: "Netscape Navigator",
+    title_en: "Netscape Navigator",
+    subtitle: "Netscape Communications, 1994",
+    subtitle_en: "Netscape Communications, 1994",
+    category: "software" as const,
+    designer: "Netscape Communications",
+    year: "1994",
+    tags: ["让互联网变得可用", "定义浏览器交互原型", "点燃网络商业时代"],
+    tags_en: ["Made the Web Usable", "Defined Browser Interaction", "Ignited the Internet Economy"],
+    dateConnection: "1995年8月9日，Netscape Communications 在纳斯达克上市。开盘前发行价从14美元上调至28美元，首日一度冲到75美元、收于58.25美元。这场轰动的上市让世界意识到：浏览器不只是技术人员的工具，它正在成为一扇通往大众互联网的门。",
+    designerBio: "Netscape Communications 由 Marc Andreessen 与 Jim Clark 于1994年共同创立。Andreessen 曾参与开发 NCSA Mosaic，第一批真正把图文、链接和鼠标点击带给普通用户的图形浏览器；Clark 则看见了它走出大学实验室、成为大众产品的可能。两人聚集了一支极小而极快的团队，把这个想法做成了 Netscape Navigator。\n\nNavigator 的设计并非由一位单独署名的设计师完成，而是产品、工程与交互共同塑造的结果。这恰好是软件设计的本质：工具栏、地址栏、状态提示、超链接和加载反馈，各自都很普通；组合起来，却首次让非技术用户能直觉地在万维网中移动。",
+    story: "1994年的网页并不缺少信息，缺少的是一个让人愿意进入的界面。拨号网络缓慢，页面由文字、图片和链接构成；如果软件要求人们理解协议、命令和下载过程，互联网就很难离开校园。Navigator 的关键贡献，是把复杂的网络行为压缩成少数可学习的动作：输入地址、点蓝色链接、按 Back 返回、看右上角的流星动画确认页面仍在加载。\n\n**它最聪明的设计，是没有要求用户等待。** Navigator 可以在文件尚未全部到达时，先把文字与图像逐步显示出来。今天这像是理所当然的性能策略；在低速调制解调器时代，它改变了人对“网页正在工作”的感受。内容先出现，等待便不再只是等待。\n\n这张 Navigator 1.22 的后期宿主环境截图保存了那套早期语法：灰色窗口、成排的导航按钮、地址输入框、状态栏和左上角的 N 标志。它并不精致，却已建立了后来浏览器的骨架。浏览并非“打开一个文件”，而是沿着链接前进、退回、再次定位，一套让信息空间像现实空间一样可探索的交互模型。\n\n1995年8月9日的上市，把这种界面体验推入更大的文化叙事。Netscape 上市仅16个月后，首日市值就达到约29亿美元；“Netscape moment”也成为新产业突然被资本与公众同时看见的代称。随后与 Internet Explorer 的浏览器战争让 Navigator 失去领先地位，但它留下的前台逻辑、JavaScript 的技术遗产与 Mozilla 的开源血脉，仍在今天的网页里继续运作。\n\n图中关于窗口标示版本一点二二及一九九四至一九九五年版权，外层窗口边框来自后期的宿主环境，宿主的确切版本未核定。它可以展示早期导航控件，却不是一九九四年首发当天的原生桌面截图；八月九日所纪念的是公司上市。\n\n图片：沿用原站存图，摄影或复制者及开放授权未核；本批未新增该图的使用许可。",
+    legacy: "• 将网页浏览从专业活动变成普通用户可学习的日常行为\n• 固化了地址栏、前进后退、超链接与加载反馈等浏览器交互原型\n• 通过渐进式渲染，让低速网络中的等待变成可见、可理解的过程\n• 推动 JavaScript 走向标准化，影响此后几乎所有现代网页的交互方式\n• 其上市成为互联网商业化的标志事件，并促成 Mozilla 与 Firefox 的开源传承",
+    significance: "Netscape Navigator 的价值，不在于它是第一个浏览器，而在于它把一项网络技术做成了人人都敢打开的界面。好的软件设计往往不靠“解释技术”，而靠把技术的复杂性藏在可预测的动作之后。Navigator 让人们第一次真正感觉到：网络不是远处的机器，而是可以自己走进去的空间。",
+    dateConnection_en: "On August 9, 1995, Netscape Communications went public on NASDAQ. Its offering price was raised from $14 to $28 before trading; the stock briefly reached $75 and closed at $58.25. The spectacular IPO told the world that a browser was no longer a specialist’s tool, it was becoming the public doorway to the internet.",
+    designerBio_en: "Netscape Communications was founded in 1994 by Marc Andreessen and Jim Clark. Andreessen had helped create NCSA Mosaic, one of the first graphical browsers to bring text, images, links, and mouse clicks to ordinary users; Clark saw the opportunity to move that experience beyond a university lab and into a mass-market product. Together they assembled a small, fast-moving team and turned that premise into Netscape Navigator.\n\nNavigator was not the work of one credited designer. Its product, engineering, and interaction choices formed a whole, precisely the nature of software design. A toolbar, address field, status message, hyperlink, and loading indicator are individually unremarkable. Together they gave nontechnical people an intuitive way to move through the World Wide Web.",
+    story_en: "The web of 1994 did not lack information; it lacked an interface people wanted to enter. Dial-up connections were slow, pages were mixtures of text, images, and links, and software that demanded an understanding of protocols, commands, and downloads would keep the internet inside campuses. Navigator compressed that complexity into a small set of learnable actions: type an address, click a blue link, press Back, and watch the animated N to know that a page was still arriving.\n\n**Its smartest decision was not making people wait.** Navigator could display text and images progressively before the whole file had arrived. That now feels like an ordinary performance technique; over dial-up modems, it changed the emotional experience of loading. Content appeared first, so waiting became evidence of progress rather than a blank interruption.\n\nThis screenshot of Navigator 1.22 in a later host environment preserves that early grammar: grey window chrome, a row of navigation controls, an address field, status bar, and the N mark at the upper left. It is not polished, but its skeleton is recognisable. Browsing was no longer “opening a file”; it was moving forward through links, stepping back, and locating yourself again, a model that made an information space navigable like a physical one.\n\nThe August 9, 1995 IPO placed that interface inside a much larger cultural story. Only sixteen months after the company’s founding, Netscape’s first-day valuation reached roughly $2.9 billion; “Netscape moment” became shorthand for the public and capital markets simultaneously recognising a new industry. Navigator later lost its lead in the browser wars with Internet Explorer, but its front-end logic, JavaScript legacy, and Mozilla open-source lineage remain active in today’s web.\n\nThe About window identifies Navigator 1.22 and copyright years 1994–1995. The surrounding window decorations belong to a later host environment whose exact version has not been established. This is not a native desktop capture from the 1994 launch; 9 August marks the company’s IPO.\n\nImage: existing site file retained. Photographer or reproducer and open permission remain unverified; this batch does not establish a new license for it.",
+    legacy_en: "• Turned web browsing from a specialist activity into an everyday, learnable behavior\n• Established browser interaction patterns including the address bar, Back/Forward, hyperlinks, and loading feedback\n• Made slow networks feel legible through progressive rendering\n• Helped move JavaScript toward standardisation, shaping interaction on nearly every modern web page\n• Its IPO became a landmark of internet commercialisation and seeded the open-source lineage of Mozilla and Firefox",
+    significance_en: "Netscape Navigator matters not because it was the first browser, but because it turned network technology into an interface people felt confident opening. Strong software design does not explain every technical detail; it places complexity behind predictable actions. Navigator made people feel, for the first time, that the network was not a distant machine but a space they could enter and explore themselves.",
   },
   {
     id: '351',
@@ -9353,55 +8985,29 @@ Sales were not instantly explosive. In 1957, Buddy Holly and the Crickets played
   },
 
   {
-    id: '352',
-    date: '2026-08-11',
-    imageUrl: '/the-daily-object/images/hanae-mori-floral-dress.jpg',
-    fullImageUrl: '/the-daily-object/images/full/hanae-mori-floral-dress.jpg',
-    title: '森英惠花卉印花礼服',
-    title_en: 'Hanae Mori Floral-Print Dress',
-    subtitle: '森英惠, 约1970年代',
-    subtitle_en: 'Hanae Mori, c. 1970s',
-    category: 'fashion' as const,
-    designer: '森英惠',
-    year: 'c. 1970s',
-    tags: ['首位巴黎亚洲高定', '让和风走向世界', '定义日式优雅'],
-    tags_en: ['First Asian Paris Couturier', 'Took Japanese Style Global', 'Defined Japanese Elegance'],
-
-    dateConnection: `2022年8月11日，森英惠在东京去世，享年96岁。她是首位成为巴黎高级时装公会正式会员的亚洲设计师；这件花卉印花礼服，凝结了她最持久的设计命题：让日本的图案、面料和工艺以当代时装的方式被世界看见。`,
-    designerBio: `森英惠（1926—2022）是日本战后时装史最重要的开路者之一。她1951年在东京开设工作室，最初为电影设计服装；镜头训练让她很早就理解，一件衣服不只要在近处精致，也要在运动、光线与远处的视线中成立。
-
-1965年，她以“East Meets West”系列在纽约亮相，随后把事业带到巴黎。1977年，森英惠成为首位获巴黎高级时装公会正式接纳的亚洲设计师。她没有把“日本性”做成异国情调的装饰，而是把和服织物、花卉纹样、层叠与柔软的线条，翻译成能进入现代衣橱的廓形。蝴蝶后来成为她最广为人知的签名，因此她也被称为“Madame Butterfly”。`,
-    story: `这件深洋红色聚酯针织礼服，直接展示了森英惠最有力量的一种处理方式：让图案承担空间感。白色与浅粉色的花朵、枝叶和蝴蝶散布在大面积的浓色底上；它们并非像一块平面的布料那样被动重复，而是随着衣身的收放、裙摆的长度和人体的移动，形成一座轻盈的花园。
-
-**森英惠真正改变的，是“传统元素该如何进入国际时装”的语法。** 她不照搬和服的形制，也不把东方纹样贴在西式礼服上当标签。相反，她先选择适合现代身体活动的柔软针织，再让带有日本绘画感的自然图案占据视觉中心。于是服装既有巴黎高级定制的精致与戏剧性，也保留了日本审美中对季节、留白与细部节奏的敏感。
-
-这份平衡来自她对服装功能的长期理解。森英惠既为电影设计过数百套戏服，也为日本航空连续设计三代乘务员制服；她知道服装必须被穿着、被观看，也必须在公共生活中清晰传达身份。到了高级定制，她把这种“可见而不僵硬”的能力推得更远：图案足够醒目，轮廓却不靠繁复结构压迫身体。
-
-本页采用密苏里历史学会收藏的专业藏品原图。画面直接呈现该件森英惠花卉与蝴蝶印花礼服本体：深洋红色针织底、浅色花朵和飞蝶图案、完整裙身都清晰可见；不是展览现场或游客照片。`,
-    legacy: `• 1977年成为首位加入巴黎高级时装公会的亚洲设计师，改写了高级定制的地理边界
-• 让日本的织物、纹样与工艺以现代时装语言进入纽约、巴黎和全球市场
-• 以蝴蝶、花卉和流动廓形建立可被一眼辨认的品牌视觉语言
-• 从电影服装到航空制服，再到奥运代表团服饰，证明时装设计能跨越银幕、服务与国家形象
-• 为后来进入国际时装体系的日本设计师打开了现实路径`,
-    significance: `森英惠的价值不只是“把东方带到西方”。更准确地说，她拒绝在两者之间二选一：衣服可以拥有日本的季节感和工艺记忆，也可以服务于现代女性的移动、工作和公开亮相。这件礼服的花与蝶之所以仍显得轻，而不只是“装饰”，正因为它们和衣服的结构、身体的动作一起工作。她把文化身份做成了一种穿得出去的设计能力。`,
-
-    dateConnection_en: `Hanae Mori died in Tokyo on August 11, 2022, aged 96. She was the first Asian designer admitted as a full member of the Paris haute-couture syndicate. This floral-print dress concentrates her enduring proposition: Japanese pattern, material, and craft could be seen by the world through contemporary fashion.`,
-    designerBio_en: `Hanae Mori (1926–2022) was one of postwar Japan’s essential fashion pioneers. She opened her Tokyo atelier in 1951 and first designed costumes for film. That training taught her that a garment must work not only up close, but in motion, under light, and at a distance.
-
-In 1965, she introduced her “East Meets West” collection in New York before taking her work to Paris. In 1977, Mori became the first Asian designer admitted as a full member of the Paris haute-couture syndicate. Rather than treating Japan as exotic decoration, she translated kimono textiles, floral motifs, layering, and soft line into silhouettes that could live in a modern wardrobe. The butterfly became her best-known signature, earning her the name “Madame Butterfly.”`,
-    story_en: `This deep-magenta polyester-knit dress shows one of Mori’s strongest design moves: pattern creates space. White and pale-pink flowers, foliage, and butterflies scatter across a saturated ground. They do not repeat passively like a flat textile; through the garment’s shaping, length, and movement around a body, they become a light, wearable garden.
-
-**What Mori changed was the grammar through which traditional elements enter international fashion.** She did not copy the kimono’s form, nor attach “Eastern” pattern to a Western dress as a label. Instead, she chose a supple knit that supports a modern body in motion, then gave the visual centre to natural motifs with the feeling of Japanese painting. The result carries both the precision and theatre of Paris couture and a Japanese sensitivity to season, interval, and detail.
-
-That balance came from a long understanding of clothing in use. Mori designed hundreds of film costumes and three generations of Japan Airlines flight-attendant uniforms; she knew clothes had to be worn and seen, while communicating identity clearly in public. In couture, she extended that ability: the pattern is vivid, but the silhouette does not trap the body in unnecessary structure.
-
-The image used here is a professional collection photograph from the Missouri Historical Society. It directly shows this Hanae Mori garment—the deep-magenta knit ground, pale flowers, butterflies, and full skirt are clearly visible—not an exhibition or visitor photograph.`,
-    legacy_en: `• Became the first Asian designer admitted to the Paris haute-couture syndicate in 1977, expanding couture’s geographic boundaries
-• Brought Japanese textiles, motifs, and craft into New York, Paris, and global markets through a modern fashion language
-• Built a recognisable visual vocabulary through butterflies, flowers, and fluid silhouettes
-• Moved between film costume, airline uniform, and Olympic delegation dress, showing fashion design can shape screen, service, and national identity
-• Opened a practical path into the international fashion system for later Japanese designers`,
-    significance_en: `Mori’s importance is not merely that she “brought East to West.” More precisely, she refused the choice between them. A garment could hold Japan’s sense of season and craft memory while serving a modern woman’s movement, work, and public presence. The flowers and butterflies on this dress still feel light rather than merely decorative because they work with the garment’s structure and the body’s motion. Mori made cultural identity into a wearable design capability.`,
+    id: "352",
+    date: "2026-08-11",
+    imageUrl: "/the-daily-object/images/apple-ii-1977-lit-configuration-c.png",
+    fullImageUrl: "/the-daily-object/images/full/apple-ii-1977-lit-configuration-c.png",
+    title: "Apple II：可以走进家庭的电脑",
+    title_en: "Apple II: A Computer Ready for the Home",
+    subtitle: "Steve Wozniak, Jerry Manock & Apple，1977",
+    subtitle_en: "Steve Wozniak, Jerry Manock & Apple, 1977",
+    category: "industrial" as const,
+    designer: "Steve Wozniak, Jerry Manock & Apple",
+    year: "1977",
+    tags: ["把电路装进日常", "为扩展留下空间", "让个人计算可见"],
+    tags_en: ["Computing in an Everyday Case", "Room to Expand", "Personal Computing Made Tangible"],
+    dateConnection: "1950年8月11日，史蒂夫·沃兹尼亚克出生于加利福尼亚州。今天借这位核心开发者的生日，观看一九七七年推出的初代 Apple II。它与后来的增强版、二代扩展型号并不相同；生日提供人物关联，并不意味着这台电脑在八月十一日发布。",
+    designerBio: "沃兹尼亚克擅长用较少的器件完成复杂功能。彩色显示、声音、键盘与扩展能力共同参与了这台机器的工程设计。他的兴趣也包括游戏与个人实验，电脑因此没有被限定为企业后台的计算设备，而被放到个人可以操作和探索的位置。\n\n产品的外壳由杰里·马诺克参与设计，史蒂夫·乔布斯推动将整机包装成容易接近的商品。工程、工业造型与商业判断在这里相遇。浅色塑料外壳与内置键盘让电脑有了完整外观，而内部的扩展槽又提醒使用者：这件商品仍可以被打开、添加功能并长期使用。",
+    story: "早期个人计算机常以电路板或需要自行装配的设备出现。Apple II 把主要部件装进一只楔形外壳，键盘成为机身的一部分。使用者看见的入口从密集电路变成排列清楚的按键，外部显示器则被放在机身后上方，构成可坐下来工作的桌面关系。\n\n**外壳让机器容易靠近，扩展结构让它不必很快被用完。** 顶盖下的插槽允许添加接口和功能卡。这种安排把两种需求放在一起：初次使用者需要明确、稳定的整体，熟悉机器的人又希望能够改变它。\n\n它能够输出彩色图像，但实际配置并非人人相同。家庭可以接电视，用户也会选择单色显示器；程序起初可以借磁带保存，磁盘系统随后扩展了用途。照片中的显示和存储设备因此属于某种配置，不能都当作一九七七年主机出厂时必定附带的部件。\n\n后来出现的电子表格等软件，让个人电脑进入更广泛的实际工作。这里需要把软件的贡献与硬件的设计分开：外壳没有独自发明新的工作方法，却提供了一个能让程序、外设与使用者持续相遇的平台。长期价值来自这些部分能够一起成长。\n\n图为二〇一九年拍摄的一九七七年典型配置，包括九英寸单色显示器、拨轮与 RQ-309DS 磁带机；亮屏上的维基图样属于后期演示。\n\n图片：FozzTexx；[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)；[来源](https://commons.wikimedia.org/wiki/File:Apple_II_typical_configuration_1977.png)。从下载源缩放/PNG优化（必要时256色量化）。 展示衍生版沿用同一许可。",
+    legacy: "• 将键盘与主机组织为完整产品，使个人电脑从裸露电路走向日常桌面\n• 通过内部扩展槽保留改进空间，让购买整机与继续探索能够并存\n• 把显示、输入与存储接成可以理解的系统，而不是孤立展示计算能力\n• 以软件和外设的持续加入扩大使用范围，延长同一硬件平台的生命\n• 工程与工业造型共同塑造亲近感，说明产品的完整性不只取决于外壳",
+    significance: "Apple II 的设计值得记住，是因为它同时考虑了开始与以后。一个人第一次坐到机器前，需要清楚的入口；几个月后想做更多事情，又需要继续发展的空间。完整与开放在同一件产品里互相支撑。今天评价设备时，除了看初次上手是否轻松，也可以追问：当使用者学会更多，它是否仍然愿意跟着改变？",
+    dateConnection_en: "Steve Wozniak was born in California on 11 August 1950. His birthday introduces the original Apple II of 1977, not a later Apple II-family model or an August product launch.",
+    designerBio_en: "Wozniak combined display, sound, input and expansion capabilities with economical circuitry. Games and experimentation were part of his idea of personal computing.\n\nJerry Manock contributed the industrial design, while Steve Jobs pushed the product towards a complete, approachable package. The plastic enclosure and keyboard made a coherent object; internal slots left room for people to develop its capabilities.",
+    story_en: "The wedge-shaped case replaced the first encounter with exposed circuitry with an organised keyboard. A separate display completed the working arrangement on a desk.\n\n**A finished enclosure made the computer approachable; expansion kept it useful.** Slots beneath the lid allowed interfaces and additional functions to be fitted. Beginners could start with a stable whole, while experienced users could alter it.\n\nColour output did not mean every owner used the same display. Televisions and monochrome monitors were both possible. Cassette storage preceded the later disk system. A photograph of one configuration should not be read as a list of everything supplied with the original computer.\n\nLater software, including spreadsheets, broadened its practical role. Those applications were distinct achievements, supported by a platform on which hardware, peripherals and users could continue to meet.\n\nThe 2019 photograph assembles a typical 1977 configuration with a nine-inch monochrome monitor, paddles and RQ-309DS cassette recorder. The Wikipedia image on screen is a later demonstration.\n\nImage: FozzTexx; [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); [source](https://commons.wikimedia.org/wiki/File:Apple_II_typical_configuration_1977.png). display resized/recompressed from the downloaded source. The display derivative is offered under the same license.",
+    legacy_en: "• Organised keyboard and computer into an approachable desktop product\n• Kept expansion available within a finished enclosure\n• Connected input, display and storage into an understandable system\n• Supported continuing software and peripheral development\n• Combined engineering and industrial design in the experience of the product",
+    significance_en: "The Apple II considered both the first encounter and what might come later. A beginner needs a clear entrance; a growing user needs room to explore. Its lasting lesson is the value of making completeness and openness work together.",
   },
 
   {
@@ -9610,214 +9216,106 @@ The image used here is an original-poster file provided through Wikimedia Common
     significance_en: `What designers can keep returning to in this poster is that it does not treat peace as a slogan; the image feels peaceful before it says the word. Bird, guitar, ground, and saturated colour blocks need no surplus explanation, yet together hold music, idealism, and the energy of a temporary gathering. Skolnick was not simply asking how to make an attractive poster. He was asking how a stranger could immediately understand what they were being invited to join. When a visual sign delivers information and feeling at the same time, it can outlive the event it advertised.`,
   },
   {
-    id: '357',
-    date: '2026-08-16',
-    imageUrl: '/the-daily-object/images/cyprus-flag.png',
-    fullImageUrl: '/the-daily-object/images/full/cyprus-flag.png',
-    title: '塞浦路斯国旗',
-    title_en: 'Flag of Cyprus',
-    subtitle: 'İsmet Güney, 1960',
-    subtitle_en: 'İsmet Güney, 1960',
-    category: 'graphic' as const,
-    designer: 'İsmet Güney（伊斯梅特·居内伊）',
-    year: '1960',
-    tags: ['和平国家符号', '拒绝阵营色彩', '地图入旗先例'],
-    tags_en: ['A National Symbol of Peace', 'Rejected Bloc Colours', 'Pioneered Map-on-Flag Design'],
-
-    dateConnection: `1960年8月16日，塞浦路斯共和国国旗正式启用。新独立国家没有沿用殖民旗帜，也没有选择希腊的十字或土耳其的新月；土耳其裔塞浦路斯艺术家 İsmet Güney 的方案，把岛屿轮廓、铜色和两枝橄榄枝放在白底上，试图让一面旗先说出和平。`,
-    designerBio: `İsmet Güney（1923—2009）是出生于利马索尔的土耳其裔塞浦路斯艺术家与教师。1960年，塞浦路斯即将结束英国殖民统治，新共和国需要一套不属于任何一方阵营的国家标识。宪制语境本身就为设计设下极不寻常的限制：旗帜不能使用蓝色或红色，也不能出现十字或新月——这些都是希腊与土耳其最强烈的视觉符号。
-
-Güney 参加了国旗征集。他没有用抽象纹样绕开冲突，而是把“塞浦路斯本身”置于中心：岛的地图以铜橙色浮在白底上，下面是两枝橄榄枝。方案由总统马卡里奥斯三世与副总统法齐尔·屈楚克选定，1960年8月16日随共和国成立而启用。`,
-    story: `多数国旗依靠条纹、星形、徽章或历史武器建立身份；塞浦路斯旗却做了一个大胆而朴素的选择：**把整个岛直接画在旗面上。** 铜橙色来自当地著名的铜矿，也呼应“Cyprus”一名常被联系到的铜；两枝橄榄枝则指向希腊裔与土耳其裔社区之间的和平愿望。白底不承担阵营色彩，给这些符号留出安静而清晰的空间。
-
-它的现代感来自克制。地图、枝叶与留白没有被做成复杂的纹章，色彩也只有白、铜橙与橄榄绿。远看时，岛的轮廓先被读到；近看时，枝叶才补上“和平”这层意义。这个信息顺序很像一套有效的视觉识别：先确认“我们是谁”，再说明“我们希望如何共同存在”。
-
-当然，设计并不能解决政治现实。1963年后两大社群发生分离与冲突，岛屿至今仍处于分治状态。这反而让这面旗值得被认真看待：它不是一张已经兑现的和平证明，而是一个把和平写进公共图像的承诺。2006年，官方微调了地图、枝叶、颜色和比例；但铜色岛屿、两枝橄榄枝和白色背景的核心关系始终未变。
-
-本页使用的是 Wikimedia Commons 的国旗原始矢量图导出文件，直接展示 Güney 设计的旗面本体：铜色塞浦路斯地图与两枝橄榄枝。不是飘扬中的游客照、纪念品、展览装置或氛围图，因此与标题、故事和 graphic 分类完全一致。`,
-    legacy: `• 以“中立限制”推动视觉创新，避开十字、新月与两大阵营的主导色彩
-• 让地理轮廓成为主识别，成为最著名的地图入旗国家符号之一
-• 用铜、橄榄枝和白底把资源、土地与和平组织成清晰的三色系统
-• 证明公共视觉身份可以不靠武器与权力象征，也能表达国家归属
-• 长期成为讨论分裂、和解与设计伦理时的重要案例`,
-    significance: `塞浦路斯国旗提醒我们，设计有时不是替一个已经稳定的身份“包装”，而是在分歧最尖锐的地方，为共同体提出一种可见的想象。Güney 没有用一个更强势的符号盖过另一方，而是把所有人共享的土地放到中央。它的历史并不浪漫，甚至因为现实未能完成它的愿望而更显沉重；但也正因此，这个简洁的旗面证明了视觉设计可以把价值观说得很明确：先看见共同拥有的东西，再谈彼此的差异。`,
-
-    dateConnection_en: `On August 16, 1960, the flag of the Republic of Cyprus was formally adopted. The new independent state neither retained a colonial ensign nor chose Greece’s cross or Turkey’s crescent. Turkish Cypriot artist İsmet Güney placed the island’s outline, copper colour, and two olive branches on a white field in an attempt to make a flag speak peace first.`,
-    designerBio_en: `İsmet Güney (1923–2009) was a Turkish Cypriot artist and teacher born in Limassol. In 1960, as Cyprus approached the end of British colonial rule, the new republic needed a national identity that did not belong to either community’s political camp. The constitutional setting created unusually direct design constraints: the flag could not use blue or red, and could not contain a cross or crescent—the strongest visual signs of Greece and Turkey.
-
-Güney entered the flag competition. Rather than avoiding conflict with an abstract motif, he put Cyprus itself at the centre: a copper-orange island map on white, with two olive branches below. President Makarios III and Vice President Fazıl Küçük selected the proposal, and it came into use with the republic on August 16, 1960.`,
-    story_en: `Most national flags build identity through stripes, stars, heraldry, or historic weapons. Cyprus made a bold and unusually direct choice: **it placed the entire island on the flag.** The copper-orange map refers to Cyprus’s celebrated copper deposits and to the commonly proposed connection between the island’s name and copper; the olive branches express a hope of peace between Greek and Turkish Cypriot communities. The white field carries no bloc colour, leaving those elements calm and legible.
-
-Its modernity comes from restraint. Map, branches, and negative space are not turned into elaborate heraldry; the palette contains only white, copper orange, and olive green. From a distance, the island outline reads first. Up close, the branches add the proposition of peace. That sequence resembles an effective identity system: establish who we are, then say how we hope to exist together.
-
-Design could not settle political reality. The communities separated amid violence after 1963, and the island remains divided. That makes this flag more—not less—worthy of attention. It is not proof that peace has been achieved, but a public image that makes a promise of peace. In 2006, the official design refined the map, branches, colours, and proportion; its essential relationship of copper island, olive branches, and white ground remained intact.
-
-The image used here is a direct export of the original flag vector file from Wikimedia Commons. It shows Güney’s flag itself—the copper Cyprus map and two olive branches—not a tourist photograph, souvenir, exhibition installation, or atmosphere shot. It therefore precisely matches the title, story, and graphic category.`,
-    legacy_en: `• Turned neutral restrictions into visual invention by avoiding crosses, crescents, and the dominant colours of both political camps
-• Made geography the primary identifier, becoming one of the best-known national symbols to place a map on a flag
-• Organised land, resource, and peace into a precise system of copper, olive, and white
-• Demonstrated that public visual identity can express belonging without weapons or symbols of power
-• Remains an essential case for discussions of division, reconciliation, and design ethics`,
-    significance_en: `The flag of Cyprus reminds us that design does not always package an identity that is already stable. Sometimes, at the point of sharpest disagreement, it proposes a visible imagination of community. Güney did not place a more forceful sign over another; he put the land everyone shares at the centre. Its history is not romantic, and its unfulfilled promise makes it more moving. This spare flag argues clearly for a design principle: see what is shared before rehearsing what divides us.`,
+    id: "357",
+    date: "2026-08-16",
+    imageUrl: "/the-daily-object/images/cyprus-flag.png",
+    fullImageUrl: "/the-daily-object/images/full/cyprus-flag.png",
+    title: "塞浦路斯国旗",
+    title_en: "Flag of Cyprus",
+    subtitle: "İsmet Güney, 1960",
+    subtitle_en: "İsmet Güney, 1960",
+    category: "graphic" as const,
+    designer: "İsmet Güney（伊斯梅特·居内伊）",
+    year: "1960",
+    tags: ["和平国家符号", "拒绝阵营色彩", "地图入旗先例"],
+    tags_en: ["A National Symbol of Peace", "Rejected Bloc Colours", "Pioneered Map-on-Flag Design"],
+    dateConnection: "1960年8月16日，塞浦路斯共和国国旗正式启用。新独立国家没有沿用殖民旗帜，也没有选择希腊的十字或土耳其的新月；土耳其裔塞浦路斯艺术家 İsmet Güney 的方案，把岛屿轮廓、铜色和两枝橄榄枝放在白底上，试图让一面旗先说出和平。",
+    designerBio: "İsmet Güney（1923–2009）是出生于利马索尔的土耳其裔塞浦路斯艺术家与教师。1960年，塞浦路斯即将结束英国殖民统治，新共和国需要一套不属于任何一方阵营的国家标识。宪制语境本身就为设计设下极不寻常的限制：旗帜不能使用蓝色或红色，也不能出现十字或新月，这些都是希腊与土耳其最强烈的视觉符号。\n\nGüney 参加了国旗征集。他没有用抽象纹样绕开冲突，而是把“塞浦路斯本身”置于中心：岛的地图以铜橙色浮在白底上，下面是两枝橄榄枝。方案由总统马卡里奥斯三世与副总统法齐尔·屈楚克选定，1960年8月16日随共和国成立而启用。",
+    story: "多数国旗依靠条纹、星形、徽章或历史武器建立身份；塞浦路斯旗却做了一个大胆而朴素的选择：**把整个岛直接画在旗面上。** 铜橙色来自当地著名的铜矿，也呼应“Cyprus”一名常被联系到的铜；两枝橄榄枝则指向希腊裔与土耳其裔社区之间的和平愿望。白底不承担阵营色彩，给这些符号留出安静而清晰的空间。\n\n它的现代感来自克制。地图、枝叶与留白没有被做成复杂的纹章，色彩也只有白、铜橙与橄榄绿。远看时，岛的轮廓先被读到；近看时，枝叶才补上“和平”这层意义。这个信息顺序很像一套有效的视觉识别：先确认“我们是谁”，再说明“我们希望如何共同存在”。\n\n当然，设计并不能解决政治现实。1963年后两大社群发生分离与冲突，岛屿至今仍处于分治状态。这反而让这面旗值得被认真看待：它不是一张已经兑现的和平证明，而是一个把和平写进公共图像的承诺。2006年，官方微调了地图、枝叶、颜色和比例；但铜色岛屿、两枝橄榄枝和白色背景的核心关系始终未变。\n\n图示为塞浦路斯国旗的平面图版，用来辨认岛屿轮廓、铜色与橄榄枝。它不是一九六〇年启用仪式的照片，也不能仅凭图像推断某面历史实物旗的制造日期。这里保留启用日与公共识别的关联，不把图版日期当作国旗诞生日期。\n\n图片：沿用原站存图，摄影或复制者及开放授权未核；本批未新增该图的使用许可。",
+    legacy: "• 以“中立限制”推动视觉创新，避开十字、新月与两大阵营的主导色彩\n• 让地理轮廓成为主识别，成为最著名的地图入旗国家符号之一\n• 用铜、橄榄枝和白底把资源、土地与和平组织成清晰的三色系统\n• 证明公共视觉身份可以不靠武器与权力象征，也能表达国家归属\n• 长期成为讨论分裂、和解与设计伦理时的重要案例",
+    significance: "塞浦路斯国旗提醒我们，设计有时不是替一个已经稳定的身份“包装”，而是在分歧最尖锐的地方，为共同体提出一种可见的想象。Güney 没有用一个更强势的符号盖过另一方，而是把所有人共享的土地放到中央。它的历史并不浪漫，甚至因为现实未能完成它的愿望而更显沉重；但也正因此，这个简洁的旗面证明了视觉设计可以把价值观说得很明确：先看见共同拥有的东西，再谈彼此的差异。",
+    dateConnection_en: "On August 16, 1960, the flag of the Republic of Cyprus was formally adopted. The new independent state neither retained a colonial ensign nor chose Greece’s cross or Turkey’s crescent. Turkish Cypriot artist İsmet Güney placed the island’s outline, copper colour, and two olive branches on a white field in an attempt to make a flag speak peace first.",
+    designerBio_en: "İsmet Güney (1923–2009) was a Turkish Cypriot artist and teacher born in Limassol. In 1960, as Cyprus approached the end of British colonial rule, the new republic needed a national identity that did not belong to either community’s political camp. The constitutional setting created unusually direct design constraints: the flag could not use blue or red, and could not contain a cross or crescent, the strongest visual signs of Greece and Turkey.\n\nGüney entered the flag competition. Rather than avoiding conflict with an abstract motif, he put Cyprus itself at the centre: a copper-orange island map on white, with two olive branches below. President Makarios III and Vice President Fazıl Küçük selected the proposal, and it came into use with the republic on August 16, 1960.",
+    story_en: "Most national flags build identity through stripes, stars, heraldry, or historic weapons. Cyprus made a bold and unusually direct choice: **it placed the entire island on the flag.** The copper-orange map refers to Cyprus’s celebrated copper deposits and to the commonly proposed connection between the island’s name and copper; the olive branches express a hope of peace between Greek and Turkish Cypriot communities. The white field carries no bloc colour, leaving those elements calm and legible.\n\nIts modernity comes from restraint. Map, branches, and negative space are not turned into elaborate heraldry; the palette contains only white, copper orange, and olive green. From a distance, the island outline reads first. Up close, the branches add the proposition of peace. That sequence resembles an effective identity system: establish who we are, then say how we hope to exist together.\n\nDesign could not settle political reality. The communities separated amid violence after 1963, and the island remains divided. That makes this flag more, not less, worthy of attention. It is not proof that peace has been achieved, but a public image that makes a promise of peace. In 2006, the official design refined the map, branches, colours, and proportion; its essential relationship of copper island, olive branches, and white ground remained intact.\n\nThe image is a flat rendering of the Cyprus flag, showing the island, copper colour and olive branches. It is not a photograph of the 1960 adoption ceremony or evidence for the manufacture of a historic flag. Adoption and the date of a particular rendering remain distinct.\n\nImage: existing site file retained. Photographer or reproducer and open permission remain unverified; this batch does not establish a new license for it.",
+    legacy_en: "• Turned neutral restrictions into visual invention by avoiding crosses, crescents, and the dominant colours of both political camps\n• Made geography the primary identifier, becoming one of the best-known national symbols to place a map on a flag\n• Organised land, resource, and peace into a precise system of copper, olive, and white\n• Demonstrated that public visual identity can express belonging without weapons or symbols of power\n• Remains an essential case for discussions of division, reconciliation, and design ethics",
+    significance_en: "The flag of Cyprus reminds us that design does not always package an identity that is already stable. Sometimes, at the point of sharpest disagreement, it proposes a visible imagination of community. Güney did not place a more forceful sign over another; he put the land everyone shares at the centre. Its history is not romantic, and its unfulfilled promise makes it more moving. This spare flag argues clearly for a design principle: see what is shared before rehearsing what divides us.",
   },
   {
-    id: '358',
-    date: '2026-08-17',
-    imageUrl: '/the-daily-object/images/barcelona-pavilion.jpg',
-    fullImageUrl: '/the-daily-object/images/full/barcelona-pavilion.jpg',
-    title: 'Barcelona Pavilion',
-    title_en: 'Barcelona Pavilion',
-    subtitle: 'Ludwig Mies van der Rohe、Lilly Reich, 1929',
-    subtitle_en: 'Ludwig Mies van der Rohe & Lilly Reich, 1929',
-    category: 'architecture' as const,
-    designer: '路德维希·密斯·凡·德·罗、莉莉·赖希',
-    year: '1929',
-    tags: ['重写现代空间语法', '材料成为空间主角', '自由平面的原型'],
-    tags_en: ['Rewrote Modern Spatial Grammar', 'Made Material the Protagonist', 'Prototype of the Free Plan'],
-
-    dateConnection: `1969年8月17日，路德维希·密斯·凡·德·罗在芝加哥逝世。为纪念他，也要记住与他共同完成这座建筑的莉莉·赖希：1929年，两人为巴塞罗那国际博览会设计德国馆。它只存在了不到一年，却让一组墙、一片屋顶、几种石材与水面，永久改变了人们想象现代空间的方式。`,
-    designerBio: `路德维希·密斯·凡·德·罗（1886—1969）是现代建筑最具决定性的人物之一，也是包豪斯最后一任校长。他的钢、玻璃与极简结构，建立了后来被称为国际主义风格的一条主线；“less is more”则成了现代主义最常被引用、也最常被误解的一句话。
-
-莉莉·赖希（1885—1947）是德国室内、家具与展览设计师。她与密斯在1920年代建立创作伙伴关系，先后合作了丝绒与丝绸咖啡馆、玻璃空间，以及巴塞罗那德国馆。长期以来，建筑史往往把她写成背景人物；今天更准确的理解是：这座建筑是两人共同构想和完成的作品。`,
-    story: `巴塞罗那德国馆没有展览陈列、没有办公程序，也没有要被“装进去”的房间。它原本是魏玛共和国在1929年博览会上接待西班牙国王与贵宾的一处临时空间。正因为功能如此少，密斯与赖希反而能把所有注意力集中在一个问题上：**当墙不再只是围合房间，空间会如何流动？**
-
-答案是一组彼此错开的平面。浅色洞石基座托起一片仿佛悬浮的屋顶；十字形镀铬钢柱把承重退到背景；绿纹大理石、金色缟玛瑙、玻璃和水池不再只是饰面，而是用反射、透明与阻隔不断改变行走时的视线。人并非从门口“进入一个房间”，而是在墙、庭院、倒影与转角之间被慢慢引导。
-
-这也是 Barcelona Chair 出现的地方。赖希与密斯为馆内设计的座椅没有把空间塞满，而像少量精确摆放的停顿；材料、家具与建筑因此不是三套语言，而是一场连续的编排。德国馆在博览会结束后于1930年拆除，但其影像、图纸与记忆不断被建筑师学习，1986年才在原址重建。
-
-本页使用 ArchDaily 收录的专业建筑摄影：画面直接呈现建筑本体的低平屋顶、洞石、水池、玻璃与开放平面，没有游客、展览现场或氛围替代物。它展示的是这座建筑最重要的内容——空间如何由墙、材料、光与倒影共同生成。`,
-    legacy: `• 把“自由平面”从平面图概念变成可被身体感知的空间体验
-• 以钢、玻璃、洞石、玛瑙与水面证明极简并不等于贫乏
-• 让家具、展陈和建筑成为同一套空间系统，成为跨学科协作范本
-• 与 Barcelona Chair 一起，定义20世纪现代主义最易辨认的视觉语言之一
-• 虽为短命临时建筑，却通过照片、重建与教学影响了几代建筑师`,
-    significance: `Barcelona Pavilion 最锋利的地方，不是“少”，而是每一件东西都承担了不止一种工作：一面墙既挡住视线又制造下一次看见；一块石材既是表面又像一幅抽象画；水既扩展边界又让建筑在倒影中重组。它提醒设计师，克制从来不是删掉细节，而是让留下的每个细节都足够有力。`,
-
-    dateConnection_en: `Ludwig Mies van der Rohe died in Chicago on August 17, 1969. Remembering him also means remembering Lilly Reich, his collaborator on this work. In 1929, they designed the German Pavilion for the Barcelona International Exposition. It stood for less than a year, yet a few walls, one roof plane, rich materials, and water permanently changed how modern space could be imagined.`,
-    designerBio_en: `Ludwig Mies van der Rohe (1886–1969) was one of modern architecture’s defining figures and the last director of the Bauhaus. His work in steel, glass, and radical structural clarity established a central line of the International Style; “less is more” became modernism’s most quoted—and often misunderstood—phrase.
-
-Lilly Reich (1885–1947) was a German interior, furniture, and exhibition designer. She and Mies built a creative partnership in the 1920s, collaborating on the Velvet and Silk Café, the Glass Room, and the German Pavilion in Barcelona. Architectural histories too often placed her in the background. The more accurate account is that the Pavilion was conceived and made by both designers.`,
-    story_en: `The German Pavilion in Barcelona had no collection to display, no office programme, and no rooms that needed to be packed with function. It was a temporary place for the Weimar Republic to receive the Spanish king and other guests at the 1929 exposition. That sparseness allowed Mies and Reich to focus on a single question: **what happens when walls no longer simply enclose rooms?**
-
-Their answer was a sequence of offset planes. A pale travertine plinth carries a roof that appears to float; cruciform chrome columns push structure into the background; green marble, golden onyx, glass, and pools use reflection, transparency, and obstruction to continually alter one’s view. You do not merely enter a room. You are slowly directed among walls, courts, reflections, and turns.
-
-This is also where the Barcelona Chair appeared. Designed by Reich and Mies for the Pavilion, the chairs do not fill the room; they act as a few precisely placed pauses. Furniture, material, and architecture become one continuous composition. The Pavilion was dismantled after the exposition in 1930, but its images, drawings, and ideas continued to educate architects until it was reconstructed on the original site in 1986.
-
-The image used here is professional architectural photography published by ArchDaily. It directly shows the Pavilion itself—its low roof, travertine, pool, glass, and open planes—with no tourists, exhibition installation, or atmospheric substitute. It shows the building’s central proposition: space made together by walls, material, light, and reflection.`,
-    legacy_en: `• Turned the “free plan” from a drawing concept into a spatial experience felt by the body
-• Used steel, glass, travertine, onyx, and water to prove that minimal form need not mean visual poverty
-• Joined furniture, exhibition design, and architecture into one spatial system—a model for interdisciplinary collaboration
-• With the Barcelona Chair, defined one of twentieth-century modernism’s most recognisable visual languages
-• Though temporary, it shaped generations of architects through photographs, reconstruction, and teaching`,
-    significance_en: `Barcelona Pavilion is sharp not because it has little, but because each element does more than one job: a wall blocks a view and produces the next one; a stone surface becomes an abstract picture; water extends a boundary and remakes the building in reflection. Its lesson for designers is that restraint is not deleting detail. It is making every remaining detail strong enough to matter.`,
+    id: "358",
+    date: "2026-08-17",
+    imageUrl: "/the-daily-object/images/barcelona-pavilion.jpg",
+    fullImageUrl: "/the-daily-object/images/full/barcelona-pavilion.jpg",
+    title: "Barcelona Pavilion",
+    title_en: "Barcelona Pavilion",
+    subtitle: "Ludwig Mies van der Rohe、Lilly Reich, 1929",
+    subtitle_en: "Ludwig Mies van der Rohe & Lilly Reich, 1929",
+    category: "architecture" as const,
+    designer: "路德维希·密斯·凡·德·罗、莉莉·赖希",
+    year: "1929",
+    tags: ["重写现代空间语法", "材料成为空间主角", "自由平面的原型"],
+    tags_en: ["Rewrote Modern Spatial Grammar", "Made Material the Protagonist", "Prototype of the Free Plan"],
+    dateConnection: "1969年8月17日，路德维希·密斯·凡·德·罗在芝加哥逝世。为纪念他，也要记住与他共同完成这座建筑的莉莉·赖希：1929年，两人为巴塞罗那国际博览会设计德国馆。它只存在了不到一年，却让一组墙、一片屋顶、几种石材与水面，永久改变了人们想象现代空间的方式。",
+    designerBio: "路德维希·密斯·凡·德·罗（1886–1969）是现代建筑最具决定性的人物之一，也是包豪斯最后一任校长。他的钢、玻璃与极简结构，建立了后来被称为国际主义风格的一条主线；“less is more”则成了现代主义最常被引用、也最常被误解的一句话。\n\n莉莉·赖希（1885–1947）是德国室内、家具与展览设计师。她与密斯在1920年代建立创作伙伴关系，先后合作了丝绒与丝绸咖啡馆、玻璃空间，以及巴塞罗那德国馆。长期以来，建筑史往往把她写成背景人物；今天更准确的理解是：这座建筑是两人共同构想和完成的作品。",
+    story: "巴塞罗那德国馆没有展览陈列、没有办公程序，也没有要被“装进去”的房间。它原本是魏玛共和国在1929年博览会上接待西班牙国王与贵宾的一处临时空间。正因为功能如此少，密斯与赖希反而能把所有注意力集中在一个问题上：**当墙不再只是围合房间，空间会如何流动？**\n\n答案是一组彼此错开的平面。浅色洞石基座托起一片仿佛悬浮的屋顶；十字形镀铬钢柱把承重退到背景；绿纹大理石、金色缟玛瑙、玻璃和水池不再只是饰面，而是用反射、透明与阻隔不断改变行走时的视线。人并非从门口“进入一个房间”，而是在墙、庭院、倒影与转角之间被慢慢引导。\n\n这也是 Barcelona Chair 出现的地方。赖希与密斯为馆内设计的座椅没有把空间塞满，而像少量精确摆放的停顿；材料、家具与建筑因此不是三套语言，而是一场连续的编排。德国馆在博览会结束后于1930年拆除，但其影像、图纸与记忆不断被建筑师学习，1986年才在原址重建。\n\n图示为一九八六年重建后的巴塞罗那馆实景，不是一九二九年原馆的同期摄影。原馆于一九三〇年拆除；重建工程依据图纸与历史记录重新组织材料和空间，使今天的参观成为可能。照片表达的是重建实体对原设计的再现。\n\n图片：沿用原站存图，摄影或复制者及开放授权未核；本批未新增该图的使用许可。",
+    legacy: "• 把“自由平面”从平面图概念变成可被身体感知的空间体验\n• 以钢、玻璃、洞石、玛瑙与水面证明极简并不等于贫乏\n• 让家具、展陈和建筑成为同一套空间系统，成为跨学科协作范本\n• 与 Barcelona Chair 一起，定义20世纪现代主义最易辨认的视觉语言之一\n• 虽为短命临时建筑，却通过照片、重建与教学影响了几代建筑师",
+    significance: "Barcelona Pavilion 最锋利的地方，不是“少”，而是每一件东西都承担了不止一种工作：一面墙既挡住视线又制造下一次看见；一块石材既是表面又像一幅抽象画；水既扩展边界又让建筑在倒影中重组。它提醒设计师，克制从来不是删掉细节，而是让留下的每个细节都足够有力。",
+    dateConnection_en: "Ludwig Mies van der Rohe died in Chicago on August 17, 1969. Remembering him also means remembering Lilly Reich, his collaborator on this work. In 1929, they designed the German Pavilion for the Barcelona International Exposition. It stood for less than a year, yet a few walls, one roof plane, rich materials, and water permanently changed how modern space could be imagined.",
+    designerBio_en: "Ludwig Mies van der Rohe (1886–1969) was one of modern architecture’s defining figures and the last director of the Bauhaus. His work in steel, glass, and radical structural clarity established a central line of the International Style; “less is more” became modernism’s most quoted, and often misunderstood, phrase.\n\nLilly Reich (1885–1947) was a German interior, furniture, and exhibition designer. She and Mies built a creative partnership in the 1920s, collaborating on the Velvet and Silk Café, the Glass Room, and the German Pavilion in Barcelona. Architectural histories too often placed her in the background. The more accurate account is that the Pavilion was conceived and made by both designers.",
+    story_en: "The German Pavilion in Barcelona had no collection to display, no office programme, and no rooms that needed to be packed with function. It was a temporary place for the Weimar Republic to receive the Spanish king and other guests at the 1929 exposition. That sparseness allowed Mies and Reich to focus on a single question: **what happens when walls no longer simply enclose rooms?**\n\nTheir answer was a sequence of offset planes. A pale travertine plinth carries a roof that appears to float; cruciform chrome columns push structure into the background; green marble, golden onyx, glass, and pools use reflection, transparency, and obstruction to continually alter one’s view. You do not merely enter a room. You are slowly directed among walls, courts, reflections, and turns.\n\nThis is also where the Barcelona Chair appeared. Designed by Reich and Mies for the Pavilion, the chairs do not fill the room; they act as a few precisely placed pauses. Furniture, material, and architecture become one continuous composition. The Pavilion was dismantled after the exposition in 1930, but its images, drawings, and ideas continued to educate architects until it was reconstructed on the original site in 1986.\n\nThe photograph shows the pavilion reconstructed in 1986, not the original building photographed in 1929. The first pavilion was dismantled in 1930. Drawings and historical records informed the reconstruction that visitors can experience today.\n\nImage: existing site file retained. Photographer or reproducer and open permission remain unverified; this batch does not establish a new license for it.",
+    legacy_en: "• Turned the “free plan” from a drawing concept into a spatial experience felt by the body\n• Used steel, glass, travertine, onyx, and water to prove that minimal form need not mean visual poverty\n• Joined furniture, exhibition design, and architecture into one spatial system, a model for interdisciplinary collaboration\n• With the Barcelona Chair, defined one of twentieth-century modernism’s most recognisable visual languages\n• Though temporary, it shaped generations of architects through photographs, reconstruction, and teaching",
+    significance_en: "Barcelona Pavilion is sharp not because it has little, but because each element does more than one job: a wall blocks a view and produces the next one; a stone surface becomes an abstract picture; water extends a boundary and remakes the building in reflection. Its lesson for designers is that restraint is not deleting detail. It is making every remaining detail strong enough to matter.",
   },
 
   {
-    id: '359',
-    date: '2026-08-18',
-    imageUrl: '/the-daily-object/images/adidas-three-stripes-1949.jpg',
-    fullImageUrl: '/the-daily-object/images/full/adidas-three-stripes-1949.jpg',
-    title: 'adidas Three Stripes',
-    title_en: 'adidas Three Stripes',
-    subtitle: '阿迪·达斯勒, 1949',
-    subtitle_en: 'Adi Dassler, 1949',
-    category: 'fashion' as const,
-    designer: '阿迪·达斯勒',
-    year: '1949',
-    tags: ['运动品牌识别原型', '功能变成视觉语言', '横跨街头与赛场'],
-    tags_en: ['Prototype of Sports Branding', 'Turned Function into Visual Language', 'Crossed Street and Stadium'],
-
-    dateConnection: `1949年8月18日，49岁的阿迪·达斯勒在德国黑措根奥拉赫注册“Adolf Dassler adidas Sportschuhfabrik”。同一年，他把三道缝制条纹放上鞋侧。这原本是为了让运动鞋在赛场上更容易被认出来的处理，后来却成为世界上最容易辨认的视觉识别之一。`,
-    designerBio: `阿迪·达斯勒（1900—1978）不是从平面设计工作室走出来的品牌创始人。他先是一个反复试鞋、试钉和试材料的制鞋人。战后，他与兄弟鲁道夫分开经营，带着47名员工重新开始；前者建立 adidas，后者建立 Puma。达斯勒相信鞋不该只是商品，而要帮助运动员发挥得更好，因此长期把制鞋、测试和运动员反馈放在同一张工作台上。
-
-1949年注册新公司时，他需要一个能让鞋在比赛里被迅速辨认的标记。三条平行线被缝到鞋面两侧：它们压住鞋面、加强结构，也让鞋从远处拥有清楚的轮廓。达斯勒不是先画一个标志、再把它贴到产品上；三条纹是从产品构造里长出来的。`,
-    story: `今天看三条纹，容易把它当成一个理所当然的 logo。但在它诞生时，运动鞋的品牌识别还很少能像这样直接进入产品本体。达斯勒把三条窄带安排在鞋侧，鞋在奔跑中会露出重复、稳定的节奏；无论是黑色皮鞋配白条，还是白鞋配深色条，识别都不依赖复杂文字。它不需要被读懂，先被看见就够了。
-
-**这是一种把功能、识别和运动感压缩到同一笔里的设计。** 条纹能固定鞋面，也能在转播、照片和人群中把运动员的脚从背景里挑出来。它比胸前徽章更靠近动作发生的位置：起跑、急停、摆腿时，三条线随脚移动。品牌因此不是静止在包装上的签名，而是参与了产品的动态形态。
-
-这套语言后来不断扩展。1950年的 Samba 仍把条纹留在最醒目的鞋侧；1972年，为了让服装上的品牌更容易识别，adidas 推出三叶草标志。鞋、运动服、足球、跑道边的广告板和街头穿着共同把“三条”训练成一种视觉捷径。它跨过了竞技与日常的边界：人们不必看见完整品牌名，也能知道那双鞋或那件外套属于谁。
-
-本页采用 adidas 官方历史档案中的原始照片：阿迪·达斯勒正查看一双带有三条纹的足球鞋。画面直接呈现创始人、产品与鞋侧条纹的关系，不是零售陈列、游客照、展览现场或泛泛的运动氛围图，因此与作品、故事和 fashion 分类完全对应。`,
-    legacy: `• 把鞋面结构转化为可在运动中辨认的品牌语言
-• 证明产品本体可以先于包装和广告承担视觉识别
-• 用极简重复线条建立跨鞋类、服装与器材的统一系统
-• 让运动装备进入街头文化时仍保留清晰来源与秩序
-• 成为研究功能性细节如何积累成全球品牌资产的经典案例`,
-    significance: `三条纹的价值，不在于它有三根线，而在于达斯勒没有把“功能”和“品牌”当成两件事处理。一道结构线被重复三次，就能同时解决固定、识别、节奏和记忆。今天很多品牌先做一个醒目的图形，再努力把它塞进产品；adidas 的起点恰好相反：先让产品在运动里成立，标识便有了不可替代的位置。对设计师而言，这是一个很朴素也很难的提醒：真正耐用的视觉系统，往往不是附加在物件表面的装饰，而是物件为何长成这个样子的答案。`,
-
-    dateConnection_en: `On August 18, 1949, 49-year-old Adi Dassler registered “Adolf Dassler adidas Sportschuhfabrik” in Herzogenaurach, Germany. That same year, he put three sewn stripes on the sides of his shoes. What began as a way to make footwear recognisable on the field became one of the world’s most immediate visual identities.`,
-    designerBio_en: `Adi Dassler (1900–1978) did not come to branding through a graphic-design studio. He was a shoemaker who kept testing lasts, studs, materials, and prototypes. After the war, he separated from his brother Rudolf and began again with 47 employees; Adi built adidas, while Rudolf founded Puma. Dassler believed a shoe was not merely merchandise: it had to help an athlete perform.
-
-When he registered the new company in 1949, he needed a mark visible in competition. Three parallel strips were sewn onto the shoe’s sides. They supported the upper, strengthened its structure, and made its outline distinct at a distance. Dassler did not draw a logo and then apply it to a product. The Three Stripes grew out of the product’s construction.`,
-    story_en: `It is easy now to treat the Three Stripes as an inevitable logo. At their birth, however, few sports-shoe identities entered the object so directly. Dassler placed three narrow bands on the shoe’s side, creating a steady repeated rhythm visible while running. Whether white stripes appeared on black leather or dark stripes on a pale shoe, recognition did not rely on elaborate lettering. It did not need to be read; it simply needed to be seen.
-
-**This is a design that compresses function, identity, and motion into one gesture.** The bands reinforce the upper, but they also pull an athlete’s foot out of a crowd, photograph, or broadcast. Rather than sitting like a static signature on packaging, the mark moves with starts, stops, and swings of the leg.
-
-The language later expanded. The 1950 Samba retained the stripes at the shoe’s most visible side; in 1972, adidas introduced the Trefoil to make its apparel more recognisable. Shoes, tracksuits, footballs, advertising boards, and streetwear trained “three” into a visual shortcut. You no longer needed the full wordmark to know where a shoe or jacket came from.
-
-The image used here is an original photograph from the adidas official history archive. It directly shows Adi Dassler inspecting a football boot carrying the Three Stripes—not a retail display, tourist image, exhibition scene, or generic sports atmosphere. It precisely matches the work, story, and fashion category.`,
-    legacy_en: `• Turned shoe construction into a brand language recognisable in motion
-• Proved the product itself can carry identity before packaging or advertising does
-• Built one coherent system across footwear, apparel, and equipment with minimal repeated lines
-• Kept a clear origin and visual order as sportswear entered street culture
-• Became a classic case of functional detail accumulating into global brand equity`,
-    significance_en: `The Three Stripes matter not because there are three lines, but because Dassler did not separate function from brand. Repeating one structural line three times solved reinforcement, recognition, rhythm, and memory together. Many brands begin with a striking graphic and later try to force it onto products. adidas began the other way round: make the object work in motion, and the mark earns an irreplaceable place. Durable visual systems are often not decoration added to a surface; they are an answer to why an object takes the shape it does.`,
+    id: "359",
+    date: "2026-08-18",
+    imageUrl: "/the-daily-object/images/adidas-three-stripes-1949.jpg",
+    fullImageUrl: "/the-daily-object/images/full/adidas-three-stripes-1949.jpg",
+    title: "adidas Three Stripes",
+    title_en: "adidas Three Stripes",
+    subtitle: "阿迪·达斯勒, 1949",
+    subtitle_en: "Adi Dassler, 1949",
+    category: "fashion" as const,
+    designer: "阿迪·达斯勒",
+    year: "1949",
+    tags: ["运动品牌识别原型", "功能变成视觉语言", "横跨街头与赛场"],
+    tags_en: ["Prototype of Sports Branding", "Turned Function into Visual Language", "Crossed Street and Stadium"],
+    dateConnection: "1949年8月18日，49岁的阿迪·达斯勒在德国黑措根奥拉赫注册“Adolf Dassler adidas Sportschuhfabrik”。同一年，他把三道缝制条纹放上鞋侧。这原本是为了让运动鞋在赛场上更容易被认出来的处理，后来却成为世界上最容易辨认的视觉识别之一。",
+    designerBio: "阿迪·达斯勒（1900–1978）不是从平面设计工作室走出来的品牌创始人。他先是一个反复试鞋、试钉和试材料的制鞋人。战后，他与兄弟鲁道夫分开经营，带着47名员工重新开始；前者建立 adidas，后者建立 Puma。达斯勒相信鞋不该只是商品，而要帮助运动员发挥得更好，因此长期把制鞋、测试和运动员反馈放在同一张工作台上。\n\n1949年注册新公司时，他需要一个能让鞋在比赛里被迅速辨认的标记。三条平行线被缝到鞋面两侧：它们压住鞋面、加强结构，也让鞋从远处拥有清楚的轮廓。达斯勒不是先画一个标志、再把它贴到产品上；三条纹是从产品构造里长出来的。",
+    story: "今天看三条纹，容易把它当成一个理所当然的 logo。但在它诞生时，运动鞋的品牌识别还很少能像这样直接进入产品本体。达斯勒把三条窄带安排在鞋侧，鞋在奔跑中会露出重复、稳定的节奏；无论是黑色皮鞋配白条，还是白鞋配深色条，识别都不依赖复杂文字。它不需要被读懂，先被看见就够了。\n\n**这是一种把功能、识别和运动感压缩到同一笔里的设计。** 条纹能固定鞋面，也能在转播、照片和人群中把运动员的脚从背景里挑出来。它比胸前徽章更靠近动作发生的位置：起跑、急停、摆腿时，三条线随脚移动。品牌因此不是静止在包装上的签名，而是参与了产品的动态形态。\n\n这套语言后来不断扩展。1950年的 Samba 仍把条纹留在最醒目的鞋侧；1972年，为了让服装上的品牌更容易识别，adidas 推出三叶草标志。鞋、运动服、足球、跑道边的广告板和街头穿着共同把“三条”训练成一种视觉捷径。它跨过了竞技与日常的边界：人们不必看见完整品牌名，也能知道那双鞋或那件外套属于谁。\n\n图示阿迪·达斯勒查看带三条纹的足球鞋。照片拍摄年份尚未独立核定，不能把文件名中的一九四九年当作拍摄证据，也不能将这双鞋认定为当年注册时的首件产品。八月十八日的依据是公司注册事件。\n\n图片：沿用原站存图，摄影或复制者及开放授权未核；本批未新增该图的使用许可。",
+    legacy: "• 把鞋面结构转化为可在运动中辨认的品牌语言\n• 证明产品本体可以先于包装和广告承担视觉识别\n• 用极简重复线条建立跨鞋类、服装与器材的统一系统\n• 让运动装备进入街头文化时仍保留清晰来源与秩序\n• 成为研究功能性细节如何积累成全球品牌资产的经典案例",
+    significance: "三条纹的价值，不在于它有三根线，而在于达斯勒没有把“功能”和“品牌”当成两件事处理。一道结构线被重复三次，就能同时解决固定、识别、节奏和记忆。今天很多品牌先做一个醒目的图形，再努力把它塞进产品；adidas 的起点恰好相反：先让产品在运动里成立，标识便有了不可替代的位置。对设计师而言，这是一个很朴素也很难的提醒：真正耐用的视觉系统，往往不是附加在物件表面的装饰，而是物件为何长成这个样子的答案。",
+    dateConnection_en: "On August 18, 1949, 49-year-old Adi Dassler registered “Adolf Dassler adidas Sportschuhfabrik” in Herzogenaurach, Germany. That same year, he put three sewn stripes on the sides of his shoes. What began as a way to make footwear recognisable on the field became one of the world’s most immediate visual identities.",
+    designerBio_en: "Adi Dassler (1900–1978) did not come to branding through a graphic-design studio. He was a shoemaker who kept testing lasts, studs, materials, and prototypes. After the war, he separated from his brother Rudolf and began again with 47 employees; Adi built adidas, while Rudolf founded Puma. Dassler believed a shoe was not merely merchandise: it had to help an athlete perform.\n\nWhen he registered the new company in 1949, he needed a mark visible in competition. Three parallel strips were sewn onto the shoe’s sides. They supported the upper, strengthened its structure, and made its outline distinct at a distance. Dassler did not draw a logo and then apply it to a product. The Three Stripes grew out of the product’s construction.",
+    story_en: "It is easy now to treat the Three Stripes as an inevitable logo. At their birth, however, few sports-shoe identities entered the object so directly. Dassler placed three narrow bands on the shoe’s side, creating a steady repeated rhythm visible while running. Whether white stripes appeared on black leather or dark stripes on a pale shoe, recognition did not rely on elaborate lettering. It did not need to be read; it simply needed to be seen.\n\n**This is a design that compresses function, identity, and motion into one gesture.** The bands reinforce the upper, but they also pull an athlete’s foot out of a crowd, photograph, or broadcast. Rather than sitting like a static signature on packaging, the mark moves with starts, stops, and swings of the leg.\n\nThe language later expanded. The 1950 Samba retained the stripes at the shoe’s most visible side; in 1972, adidas introduced the Trefoil to make its apparel more recognisable. Shoes, tracksuits, footballs, advertising boards, and streetwear trained “three” into a visual shortcut. You no longer needed the full wordmark to know where a shoe or jacket came from.\n\nThe archival photograph shows Adi Dassler examining a striped football boot. Its photographic date has not been independently established. Neither a filename containing 1949 nor the pictured boot proves that it shows the first product at registration. The date connection is the company’s registration.\n\nImage: existing site file retained. Photographer or reproducer and open permission remain unverified; this batch does not establish a new license for it.",
+    legacy_en: "• Turned shoe construction into a brand language recognisable in motion\n• Proved the product itself can carry identity before packaging or advertising does\n• Built one coherent system across footwear, apparel, and equipment with minimal repeated lines\n• Kept a clear origin and visual order as sportswear entered street culture\n• Became a classic case of functional detail accumulating into global brand equity",
+    significance_en: "The Three Stripes matter not because there are three lines, but because Dassler did not separate function from brand. Repeating one structural line three times solved reinforcement, recognition, rhythm, and memory together. Many brands begin with a striking graphic and later try to force it onto products. adidas began the other way round: make the object work in motion, and the mark earns an irreplaceable place. Durable visual systems are often not decoration added to a surface; they are an answer to why an object takes the shape it does.",
   },
 
   {
-    id: '360',
-    date: '2026-08-19',
-    imageUrl: '/the-daily-object/images/chanel-255.jpg',
-    fullImageUrl: '/the-daily-object/images/full/chanel-255.jpg',
-    title: 'Chanel 2.55',
-    title_en: 'Chanel 2.55',
-    subtitle: '嘉柏丽尔·香奈儿, 1955',
-    subtitle_en: 'Gabrielle Chanel, 1955',
-    category: 'fashion' as const,
-    designer: '嘉柏丽尔·香奈儿',
-    year: '1955',
-    tags: ['解放女性双手', '重写奢侈包袋语法', '功能成为身份符号'],
-    tags_en: ['Freed Women’s Hands', 'Rewrote Luxury Bag Language', 'Made Function an Identity'],
-
-    dateConnection: `1883年8月19日，嘉柏丽尔·“可可”·香奈儿出生于法国索米尔。1955年2月，她推出后来以月份和年份命名的 2.55：一只把包从手里移到肩上、又把私人生活藏进结构细节里的手袋。`,
-    designerBio: `嘉柏丽尔·香奈儿（1883—1971）始终在改写“女性该如何穿戴”的默认答案。她借男装的实用性、针织面料的轻松感和极简黑白，反对紧身胸衣、沉重裙撑与只能被观看的优雅。她善于把运动针织、粗花呢、链条这些功能性元素带进高级时装。
-
-香奈儿在1954年重开时装屋，次年推出 2.55。它不是凭空出现的奢华符号，而是她长期观察女性行动方式的结果：晚宴上手里握着包，就少了一只手拿酒、握手或抽烟；包若只为陈列而做，便无法真正服务于穿它的人。2.55 的解决方式直截了当：给它一根可以上肩的链条。`,
-    story: `2.55 的名字本身像一张极简说明书：**2 月，1955 年。** 它不需要一个浪漫的花名，因为每一个细节都在替它说话。黑色菱格绗缝让柔软皮革有了清晰的体积和秩序；长链让包自然落在身体一侧；翻盖、口袋与金属件让它像一件可随身携带的小型建筑。它把优雅从“端着”变成“能够行动”。
-
-**那条链是整个设计最有力的决定。** 当时女性手袋多以手提为主，香奈儿让双手空出来。链条的来源常被追溯到修道院看守人腰间的钥匙链，也有人把它读成她对马术和运动装备的熟悉；无论灵感如何，结果都非常现代：一件原本带有工业感的金属构件，成为高级时装中最清晰的身体连接。它不只是装饰，而是决定了包怎样被使用、被看见。
-
-内外层也像一份私密的使用说明。酒红色内衬被普遍解读为对她成长的奥巴辛修道院制服色的回应；翻盖内侧的拉链袋，据说为存放私人信件而设；背面的“微笑口袋”则适合放零钱。不必把每一项都还原为单一传记事实；重要的是，她把使用者的隐私、动作与秩序都放进形式。经典不必大声解释，却在每次开合、背负和取物时成立。
-
-后来，菱格、金属链、长方翻盖成为无数奢侈手袋模仿的视觉语法。元素很容易复制，2.55 的平衡却很难：柔软皮革与硬朗金属、克制外观与私密内里、正式场合与日常行动，在同一件物品中并不抵消。今天的 2.55 仍是产品设计与时尚设计交会的范本：并非先画一个“奢侈”符号再附到包上，而是先解决身体如何使用，再让功能沉淀成身份。
-
-本页使用 CHANEL 官方产品页的 2.55 手袋原始产品图。画面直接展示黑色菱格皮革、金属链、翻盖与 Mademoiselle 锁扣，是本文讨论的作品本体；不是模特街拍、零售陈列、游客照或氛围图，因此与标题、故事和 fashion 分类完全一致。`,
-    legacy: `• 让肩背链条进入高级手袋主流，改变女性携带随身物品的身体姿态
-• 以菱格绗缝、翻盖和链条建立可被远距离识别的产品轮廓
-• 把功能细节转化为奢侈品语言，影响此后数十年的手袋设计
-• 证明私密收纳与优雅外形可以共同构成产品的情感价值
-• 成为研究时尚如何由使用方式而非表面装饰建立身份的经典案例`,
-    significance: `2.55 的厉害之处，是它没有把便利和奢华当作对立面。链条、口袋、翻盖都首先回应真实动作，却同时给作品留下了无法误认的轮廓。对设计师而言，它是一个朴素的提醒：最持久的形式，往往不是被贴上去的标志，而是一个物件真正服务于人之后，仍然好看得让人忘不掉的结构。`,
-
-    dateConnection_en: `Gabrielle “Coco” Chanel was born in Saumur, France, on August 19, 1883. In February 1955 she introduced the handbag later named for its month and year: the 2.55, a bag that moved carrying from the hand to the shoulder and embedded private life into structural detail.`,
-    designerBio_en: `Gabrielle Chanel (1883–1971) repeatedly rewrote the assumed rules of how women should dress. Drawing on menswear utility, the ease of jersey, and spare black-and-white, she resisted corsets, weighty silhouettes, and an elegance made only to be observed. Her particular gift was to bring things considered ordinary or functional—sports knits, tweed, chain—into the language of high fashion.
-
-Chanel reopened her couture house in 1954 and introduced the 2.55 the following year. It was not a luxury symbol invented from nothing but the result of observing women in motion: a hand holding a bag cannot also hold a drink, shake a hand, or smoke. A bag made only for display cannot really serve its wearer. The 2.55 answered directly: give it a chain that could go on the shoulder.`,
-    story_en: `The name 2.55 is itself a minimal instruction: **February, 1955.** It needs no romantic flower name because every detail speaks for it. Black diamond quilting gives soft leather a disciplined volume; the long chain lets the bag settle at the body’s side; flap, pockets, and hardware make it a small piece of portable architecture. It turned elegance from something to be carried into something that could move.
-
-**The chain is the design’s most decisive gesture.** Women’s bags of the period were largely handheld; Chanel freed both hands. The chain is often linked to the key chains of convent caretakers, and sometimes to her familiarity with equestrian and sporting equipment. Whatever its precise source, the result was strikingly modern: an industrial metal component became high fashion’s clearest connection to the body. It was not applied as ornament. It determined how the bag was used and seen.
-
-The interior and exterior read like a private use manual. The burgundy lining is widely understood as an echo of the uniform colour at the Aubazine convent where Chanel grew up; the zip pocket under the flap is said to have held private letters; the back “smile pocket” suits coins. Whether every detail can be reduced to a single biographical fact matters less than the design achievement: Chanel placed privacy, movement, and order into form. A classic need not announce itself; it keeps working through every opening, carrying, and retrieval.
-
-Diamond quilting, metal chain, and rectangular flap later became a visual grammar copied across luxury handbags. The elements are easy to imitate but their balance is not: soft leather and hard metal, restrained exterior and private interior, formal occasion and everyday movement coexist without cancelling one another. The 2.55 remains a model at the meeting point of product and fashion design. It did not begin by attaching a “luxury” sign to a bag; it first solved how a body would use it, then let function accumulate into identity.
-
-The image used here is an original product image of the 2.55 handbag from the official CHANEL product page. It directly shows the black quilted leather, metal chain, flap, and Mademoiselle clasp discussed here—not a street-style model shot, retail display, tourist photograph, or atmospheric substitute. It precisely matches the title, story, and fashion category.`,
-    legacy_en: `• Brought the shoulder chain into the luxury-handbag mainstream, changing the bodily posture of carrying personal belongings
-• Established a product silhouette recognisable at distance through diamond quilting, flap, and chain
-• Turned functional details into a luxury language that shaped handbag design for decades
-• Showed that private storage and elegant form can jointly create a product’s emotional value
-• Became a classic case of fashion identity built through use rather than surface decoration`,
-    significance_en: `The 2.55 is powerful because it refuses to treat convenience and luxury as opposites. Chain, pockets, and flap answer real actions first, while producing a silhouette that cannot be mistaken for another. For designers, its plain lesson is this: lasting form is often not a logo attached afterward, but a structure that serves people so well—and looks so good doing it—that it becomes unforgettable.`,
+    id: "360",
+    date: "2026-08-19",
+    imageUrl: "/the-daily-object/images/chanel-255-honest-crop-c.jpg",
+    fullImageUrl: "/the-daily-object/images/full/chanel-255-honest-crop-c.jpg",
+    title: "Chanel 2.55",
+    title_en: "Chanel 2.55",
+    subtitle: "嘉柏丽尔·香奈儿, 1955",
+    subtitle_en: "Gabrielle Chanel, 1955",
+    category: "fashion" as const,
+    designer: "嘉柏丽尔·香奈儿",
+    year: "1955",
+    tags: ["解放女性双手", "重写奢侈包袋语法", "功能成为身份符号"],
+    tags_en: ["Freed Women’s Hands", "Rewrote Luxury Bag Language", "Made Function an Identity"],
+    dateConnection: "1883年8月19日，嘉柏丽尔·“可可”·香奈儿出生于法国索米尔。1955年2月，她推出后来以月份和年份命名的 2.55：一只把包从手里移到肩上、又把私人生活藏进结构细节里的手袋。",
+    designerBio: "嘉柏丽尔·香奈儿（1883–1971）始终在改写“女性该如何穿戴”的默认答案。她借男装的实用性、针织面料的轻松感和极简黑白，反对紧身胸衣、沉重裙撑与只能被观看的优雅。她善于把运动针织、粗花呢、链条这些功能性元素带进高级时装。\n\n香奈儿在1954年重开时装屋，次年推出 2.55。它不是凭空出现的奢华符号，而是她长期观察女性行动方式的结果：晚宴上手里握着包，就少了一只手拿酒、握手或抽烟；包若只为陈列而做，便无法真正服务于穿它的人。2.55 的解决方式直截了当：给它一根可以上肩的链条。",
+    story: "2.55 的名字本身像一张极简说明书：**2 月，1955 年。** 它不需要一个浪漫的花名，因为每一个细节都在替它说话。黑色菱格绗缝让柔软皮革有了清晰的体积和秩序；长链让包自然落在身体一侧；翻盖、口袋与金属件让它像一件可随身携带的小型建筑。它把优雅从“端着”变成“能够行动”。\n\n**那条链是整个设计最有力的决定。** 当时女性手袋多以手提为主，香奈儿让双手空出来。链条的来源常被追溯到修道院看守人腰间的钥匙链，也有人把它读成她对马术和运动装备的熟悉；无论灵感如何，结果都非常现代：一件原本带有工业感的金属构件，成为高级时装中最清晰的身体连接。它不只是装饰，而是决定了包怎样被使用、被看见。\n\n内外层也像一份私密的使用说明。酒红色内衬被普遍解读为对她成长的奥巴辛修道院制服色的回应；翻盖内侧的拉链袋，据说为存放私人信件而设；背面的“微笑口袋”则适合放零钱。不必把每一项都还原为单一传记事实；重要的是，她把使用者的隐私、动作与秩序都放进形式。经典不必大声解释，却在每次开合、背负和取物时成立。\n\n图示为黑色菱格手袋，矩形锁与链条可见；展示版仅裁去原照片的大面积空白，实物生产年尚未核定，不将其称为一九五五年首件。\n\n图片：原摄影者及授权未核；沿用原站照片，展示仅裁去空白，原图保留。",
+    legacy: "• 让肩背链条进入高级手袋主流，改变女性携带随身物品的身体姿态\n• 以菱格绗缝、翻盖和链条建立可被远距离识别的产品轮廓\n• 把功能细节转化为奢侈品语言，影响此后数十年的手袋设计\n• 证明私密收纳与优雅外形可以共同构成产品的情感价值\n• 成为研究时尚如何由使用方式而非表面装饰建立身份的经典案例",
+    significance: "2.55 的厉害之处，是它没有把便利和奢华当作对立面。链条、口袋、翻盖都首先回应真实动作，却同时给作品留下了无法误认的轮廓。对设计师而言，它是一个朴素的提醒：最持久的形式，往往不是被贴上去的标志，而是一个物件真正服务于人之后，仍然好看得让人忘不掉的结构。",
+    dateConnection_en: "Gabrielle “Coco” Chanel was born in Saumur, France, on August 19, 1883. In February 1955 she introduced the handbag later named for its month and year: the 2.55, a bag that moved carrying from the hand to the shoulder and embedded private life into structural detail.",
+    designerBio_en: "Gabrielle Chanel (1883–1971) repeatedly rewrote the assumed rules of how women should dress. Drawing on menswear utility, the ease of jersey, and spare black-and-white, she resisted corsets, weighty silhouettes, and an elegance made only to be observed. Her particular gift was to bring things considered ordinary or functional, sports knits, tweed, chain, into the language of high fashion.\n\nChanel reopened her couture house in 1954 and introduced the 2.55 the following year. It was not a luxury symbol invented from nothing but the result of observing women in motion: a hand holding a bag cannot also hold a drink, shake a hand, or smoke. A bag made only for display cannot really serve its wearer. The 2.55 answered directly: give it a chain that could go on the shoulder.",
+    story_en: "The name 2.55 is itself a minimal instruction: **February, 1955.** It needs no romantic flower name because every detail speaks for it. Black diamond quilting gives soft leather a disciplined volume; the long chain lets the bag settle at the body’s side; flap, pockets, and hardware make it a small piece of portable architecture. It turned elegance from something to be carried into something that could move.\n\n**The chain is the design’s most decisive gesture.** Women’s bags of the period were largely handheld; Chanel freed both hands. The chain is often linked to the key chains of convent caretakers, and sometimes to her familiarity with equestrian and sporting equipment. Whatever its precise source, the result was strikingly modern: an industrial metal component became high fashion’s clearest connection to the body. It was not applied as ornament. It determined how the bag was used and seen.\n\nThe interior and exterior read like a private use manual. The burgundy lining is widely understood as an echo of the uniform colour at the Aubazine convent where Chanel grew up; the zip pocket under the flap is said to have held private letters; the back “smile pocket” suits coins. Whether every detail can be reduced to a single biographical fact matters less than the design achievement: Chanel placed privacy, movement, and order into form. A classic need not announce itself; it keeps working through every opening, carrying, and retrieval.\n\nThe black quilted bag has a rectangular clasp and chain. Only empty surrounding space is cropped in the display; the example’s production date is unverified.\n\nImage: photographer and permission unverified. Existing site photograph; display cropped only to remove empty space, with source retained.",
+    legacy_en: "• Brought the shoulder chain into the luxury-handbag mainstream, changing the bodily posture of carrying personal belongings\n• Established a product silhouette recognisable at distance through diamond quilting, flap, and chain\n• Turned functional details into a luxury language that shaped handbag design for decades\n• Showed that private storage and elegant form can jointly create a product’s emotional value\n• Became a classic case of fashion identity built through use rather than surface decoration",
+    significance_en: "The 2.55 is powerful because it refuses to treat convenience and luxury as opposites. Chain, pockets, and flap answer real actions first, while producing a silhouette that cannot be mistaken for another. For designers, its plain lesson is this: lasting form is often not a logo attached afterward, but a structure that serves people so well, and looks so good doing it, that it becomes unforgettable.",
   },
   {
     id: '361',
@@ -9875,157 +9373,81 @@ The image used here is a high-resolution architectural photograph of the buildin
     significance_en: `TWA Flight Center is moving because it takes the emotional value of departure seriously. It does not pretend travel is only an efficiency problem between A and B; it choreographs anticipation, orientation, and speed into space. As airports become increasingly interchangeable commercial containers, Saarinen’s lesson becomes sharper: once function works, design must help people remember where they are going.`,
   },
   {
-    id: '362',
-    date: '2026-08-21',
-    imageUrl: '/the-daily-object/images/revolt-chair.jpg',
-    fullImageUrl: '/the-daily-object/images/full/revolt-chair.jpg',
-    title: 'Revolt Chair',
-    title_en: 'Revolt Chair',
-    subtitle: '弗里索·克拉默, 1953',
-    subtitle_en: 'Friso Kramer, 1953',
-    category: 'industrial' as const,
-    designer: '弗里索·克拉默',
-    year: '1953',
-    tags: ['荷兰工业设计先驱', '轻量化量产家具', '定义战后工作空间'],
-    tags_en: ['Pioneer of Dutch Industrial Design', 'Lightweight Mass Furniture', 'Defined Postwar Workspaces'],
-    dateConnection: `1922年8月21日，弗里索·克拉默出生于阿姆斯特丹。31年后，他为 Ahrend de Cirkel 设计 Revolt Chair：一把用最少材料承担最大日常使用强度的椅子，也成为荷兰战后工业设计的标志。`,
-    designerBio: `弗里索·克拉默（1922—2019）是荷兰工业设计的关键人物。他既继承了父亲、表现主义建筑师彼得·克拉默对形式的敏感，也把战后时代对生产效率、公共教育和办公环境的需求带进设计。他1948年加入钢制家具制造商 De Cirkel，后来共同创建了具有影响力的 Total Design。
-
-克拉默的原则近乎苛刻：如果形式没有帮助功能，它就没有存在的权利。但这并不等于枯燥。他的作品把结构、坐姿、材料和制造压缩得很干净，留下的线条因此格外有力量。`,
-    story: `1953年，Revolt Chair 出现时，学校、办公室和家庭都需要比传统木椅更轻、更坚固、更容易大量生产的座椅。克拉默没有用装饰去制造现代感，而是从一条折弯钢板骨架出发：细而有弹性的承力结构托住座面和靠背，像一笔连续的线，把椅子的力学直接画在外面。
-
-**Revolt 的革命不在于看起来像机器，而在于它让制造逻辑变得可见又可亲近。** 钢板冲压、折弯和标准化部件使它能被批量制造；木质或塑料的座背面保留触感；轻量结构让人可以轻易搬动它，却没有把椅子做成一次性的廉价物。它像是战后社会的一种承诺：好的公共用品也应该有清晰、体面且持久的形式。
-
-Ahrend 后来让它进入学校、办公空间与日常生活。它与克拉默1958年的 Result Chair 一起，建立了一种极简但不冷漠的荷兰办公家具语言。今天再看 Revolt，仍能看到一个极具当代性的答案：少用材料，不是为了把物件做得贫乏，而是为了让每一份材料都承担恰当的工作。
-
-本页采用 Wikimedia Commons 收录的作品本体摄影，直接展示1953年 Revolt Chair 的完整形态、折弯钢制框架与座背结构。画面没有人物、游客或泛泛的室内氛围替代物；它就是本文讨论的作品，和标题、故事与 industrial 分类精确一致。`,
-    legacy: `• 以折弯钢板结构推动荷兰战后家具的轻量化与量产化
-• 证明公共和办公家具能够同时具备耐用、舒适与明确的形式感
-• 让结构成为视觉语言，而非藏在外壳之后的工程细节
-• 与 Result Chair 共同塑造荷兰现代工作空间的日常图像
-• 成为研究“少即够用”如何落实到材料和制造的经典案例`,
-    significance: `Revolt Chair 的锋利之处，是它没有把简化当成风格口号。每一道折弯都同时回应受力、生产和人的动作；因此它看起来轻，却不单薄。它提醒设计师：真正耐看的极简，不是删到什么都没有，而是让任何一个多余部件都找不到存在的理由。`,
-    dateConnection_en: `Friso Kramer was born in Amsterdam on August 21, 1922. Thirty-one years later, he designed the Revolt Chair for Ahrend de Cirkel: a chair that used minimal material for maximal daily use, and became an emblem of postwar Dutch industrial design.`,
-    designerBio_en: `Friso Kramer (1922–2019) was a pivotal Dutch industrial designer. He inherited a sensitivity to form from his father, Expressionist architect Piet Kramer, while bringing postwar needs for efficient production, public education, and workplaces into his practice. He joined steel-furniture maker De Cirkel in 1948 and later co-founded the influential Total Design.
-
-Kramer’s principle was demanding: if form does not contribute to function, it has no right to exist. That did not make his work dry. Structure, posture, material, and manufacture are compressed so clearly that the remaining lines gain force.`,
-    story_en: `When the Revolt Chair appeared in 1953, schools, offices, and homes needed seating lighter, tougher, and more repeatable than the traditional wooden chair. Kramer did not add decoration to make it modern. He began with a folded sheet-steel frame: a thin, springy load-bearing structure supporting seat and back, like one continuous line drawing the chair’s mechanics in public.
-
-**Revolt’s revolution is not that it looks machine-made, but that it makes manufacturing logic visible and humane.** Stamped and folded steel with standardized parts enabled volume production; wood or plastic seat and back retained tactility; its light structure made it easy to move without making it disposable. It offered a postwar promise: public objects could be clear, dignified, and durable.
-
-Ahrend brought it into schools, offices, and daily life. With Kramer’s 1958 Result Chair, it established a Dutch workplace language that was minimal without being cold. Revolt still offers a contemporary lesson: using less material does not impoverish an object; it makes every bit of material answer for its work.
-
-The image used here is a direct Wikimedia Commons photograph of the 1953 Revolt Chair. It shows its complete form, folded steel frame, and seat-back construction—not people, tourists, or a generic interior substitute. It is precisely the object discussed here and matches the title, story, and industrial category.`,
-    legacy_en: `• Advanced lightweight, mass-producible postwar Dutch furniture through a folded-steel structure
-• Proved public and office seating can unite durability, comfort, and clear form
-• Made structure a visual language instead of an engineering detail hidden under a shell
-• Helped define the everyday image of the modern Dutch workplace with the Result Chair
-• Became a classic lesson in translating “just enough” into material and manufacturing decisions`,
-    significance_en: `Revolt Chair is sharp because it never treats reduction as a style slogan. Each bend answers load, production, and human movement; it looks light without becoming thin. It reminds designers that convincing minimalism is not deleting everything, but leaving no extra part with a reason to exist.`,
+    id: "362",
+    date: "2026-08-21",
+    imageUrl: "/the-daily-object/images/revolt-chair.jpg",
+    fullImageUrl: "/the-daily-object/images/full/revolt-chair.jpg",
+    title: "Revolt Chair",
+    title_en: "Revolt Chair",
+    subtitle: "弗里索·克拉默, 1953",
+    subtitle_en: "Friso Kramer, 1953",
+    category: "industrial" as const,
+    designer: "弗里索·克拉默",
+    year: "1953",
+    tags: ["荷兰工业设计先驱", "轻量化量产家具", "定义战后工作空间"],
+    tags_en: ["Pioneer of Dutch Industrial Design", "Lightweight Mass Furniture", "Defined Postwar Workspaces"],
+    dateConnection: "弗里索·克拉默出生于1922年8月13日，八月二十一日并非他的生日。荷兰语人物资料与维基共享资源人物记录支持八月十三日。本文保留既有日历位置回顾一九五三年的 Revolt 椅；目前未核成八月二十一日的直接发布或展览节点，故将其明确标为编辑排期。",
+    designerBio: "弗里索·克拉默（1922–2019）是荷兰工业设计的关键人物。他既继承了父亲、表现主义建筑师彼得·克拉默对形式的敏感，也把战后时代对生产效率、公共教育和办公环境的需求带进设计。他1948年加入钢制家具制造商 De Cirkel，后来共同创建了具有影响力的 Total Design。\n\n克拉默的原则近乎苛刻：如果形式没有帮助功能，它就没有存在的权利。但这并不等于枯燥。他的作品把结构、坐姿、材料和制造压缩得很干净，留下的线条因此格外有力量。",
+    story: "1953年，Revolt Chair 出现时，学校、办公室和家庭都需要比传统木椅更轻、更坚固、更容易大量生产的座椅。克拉默没有用装饰去制造现代感，而是从一条折弯钢板骨架出发：细而有弹性的承力结构托住座面和靠背，像一笔连续的线，把椅子的力学直接画在外面。\n\n**Revolt 的革命不在于看起来像机器，而在于它让制造逻辑变得可见又可亲近。** 钢板冲压、折弯和标准化部件使它能被批量制造；木质或塑料的座背面保留触感；轻量结构让人可以轻易搬动它，却没有把椅子做成一次性的廉价物。它像是战后社会的一种承诺：好的公共用品也应该有清晰、体面且持久的形式。\n\nAhrend 后来让它进入学校、办公空间与日常生活。它与克拉默1958年的 Result Chair 一起，建立了一种极简但不冷漠的荷兰办公家具语言。今天再看 Revolt，仍能看到一个极具当代性的答案：少用材料，不是为了把物件做得贫乏，而是为了让每一份材料都承担恰当的工作。\n\n图示为一把白色 Revolt 椅的展陈照片，周围可见展签、邻近椅子和反光。它能说明薄座壳与金属支架的关系，但不是独立背景的产品摄影，也不能证明照片中的实物制造于一九五三年。\n\n座面与靠背分开固定，使两个接触身体的平面在视觉上保持轻薄。\n\n图片：沿用原站存图，摄影或复制者及开放授权未核；本批未新增该图的使用许可。",
+    legacy: "• 以折弯钢板结构推动荷兰战后家具的轻量化与量产化\n• 证明公共和办公家具能够同时具备耐用、舒适与明确的形式感\n• 让结构成为视觉语言，而非藏在外壳之后的工程细节\n• 与 Result Chair 共同塑造荷兰现代工作空间的日常图像\n• 成为研究“少即够用”如何落实到材料和制造的经典案例",
+    significance: "Revolt Chair 的锋利之处，是它没有把简化当成风格口号。每一道折弯都同时回应受力、生产和人的动作；因此它看起来轻，却不单薄。它提醒设计师：真正耐看的极简，不是删到什么都没有，而是让任何一个多余部件都找不到存在的理由。",
+    dateConnection_en: "Friso Kramer was born on 13 August 1922, not 21 August. Dutch biographical records and the Commons biographical record support 13 August. The existing slot remains an editorial retrospective on the Revolt chair of 1953; no direct release or exhibition event on 21 August has been established.",
+    designerBio_en: "Friso Kramer (1922–2019) was a pivotal Dutch industrial designer. He inherited a sensitivity to form from his father, Expressionist architect Piet Kramer, while bringing postwar needs for efficient production, public education, and workplaces into his practice. He joined steel-furniture maker De Cirkel in 1948 and later co-founded the influential Total Design.\n\nKramer’s principle was demanding: if form does not contribute to function, it has no right to exist. That did not make his work dry. Structure, posture, material, and manufacture are compressed so clearly that the remaining lines gain force.",
+    story_en: "When the Revolt Chair appeared in 1953, schools, offices, and homes needed seating lighter, tougher, and more repeatable than the traditional wooden chair. Kramer did not add decoration to make it modern. He began with a folded sheet-steel frame: a thin, springy load-bearing structure supporting seat and back, like one continuous line drawing the chair’s mechanics in public.\n\n**Revolt’s revolution is not that it looks machine-made, but that it makes manufacturing logic visible and humane.** Stamped and folded steel with standardized parts enabled volume production; wood or plastic seat and back retained tactility; its light structure made it easy to move without making it disposable. It offered a postwar promise: public objects could be clear, dignified, and durable.\n\nAhrend brought it into schools, offices, and daily life. With Kramer’s 1958 Result Chair, it established a Dutch workplace language that was minimal without being cold. Revolt still offers a contemporary lesson: using less material does not impoverish an object; it makes every bit of material answer for its work.\n\nThe image shows a white Revolt chair on display, with labels, adjacent chairs and reflections. It illustrates the seat shell and support but is not isolated product photography or proof that this example was manufactured in 1953.\n\nSeparate seat and back panels keep the two surfaces that meet the body visually light.\n\nImage: existing site file retained. Photographer or reproducer and open permission remain unverified; this batch does not establish a new license for it.",
+    legacy_en: "• Advanced lightweight, mass-producible postwar Dutch furniture through a folded-steel structure\n• Proved public and office seating can unite durability, comfort, and clear form\n• Made structure a visual language instead of an engineering detail hidden under a shell\n• Helped define the everyday image of the modern Dutch workplace with the Result Chair\n• Became a classic lesson in translating “just enough” into material and manufacturing decisions",
+    significance_en: "Revolt Chair is sharp because it never treats reduction as a style slogan. Each bend answers load, production, and human movement; it looks light without becoming thin. It reminds designers that convincing minimalism is not deleting everything, but leaving no extra part with a reason to exist.",
   },
   {
-    id: '363',
-    date: '2026-08-22',
-    imageUrl: '/the-daily-object/images/cadillac-eldorado-biarritz-1959.jpg',
-    fullImageUrl: '/the-daily-object/images/full/cadillac-eldorado-biarritz-1959.jpg',
-    title: '1959 Cadillac Eldorado Biarritz',
-    title_en: '1959 Cadillac Eldorado Biarritz',
-    subtitle: '凯迪拉克设计团队, 1959',
-    subtitle_en: 'Cadillac Design Team, 1959',
-    category: 'industrial' as const,
-    designer: '凯迪拉克设计团队',
-    year: '1959',
-    tags: ['尾鳍时代的顶点', '定义美式豪华想象', '让汽车成为雕塑'],
-    tags_en: ['Peak of the Tailfin Era', 'Defined American Luxury', 'Turned Cars into Sculpture'],
-
-    dateConnection: `1902年8月22日，Cadillac Motor Company 在底特律成立。57年后推出的 1959 Eldorado Biarritz，把这个新兴汽车品牌一路积累的精密制造、豪华想象与“越大越好”的战后乐观主义，推到几乎无法再被超越的视觉顶点。`,
-    designerBio: `1950年代的凯迪拉克设计并不是某一位明星设计师的个人签名，而是通用汽车设计体系的集体产物。哈利·厄尔建立了 GM 的 Art & Color Section，把造型从工程的附属环节变成一门有独立话语权的职业；1958年，他退休后由比尔·米切尔接任。1959 Cadillac 正处在这两代设计领导力交替的临界点上：既保留了厄尔时代的戏剧性，又开始显示米切尔对比例和姿态的敏感。
-
-Eldorado 是凯迪拉克产品线最昂贵、最具展示性的名字之一。Biarritz 敞篷版尤其不是一辆为克制而生的车：它负责把品牌对未来、速度和地位的想象，变成在公路上移动的公共图像。`,
-    story: `1959年的尾鳍并不是凭空冒出来的装饰。二战之后，美国汽车设计从航空工业、喷气机和火箭的轮廓中寻找未来感；凯迪拉克早在1948年就把小型尾鳍带上量产车，灵感通常被追溯到洛克希德 P-38 战斗机的双尾梁。到了1959年，这个线索被推到最大：两片锐利、上扬、几乎像舞台布景的尾翼，包住子弹状尾灯，也把整辆车的重心从车厢一路拉向天空。
-
-**Eldorado Biarritz 的厉害，不只是“夸张”，而是把夸张组织成了完整的视觉系统。** 宽阔的镀铬格栅、低而长的车身、后翼的垂直张力、双排尾灯和后保险杠的水平线彼此拉扯。它没有假装自己轻巧；反而以极强的对称、节奏和比例，让庞大变得像一种精心编排的姿态。把车停在路边时，它仍像在向前冲。
-
-这也是汽车设计最值得被认真对待的时刻之一。汽车不是只用来从 A 点到 B 点的产品，它还是一件每天暴露在街道、车道和广告里的移动工业品。1959 Cadillac 用冲压钢板、镀铬和玻璃制造了一种集体可读的情绪：繁荣、速度、自由，以及对明天毫不怀疑的信心。后来，安全法规、燃油危机和更克制的审美终结了这种尺度；正因如此，它成为那个时代无法替代的浓缩切片。
-
-本页使用 Wikimedia Commons 收录的 1959 Cadillac Eldorado Biarritz 原车摄影。画面直接呈现这辆敞篷车完整的车身、超大尾鳍、双排尾灯与镀铬细节；不是泛泛的复古汽车氛围图，也不是游客或展览现场照，和标题、故事及 industrial 分类精确对应。`,
-    legacy: `• 将1940年代出现的尾鳍发展为汽车史上最强烈、最易辨认的轮廓之一
-• 证明量产汽车也能以比例、节奏和细节建立雕塑般的视觉身份
-• 让凯迪拉克成为战后美国豪华、喷气时代与消费乐观主义的全球图像
-• 推动汽车业把造型设计从工程附属提升为品牌竞争的核心语言
-• 留下一个反面也成立的经典：当技术和社会变化后，形式必须重新回答时代的问题`,
-    significance: `1959 Eldorado Biarritz 值得被记住，不是因为它比其他车多了几块镀铬，而是因为它把一个时代的心理状态做成了可以触摸的形状。它大胆到近乎荒诞，却从不含糊：每一道上扬的线都在说，未来应该更快、更亮、更大。今天的汽车设计更克制、更高效，但这辆车仍提醒我们，产品的形式可以不只是解决问题，也可以替一个社会把梦想先画出来。`,
-
-    dateConnection_en: `Cadillac Motor Company was founded in Detroit on August 22, 1902. Fifty-seven years later, the 1959 Eldorado Biarritz pushed the young brand’s accumulated ideas of precision, luxury, and postwar optimism to a visual peak that was almost impossible to surpass.`,
-    designerBio_en: `Cadillac design in the 1950s was not the signature of one celebrity designer, but the product of General Motors’ design system. Harley Earl established GM’s Art & Color Section and made styling a profession with an independent voice rather than an engineering afterthought. When Earl retired in 1958, Bill Mitchell took over. The 1959 Cadillac sits at that handover: it retains Earl’s theatricality while beginning to show Mitchell’s sensitivity to proportion and stance.
-
-Eldorado was among Cadillac’s most expensive and expressive nameplates. The Biarritz convertible was not made for restraint. Its job was to turn the brand’s ideas about the future, speed, and status into a public image moving down the road.`,
-    story_en: `The 1959 tailfin was not decoration invented from nowhere. After the Second World War, American car design looked to aircraft, jets, and rockets for an image of the future. Cadillac had put small fins on a production car in 1948, commonly linked to the twin-boom Lockheed P-38 fighter. In 1959 that cue reached maximum volume: two sharp, rising wings, almost like stage scenery, framed bullet-shaped lamps and pulled the car’s visual centre from the cabin toward the sky.
-
-**The Eldorado Biarritz matters not simply because it is extravagant, but because it turns extravagance into a complete visual system.** Its broad chrome grille, low and long body, the vertical tension of its rear wings, paired tail lamps, and horizontal bumper lines all pull against one another. It does not pretend to be light. Instead, symmetry, rhythm, and proportion make its size feel like a deliberately composed stance. Even parked, it seems to be moving forward.
-
-This is one of the moments when car design deserves to be taken especially seriously. A car is not only a product that carries someone from A to B; it is a moving industrial object exposed daily in streets, driveways, and advertising. The 1959 Cadillac used stamped steel, chrome, and glass to make a collective feeling legible: prosperity, speed, freedom, and untroubled confidence in tomorrow. Safety regulation, fuel crises, and a more restrained aesthetic later ended this scale of expression. That is precisely why it remains an irreplaceable slice of its era.
-
-The image used here is a direct photograph of a 1959 Cadillac Eldorado Biarritz from Wikimedia Commons. It shows the complete convertible, its giant tailfins, paired tail lamps, and chrome details—not a generic retro-car mood image, tourist photograph, or exhibition scene—and precisely matches the title, story, and industrial category.`,
-    legacy_en: `• Developed the tailfin into one of automobile history’s most forceful and recognisable silhouettes
-• Proved a mass-produced car can build sculptural identity through proportion, rhythm, and detail
-• Made Cadillac a global image of postwar American luxury, the jet age, and consumer optimism
-• Helped establish styling as a core language of brand competition rather than an engineering afterthought
-• Left a classic whose limits are also instructive: as technology and society change, form must answer the era again`,
-    significance_en: `The 1959 Eldorado Biarritz matters not because it added more chrome, but because it made an era’s state of mind tangible. It is bold almost to the point of absurdity, yet never ambiguous: every rising line says the future should be faster, brighter, and bigger. Car design today is more restrained and efficient, but this car still reminds us that form can do more than solve a problem. It can sketch a society’s dream before that society has fully named it.`,
+    id: "363",
+    date: "2026-08-22",
+    imageUrl: "/the-daily-object/images/cadillac-eldorado-biarritz-1959.jpg",
+    fullImageUrl: "/the-daily-object/images/full/cadillac-eldorado-biarritz-1959.jpg",
+    title: "1959 Cadillac Eldorado Biarritz",
+    title_en: "1959 Cadillac Eldorado Biarritz",
+    subtitle: "凯迪拉克设计团队, 1959",
+    subtitle_en: "Cadillac Design Team, 1959",
+    category: "industrial" as const,
+    designer: "凯迪拉克设计团队",
+    year: "1959",
+    tags: ["尾鳍时代的顶点", "定义美式豪华想象", "让汽车成为雕塑"],
+    tags_en: ["Peak of the Tailfin Era", "Defined American Luxury", "Turned Cars into Sculpture"],
+    dateConnection: "1902年8月22日，Cadillac Motor Company 在底特律成立。57年后推出的 1959 Eldorado Biarritz，把这个新兴汽车品牌一路积累的精密制造、豪华想象与“越大越好”的战后乐观主义，推到几乎无法再被超越的视觉顶点。",
+    designerBio: "1950年代的凯迪拉克设计并不是某一位明星设计师的个人签名，而是通用汽车设计体系的集体产物。哈利·厄尔建立了 GM 的 Art & Color Section，把造型从工程的附属环节变成一门有独立话语权的职业；1958年，他退休后由比尔·米切尔接任。1959 Cadillac 正处在这两代设计领导力交替的临界点上：既保留了厄尔时代的戏剧性，又开始显示米切尔对比例和姿态的敏感。\n\nEldorado 是凯迪拉克产品线最昂贵、最具展示性的名字之一。Biarritz 敞篷版尤其不是一辆为克制而生的车：它负责把品牌对未来、速度和地位的想象，变成在公路上移动的公共图像。",
+    story: "1959年的尾鳍并不是凭空冒出来的装饰。二战之后，美国汽车设计从航空工业、喷气机和火箭的轮廓中寻找未来感；凯迪拉克早在1948年就把小型尾鳍带上量产车，灵感通常被追溯到洛克希德 P-38 战斗机的双尾梁。到了1959年，这个线索被推到最大：两片锐利、上扬、几乎像舞台布景的尾翼，包住子弹状尾灯，也把整辆车的重心从车厢一路拉向天空。\n\n**Eldorado Biarritz 的厉害，不只是“夸张”，而是把夸张组织成了完整的视觉系统。** 宽阔的镀铬格栅、低而长的车身、后翼的垂直张力、双排尾灯和后保险杠的水平线彼此拉扯。它没有假装自己轻巧；反而以极强的对称、节奏和比例，让庞大变得像一种精心编排的姿态。把车停在路边时，它仍像在向前冲。\n\n这也是汽车设计最值得被认真对待的时刻之一。汽车不是只用来从 A 点到 B 点的产品，它还是一件每天暴露在街道、车道和广告里的移动工业品。1959 Cadillac 用冲压钢板、镀铬和玻璃制造了一种集体可读的情绪：繁荣、速度、自由，以及对明天毫不怀疑的信心。后来，安全法规、燃油危机和更克制的审美终结了这种尺度；正因如此，它成为那个时代无法替代的浓缩切片。\n\n图示是一九五九年 Eldorado Biarritz 在后期汽车活动中的实车照片。尾鳍、敞篷车身和镀铬细部可以辨认，旁车、观众与展牌也仍在画面内；它不是一九五九年原厂宣传照。品牌成立日与本型号推出的年份相隔数十年。\n\n图片：沿用原站存图，摄影或复制者及开放授权未核；本批未新增该图的使用许可。",
+    legacy: "• 将1940年代出现的尾鳍发展为汽车史上最强烈、最易辨认的轮廓之一\n• 证明量产汽车也能以比例、节奏和细节建立雕塑般的视觉身份\n• 让凯迪拉克成为战后美国豪华、喷气时代与消费乐观主义的全球图像\n• 推动汽车业把造型设计从工程附属提升为品牌竞争的核心语言\n• 留下一个反面也成立的经典：当技术和社会变化后，形式必须重新回答时代的问题",
+    significance: "1959 Eldorado Biarritz 值得被记住，不是因为它比其他车多了几块镀铬，而是因为它把一个时代的心理状态做成了可以触摸的形状。它大胆到近乎荒诞，却从不含糊：每一道上扬的线都在说，未来应该更快、更亮、更大。今天的汽车设计更克制、更高效，但这辆车仍提醒我们，产品的形式可以不只是解决问题，也可以替一个社会把梦想先画出来。",
+    dateConnection_en: "Cadillac Motor Company was founded in Detroit on August 22, 1902. Fifty-seven years later, the 1959 Eldorado Biarritz pushed the young brand’s accumulated ideas of precision, luxury, and postwar optimism to a visual peak that was almost impossible to surpass.",
+    designerBio_en: "Cadillac design in the 1950s was not the signature of one celebrity designer, but the product of General Motors’ design system. Harley Earl established GM’s Art & Color Section and made styling a profession with an independent voice rather than an engineering afterthought. When Earl retired in 1958, Bill Mitchell took over. The 1959 Cadillac sits at that handover: it retains Earl’s theatricality while beginning to show Mitchell’s sensitivity to proportion and stance.\n\nEldorado was among Cadillac’s most expensive and expressive nameplates. The Biarritz convertible was not made for restraint. Its job was to turn the brand’s ideas about the future, speed, and status into a public image moving down the road.",
+    story_en: "The 1959 tailfin was not decoration invented from nowhere. After the Second World War, American car design looked to aircraft, jets, and rockets for an image of the future. Cadillac had put small fins on a production car in 1948, commonly linked to the twin-boom Lockheed P-38 fighter. In 1959 that cue reached maximum volume: two sharp, rising wings, almost like stage scenery, framed bullet-shaped lamps and pulled the car’s visual centre from the cabin toward the sky.\n\n**The Eldorado Biarritz matters not simply because it is extravagant, but because it turns extravagance into a complete visual system.** Its broad chrome grille, low and long body, the vertical tension of its rear wings, paired tail lamps, and horizontal bumper lines all pull against one another. It does not pretend to be light. Instead, symmetry, rhythm, and proportion make its size feel like a deliberately composed stance. Even parked, it seems to be moving forward.\n\nThis is one of the moments when car design deserves to be taken especially seriously. A car is not only a product that carries someone from A to B; it is a moving industrial object exposed daily in streets, driveways, and advertising. The 1959 Cadillac used stamped steel, chrome, and glass to make a collective feeling legible: prosperity, speed, freedom, and untroubled confidence in tomorrow. Safety regulation, fuel crises, and a more restrained aesthetic later ended this scale of expression. That is precisely why it remains an irreplaceable slice of its era.\n\nThe photograph shows a 1959 Eldorado Biarritz at a later car event. Fins, convertible body and chrome details are visible, along with other cars, spectators and a display sign. It is not a 1959 factory publicity photograph. The brand anniversary predates this model by decades.\n\nImage: existing site file retained. Photographer or reproducer and open permission remain unverified; this batch does not establish a new license for it.",
+    legacy_en: "• Developed the tailfin into one of automobile history’s most forceful and recognisable silhouettes\n• Proved a mass-produced car can build sculptural identity through proportion, rhythm, and detail\n• Made Cadillac a global image of postwar American luxury, the jet age, and consumer optimism\n• Helped establish styling as a core language of brand competition rather than an engineering afterthought\n• Left a classic whose limits are also instructive: as technology and society change, form must answer the era again",
+    significance_en: "The 1959 Eldorado Biarritz matters not because it added more chrome, but because it made an era’s state of mind tangible. It is bold almost to the point of absurdity, yet never ambiguous: every rising line says the future should be faster, brighter, and bigger. Car design today is more restrained and efficient, but this car still reminds us that form can do more than solve a problem. It can sketch a society’s dream before that society has fully named it.",
   },
 
 
   {
-    id: '364',
-    date: '2026-08-23',
-    imageUrl: '/the-daily-object/images/worldwideweb-browser.png',
-    fullImageUrl: '/the-daily-object/images/full/worldwideweb-browser.png',
-    title: 'WorldWideWeb 浏览器',
-    title_en: 'WorldWideWeb Browser',
-    subtitle: '蒂姆·伯纳斯-李, 1990',
-    subtitle_en: 'Tim Berners-Lee, 1990',
-    category: 'software' as const,
-    designer: '蒂姆·伯纳斯-李',
-    year: '1990',
-    tags: ['开启信息民主化', '定义超链接交互', '奠定网页界面原型'],
-    tags_en: ['Opened Information Access', 'Defined Hyperlink Interaction', 'Prototyped the Web Interface'],
-
-    dateConnection: `1991年8月23日，CERN 向公众开放 World Wide Web。这一天，人们第一次可以不属于 CERN、也不在同一台机器上，通过超链接进入同一个不断扩张的信息空间。WorldWideWeb 是蒂姆·伯纳斯-李此前在 NeXT 电脑上写出的第一款网页浏览器，也是第一款网页编辑器。`,
-    designerBio: `蒂姆·伯纳斯-李（1955—）在 CERN 工作时，面对的是一个典型的信息设计难题：来自不同机构、不同电脑系统的研究者，拥有大量文档，却很难知道彼此的资料在哪里，更别说顺着一条线索继续往下读。1989年，他提出以超文本连接分散信息的方案；随后定义 URL、HTTP 和 HTML，并在 NeXT 工作站上把这些标准做成可以实际使用的界面。
-
-他设计的不是一件孤立的软件产品，而是一套刻意保持开放的公共基础设施。任何人都能建立服务器、写页面、放链接；系统不要求用户先向某个平台申请入口。这个决定让 Web 的视觉语言、知识结构和参与方式，能被无数后来者共同塑造。`,
-    story: `WorldWideWeb 的界面今天看起来近乎朴素：一扇灰色窗口、文本、链接、菜单和可编辑的页面。但它已经把 Web 最重要的几件事放到了同一个工作台上。蓝色下划线不是装饰，而是一个可行动的承诺：点下去，眼前的文档会通往另一份文档。读者不再沿着作者预设的线性顺序翻页，而可以自己选择下一步。
-
-**最激进的部分，是它同时把“浏览”和“创作”交给了用户。** WorldWideWeb 不只是用来消费内容的 viewer；用户也能直接编辑页面、建立链接、发布自己的信息。后来浏览器和网页编辑器分成了不同工具，但这个最初的界面已经把 Web 的核心伦理写得很清楚：每个人既可以是读者，也可以成为节点。
-
-1991年8月23日，CERN 将 Web 向外部世界开放。开放的并不是某个精致完成的商品，而是一种信息架构：地址可以被引用，页面可以被连接，新的内容可以不经中心审批地出现。它随后长成搜索、博客、新闻站、社交网络、在线协作和今天几乎所有互联网服务共同的底层画布。
-
-本页采用 Wikimedia Commons 保存的 WorldWideWeb 原始界面截图。图中展示的正是 NeXTStep 上的浏览器窗口、文本链接与编辑命令，不是电脑实拍、复古设备摆拍或泛科技氛围图；它与标题、故事和 software 分类精确对应。`,
-    legacy: `• 以超链接把分散文档转化为可导航的信息网络
-• 将浏览与编辑并置，确立 Web 早期的参与式理想
-• 为 URL、HTTP、HTML 三项开放标准提供第一个完整的用户界面
-• 让信息架构从目录式检索转向可自由跳转的关联阅读
-• 奠定后续浏览器、网页、搜索与在线创作工具的交互原型`,
-    significance: `WorldWideWeb 最值得设计师重看的地方，是它没有用复杂外观来宣告创新。它把最强的能力藏在一条可点击的文字里：链接既是视觉元素，也是行动入口；界面既呈现内容，也改变内容的流向。好的交互设计常常如此——它不需要替用户解释世界，而是让用户获得一条自己走进去的路。`,
-
-    dateConnection_en: `On August 23, 1991, CERN opened the World Wide Web to the public. For the first time, people outside CERN—and outside a single computer—could enter one expanding information space through hyperlinks. WorldWideWeb was the first web browser, and also the first web editor, written by Tim Berners-Lee on a NeXT computer.`,
-    designerBio_en: `While working at CERN, Tim Berners-Lee (born 1955) faced a classic information-design problem: researchers across institutions and computer systems held abundant documents but struggled to find one another’s work, let alone follow a thread from one source to the next. In 1989, he proposed linking dispersed information through hypertext. He then defined URL, HTTP, and HTML, and made them usable through an interface on a NeXT workstation.
-
-He was not designing an isolated software product, but deliberately open public infrastructure. Anyone could run a server, write a page, and make a link; no central platform had to grant access first. That choice allowed the Web’s visual language, knowledge structures, and forms of participation to be shaped by countless later users.`,
-    story_en: `WorldWideWeb now looks almost austere: a grey window, text, links, menus, and editable pages. Yet it placed the Web’s most important ideas on one workbench. An underlined link was not decoration but a promise of action: click it, and the document in front of you leads to another. Readers no longer had to turn pages in an author’s fixed order; they could choose their own next step.
-
-**Its most radical feature was giving users both browsing and authorship.** WorldWideWeb was not merely a viewer for consuming content. Users could edit pages, create links, and publish information directly. Browsers and authoring tools later split apart, but this first interface made the Web’s founding ethic clear: everyone can be both reader and node.
-
-On August 23, 1991, CERN opened the Web to the outside world. What opened was not a polished consumer product but an information architecture: addresses could be cited, pages could connect, and new material could appear without central approval. It grew into the common substrate beneath search, blogs, news sites, social networks, online collaboration, and almost every internet service now familiar to us.
-
-The image used here is an original WorldWideWeb interface screenshot preserved on Wikimedia Commons. It shows the NeXTStep browser window, text links, and editing commands discussed here—not a computer photograph, retro-device staging, or generic technology mood image. It precisely matches the title, story, and software category.`,
-    legacy_en: `• Turned scattered documents into a navigable information network through hyperlinks
-• Placed browsing and editing together, establishing an early participatory ideal for the Web
-• Provided the first complete user interface for the open standards URL, HTTP, and HTML
-• Shifted information architecture from directory lookup toward associative, self-directed reading
-• Established an interaction prototype for later browsers, webpages, search, and online-creation tools`,
-    significance_en: `WorldWideWeb deserves a designer’s attention because it did not need visual complexity to announce a breakthrough. It placed its greatest power in one clickable line of text: a link is both a visual element and an entry to action; the interface not only presents content, it changes where content can go. Strong interaction design often works this way. It does not explain the world for users—it gives them a path to enter it themselves.`,
+    id: "364",
+    date: "2026-08-23",
+    imageUrl: "/the-daily-object/images/worldwideweb-browser.png",
+    fullImageUrl: "/the-daily-object/images/full/worldwideweb-browser.png",
+    title: "WorldWideWeb 浏览器",
+    title_en: "WorldWideWeb Browser",
+    subtitle: "蒂姆·伯纳斯-李, 1990",
+    subtitle_en: "Tim Berners-Lee, 1990",
+    category: "software" as const,
+    designer: "蒂姆·伯纳斯-李",
+    year: "1990",
+    tags: ["开启信息民主化", "定义超链接交互", "奠定网页界面原型"],
+    tags_en: ["Opened Information Access", "Defined Hyperlink Interaction", "Prototyped the Web Interface"],
+    dateConnection: "八月二十三日常被作为万维网的“国际网民日”纪念口径，但未找到足以证明 CERN 在一九九一年当天作出正式公众开放决定的直接记录。W3C 时间线记录八月六日发布介绍，以及十九、二十、二十二日的相关发布节点。今天保留纪念日期，观看伯纳斯-李的浏览与编辑一体设计，不将纪念口径冒充官方决定。",
+    designerBio: "蒂姆·伯纳斯-李（1955，）在 CERN 工作时，面对的是一个典型的信息设计难题：来自不同机构、不同电脑系统的研究者，拥有大量文档，却很难知道彼此的资料在哪里，更别说顺着一条线索继续往下读。1989年，他提出以超文本连接分散信息的方案；随后定义 URL、HTTP 和 HTML，并在 NeXT 工作站上把这些标准做成可以实际使用的界面。\n\n他设计的不是一件孤立的软件产品，而是一套刻意保持开放的公共基础设施。任何人都能建立服务器、写页面、放链接；系统不要求用户先向某个平台申请入口。这个决定让 Web 的视觉语言、知识结构和参与方式，能被无数后来者共同塑造。",
+    story: "WorldWideWeb 的界面今天看起来近乎朴素：一扇灰色窗口、文本、链接、菜单和可编辑的页面。但它已经把 Web 最重要的几件事放到了同一个工作台上。蓝色下划线不是装饰，而是一个可行动的承诺：点下去，眼前的文档会通往另一份文档。读者不再沿着作者预设的线性顺序翻页，而可以自己选择下一步。\n\n**最激进的部分，是它同时把“浏览”和“创作”交给了用户。** WorldWideWeb 不只是用来消费内容的 viewer；用户也能直接编辑页面、建立链接、发布自己的信息。后来浏览器和网页编辑器分成了不同工具，但这个最初的界面已经把 Web 的核心伦理写得很清楚：每个人既可以是读者，也可以成为节点。\n\n一九九一年八月，Web 的介绍与软件通过多次发布逐步传播到外部网络。开放的并不是某个精致完成的商品，而是一种信息架构：地址可以被引用，页面可以被连接，新的内容可以不经中心审批地出现。它随后长成搜索、博客、新闻站、社交网络、在线协作和今天几乎所有互联网服务共同的底层画布。\n\n图中信息窗口标明 WorldWideWeb 二点零二版与 libwww 二点一六预发布版，版权行已包括一九九四年。它是后期版本的界面示例，说明浏览与编辑相连的操作方式，并非一九九〇年初版或一九九一年纪念日当天的截图。\n\n图片：沿用原站存图，摄影或复制者及开放授权未核；本批未新增该图的使用许可。",
+    legacy: "• 以超链接把分散文档转化为可导航的信息网络\n• 将浏览与编辑并置，确立 Web 早期的参与式理想\n• 为 URL、HTTP、HTML 三项开放标准提供第一个完整的用户界面\n• 让信息架构从目录式检索转向可自由跳转的关联阅读\n• 奠定后续浏览器、网页、搜索与在线创作工具的交互原型",
+    significance: "WorldWideWeb 最值得设计师重看的地方，是它没有用复杂外观来宣告创新。它把最强的能力藏在一条可点击的文字里：链接既是视觉元素，也是行动入口；界面既呈现内容，也改变内容的流向。好的交互设计常常如此，它不需要替用户解释世界，而是让用户获得一条自己走进去的路。",
+    dateConnection_en: "23 August is commonly observed as Internaut Day, but the sources checked do not establish a formal CERN public-opening decision on that date in 1991. W3C records an announcement on 6 August and further release events on 19, 20 and 22 August. The commemorative date is retained without presenting it as an official decision.",
+    designerBio_en: "While working at CERN, Tim Berners-Lee (born 1955) faced a classic information-design problem: researchers across institutions and computer systems held abundant documents but struggled to find one another’s work, let alone follow a thread from one source to the next. In 1989, he proposed linking dispersed information through hypertext. He then defined URL, HTTP, and HTML, and made them usable through an interface on a NeXT workstation.\n\nHe was not designing an isolated software product, but deliberately open public infrastructure. Anyone could run a server, write a page, and make a link; no central platform had to grant access first. That choice allowed the Web’s visual language, knowledge structures, and forms of participation to be shaped by countless later users.",
+    story_en: "WorldWideWeb now looks almost austere: a grey window, text, links, menus, and editable pages. Yet it placed the Web’s most important ideas on one workbench. An underlined link was not decoration but a promise of action: click it, and the document in front of you leads to another. Readers no longer had to turn pages in an author’s fixed order; they could choose their own next step.\n\n**Its most radical feature was giving users both browsing and authorship.** WorldWideWeb was not merely a viewer for consuming content. Users could edit pages, create links, and publish information directly. Browsers and authoring tools later split apart, but this first interface made the Web’s founding ethic clear: everyone can be both reader and node.\n\nDuring August 1991, announcements and software releases progressively brought the Web to external networks. What opened was not a polished consumer product but an information architecture: addresses could be cited, pages could connect, and new material could appear without central approval. It grew into the common substrate beneath search, blogs, news sites, social networks, online collaboration, and almost every internet service now familiar to us.\n\nThe information window identifies WorldWideWeb 2.02 with libwww 2.16pre1, and its copyright line includes 1994. This later interface illustrates combined browsing and editing; it is not a capture of the 1990 original or of the commemorated day in 1991.\n\nImage: existing site file retained. Photographer or reproducer and open permission remain unverified; this batch does not establish a new license for it.",
+    legacy_en: "• Turned scattered documents into a navigable information network through hyperlinks\n• Placed browsing and editing together, establishing an early participatory ideal for the Web\n• Provided the first complete user interface for the open standards URL, HTTP, and HTML\n• Shifted information architecture from directory lookup toward associative, self-directed reading\n• Established an interaction prototype for later browsers, webpages, search, and online-creation tools",
+    significance_en: "WorldWideWeb deserves a designer’s attention because it did not need visual complexity to announce a breakthrough. It placed its greatest power in one clickable line of text: a link is both a visual element and an entry to action; the interface not only presents content, it changes where content can go. Strong interaction design often works this way. It does not explain the world for users, it gives them a path to enter it themselves.",
   },
 
   {
@@ -10132,293 +9554,161 @@ The image used here is a professional architectural photograph of Tokyo Tower it
     significance_en: `Tokyo Tower reminds designers that an icon is not made by inventing a symbol and finding a use for it afterward. Its silhouette has endured because every tapering steel member answers structure, climate, transmission, and civic aspiration at the same time. The strongest landmarks are often not designed to resemble something else; they solve their necessary problems so beautifully that form and meaning become impossible to separate.`,
   },
   {
-    id: '367',
-    date: '2026-08-26',
-    imageUrl: '/the-daily-object/images/aranya-low-cost-housing.jpg',
-    fullImageUrl: '/the-daily-object/images/full/aranya-low-cost-housing.jpg',
-    title: '阿兰亚低成本住宅',
-    title_en: 'Aranya Low Cost Housing',
-    subtitle: '巴克里希纳·多西, 1989',
-    subtitle_en: 'Balkrishna Doshi, 1989',
-    category: 'architecture' as const,
-    designer: '巴克里希纳·多西',
-    year: '1989',
-    tags: ['让住房生长起来', '重写社区营造', '普利兹克人本典范'],
-    tags_en: ['Let Housing Grow', 'Reframed Community Making', 'Pritzker Humanist Model'],
-
-    dateConnection: `1927年8月26日，巴克里希纳·多西出生于印度浦那。62年后，他在印多尔完成阿兰亚低成本住宅：一项为低收入家庭设计、却拒绝把“低成本”做成低尊严的住房实验。`,
-    designerBio: `巴克里希纳·多西（1927—2023）是印度最重要的现代建筑师、城市规划者与教育者之一。1947年，他进入孟买 Sir J. J. 建筑学院；数年后赴巴黎加入勒·柯布西耶事务所，1954年回到印度，协助完成昌迪加尔与艾哈迈达巴德的项目。1962年起，他又与路易·康合作建设印度管理学院艾哈迈达巴德。两位现代主义大师给了他方法，却没有替他回答印度的问题。
-
-多西在1956年创立 Vastushilpa，之后的百余个项目始终追问同一件事：建筑如何真正进入日常生活。他把庭院、阴影、巷道、地方材料与人与人之间偶遇的可能性，带回现代建筑的语法。2018年，他成为首位获得普利兹克建筑奖的印度建筑师；评审认可的并非一种可复制的风格，而是他持续数十年把建筑视为社会责任的实践。`,
-    story: `阿兰亚位于印多尔郊外，最初面对的并不是“怎样设计一组漂亮住宅”，而是一个更尖锐的问题：如何为大量低收入家庭提供可负担、可居住、也可继续改变的城市？多西没有把答案画成整齐划一的成品房。他先建立道路、供水、排污、公共空间与用地骨架，再把不同尺度的住宅单元嵌入其中，让居民按自己的收入与家庭变化逐步扩建。
-
-**这是一座被设计成可以生长的城市。** 约6,500套住宅从一间房的基本单元到更大的住家并置；小巷、台阶、院落和转角把门前的私人生活慢慢过渡到邻里交往与公共活动。住户并非被动接受一件完成的建筑产品，而拥有继续盖、继续改、继续把房子变成家的权利。多西把预算最有限的部分留给基础设施与空间秩序，把最有弹性的部分留给人。
-
-这种选择挑战了住房设计里常见的误解：标准化不等于把每个人装进同一个盒子。阿兰亚当然有清晰的尺度、结构与秩序，但它不把生活当作一张固定蓝图。斑驳的外墙、外挂楼梯、增建的阳台和门前的植物，恰好记录了家庭的迁移、工作和成长。形式不是在交付日达到完美，而是在居民持续使用中变得完整。
-
-普利兹克奖资料指出，阿兰亚如今容纳逾80,000人。它的重要性也正在这里：它不靠孤立的纪念性形体取胜，而是把尊严做进一条能遮阳的路、一处可以停下聊天的门槛、一套允许人往上盖的规则。本页使用普利兹克建筑奖官网的阿兰亚项目原始建筑摄影，画面直接呈现该社区的住宅、巷道和公共生活，不是展览、游客或泛印度氛围照；与标题、故事及 architecture 分类精确对应。`,
-    legacy: `• 用可扩建单元与公共基础设施证明，低成本住房也能保有选择与尊严
-• 将庭院、巷道、门槛等日常空间组织为社区关系的基础设施
-• 把“交付完成”的住宅改写为能随家庭与收入变化继续生长的框架
-• 为全球社会住房提供兼顾密度、气候、地方生活与居民参与的范式
-• 让建筑专业重新看见：最深的形式力量，常在于为他人留下行动余地`,
-    significance: `阿兰亚最动人的设计，不是一种可供杂志复制的造型，而是一种克制的信任：设计师不替居民把一生都决定好。多西先把水、电、道路、阴影与邻里关系这些难以被自拍记录的条件做好，再让每个家庭在其中写自己的版本。它提醒我们，真正以人为本的设计不只是“理解用户”，还要把改变世界的一部分权力交还给使用者。`,
-
-    dateConnection_en: `Balkrishna Doshi was born in Pune, India, on August 26, 1927. Sixty-two years later, he completed Aranya Low Cost Housing in Indore: a housing experiment for lower-income families that refused to mistake low cost for low dignity.`,
-    designerBio_en: `Balkrishna Doshi (1927–2023) was one of India’s most consequential modern architects, urban planners, and educators. He entered the Sir J. J. School of Architecture in Bombay in 1947, then travelled to Paris to work for Le Corbusier. Returning to India in 1954, he helped deliver projects in Chandigarh and Ahmedabad; from 1962 he also collaborated with Louis Kahn on the Indian Institute of Management Ahmedabad. Those modern masters gave him methods, but not answers to India’s own conditions.
-
-Doshi founded Vastushilpa in 1956. Across more than a hundred projects, he kept asking how architecture could enter everyday life: through courtyards, shade, lanes, local materials, and the chance encounters that make a community. In 2018 he became the first Indian recipient of the Pritzker Architecture Prize, recognised not for a repeatable style but for decades of treating architecture as a social responsibility.`,
-    story_en: `Aranya, on the outskirts of Indore, began with a problem more urgent than how to compose an attractive housing estate: how could a large number of lower-income families receive a city that was affordable, inhabitable, and able to change with them? Doshi did not answer with rows of identical finished houses. He first established roads, water, drainage, shared spaces, and a framework of plots, then set housing units of varied scales inside it, allowing residents to extend their homes as income and family needs evolved.
-
-**This is a city designed to grow.** Around 6,500 dwellings range from a one-room starter unit to larger houses. Lanes, steps, courts, and corners take private life gradually into neighbourly and public space. Residents are not passive recipients of a completed product; they retain the right to build, adapt, and turn a house into a home. Doshi placed scarce capital in infrastructure and spatial order, then left the most flexible part to people.
-
-That choice challenges a common misunderstanding in housing design: standardisation does not mean fitting everyone into the same box. Aranya has clear dimensions, structure, and order, but it does not treat life as a fixed blueprint. Weathered walls, external stairs, added balconies, and plants at the threshold record families, work, and growth. Form does not become perfect on handover day; it becomes complete through sustained use.
-
-Pritzker Prize materials note that Aranya now accommodates more than 80,000 people. Its importance lies exactly there. It does not depend on an isolated monumental gesture, but builds dignity into a shaded lane, a threshold for conversation, and a rule that lets a home expand. The image used here is an original architectural photograph of Aranya from the Pritzker Architecture Prize website. It directly shows the project’s homes, lanes, and shared life—not an exhibition view, tourist image, or generic Indian atmosphere—and precisely matches the title, story, and architecture category.`,
-    legacy_en: `• Proved that affordable housing can preserve choice and dignity through expandable units and shared infrastructure
-• Made courts, lanes, and thresholds into infrastructure for community relationships
-• Recast housing from a finished delivery into a framework that can grow with families and incomes
-• Offered global social housing a model that balances density, climate, local life, and resident participation
-• Reminded the profession that form is often most powerful when it leaves room for others to act`,
-    significance_en: `Aranya’s most moving design decision is not a form that can be copied into a magazine, but a restrained act of trust: the architect does not decide a resident’s whole life in advance. Doshi first made water, power, roads, shade, and neighbourly possibility work, then let each family write its own version inside that structure. It reminds us that human-centred design is not only about understanding users; it is about returning some power to change the world to those who use it.`,
+    id: "367",
+    date: "2026-08-26",
+    imageUrl: "/the-daily-object/images/aranya-low-cost-housing.jpg",
+    fullImageUrl: "/the-daily-object/images/full/aranya-low-cost-housing.jpg",
+    title: "阿兰亚低成本住宅",
+    title_en: "Aranya Low Cost Housing",
+    subtitle: "巴克里希纳·多西, 1989",
+    subtitle_en: "Balkrishna Doshi, 1989",
+    category: "architecture" as const,
+    designer: "巴克里希纳·多西",
+    year: "1989",
+    tags: ["让住房生长起来", "重写社区营造", "普利兹克人本典范"],
+    tags_en: ["Let Housing Grow", "Reframed Community Making", "Pritzker Humanist Model"],
+    dateConnection: "1927年8月26日，巴克里希纳·多西出生于印度浦那。62年后，他在印多尔完成阿兰亚低成本住宅：一项为低收入家庭设计、却拒绝把“低成本”做成低尊严的住房实验。",
+    designerBio: "巴克里希纳·多西（1927–2023）是印度最重要的现代建筑师、城市规划者与教育者之一。1947年，他进入孟买 Sir J. J. 建筑学院；数年后赴巴黎加入勒·柯布西耶事务所，1954年回到印度，协助完成昌迪加尔与艾哈迈达巴德的项目。1962年起，他又与路易·康合作建设印度管理学院艾哈迈达巴德。两位现代主义大师给了他方法，却没有替他回答印度的问题。\n\n多西在1956年创立 Vastushilpa，之后的百余个项目始终追问同一件事：建筑如何真正进入日常生活。他把庭院、阴影、巷道、地方材料与人与人之间偶遇的可能性，带回现代建筑的语法。2018年，他成为首位获得普利兹克建筑奖的印度建筑师；评审认可的并非一种可复制的风格，而是他持续数十年把建筑视为社会责任的实践。",
+    story: "阿兰亚位于印多尔郊外，最初面对的并不是“怎样设计一组漂亮住宅”，而是一个更尖锐的问题：如何为大量低收入家庭提供可负担、可居住、也可继续改变的城市？多西没有把答案画成整齐划一的成品房。他先建立道路、供水、排污、公共空间与用地骨架，再把不同尺度的住宅单元嵌入其中，让居民按自己的收入与家庭变化逐步扩建。\n\n**这是一座被设计成可以生长的城市。** 约6,500套住宅从一间房的基本单元到更大的住家并置；小巷、台阶、院落和转角把门前的私人生活慢慢过渡到邻里交往与公共活动。住户并非被动接受一件完成的建筑产品，而拥有继续盖、继续改、继续把房子变成家的权利。多西把预算最有限的部分留给基础设施与空间秩序，把最有弹性的部分留给人。\n\n这种选择挑战了住房设计里常见的误解：标准化不等于把每个人装进同一个盒子。阿兰亚当然有清晰的尺度、结构与秩序，但它不把生活当作一张固定蓝图。斑驳的外墙、外挂楼梯、增建的阳台和门前的植物，恰好记录了家庭的迁移、工作和成长。形式不是在交付日达到完美，而是在居民持续使用中变得完整。\n\n图示阿兰亚住宅中的街巷与已使用的居住单元。外墙、门前空间和增建痕迹，可以用来阅读基础设施与居民后续建设之间的关系；不能将某一张社区照片当作每个家庭都拥有同样条件的证明。\n\n图片：沿用原站存图，摄影或复制者及开放授权未核；本批未新增该图的使用许可。",
+    legacy: "• 用可扩建单元与公共基础设施证明，低成本住房也能保有选择与尊严\n• 将庭院、巷道、门槛等日常空间组织为社区关系的基础设施\n• 把“交付完成”的住宅改写为能随家庭与收入变化继续生长的框架\n• 为全球社会住房提供兼顾密度、气候、地方生活与居民参与的范式\n• 让建筑专业重新看见：最深的形式力量，常在于为他人留下行动余地",
+    significance: "阿兰亚将设计延伸到交付之后。道路、供水与排污需要共同建设，住宅则可以随着家庭变化继续调整。图中的楼梯、门前空地与街巷，让这种关系变得可见。评价这类住房，需要同时考察基础设施是否可靠，以及居民能否自行改变空间。",
+    dateConnection_en: "Balkrishna Doshi was born in Pune, India, on August 26, 1927. Sixty-two years later, he completed Aranya Low Cost Housing in Indore: a housing experiment for lower-income families that refused to mistake low cost for low dignity.",
+    designerBio_en: "Balkrishna Doshi (1927–2023) was one of India’s most consequential modern architects, urban planners, and educators. He entered the Sir J. J. School of Architecture in Bombay in 1947, then travelled to Paris to work for Le Corbusier. Returning to India in 1954, he helped deliver projects in Chandigarh and Ahmedabad; from 1962 he also collaborated with Louis Kahn on the Indian Institute of Management Ahmedabad. Those modern masters gave him methods, but not answers to India’s own conditions.\n\nDoshi founded Vastushilpa in 1956. Across more than a hundred projects, he kept asking how architecture could enter everyday life: through courtyards, shade, lanes, local materials, and the chance encounters that make a community. In 2018 he became the first Indian recipient of the Pritzker Architecture Prize, recognised not for a repeatable style but for decades of treating architecture as a social responsibility.",
+    story_en: "Aranya, on the outskirts of Indore, began with a problem more urgent than how to compose an attractive housing estate: how could a large number of lower-income families receive a city that was affordable, inhabitable, and able to change with them? Doshi did not answer with rows of identical finished houses. He first established roads, water, drainage, shared spaces, and a framework of plots, then set housing units of varied scales inside it, allowing residents to extend their homes as income and family needs evolved.\n\n**This is a city designed to grow.** Around 6,500 dwellings range from a one-room starter unit to larger houses. Lanes, steps, courts, and corners take private life gradually into neighbourly and public space. Residents are not passive recipients of a completed product; they retain the right to build, adapt, and turn a house into a home. Doshi placed scarce capital in infrastructure and spatial order, then left the most flexible part to people.\n\nThat choice challenges a common misunderstanding in housing design: standardisation does not mean fitting everyone into the same box. Aranya has clear dimensions, structure, and order, but it does not treat life as a fixed blueprint. Weathered walls, external stairs, added balconies, and plants at the threshold record families, work, and growth. Form does not become perfect on handover day; it becomes complete through sustained use.\n\nThe photograph shows occupied housing and lanes at Aranya. Walls, thresholds and additions help explain the relationship between initial infrastructure and later household construction. One view cannot establish identical conditions for every resident.\n\nImage: existing site file retained. Photographer or reproducer and open permission remain unverified; this batch does not establish a new license for it.",
+    legacy_en: "• Proved that affordable housing can preserve choice and dignity through expandable units and shared infrastructure\n• Made courts, lanes, and thresholds into infrastructure for community relationships\n• Recast housing from a finished delivery into a framework that can grow with families and incomes\n• Offered global social housing a model that balances density, climate, local life, and resident participation\n• Reminded the profession that form is often most powerful when it leaves room for others to act",
+    significance_en: "Aranya extends design beyond handover. Roads, water and drainage need collective provision, while dwellings can change with households. The stairs, thresholds and lanes between repeated units make that relationship visible. Such housing must be judged both by the reliability of its infrastructure and by the room residents actually have to adapt it.",
   },
 
   {
-    id: '368',
-    date: '2026-08-27',
-    imageUrl: '/the-daily-object/images/lc4-chaise-longue.jpg',
-    fullImageUrl: '/the-daily-object/images/full/lc4-chaise-longue.jpg',
-    title: 'LC4 Chaise Longue 躺椅',
-    title_en: 'LC4 Chaise Longue',
-    subtitle: '夏洛特·佩里安、皮埃尔·让纳雷、勒·柯布西耶, 1928',
-    subtitle_en: 'Charlotte Perriand, Pierre Jeanneret & Le Corbusier, 1928',
-    category: 'industrial' as const,
-    designer: '夏洛特·佩里安、皮埃尔·让纳雷、勒·柯布西耶',
-    year: '1928',
-    tags: ['重写休憩姿态', '现代家具原型', '纠正署名历史'],
-    tags_en: ['Redefined Reclining', 'Modern Furniture Prototype', 'Corrected Design Credit'],
-
-    dateConnection: `1965年8月27日，勒·柯布西耶在法国南部海岸去世。37年前，他与夏洛特·佩里安、皮埃尔·让纳雷共同完成 LC4 Chaise Longue：一件把“休息”从静止的坐姿，变成可被身体自己调节的现代家具。`,
-    designerBio: `LC4 的作者名单本身就是一段设计史的校正。1927年，夏洛特·佩里安带着她的 “Bar sous le toit” 作品去应聘勒·柯布西耶的事务所，最初得到的回答是：“这里不绣靠垫。”她仍被录用，并很快与勒·柯布西耶、皮埃尔·让纳雷组成紧密的家具设计团队。
-
-三人从1927年至1929年合作设计了一组金属管家具；佩里安尤其把对材料、人体与室内生活的敏感带入这批作品。长期以来，这些设计常被笼统归在勒·柯布西耶名下；如今，LC4 更完整的署名让人看见：现代主义的经典并不是孤独天才的单人宣言，而是一次真正的协作。`,
-    story: `LC4 最初名为 *chaise longue à réglage continu*，直译就是“可连续调节的躺椅”。它没有用复杂的齿轮或锁扣控制角度：黑色钢管底座只是一个稳定的托架，镀铬钢管的躺椅主体可以在上面自由滑动。人一躺上去，身体重量就决定了最舒服的倾角。
-
-**它被设计成一台“休息机器”。** 这个说法带着勒·柯布西耶时代对机器美学的迷恋，但 LC4 并不冷酷。佩里安以人体曲线而非直线框定轮廓，头枕与软垫让它既像工程结构，也像一件接住身体的器具。1929年它在巴黎秋季沙龙展出，黑色金属、悬浮感与几乎没有装饰的结构，彻底改变了人们对躺椅的想象。
-
-1965年勒·柯布西耶逝世后，这把椅子没有停留在博物馆里。1960年代起，Cassina 与三位作者合作重新投产，使它成为现代家具最持久的标志之一。本页使用的图片直接展示 1927—28 年 LC4 的完整形态：可滑动的镀铬弯管框架、黑色底座和连续倾斜的躺靠面都清晰可见；不是展览环境或泛家具氛围图，与标题、故事和 industrial 分类严格对应。`,
-    legacy: `• 用身体重量取代机械锁扣，让姿态调节成为直觉动作
-• 将钢管、皮革与软垫组织为现代家具的一套清晰语法
-• 证明机器时代的家具也能精确回应身体的柔软与变化
-• 成为国际主义室内设计中最容易辨认的休憩原型之一
-• 让被长期遮蔽的女性协作者重新回到现代设计史的署名中`,
-    significance: `LC4 的厉害，不只在于它长得像现代主义，而在于它把现代主义变成一种身体经验。人不需要研究说明书，也不需要迁就家具：坐下、后仰，重心自然把椅子带到合适的位置。最好的工业设计常有这种安静的说服力，结构极其理性，使用却几乎像本能。它也提醒我们，设计史的准确性同样重要：一件经典被看见时，参与创造它的人都应该被看见。`,
-
-    dateConnection_en: `Le Corbusier died on France’s Mediterranean coast on August 27, 1965. Thirty-seven years earlier, he completed the LC4 Chaise Longue with Charlotte Perriand and Pierre Jeanneret: a modern object that turned rest from a fixed posture into one the body could adjust for itself.`,
-    designerBio_en: `The LC4’s credit line is itself a correction to design history. In 1927 Charlotte Perriand applied to Le Corbusier’s studio with her *Bar sous le toit*; she was initially told, “We don’t embroider cushions here.” She was hired nonetheless, and soon formed a close furniture-design partnership with Le Corbusier and Pierre Jeanneret.
-
-From 1927 to 1929, the three designed a family of tubular-steel furniture. Perriand brought an especially acute sensitivity to materials, bodies, and domestic life. For decades these works were often reduced to Le Corbusier alone. The LC4’s fuller credit makes something essential visible: modernist classics were not solitary declarations by a genius, but genuine collaborations.`,
-    story_en: `The LC4 was first called *chaise longue à réglage continu*—a chaise longue with continuous adjustment. Its angle is not governed by a complicated gear or lock. A black steel cradle provides a stable support; the chrome tubular frame simply slides across it. When someone reclines, their body weight finds the most comfortable angle.
-
-**It was designed as a “resting machine.”** That phrase carries Le Corbusier’s fascination with the machine age, yet the LC4 is not remotely cold. Perriand shaped its outline around the body rather than a straight line; the headrest and cushion make it at once an engineered structure and an instrument that receives a body. Shown at the 1929 Salon d’Automne in Paris, its black metal, hovering profile, and almost decoration-free construction transformed expectations of a chaise longue.
-
-After Le Corbusier’s death in 1965, the chair did not remain a museum relic. From the 1960s, Cassina worked with all three authors to put it back into production, securing its place as one of modern furniture’s most durable icons. The image on this page directly shows the complete 1927–28 LC4: its sliding chromed tubular frame, black cradle, and continuous reclining surface are all clearly visible. It is not an exhibition, tourist, or generic furniture image, and precisely matches the title, story, and industrial category.`,
-    legacy_en: `• Replaced mechanical locks with body weight, making adjustment an intuitive action
-• Made tubular steel, leather, and cushioning into a lucid vocabulary for modern furniture
-• Proved that machine-age furniture could respond precisely to the body’s softness and change
-• Became one of international modernism’s most recognisable prototypes for rest
-• Helped restore long-obscured women collaborators to their proper place in modern design history`,
-    significance_en: `The LC4 matters not merely because it looks modernist, but because it makes modernism a bodily experience. A person needs no instructions and does not have to adapt to the furniture: sit, lean back, and gravity carries the chair to a fitting position. The best industrial design often has this quiet persuasion—its structure is intensely rational, while its use feels almost instinctive. It also makes a wider point about accuracy in design history: when a classic is seen, everyone who made it should be seen as well.`,
+    id: "368",
+    date: "2026-08-27",
+    imageUrl: "/the-daily-object/images/lc4-chaise-longue.jpg",
+    fullImageUrl: "/the-daily-object/images/full/lc4-chaise-longue.jpg",
+    title: "LC4 Chaise Longue 躺椅",
+    title_en: "LC4 Chaise Longue",
+    subtitle: "夏洛特·佩里安、皮埃尔·让纳雷、勒·柯布西耶, 1928",
+    subtitle_en: "Charlotte Perriand, Pierre Jeanneret & Le Corbusier, 1928",
+    category: "industrial" as const,
+    designer: "夏洛特·佩里安、皮埃尔·让纳雷、勒·柯布西耶",
+    year: "1928",
+    tags: ["重写休憩姿态", "现代家具原型", "纠正署名历史"],
+    tags_en: ["Redefined Reclining", "Modern Furniture Prototype", "Corrected Design Credit"],
+    dateConnection: "1965年8月27日，勒·柯布西耶在法国南部海岸去世。37年前，他与夏洛特·佩里安、皮埃尔·让纳雷共同完成 LC4 Chaise Longue：一件把“休息”从静止的坐姿，变成可被身体自己调节的现代家具。",
+    designerBio: "LC4 的作者名单本身就是一段设计史的校正。1927年，夏洛特·佩里安带着她的 “Bar sous le toit” 作品去应聘勒·柯布西耶的事务所，最初得到的回答是：“这里不绣靠垫。”她仍被录用，并很快与勒·柯布西耶、皮埃尔·让纳雷组成紧密的家具设计团队。\n\n三人从1927年至1929年合作设计了一组金属管家具；佩里安尤其把对材料、人体与室内生活的敏感带入这批作品。长期以来，这些设计常被笼统归在勒·柯布西耶名下；如今，LC4 更完整的署名让人看见：现代主义的经典并不是孤独天才的单人宣言，而是一次真正的协作。",
+    story: "LC4 最初名为 *chaise longue à réglage continu*，直译就是“可连续调节的躺椅”。它没有用复杂的齿轮或锁扣控制角度：黑色钢管底座只是一个稳定的托架，镀铬钢管的躺椅主体可以在上面自由滑动。人一躺上去，身体重量就决定了最舒服的倾角。\n\n**它被设计成一台“休息机器”。** 这个说法带着勒·柯布西耶时代对机器美学的迷恋，但 LC4 并不冷酷。佩里安以人体曲线而非直线框定轮廓，头枕与软垫让它既像工程结构，也像一件接住身体的器具。1929年它在巴黎秋季沙龙展出，黑色金属、悬浮感与几乎没有装饰的结构，彻底改变了人们对躺椅的想象。\n\n1965年勒·柯布西耶逝世后，这把椅子没有停留在博物馆里。1960年代起，Cassina 与三位作者合作重新投产，使它成为现代家具最持久的标志之一。\n\n图示为后期展陈中的 LC4 躺椅，周围反光与暗部仍影响观看。可以辨认弯曲躺靠框架与下方底座，但不能称为没有展览背景的馆藏标准摄影。三位共同作者的设计年份与照片中实物的生产年也不能混为一谈。\n\n躺靠框架与底座分成两个部分，倾斜的轮廓使身体姿态成为这件家具最直接的视觉线索。\n\n图片：沿用原站存图，摄影或复制者及开放授权未核；本批未新增该图的使用许可。",
+    legacy: "• 用身体重量取代机械锁扣，让姿态调节成为直觉动作\n• 将钢管、皮革与软垫组织为现代家具的一套清晰语法\n• 证明机器时代的家具也能精确回应身体的柔软与变化\n• 成为国际主义室内设计中最容易辨认的休憩原型之一\n• 让被长期遮蔽的女性协作者重新回到现代设计史的署名中",
+    significance: "LC4 的厉害，不只在于它长得像现代主义，而在于它把现代主义变成一种身体经验。人不需要研究说明书，也不需要迁就家具：坐下、后仰，重心自然把椅子带到合适的位置。最好的工业设计常有这种安静的说服力，结构极其理性，使用却几乎像本能。它也提醒我们，设计史的准确性同样重要：一件经典被看见时，参与创造它的人都应该被看见。",
+    dateConnection_en: "Le Corbusier died on France’s Mediterranean coast on August 27, 1965. Thirty-seven years earlier, he completed the LC4 Chaise Longue with Charlotte Perriand and Pierre Jeanneret: a modern object that turned rest from a fixed posture into one the body could adjust for itself.",
+    designerBio_en: "The LC4’s credit line is itself a correction to design history. In 1927 Charlotte Perriand applied to Le Corbusier’s studio with her *Bar sous le toit*; she was initially told, “We don’t embroider cushions here.” She was hired nonetheless, and soon formed a close furniture-design partnership with Le Corbusier and Pierre Jeanneret.\n\nFrom 1927 to 1929, the three designed a family of tubular-steel furniture. Perriand brought an especially acute sensitivity to materials, bodies, and domestic life. For decades these works were often reduced to Le Corbusier alone. The LC4’s fuller credit makes something essential visible: modernist classics were not solitary declarations by a genius, but genuine collaborations.",
+    story_en: "The LC4 was first called *chaise longue à réglage continu*, a chaise longue with continuous adjustment. Its angle is not governed by a complicated gear or lock. A black steel cradle provides a stable support; the chrome tubular frame simply slides across it. When someone reclines, their body weight finds the most comfortable angle.\n\n**It was designed as a “resting machine.”** That phrase carries Le Corbusier’s fascination with the machine age, yet the LC4 is not remotely cold. Perriand shaped its outline around the body rather than a straight line; the headrest and cushion make it at once an engineered structure and an instrument that receives a body. Shown at the 1929 Salon d’Automne in Paris, its black metal, hovering profile, and almost decoration-free construction transformed expectations of a chaise longue.\n\nAfter Le Corbusier’s death in 1965, the chair did not remain a museum relic. From the 1960s, Cassina worked with all three authors to put it back into production, securing its place as one of modern furniture’s most durable icons.\n\nThe photograph shows an LC4 in a later exhibition setting, with reflections and dark areas. Its curved reclining frame and base can be read, but it is not a clean collection photograph. The design date is distinct from the manufacture date of the pictured example.\n\nReclining frame and base read as separate parts; the inclined outline makes bodily posture the chair’s most immediate visual cue.\n\nImage: existing site file retained. Photographer or reproducer and open permission remain unverified; this batch does not establish a new license for it.",
+    legacy_en: "• Replaced mechanical locks with body weight, making adjustment an intuitive action\n• Made tubular steel, leather, and cushioning into a lucid vocabulary for modern furniture\n• Proved that machine-age furniture could respond precisely to the body’s softness and change\n• Became one of international modernism’s most recognisable prototypes for rest\n• Helped restore long-obscured women collaborators to their proper place in modern design history",
+    significance_en: "The LC4 matters not merely because it looks modernist, but because it makes modernism a bodily experience. A person needs no instructions and does not have to adapt to the furniture: sit, lean back, and gravity carries the chair to a fitting position. The best industrial design often has this quiet persuasion, its structure is intensely rational, while its use feels almost instinctive. It also makes a wider point about accuracy in design history: when a classic is seen, everyone who made it should be seen as well.",
   },
 
 
   {
-    "id": "469",
-    "date": "2026-08-28",
-    "imageUrl": "/the-daily-object/images/goethe-colour-theory-plate-one-1810.jpg",
-    "fullImageUrl": "/the-daily-object/images/full/goethe-colour-theory-plate-one-1810.jpg",
-    "title": "歌德《色彩论》：第一图版",
-    "title_en": "Goethe’s Theory of Colours: Plate I",
-    "subtitle": "约翰·沃尔夫冈·冯·歌德，1810",
-    "subtitle_en": "Johann Wolfgang von Goethe, 1810",
-    "category": "graphic" as const,
-    "designer": "Johann Wolfgang von Goethe",
-    "year": "1810",
-    "tags": [
-      "把观察排成图谱",
-      "让色彩彼此对话",
-      "从纸面回到世界"
-    ],
-    "tags_en": [
-      "Observation Arranged on a Page",
-      "Colour in Relationship",
-      "From Diagrams to the World"
-    ],
-    "dateConnection": "1749 年 8 月 28 日，歌德出生于法兰克福。歌德故居博物馆用他在《诗与真》中的自述确认了这个日期。今天借他的生日，观看一八一〇年《色彩论》的第一图版。这是作者生日与作品的关联，图版的具体出版月日尚未由所用馆藏记录确认。",
-    "designerBio": "歌德以诗歌、小说和戏剧闻名，也把自然现象当成值得长期追问的对象。他在法兰克福的家中写出《少年维特的烦恼》等早期作品，一七七五年前往魏玛。写作与观察并行，使他的色彩研究始终保留对具体感受的兴趣。\n\n《色彩论》挑战牛顿对颜色的解释，把观看者的经验推到前景。史密森尼图书馆指出，这些观点得到艺术家的广泛接受。本页将歌德列为著作与图示体系的作者；所用馆藏记录没有另列这张图版的刻版者或着色者，不把制作细节归给未经证实的人。",
-    "story": "纸面上先出现两只色环，圆周被切成相邻的色块。它们被放在上方左右两端，中间夹着深浅底色上的小圆。观看者可以来回比较，不必先穿过一大段说明。色块的位置与背景，共同构成了这张纸的阅读顺序。\n\n往下看，黑底上的圆形、交叠的方框、细线画出的光路和一簇火焰进入同一个版面。黑色并非填满空隙的装饰，它与纸张的浅色形成对照，让某些边缘跳出来。**图版把抽象议论变成可以反复观看的关系，让眼睛也参与阅读。**编号则给每个局部一个可以返回的位置。\n\n最下方忽然展开一幅风景：树木、远山、水面和马车，把上面的几何图形带回可辨认的世界。整页从圆环走向景物，尺度也从孤立色块转成一处环境。对今天的读者而言，这样的编排仍然有效：先有便于比较的简化形状，再看颜色怎样与物体相遇。\n\n这里展示的是一八一〇年印本图版的馆藏扫描，纸面留有岁月痕迹。它与常见的歌德一八〇九年手绘色环并非同一张图，也没有被重新配色。阅读时应保留历史距离，不能将这张图直接当作现代色彩测量标准。\n\n图片：史密森尼图书馆与档案馆，一八一〇年《色彩论》第一图版；公有领域，馆藏书页标注 CC0 1.0。",
-    "legacy": "• 用可并置的图形呈现颜色关系，使读者能在同一页上进行比较与回看\n• 将图示、编号和版面分区结合，让复杂讨论获得可以反复进入的视觉入口\n• 把观看者的经验带入色彩讨论，为艺术家理解颜色提供了重要的历史参照\n• 在抽象色块与具体风景之间建立联系，提示色彩的感受总在环境中发生\n• 留下一套可直接观看的印刷材料，让后人能够审视理论与图像之间的关系",
-    "significance": "这张图版吸引人的地方，是它相信观看本身也能成为思考。圆形、方框与风景不靠写实程度争夺注意，而是在有限纸面上各自承担一种比较。它给今天的平面设计留下一个仍然实用的问题：当内容很复杂时，能否先安排好读者的目光，让不同信息有机会彼此解释？这样的价值，可以在承认历史理论局限的同时被保留下来。",
-    "dateConnection_en": "Goethe was born in Frankfurt on August 28, 1749. The Goethe House museum confirms the date through his own account in Poetry and Truth. His birthday connects this entry to Plate I of the 1810 Theory of Colours. The collection records consulted do not establish an exact publication month and day for the plate.",
-    "designerBio_en": "Known for poetry, fiction and drama, Goethe also pursued sustained observation of nature. He wrote early works including The Sorrows of Young Werther in his Frankfurt home before moving to Weimar in 1775. Writing and observation developed alongside an interest in lived experience.\n\nTheory of Colours challenged Newton’s account and foregrounded the viewer’s experience. Smithsonian Libraries notes that artists widely adopted Goethe’s views. Goethe is credited here for the book and its system of diagrams; the collection records consulted do not separately identify the plate’s engraver or colourist.",
-    "story_en": "Two colour wheels sit at the upper corners of the sheet, with small circles on contrasting backgrounds between them. Their arrangement invites comparison before a long explanation is read. Position and background together establish a route through the page.\n\nBelow are circles against black, overlapping rectangles, fine-line diagrams of light and a flame. Black acts as a contrasting field that brings particular edges forward. **The plate turns an abstract discussion into relationships that can be examined repeatedly, making looking part of reading.** Numbers give each detail a location to return to.\n\nA landscape opens across the bottom: trees, distant hills, water and a carriage bring the geometry back into a recognisable world. The movement from isolated patches to an environment remains engaging today. Simplified shapes support comparison, then a scene brings colour into contact with objects.\n\nThe image is a collection scan of the printed 1810 plate, retaining the marks of age. It is distinct from Goethe’s often-reproduced handwritten colour wheel of 1809 and has not been recoloured. It should be read as a historical work rather than used as a modern colour-measurement standard.\n\nImage: Smithsonian Libraries and Archives, Theory of Colours, Plate I, 1810; public domain, with CC0 1.0 stated on the collection’s book page.",
-    "legacy_en": "• Placed colour relationships side by side for comparison and repeated viewing\n• Combined diagrams, numbering and divisions into an accessible visual structure\n• Made the viewer’s experience a significant historical reference for artists\n• Connected abstract patches with a landscape and the experience of colour in context\n• Preserved printed material through which later readers can examine the relationship between theory and imagery",
-    "significance_en": "The plate treats looking as a form of thought. Circles, rectangles and a landscape each support a different comparison within a limited sheet. It leaves a useful question for graphic designers: when material is complex, can the reader’s attention be organised so that separate pieces of information help explain one another? That value survives an acknowledgement of the historical theory’s limitations."
+    id: "469",
+    date: "2026-08-28",
+    imageUrl: "/the-daily-object/images/ups-shield-2014-square-c.png",
+    fullImageUrl: "/the-daily-object/images/full/ups-shield-2014-square-c.png",
+    title: "UPS 盾形标志：二〇一四年平面版",
+    title_en: "UPS Shield: The 2014 Flat Version",
+    subtitle: "United Parcel Service visual identity team，2014",
+    subtitle_en: "United Parcel Service visual identity team, 2014",
+    category: "graphic" as const,
+    designer: "United Parcel Service visual identity team",
+    year: "2014",
+    tags: ["把递送变成识别", "棕金组合的记忆", "让盾形跨越媒介"],
+    tags_en: ["A Recognisable Delivery Network", "Brown and Gold Remembered", "A Shield Across Media"],
+    dateConnection: "1907年8月28日，詹姆斯·凯西与克劳德·瑞安在西雅图创办美国信使公司，后来发展为 UPS。今天借公司前身的成立日，观看文件记录为二〇一四年的平面盾形标志。这不是该版本的确切启用纪念日，也不是保罗·兰德设计旧标志的日期。",
+    designerBio: "这枚现代盾形的署名应归于企业的视觉识别发展，而不是直接写成兰德个人作品。兰德在一九六一年设计的版本在盾牌上放置系绳包裹，二〇〇三年的改版去掉了包裹并采用立体光泽；本页所示又将表面处理收回平面色块。\n\n这些版本的联系在于名称与盾形长期保留，差别则在轮廓、字形和表面处理。二〇一四年平面版的具体个人作者未由所用记录确认，因此不补造设计师姓名。企业识别通常跨越多次委托和执行，需要把可证明的版本历史与个人名声分开。",
+    story: "棕色盾牌被金色边缘包住，三个小写字母占据上部的中心位置。下方收尖，使视觉重量向中轴归拢。字体与外框不必完全相似，却通过有限色彩和紧凑关系形成一个容易记住的整体。\n\n**平面化让标志依靠轮廓和色块工作。** 没有模拟金属高光，深浅关系也不需要细小渐变才能成立。缩小到网页入口、印在包装或放大到车辆表面时，辨认主要依赖相同的几处边界。这种稳定性是现代版本能够应对不同媒介的基础。\n\n棕金组合还把抽象图形连接到现实递送网络。公众可能先看见车辆或制服，随后才读到完整公司名称；标志因此要在距离、移动与短暂停留中被辨认。它不是每次都需要讲一个新故事，而是要让一次又一次出现指向同一个服务主体。\n\n但盾形的普遍性也要求准确区分版本。看到棕色与字母，并不能把图片随意标成一九六一年原作，更不能将旧版获得的全部设计史评价转移给新图。本页保留平面版完整轮廓，讨论的是现行视觉语言中的一致性，不把它包装成兰德未曾完成的作品。\n\n图示为文件记录的二〇一四年平面盾形版本；它不是兰德一九六一年的系绳包裹标志。\n\n图片：United Parcel Service; Commons SVG contributors；PD-textlogo；[来源](https://commons.wikimedia.org/wiki/File:United_Parcel_Service_logo_2014.svg)。源矢量完整渲染于白色方画布，矢量另存。",
+    legacy: "• 以稳定的盾形和有限配色连接不同接触点，帮助公众辨认服务来源\n• 将表面光泽简化为平面色块，减少缩放和跨媒介复制时的细节依赖\n• 保留名称与基本轮廓，使版本更新仍能延续积累多年的公众记忆\n• 让标志进入车辆、制服和包装的日常系统，识别随实际服务反复发生\n• 版本史提示品牌资产来自长期协作，不能用一位名家的声望覆盖后来设计",
+    significance: "这枚盾牌适合讨论一种朴素的设计责任：让重复出现的信息保持可靠。包裹可以来自不同城市，标志在不同材料上也应当指向同一机构。平面版的价值因此不必靠夸大创新来证明，清楚的轮廓和可重复的色彩已经承担重要工作。尊重这项工作，也意味着保留版本边界，并承认尚未确认的个人署名。",
+    dateConnection_en: "On 28 August 1907, James Casey and Claude Ryan founded the American Messenger Company in Seattle, a predecessor of UPS. The institutional anniversary introduces the shield documented as the 2014 flat version; it is not a verified launch date for that artwork.",
+    designerBio_en: "This version should not be credited to Paul Rand. His 1961 design included a tied parcel above a shield. The 2003 redesign removed the parcel and introduced a glossy treatment; the version shown here uses flat colour.\n\nThe name and shield connect successive identities, but their drawing and surface treatment differ. The available record does not establish an individual designer for the 2014 artwork, so the credit remains at the organisational level.",
+    story_en: "A gold border encloses a brown shield. Three lowercase letters sit above its pointed base, forming a compact composition through colour and placement.\n\n**Flat colour puts recognition in the outline and boundaries.** The mark does not need fine gradients or metallic highlights to survive a change of scale. Its main relationships can remain stable on screens, packages and vehicles.\n\nBrown and gold connect the image to a physical delivery network. People may recognise a uniform or a moving vehicle before reading a full company name. Repeated encounters need to identify the same service reliably.\n\nThat continuity does not erase the differences between versions. The modern shield is not Rand’s tied-parcel design. This page presents the flat artwork intact and discusses its own role in a continuing identity system.\n\nThe artwork is the file’s 2014 flat shield, not Rand’s 1961 tied-parcel mark.\n\nImage: United Parcel Service; Commons SVG contributors; PD-textlogo; [source](https://commons.wikimedia.org/wiki/File:United_Parcel_Service_logo_2014.svg). complete source vector rendered on a white square; SVG retained.",
+    legacy_en: "• Connected service touchpoints through a stable shield and palette\n• Reduced dependence on fine surface effects\n• Preserved accumulated recognition through version changes\n• Carried identification into vehicles, uniforms and packaging\n• Demonstrated why corporate identity histories require precise authorship",
+    significance_en: "The shield’s task is to make repeated information dependable. It needs to identify the same organisation across cities and materials. Clear boundaries and reproducible colours can be valuable without exaggerated claims of invention. Accurate version labels and honest authorship are part of describing that value.",
   },
   {
-    id: '369',
-    date: '2026-08-29',
-    imageUrl: '/the-daily-object/images/john-cage-433.jpg',
-    fullImageUrl: '/the-daily-object/images/full/john-cage-433.jpg',
-    title: '4′33″',
-    title_en: '4′33″',
-    subtitle: '约翰·凯奇, 1952',
-    subtitle_en: 'John Cage, 1952',
-    category: 'music' as const,
-    designer: '约翰·凯奇',
-    year: '1952',
-    tags: ['突破音乐边界', '重新定义聆听', '观念艺术先声'],
-    tags_en: ['Broke Music’s Boundaries', 'Redefined Listening', 'Heralded Conceptual Art'],
-
-    dateConnection: `1952年8月29日，钢琴家大卫·都铎在纽约州伍德斯托克的 Maverick Concert Hall 首演约翰·凯奇的《4′33″》。他坐到钢琴前，合上琴盖；全曲三个乐章里，没有一个被刻意弹出的音。`,
-    designerBio: `约翰·凯奇（1912—1992）是20世纪最具穿透力的美国作曲家、艺术家与思想者之一。他师从亨利·考威尔和勋伯格，早期便不断尝试改造“乐器应该如何发声”：在钢琴弦之间放入螺丝、橡皮和纸片，创造出像打击乐团一样的 prepared piano；又借助《易经》与偶然操作，让作曲不再完全由作者控制。
-
-凯奇关心的从来不只是新奇音色。他受禅宗、印度思想和舞蹈家默斯·坎宁汉影响，逐渐把艺术看作一种把人从习惯里叫醒的方式。对他而言，声音不是等待作曲家安排的原料；世界本来就在不断发声，创作可以做的是重新设定我们注意它的框架。`,
-    story: `《4′33″》由三个无演奏的乐章构成。1952年首演时，都铎用开合钢琴盖标记每一段的开始与结束；观众听到的并非空白，而是风声、咳嗽、座椅摩擦，以及每个人意识到自己正在聆听之后突然变得清晰的环境。凯奇后来反复强调：绝对的静默并不存在，作品的内容正是那一刻发生的偶然声音。
-
-**它最激进的设计，不是删掉音乐，而是重画了音乐的边界。** 乐谱不再指令演奏者“发出什么”，而是为注意力设置时长、场地、仪式和期待。演奏者、听众与环境共同完成作品。这个简单到近乎挑衅的结构，把原本被当作背景的噪声推到前景，也把“作者是否控制一切”的问题交给现场。
-
-这件作品并非一个随手的玩笑。凯奇在1940年代已在思考沉默、偶然与聆听；罗伯特·劳申伯格的白色绘画也让他看见，空白表面会把光线、影子和观看者带进作品。《4′33″》把类似的观念转到时间艺术：它不提供可被收藏的一串旋律，却精准地设计了一个让现实涌入的容器。
-
-它首演时引发困惑与嘲讽，后来却成为实验音乐、声音艺术、行为艺术与观念艺术绕不过去的原点。今天看它，仍能感到一种罕见的克制：凯奇没有用更响的东西夺取注意力，反而要求我们停下来。页面采用的是《4′33″》原始伍德斯托克手稿的封面图像，直接呈现这件作品的乐谱出版物，而非演出现场、人物肖像或泛音乐氛围图；与标题、故事和 music 分类严格对应。`,
-    legacy: `• 将环境声与偶发声带入作品本体，扩展了音乐的材料边界
-• 以乐谱、时长与表演规则设计聆听行为，而非只设计旋律与和声
-• 为声音艺术、极简主义、实验音乐与观念艺术提供关键参照
-• 让演奏者、观众和场地从被动背景成为共同作者
-• 证明留白不是缺席：它可以是最明确、也最有力的创作决定`,
-    significance: `《4′33″》的持久力量，在于它改变的不是一种曲风，而是一种注意力分配方式。设计常被理解为不断添加：更多功能、更多视觉、更多声音。凯奇反向证明，删去主动输出也能创造极强的体验，只要留下的框架足够精确。真正的留白不是空着不管，而是相信使用者和周围世界会带来内容。`,
-
-    dateConnection_en: `On August 29, 1952, pianist David Tudor premiered John Cage’s 4′33″ at Maverick Concert Hall in Woodstock, New York. He sat at the piano and closed its lid; across three movements, not one intentionally played note was heard.`,
-    designerBio_en: `John Cage (1912–1992) was one of the twentieth century’s most consequential American composers, artists, and thinkers. A student of Henry Cowell and Arnold Schoenberg, he repeatedly tested how instruments might sound: placing screws, rubber, and paper between piano strings to create the prepared piano, then using the I Ching and chance operations to loosen the composer’s control.
-
-Cage was after more than novel timbres. Influenced by Zen Buddhism, Indian thought, and choreographer Merce Cunningham, he saw art as a way to wake people from habit. Sound, for Cage, was not raw material waiting for a composer’s arrangement; the world was already sounding. Art could redesign the frame through which we notice it.`,
-    story_en: `4′33″ has three movements without deliberate performance. At its 1952 premiere, Tudor marked each section by closing and opening the piano lid. What the audience heard was not emptiness but wind, coughing, moving seats, and the suddenly vivid ambient sounds of a room aware of its own listening. Cage repeatedly argued that absolute silence does not exist: those chance sounds are the work.
-
-**Its radical design does not remove music; it redraws music’s boundary.** The score no longer tells a performer what sounds to produce. It sets duration, place, ritual, and expectation. Performer, audience, and environment complete the work together. This nearly provocative structure moves what had been background noise to the foreground, and gives the live event—not authorial control—its central role.
-
-The piece was not a casual joke. Cage had been thinking about silence, chance, and listening throughout the 1940s, while Robert Rauschenberg’s White Paintings showed him how an apparently blank surface can admit light, shadows, and viewers. 4′33″ brings a similar proposition to time: it does not offer a collectible sequence of melodies, but precisely designs a vessel into which reality can enter.
-
-It was mocked and misunderstood at first, yet became an unavoidable reference for experimental music, sound art, performance, and conceptual art. The image used here is the cover of the original Woodstock manuscript of 4′33″. It directly shows the score publication of the work itself—not a performance photograph, artist portrait, or generic music mood image—and precisely matches the title, story, and music category.`,
-    legacy_en: `• Made ambient and incidental sound part of the work, expanding music’s material boundary
-• Designed the act of listening through score, duration, and performance rules rather than melody and harmony alone
-• Became a foundational reference for sound art, minimalism, experimental music, and conceptual art
-• Turned performers, audiences, and sites from passive background into co-authors
-• Proved that absence is not emptiness: it can be a precise and powerful creative decision`,
-    significance_en: `4′33″ endures because it changes not a musical style but the distribution of attention. Design is often understood as addition: more function, more image, more sound. Cage demonstrated the reverse. With a sufficiently precise frame, withholding intentional output can create an intense experience. Meaningful blank space is not neglected space; it trusts users and the surrounding world to bring content.`,
+    id: "369",
+    date: "2026-08-29",
+    imageUrl: "/the-daily-object/images/john-cage-433.jpg",
+    fullImageUrl: "/the-daily-object/images/full/john-cage-433.jpg",
+    title: "4′33″",
+    title_en: "4′33″",
+    subtitle: "约翰·凯奇, 1952",
+    subtitle_en: "John Cage, 1952",
+    category: "music" as const,
+    designer: "约翰·凯奇",
+    year: "1952",
+    tags: ["突破音乐边界", "重新定义聆听", "观念艺术先声"],
+    tags_en: ["Broke Music’s Boundaries", "Redefined Listening", "Heralded Conceptual Art"],
+    dateConnection: "1952年8月29日，钢琴家大卫·都铎在纽约州伍德斯托克的 Maverick Concert Hall 首演约翰·凯奇的《4′33″》。他坐到钢琴前，合上琴盖；全曲三个乐章里，没有一个被刻意弹出的音。",
+    designerBio: "约翰·凯奇（1912–1992）是20世纪最具穿透力的美国作曲家、艺术家与思想者之一。他师从亨利·考威尔和勋伯格，早期便不断尝试改造“乐器应该如何发声”：在钢琴弦之间放入螺丝、橡皮和纸片，创造出像打击乐团一样的 prepared piano；又借助《易经》与偶然操作，让作曲不再完全由作者控制。\n\n凯奇关心的从来不只是新奇音色。他受禅宗、印度思想和舞蹈家默斯·坎宁汉影响，逐渐把艺术看作一种把人从习惯里叫醒的方式。对他而言，声音不是等待作曲家安排的原料；世界本来就在不断发声，创作可以做的是重新设定我们注意它的框架。",
+    story: "《4′33″》由三个无演奏的乐章构成。1952年首演时，都铎用开合钢琴盖标记每一段的开始与结束；观众听到的并非空白，而是风声、咳嗽、座椅摩擦，以及每个人意识到自己正在聆听之后突然变得清晰的环境。凯奇后来反复强调：绝对的静默并不存在，作品的内容正是那一刻发生的偶然声音。\n\n**它最激进的设计，不是删掉音乐，而是重画了音乐的边界。** 乐谱不再指令演奏者“发出什么”，而是为注意力设置时长、场地、仪式和期待。演奏者、听众与环境共同完成作品。这个简单到近乎挑衅的结构，把原本被当作背景的噪声推到前景，也把“作者是否控制一切”的问题交给现场。\n\n这件作品并非一个随手的玩笑。凯奇在1940年代已在思考沉默、偶然与聆听；罗伯特·劳申伯格的白色绘画也让他看见，空白表面会把光线、影子和观看者带进作品。《4′33″》把类似的观念转到时间艺术：它不提供可被收藏的一串旋律，却精准地设计了一个让现实涌入的容器。\n\n它首演时引发困惑与嘲讽，后来却成为实验音乐、声音艺术、行为艺术与观念艺术绕不过去的原点。今天看它，仍能感到一种罕见的克制：凯奇没有用更响的东西夺取注意力，反而要求我们停下来。\n\n图示为 Edition Peters 第六七七七号出版谱封，显示作品名称和出版信息。它不是一九五二年首演现场，也不是伍德斯托克原始手稿或写有休止指令的内页。本文讨论聆听的时间与规则，不将这个商品封面作为独立视觉设计名作。\n\n图片：沿用原站存图，摄影或复制者及开放授权未核；本批未新增该图的使用许可。",
+    legacy: "• 将环境声与偶发声带入作品本体，扩展了音乐的材料边界\n• 以乐谱、时长与表演规则设计聆听行为，而非只设计旋律与和声\n• 为声音艺术、极简主义、实验音乐与观念艺术提供关键参照\n• 让演奏者、观众和场地从被动背景成为共同作者\n• 证明留白不是缺席：它可以是最明确、也最有力的创作决定",
+    significance: "《4′33″》的持久力量，在于它改变的不是一种曲风，而是一种注意力分配方式。设计常被理解为不断添加：更多功能、更多视觉、更多声音。凯奇反向证明，删去主动输出也能创造极强的体验，只要留下的框架足够精确。真正的留白不是空着不管，而是相信使用者和周围世界会带来内容。",
+    dateConnection_en: "On August 29, 1952, pianist David Tudor premiered John Cage’s 4′33″ at Maverick Concert Hall in Woodstock, New York. He sat at the piano and closed its lid; across three movements, not one intentionally played note was heard.",
+    designerBio_en: "John Cage (1912–1992) was one of the twentieth century’s most consequential American composers, artists, and thinkers. A student of Henry Cowell and Arnold Schoenberg, he repeatedly tested how instruments might sound: placing screws, rubber, and paper between piano strings to create the prepared piano, then using the I Ching and chance operations to loosen the composer’s control.\n\nCage was after more than novel timbres. Influenced by Zen Buddhism, Indian thought, and choreographer Merce Cunningham, he saw art as a way to wake people from habit. Sound, for Cage, was not raw material waiting for a composer’s arrangement; the world was already sounding. Art could redesign the frame through which we notice it.",
+    story_en: "4′33″ has three movements without deliberate performance. At its 1952 premiere, Tudor marked each section by closing and opening the piano lid. What the audience heard was not emptiness but wind, coughing, moving seats, and the suddenly vivid ambient sounds of a room aware of its own listening. Cage repeatedly argued that absolute silence does not exist: those chance sounds are the work.\n\n**Its radical design does not remove music; it redraws music’s boundary.** The score no longer tells a performer what sounds to produce. It sets duration, place, ritual, and expectation. Performer, audience, and environment complete the work together. This nearly provocative structure moves what had been background noise to the foreground, and gives the live event, not authorial control, its central role.\n\nThe piece was not a casual joke. Cage had been thinking about silence, chance, and listening throughout the 1940s, while Robert Rauschenberg’s White Paintings showed him how an apparently blank surface can admit light, shadows, and viewers. 4′33″ brings a similar proposition to time: it does not offer a collectible sequence of melodies, but precisely designs a vessel into which reality can enter.\n\nIt was mocked and misunderstood at first, yet became an unavoidable reference for experimental music, sound art, performance, and conceptual art.\n\nThe image is the cover of the Edition Peters publication, No. 6777. It is neither the 1952 premiere nor the original Woodstock manuscript or an interior instruction page. The subject is the piece’s listening rules and duration, not an independently celebrated cover design.\n\nImage: existing site file retained. Photographer or reproducer and open permission remain unverified; this batch does not establish a new license for it.",
+    legacy_en: "• Made ambient and incidental sound part of the work, expanding music’s material boundary\n• Designed the act of listening through score, duration, and performance rules rather than melody and harmony alone\n• Became a foundational reference for sound art, minimalism, experimental music, and conceptual art\n• Turned performers, audiences, and sites from passive background into co-authors\n• Proved that absence is not emptiness: it can be a precise and powerful creative decision",
+    significance_en: "4′33″ endures because it changes not a musical style but the distribution of attention. Design is often understood as addition: more function, more image, more sound. Cage demonstrated the reverse. With a sufficiently precise frame, withholding intentional output can create an intense experience. Meaningful blank space is not neglected space; it trusts users and the surrounding world to bring content.",
   },
 
 
   {
-    id: '370',
-    date: '2026-08-30',
-    imageUrl: '/the-daily-object/images/counter-composition-v.jpg',
-    fullImageUrl: '/the-daily-object/images/full/counter-composition-v.jpg',
-    title: 'Counter-Composition V',
-    title_en: 'Counter-Composition V',
-    subtitle: '提奥·凡·杜斯堡, 1924',
-    subtitle_en: 'Theo van Doesburg, 1924',
-    category: 'graphic' as const,
-    designer: '提奥·凡·杜斯堡',
-    year: '1924',
-    tags: ['打破正交秩序', '激活现代空间', '风格派关键转向'],
-    tags_en: ['Broke Orthogonal Order', 'Activated Modern Space', 'De Stijl Turning Point'],
-
-    dateConnection: `1883年8月30日，提奥·凡·杜斯堡出生于荷兰乌得勒支。他后来创办并领导 De Stijl（风格派），把有限的色彩、线条与比例，变成20世纪视觉设计最有影响力的一套语法。《Counter-Composition V》正是他对这套语法的一次大胆“越界”。`,
-    designerBio: `提奥·凡·杜斯堡（1883—1931）既是画家、建筑师、诗人，也是一个罕见的组织者。他不满足于独自作画：1917年，他创办杂志 *De Stijl*，把蒙德里安、赫里特·里特费尔德、雅各布斯·奥德等不同领域的创作者拉进同一场讨论。这个名字后来不只指一种画风，而成为一场横跨平面、家具、建筑、字体和城市想象的现代主义运动。
-
-风格派相信艺术可以从自然的偶然细节中抽离出来，寻找更普遍的秩序：基本色、非色彩、直线、矩形、清晰比例。它看似冷静，甚至有点苛刻，却给了现代设计一套高度可复制的工具。海报、杂志版面、室内、建筑立面，都能在这套有限规则中获得强烈的结构感。凡·杜斯堡最重要的贡献，是不断追问：当规则已经足够明确时，能不能再把它推到意料之外？`,
-    story: `《Counter-Composition V》完成于1924年。画面仍然只使用风格派熟悉的红、黄、蓝、黑、灰白与矩形色块，但最决定性的变化发生在方向：它整体旋转了约45度。蒙德里安坚持垂直和水平，认为那是最纯粹、最平衡的视觉关系；凡·杜斯堡却开始觉得，斜线能让这种秩序获得时间感、速度与张力。
-
-**这不是一张“把方格转一下”的画，而是一次关于系统边界的设计实验。** 红色菱形占据中心，蓝、黄、黑色块从边缘切入；每个形状仍被严格控制，却不再像安静停在网格里。眼睛会沿着斜向关系不断移动，仿佛画面内部有一股无法完全静止的力。凡·杜斯堡把这套方法称为 *élémentarisme*（元素主义）：不是抛弃风格派的理性，而是在理性中加入不稳定。
-
-这场分歧也有代价。蒙德里安无法接受斜线，1924年后与凡·杜斯堡渐行渐远，最终退出 *De Stijl*。但从今天回看，凡·杜斯堡的“反构图”恰恰揭示了现代设计最迷人的能力：系统并非为了把一切压平，而是为了让有意义的偏离更清楚地发生。后来他与苏菲·陶伯-阿尔普、让·阿尔普共同改造斯特拉斯堡 Aubette 的公共空间，斜向色块从画布走上墙面、楼梯与舞厅，把这种动态秩序变成可以被身体穿行的环境。
-
-页面采用《Counter-Composition V》本身的正面高清馆藏图。画面完整呈现红色菱形、蓝黄黑色块和灰白背景，直接对应标题、故事及 graphic 分类；不是艺术家肖像、展览现场或与本作相似的另一件风格派作品。`,
-    legacy: `• 用斜向关系挑战了风格派仅限水平与垂直的正统
-• 将基本色与几何形转化为可迁移到平面、室内和建筑的视觉系统
-• 为编辑设计、环境图形与现代品牌识别提供了清晰的结构语言
-• 证明严格的设计规则并不排斥动感，反而能让张力更精确
-• 让 De Stijl 从静态构成走向可被空间和身体体验的现代主义`,
-    significance: `《Counter-Composition V》的价值，在于它把“破格”做得非常克制。凡·杜斯堡没有增加复杂图案，也没有用情绪化笔触反抗秩序；他只改变了一个基础变量：方向。于是原本稳定的系统立刻开始流动。这对设计师很有启发：真正有效的创新往往不是推翻全部规则，而是先理解规则的骨架，再准确地扭动其中一个关节。近一百年后，这张画仍像一张关于视觉节奏的练习题：颜色有限，元素很少，但每一块都在迫使我们重新感受平衡。`,
-
-    dateConnection_en: `Theo van Doesburg was born in Utrecht, the Netherlands, on August 30, 1883. He founded and led De Stijl, turning a disciplined vocabulary of colour, line, and proportion into one of the twentieth century’s most influential design languages. Counter-Composition V is his bold challenge to that language’s limits.`,
-    designerBio_en: `Theo van Doesburg (1883–1931) was a painter, architect, poet, and an unusually effective organiser. In 1917 he founded the journal *De Stijl*, bringing Piet Mondrian, Gerrit Rietveld, J.J.P. Oud, and other practitioners into a shared conversation. The name became more than a style: it named a modernist movement across graphics, furniture, architecture, typography, and ideas of the city.
-
-De Stijl sought an order abstracted from nature’s contingencies: primary colours, non-colours, straight lines, rectangles, and exact proportion. Its discipline supplied modern design with a portable, forceful set of tools. Van Doesburg’s distinctive contribution was to keep asking what might happen when those rules were pushed just beyond their accepted boundary.`,
-    story_en: `Counter-Composition V, made in 1924, still uses De Stijl’s familiar red, yellow, blue, black, grey, white, and rectangular fields. Its decisive change is directional: the entire composition turns roughly forty-five degrees. Mondrian defended horizontal and vertical as the purest visual equilibrium; van Doesburg found that the diagonal could bring time, speed, and tension into the system.
-
-**This is not simply a grid tilted on its side, but a design experiment about the edge of a system.** A red diamond occupies the centre while blue, yellow, and black enter from the edges. Every form remains tightly controlled, yet none feels fixed. The eye keeps travelling through diagonal relations, as if the image contains a force that cannot settle. Van Doesburg called this *élémentarisme*: not the abandonment of De Stijl’s reason, but instability introduced with precision.
-
-The disagreement split the movement. Mondrian could not accept the diagonal and eventually left *De Stijl*. Yet van Doesburg’s counter-compositions show something enduring about modern design: systems are not there to flatten every difference, but to make a meaningful deviation legible. His later Aubette interiors in Strasbourg carried these diagonals from canvas into walls, stairs, and dance halls. The image here is a high-resolution, frontal collection image of Counter-Composition V itself, directly matching the title, story, and graphic category.`,
-    legacy_en: `• Challenged De Stijl orthodoxy by introducing diagonal relationships
-• Turned primary colours and geometry into a visual system transferable across graphics, interiors, and architecture
-• Offered editorial design, environmental graphics, and modern identity systems a lucid structural language
-• Demonstrated that strict rules can make motion and tension more precise, not less
-• Moved De Stijl from static composition toward modernism experienced through space and the body`,
-    significance_en: `Counter-Composition V breaks the rule with remarkable restraint. Van Doesburg did not add ornamental complexity or oppose order with expressive brushwork; he changed one fundamental variable—direction. The stable system immediately begins to move. That is a useful lesson for designers: consequential innovation often comes not from discarding every rule, but from understanding a structure well enough to bend one joint exactly. Nearly a century later, this painting remains a compact lesson in visual rhythm: few colours, few elements, and a recalibrated sense of balance.`,
+    id: "370",
+    date: "2026-08-30",
+    imageUrl: "/the-daily-object/images/mclaren-f1-chassis63-2019-c.jpg",
+    fullImageUrl: "/the-daily-object/images/full/mclaren-f1-chassis63-2019-c.jpg",
+    title: "迈凯伦 F1 公路跑车",
+    title_en: "McLaren F1 Road Car",
+    subtitle: "Gordon Murray & Peter Stevens，1992",
+    subtitle_en: "Gordon Murray & Peter Stevens, 1992",
+    category: "industrial" as const,
+    designer: "Gordon Murray & Peter Stevens",
+    year: "1992",
+    tags: ["驾驶者坐在中央", "轻量化组织全车", "三座重写跑车布局"],
+    tags_en: ["The Driver at the Centre", "Lightness as a System", "Three Seats Reconsidered"],
+    dateConnection: "1937年8月30日，布鲁斯·迈凯伦出生于新西兰奥克兰。今天以品牌创办人的生日观看 F1 公路车，但必须分清两代人的工作：布鲁斯在一九七〇年去世，未参与一九九二年亮相的车型。戈登·默里主导整车构想与工程，彼得·史蒂文斯负责外形设计。",
+    designerBio: "默里将赛车工作中对重量、布局与响应的关注带到公路环境。他希望创造的并非只能在赛道上发挥价值的机器，驾驶位置、乘客空间和日常可用性也进入整车判断。不同目标需要在同一车身里彼此让路。\n\n史蒂文斯的外形设计为这些内部关系提供清楚的包覆。低矮车身、弧形座舱与向后的收束，没有简单叠加许多夸张装饰。讨论它时，工程与造型不能各讲各的：轮廓要容纳乘员与机械，空气流动和冷却又反过来影响开口与表面的组织。",
+    story: "最不寻常的决定藏在座舱里：驾驶者坐在中央，两位乘客分别位于后侧。这样的位置提供对称的前方视线，也让整车从一开始就拥有不同于常见左右双座跑车的身体关系。三座不是在既有车身里多塞一张椅子，而是布局的出发点。\n\n**轻量化是一系列相互牵连的选择。** 碳纤维复合材料车体、紧凑布置和对部件重量的关注，共同服务于驾驶反应。它并不要求外形看起来处处尖锐；平顺曲面和清楚体量仍可与高性能相容。\n\n车门向上掀起，为低矮座舱提供进入路径。前后体量之间的连接较为连续，细部开口服从进气、散热与视线等任务。设计的吸引力因此同时存在于远看的完整轮廓，以及走近后可以理解的使用动作之中。\n\n公路车后来衍生出赛车，但公路版与长尾比赛车型应当分别观看。照片若显示后期生产或修复的实车，也不能称作一九九二年发布现场。它的经典性不需要依靠错误的原型身份：量产物件已经足以呈现中央驾驶布局所推动的整车比例与使用取舍。\n\n图示一九九六年生产的六十三号车，曾由 MSO 修复，照片摄于二〇一九年活动；不是一九九二年发布原型。\n\n图片：Chelsea Jay (uploaded with permission by Vauxford)；[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)；[来源](https://commons.wikimedia.org/wiki/File:1996_McLaren_F1_Chassis_No_63_6.1_Front.jpg)。直接复制。 展示衍生版沿用同一许可。",
+    legacy: "• 让中央驾驶位成为整车布局的核心，重新安排驾驶者与乘客之间的关系\n• 将材料、部件和空间一起纳入减重判断，使轻量化超越单个技术卖点\n• 使外形与进入座舱的动作相互配合，让极低车身仍需面对实际使用\n• 以相对连续的曲面组织复杂机械需求，建立清楚而持久的跑车轮廓\n• 公路与赛事版本的分化提供比较对象，显示同一基础设计如何回应不同任务",
+    significance: "F1 最有启发性的地方，是从驾驶者的位置开始重新排列整辆车。一个根本决定，会改变乘客空间、车门动作、视线与外形的关系。它也说明，所谓整车设计并非把最先进的零件放在一起；真正困难的是使不同判断彼此支持。准确区分作者、车型与实车年份，才能看见这些判断属于怎样的具体产品。",
+    dateConnection_en: "Bruce McLaren was born in Auckland on 30 August 1937. The founder’s birthday introduces the F1 road car, unveiled in 1992. He died in 1970 and did not design it: Gordon Murray led the concept and engineering, with Peter Stevens responsible for its styling.",
+    designerBio_en: "Murray brought concerns about weight, packaging and response from racing to a road car. Driver position, passenger accommodation and usability had to work within the same object.\n\nStevens gave those internal relationships a coherent exterior. The low body and continuous surfaces link occupant space, machinery, cooling and airflow rather than treating styling as an independent layer.",
+    story_en: "The central driving position is the decisive move. Two passengers sit behind and to either side. Three seats are a starting condition for the layout, not an extra chair inserted into an ordinary two-seat car.\n\n**Lightness depends on connected decisions.** Composite construction, compact packaging and attention to individual components serve the driving response together. Performance does not require every surface to look aggressive.\n\nUpward-opening doors provide access to the low cabin. Curves and openings respond to visibility, cooling and entry. The car rewards both distant recognition and close examination of how it is used.\n\nThe road car and later competition variants should remain distinct. A later production or restored example is not the 1992 launch prototype. Its proportions can communicate the design without an invented provenance.\n\nThe photograph shows the restored 1996 chassis 63 at a 2019 event, not the 1992 launch prototype.\n\nImage: Chelsea Jay (uploaded with permission by Vauxford); [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); [source](https://commons.wikimedia.org/wiki/File:1996_McLaren_F1_Chassis_No_63_6.1_Front.jpg). unchanged copy. The display derivative is offered under the same license.",
+    legacy_en: "• Made the driver’s central position the basis of the layout\n• Treated low weight as a system rather than an isolated feature\n• Connected door movement to the practical challenge of a low cabin\n• Organised mechanical requirements within a coherent silhouette\n• Demonstrated how road and competition versions develop different priorities",
+    significance_en: "The F1 shows how one fundamental decision can reorganise an entire product. Driver position affects sightlines, doors, passengers and proportions. The achievement lies in making these decisions support one another, not merely collecting advanced components. Accurate credits and version labels help make that achievement visible.",
   },
 
 
   {
-    id: '371',
-    date: '2026-08-31',
-    imageUrl: '/the-daily-object/images/kinetoscope.jpg',
-    fullImageUrl: '/the-daily-object/images/full/kinetoscope.jpg',
-    title: '爱迪生 Kinetoscope',
-    title_en: 'Edison Kinetoscope',
-    subtitle: '托马斯·爱迪生实验室团队 / W. K. L. 狄克逊, 1894',
-    subtitle_en: 'Thomas Edison laboratory team / W. K. L. Dickson, 1894',
-    category: 'film' as const,
-    designer: '托马斯·爱迪生实验室团队 / W. K. L. 狄克逊',
-    year: '1894',
-    tags: ['发明个人观影', '奠定电影工业', '设计观看界面'],
-    tags_en: ['Invented Solo Viewing', 'Laid Film Industry Groundwork', 'Designed the Viewing Interface'],
-
-    dateConnection: `1897年8月31日，美国专利局向托马斯·爱迪生授予第 589,168 号专利，题为“用于放映运动物体的装置”。这件专利所保护的，正是 Kinetoscope 这种让观众把眼睛贴近窥视孔、独自观看活动影像的机器。`,
-    designerBio: `Kinetoscope 常被简单归入“爱迪生的发明”，但它更准确地说是爱迪生实验室的一项团队设计。威廉·肯尼迪·劳里·狄克逊（W. K. L. Dickson）是其中最关键的工程师：他在西橙实验室负责把摄影、穿孔胶片、电动传送和窥视装置组织成一套能稳定运行的体验。爱迪生提供实验室、资金、专利策略与商业网络；狄克逊和团队则把“活动影像”从原理变成了可被付费使用的产品。
-
-1893年，实验室建成 Black Maria 摄影棚，为机器持续制作短片。1894年，第一家 Kinetoscope parlor 在纽约开张，顾客投一枚硬币，便能在木箱上的小窗里看到拳击手、舞者或杂技演员动起来。它不是后来电影院的雏形那么简单，而是一套从内容生产、设备制造到零售空间都被同时设计出来的系统。`,
-    story: `Kinetoscope 的外形像一只深色木柜：顶部是一枚窥视孔，内部则让一条约50英尺长的胶片以连续循环的方式高速通过灯光与快门。观众不坐在银幕前，也不与旁人共享画面；他站在机器前，低头，把一个眼睛贴到镜片上。这种极其具体的身体姿势，决定了早期电影最初是一种私密、近距离、按次付费的体验。
-
-**它真正厉害的地方，是把“看电影”设计成一次完整的交互。** 机器的高度、窥视孔的位置、投币后的即时反馈、短片的时长，甚至一排机器如何并置在店里，都在安排用户的注意力与动作。今天我们习惯把屏幕当作透明的窗口；Kinetoscope 却让观看者明确意识到，影像是一台设备为你开启的、有限时间的奇观。
-
-它的局限也反而推动了电影语言向前。Kinetoscope 只能一人观看，无法像投影那样把一群陌生人组织成同一场放映。随着 Lumière 兄弟的 Cinématographe 等投影系统出现，电影很快走向公共银幕。但 Kinetoscope 已经解决了许多关键问题：标准化的35毫米穿孔胶片、稳定的连续运动、可复制的短片内容，以及把技术变成可售体验的商业模型。
-
-本页采用亨利·福特博物馆馆藏的1894年 Edison Kinetoscope 正面三分之四物件原图。画面完整呈现木制柜体、顶部窥视器与正面的 “EDISON KINETOSCOPE” 标识，是干净的馆藏物件照，没有游客、玻璃反光、说明牌或展览环境干扰；与标题、故事和 film 分类精确对应。`,
-    legacy: `• 把运动影像从实验室现象变成可被普通人按次购买的体验
-• 以窥视孔、投币与短时内容，首次系统设计了个人化屏幕交互
-• 推动35毫米胶片及其穿孔规格成为电影工业的长期基础
-• 建立从摄影棚、内容生产到放映场所的早期电影商业链路
-• 证明媒介体验不仅由内容决定，也由观看设备、身体姿势与空间规则塑造`,
-    significance: `Kinetoscope 最值得设计师回看的，是它没有把技术停留在“能动”的阶段。它把机械、光学、内容和商业行为压缩进一只木柜，并为用户设计了一个毫不含糊的动作：靠近、投币、低头、观看。今天的手机、VR头显和短视频仍在回答相似的问题：屏幕离身体多近？一次注意力值多少钱？个人观看与共同观看各自会产生什么？Kinetoscope 给出的答案已经过时，它提出的问题却没有。`,
-
-    dateConnection_en: `On August 31, 1897, the United States Patent Office granted Thomas Edison patent no. 589,168, “Apparatus for Exhibiting Moving Objects.” It protected the Kinetoscope: a machine that asked one viewer to lean into a peephole and watch moving images alone.`,
-    designerBio_en: `The Kinetoscope is often reduced to “Edison’s invention,” but it was more accurately a team design from Edison’s laboratory. William Kennedy Laurie Dickson was its crucial engineer, bringing photography, perforated film, electric transport, and the viewing mechanism into one reliably working experience. Edison supplied the laboratory, capital, patent strategy, and commercial network; Dickson and the team turned moving images from a principle into a product people could pay to use.
-
-In 1893 the laboratory completed the Black Maria studio to make a continuous supply of short films. In 1894, the first Kinetoscope parlor opened in New York: a customer dropped a coin and watched boxers, dancers, or novelty acts move inside a wooden cabinet. The achievement was not merely a precursor to cinema. It was a system designed end to end, from content production and machinery to retail space.`,
-    story_en: `The Kinetoscope resembles a dark wooden cabinet. A peephole sits at its top; inside, a roughly fifty-foot loop of film moves rapidly past a light and shutter. The viewer does not sit before a screen or share an image with others. They stand at the machine, bend forward, and place one eye against the lens. That precise bodily posture made early cinema an intimate, close-range, pay-per-view encounter.
-
-**Its real achievement was designing “watching a movie” as a complete interaction.** The cabinet’s height, the peephole’s placement, the instant reward after inserting a coin, the length of a film, and even the way several machines lined up in a parlor all choreographed attention and action. We now treat screens as transparent windows. The Kinetoscope made viewers conscious that moving pictures were a time-limited spectacle activated for them by a device.
-
-Its limitation pushed film language forward. One person could use a Kinetoscope at a time; it could not assemble strangers around a shared projection. As projection systems such as the Lumière brothers’ Cinématographe arrived, film rapidly moved to the public screen. Yet the Kinetoscope had already solved decisive problems: standardized 35mm perforated film, stable continuous movement, reproducible short-form content, and a business model that made technology into an experience.
-
-This page uses a clean collection image of an 1894 Edison Kinetoscope from The Henry Ford. It directly and completely shows the wooden cabinet, top peephole, and front “EDISON KINETOSCOPE” mark, with no visitors, glass reflections, labels, or exhibition distractions. It precisely matches the title, story, and film category.`,
-    legacy_en: `• Turned moving images from a laboratory phenomenon into an experience ordinary people could buy one viewing at a time
-• Used the peephole, coin slot, and short-form content to design an early system of personal screen interaction
-• Helped establish 35mm film and its perforation standard as durable foundations of the film industry
-• Built an early film value chain spanning studio production, content, hardware, and exhibition space
-• Demonstrated that media experiences are shaped not only by content, but by equipment, bodily posture, and spatial rules`,
-    significance_en: `The Kinetoscope matters because it did not stop at making technology move. It compressed mechanics, optics, content, and commercial behaviour into one cabinet, then gave the user an unmistakable sequence: approach, pay, bend, watch. Phones, VR headsets, and short-form video still ask related questions: how close should a screen sit to a body? What is a unit of attention worth? What do individual and shared viewing each produce? The Kinetoscope’s answers are dated; the questions are not.`,
+    id: "371",
+    date: "2026-08-31",
+    imageUrl: "/the-daily-object/images/kinetoscope.jpg",
+    fullImageUrl: "/the-daily-object/images/full/kinetoscope.jpg",
+    title: "爱迪生 Kinetoscope",
+    title_en: "Edison Kinetoscope",
+    subtitle: "托马斯·爱迪生实验室团队 / W. K. L. 狄克逊, 1894",
+    subtitle_en: "Thomas Edison laboratory team / W. K. L. Dickson, 1894",
+    category: "film" as const,
+    designer: "托马斯·爱迪生实验室团队 / W. K. L. 狄克逊",
+    year: "1894",
+    tags: ["发明个人观影", "奠定电影工业", "设计观看界面"],
+    tags_en: ["Invented Solo Viewing", "Laid Film Industry Groundwork", "Designed the Viewing Interface"],
+    dateConnection: "1897年8月31日，US589168 专利获授权，题名为“Kinetographic camera”，保护的是摄影机。本文保留同一活动影像系统中的 Kinetoscope 窥视观看机作为对象：这是摄影端专利与观看端设备的间接关联，不能称作窥视机当天取得专利，更不能把两个名称当作同一机器。",
+    designerBio: "Kinetoscope 常被简单归入“爱迪生的发明”，但它更准确地说是爱迪生实验室的一项团队设计。威廉·肯尼迪·劳里·狄克逊（W. K. L. Dickson）是其中最关键的工程师：他在西橙实验室负责把摄影、穿孔胶片、电动传送和窥视装置组织成一套能稳定运行的体验。爱迪生提供实验室、资金、专利策略与商业网络；狄克逊和团队则把“活动影像”从原理变成了可被付费使用的产品。\n\n1893年，实验室建成 Black Maria 摄影棚，为机器持续制作短片。1894年，第一家 Kinetoscope parlor 在纽约开张，顾客付费后，便能在木箱上的小窗里看到拳击手、舞者或杂技演员动起来。它不是后来电影院的雏形那么简单，而是一套从内容生产、设备制造到零售空间都被同时设计出来的系统。",
+    story: "Kinetoscope 的外形像一只深色木柜：顶部是一枚窥视孔，内部则让一条约50英尺长的胶片以连续循环的方式高速通过灯光与快门。观众不坐在银幕前，也不与旁人共享画面；他站在机器前，低头，把一个眼睛贴到镜片上。这种极其具体的身体姿势，决定了早期电影最初是一种私密、近距离、按次付费的体验。\n\n**它真正厉害的地方，是把“看电影”设计成一次完整的交互。** 机器的高度、窥视孔的位置、付费后开始观看的反馈、短片的时长，甚至一排机器如何并置在店里，都在安排用户的注意力与动作。今天我们习惯把屏幕当作透明的窗口；Kinetoscope 却让观看者明确意识到，影像是一台设备为你开启的、有限时间的奇观。\n\n它的局限也反而推动了电影语言向前。Kinetoscope 只能一人观看，无法像投影那样把一群陌生人组织成同一场放映。随着 Lumière 兄弟的 Cinématographe 等投影系统出现，电影很快走向公共银幕。但 Kinetoscope 已经解决了许多关键问题：标准化的35毫米穿孔胶片、稳定的连续运动、可复制的短片内容，以及把技术变成可售体验的商业模型。\n\n图片：沿用原站存图，摄影或复制者及开放授权未核；本批未新增该图的使用许可。",
+    legacy: "• 把运动影像从实验室现象变成可被普通人按次购买的体验\n• 以窥视孔、付费与短时内容，首次系统设计了个人化屏幕交互\n• 推动35毫米胶片及其穿孔规格成为电影工业的长期基础\n• 建立从摄影棚、内容生产到放映场所的早期电影商业链路\n• 证明媒介体验不仅由内容决定，也由观看设备、身体姿势与空间规则塑造",
+    significance: "Kinetoscope 最值得设计师回看的，是它没有把技术停留在“能动”的阶段。它把机械、光学、内容和商业行为压缩进一只木柜，并为用户设计了一个毫不含糊的动作：付费、靠近、低头、观看。今天的手机、VR头显和短视频仍在回答相似的问题：屏幕离身体多近？一次注意力值多少钱？个人观看与共同观看各自会产生什么？Kinetoscope 给出的答案已经过时，它提出的问题却没有。",
+    dateConnection_en: "US589168 was granted on 31 August 1897 under the title “Kinetographic camera.” It concerns a motion-picture camera. The Kinetoscope viewer is retained as another component of the same moving-image system; this is an indirect connection, not the viewer’s patent date. Kinetograph and Kinetoscope are different devices.",
+    designerBio_en: "The Kinetoscope is often reduced to “Edison’s invention,” but it was more accurately a team design from Edison’s laboratory. William Kennedy Laurie Dickson was its crucial engineer, bringing photography, perforated film, electric transport, and the viewing mechanism into one reliably working experience. Edison supplied the laboratory, capital, patent strategy, and commercial network; Dickson and the team turned moving images from a principle into a product people could pay to use.\n\nIn 1893 the laboratory completed the Black Maria studio to make a continuous supply of short films. In 1894, the first Kinetoscope parlor opened in New York: a customer dropped a coin and watched boxers, dancers, or novelty acts move inside a wooden cabinet. The achievement was not merely a precursor to cinema. It was a system designed end to end, from content production and machinery to retail space.",
+    story_en: "The Kinetoscope resembles a dark wooden cabinet. A peephole sits at its top; inside, a roughly fifty-foot loop of film moves rapidly past a light and shutter. The viewer does not sit before a screen or share an image with others. They stand at the machine, bend forward, and place one eye against the lens. That precise bodily posture made early cinema an intimate, close-range, pay-per-view encounter.\n\n**Its real achievement was designing “watching a movie” as a complete interaction.** The cabinet’s height, the peephole’s placement, the instant reward after paying, the length of a film, and even the way several machines lined up in a parlor all choreographed attention and action. We now treat screens as transparent windows. The Kinetoscope made viewers conscious that moving pictures were a time-limited spectacle activated for them by a device.\n\nIts limitation pushed film language forward. One person could use a Kinetoscope at a time; it could not assemble strangers around a shared projection. As projection systems such as the Lumière brothers’ Cinématographe arrived, film rapidly moved to the public screen. Yet the Kinetoscope had already solved decisive problems: standardized 35mm perforated film, stable continuous movement, reproducible short-form content, and a business model that made technology into an experience.\n\nImage: existing site file retained. Photographer or reproducer and open permission remain unverified; this batch does not establish a new license for it.",
+    legacy_en: "• Turned moving images from a laboratory phenomenon into an experience ordinary people could buy one viewing at a time\n• Used the peephole, paid viewing, and short-form content to design an early system of personal screen interaction\n• Helped establish 35mm film and its perforation standard as durable foundations of the film industry\n• Built an early film value chain spanning studio production, content, hardware, and exhibition space\n• Demonstrated that media experiences are shaped not only by content, but by equipment, bodily posture, and spatial rules",
+    significance_en: "The Kinetoscope matters because it did not stop at making technology move. It compressed mechanics, optics, content, and commercial behaviour into one cabinet, then gave the user an unmistakable sequence: approach, pay, bend, watch. Phones, VR headsets, and short-form video still ask related questions: how close should a screen sit to a body? What is a unit of attention worth? What do individual and shared viewing each produce? The Kinetoscope’s answers are dated; the questions are not.",
   },
 
   {
@@ -10524,348 +9814,186 @@ The image used here is PlayStation’s official 2018 God of War cover art: Krato
 
 
   {
-    id: '374',
-    date: '2026-09-03',
-    imageUrl: '/the-daily-object/images/wainwright-building.jpg',
-    fullImageUrl: '/the-daily-object/images/full/wainwright-building.jpg',
-    title: '温赖特大厦',
-    title_en: 'Wainwright Building',
-    subtitle: '路易斯·沙利文 / 丹克马尔·阿德勒, 1891',
-    subtitle_en: 'Louis Sullivan / Dankmar Adler, 1891',
-    category: 'architecture' as const,
-    designer: '路易斯·沙利文 / 丹克马尔·阿德勒',
-    year: '1891',
-    tags: ['定义摩天楼语言', '形式追随功能', '现代建筑先声'],
-    tags_en: ['Defined Skyscraper Language', 'Form Follows Function', 'Heralded Modern Architecture'],
-
-    dateConnection: `1856年9月3日，路易斯·沙利文（Louis Sullivan）出生于波士顿。美国国会图书馆把他称为摩天楼设计的先驱；35年后，他与工程师丹克马尔·阿德勒共同完成的 Wainwright Building，给这种全新的建筑类型第一次找到了清晰、完整的外形。`,
-    designerBio: `路易斯·沙利文（1856—1924）是芝加哥学派最具思想锋芒的建筑师之一。他早年在 William Le Baron Jenney 的事务所短暂工作，之后与擅长声学和结构工程的丹克马尔·阿德勒合伙。两人的合作将建筑的艺术判断与工程现实绑在一起：Auditorium Building、芝加哥证券交易所和 Wainwright Building 都诞生于这段关系中。
-
-沙利文最常被引用的一句话是“form ever follows function”（形式永远追随功能）。这句话常被误读成反装饰口号。实际上，他的建筑充满复杂、植物般的纹样；他反对的不是美，而是把新型建筑伪装成旧式宫殿。他相信一座建筑必须先诚实地说出自己是什么，再让装饰从它的结构与用途里自然生长。`,
-    story: `1890年前后，电梯、钢结构和城市土地价格共同催生了一种前所未有的建筑：高层办公楼。但早期做法往往仍把立面切成模仿古典建筑的底座、中段与屋顶，仿佛只是把一栋传统建筑硬拉高。St. Louis 的 Wainwright Building 提出了更大胆的问题：**如果楼真的很高，外观为什么不直接承认它的垂直性？**
-
-沙利文的答案是三段明确却彼此连贯的构图。底部两层服务于街道和商铺，采用更开敞、细节更密的处理；中间七层是重复的办公单元，成束的红砖竖向墩柱从下向上拉起视线；顶部则用一整道深刻的陶饰檐口收束。它不是在立面上贴“高”的感觉，而是让办公室的重复、结构的节奏和城市向上的力量共同成为造型。
-
-这种处理改变了摩天楼的视觉语法。建筑不再需要假装自己是一座被堆叠的文艺复兴宫殿；它可以作为一个完整的、向上生长的实体被阅读。Frank Lloyd Wright 后来称，这里是“tall building was born tall”——高楼第一次以高楼自身的方式诞生。
-
-本页采用的是 Kenneth C. 拍摄并在 Wikimedia Commons 以 CC BY-SA 4.0 发布的 Wainwright Building 1995年完整立面照片。画面呈现的正是1891年路易斯·沙利文设计的砖石高层本体：竖幅构图清晰展示其连续上升的窗列、竖向墩柱与顶部檐口；街道设施仅作为尺度背景，没有游客、室内展览或无关主题，和标题、故事及 architecture 分类精确对应。`,
-    legacy: `• 为摩天楼建立由用途与垂直节奏驱动的立面语言
-• 让“形式追随功能”成为现代设计史最重要的命题之一
-• 证明结构逻辑与繁复装饰可以来自同一套设计思想
-• 深刻影响 Frank Lloyd Wright 及后来的现代建筑师
-• 让办公楼首次成为可被一眼读懂的现代城市符号`,
-    significance: `Wainwright Building 的价值，不在于它看上去“像今天的玻璃高楼”，而在于它让建筑师停止替新技术穿旧时代的戏服。沙利文没有用工程取代审美，也没有用装饰掩盖工程；他先辨认出高层办公楼真正的秩序，再把秩序变成可感知的节奏。对所有做产品、界面、品牌的人而言，这仍是一条硬标准：当一个新事物出现时，别急着套用熟悉的外壳。先找到它内在的组织方式，然后让形式诚实地把它说出来。`,
-
-    dateConnection_en: `Louis Sullivan was born in Boston on September 3, 1856. The Library of Congress calls him a pioneer of skyscraper design. Thirty-five years later, the Wainwright Building—made with engineer Dankmar Adler—gave this new building type one of its first clear, complete visual forms.`,
-    designerBio_en: `Louis Sullivan (1856–1924) was one of the Chicago School’s most incisive architectural thinkers. After a brief early period in William Le Baron Jenney’s office, he partnered with Dankmar Adler, an engineer gifted in acoustics and structure. Their practice bound artistic judgement to engineering reality, producing the Auditorium Building, the Chicago Stock Exchange, and the Wainwright Building.
-
-Sullivan is most often quoted for “form ever follows function.” The phrase is frequently mistaken for a ban on ornament. His buildings are full of intricate, vegetal pattern. What he opposed was not beauty, but disguising new building types as old palaces. A building, he believed, should first state honestly what it is; ornament could then grow naturally from its structure and purpose.`,
-    story_en: `Around 1890, elevators, steel framing, and rising urban land values produced an unprecedented type: the tall office building. Yet many early examples still divided their façades into borrowed classical base, middle, and crown, as if a conventional building had simply been stretched upward. The Wainwright Building in St. Louis posed a bolder question: **if a building is truly tall, why should its appearance not admit its verticality?**
-
-Sullivan’s answer was a three-part composition whose parts remain continuous. The lower two floors address the street and shops with more openness and detail. Seven repeated office floors follow, their bundled red-brick piers pulling the eye upward. A deep terracotta cornice gathers the whole at the top. Rather than applying a feeling of height to a façade, the design turns office repetition, structural rhythm, and the city’s upward force into form.
-
-That move changed the skyscraper’s visual grammar. A building no longer needed to impersonate a Renaissance palazzo stacked taller; it could be read as one coherent body growing upward. Frank Lloyd Wright later wrote that here “the tall building was born tall.”
-
-This page uses Kenneth C.’s 1995 full-façade photograph of the Wainwright Building, published on Wikimedia Commons under CC BY-SA 4.0. It shows the 1891 Louis Sullivan building itself: a portrait composition clearly revealing the rising window bays, vertical piers, and crowning cornice, with no visitors or exhibition setting; the street fixtures serve only as scale context. It precisely matches the title, story, and architecture category.`,
-    legacy_en: `• Established a façade language for skyscrapers driven by use and vertical rhythm
-• Made “form follows function” one of modern design history’s most enduring propositions
-• Showed that structural logic and rich ornament can arise from the same design idea
-• Profoundly influenced Frank Lloyd Wright and later modern architects
-• Let the office building become an instantly legible symbol of the modern city`,
-    significance_en: `The Wainwright Building matters not because it resembles today’s glass towers, but because it stopped dressing new technology in the costume of an older age. Sullivan neither replaced aesthetics with engineering nor concealed engineering with ornament. He identified the tall office building’s inner order, then made that order perceptible as rhythm. The lesson still holds for product, interface, and brand designers: when something new appears, do not rush to give it a familiar shell. Find its organising logic first, then let form speak it honestly.`,
+    id: "374",
+    date: "2026-09-03",
+    imageUrl: "/the-daily-object/images/wainwright-building.jpg",
+    fullImageUrl: "/the-daily-object/images/full/wainwright-building.jpg",
+    title: "温赖特大厦",
+    title_en: "Wainwright Building",
+    subtitle: "路易斯·沙利文 / 丹克马尔·阿德勒, 1891",
+    subtitle_en: "Louis Sullivan / Dankmar Adler, 1891",
+    category: "architecture" as const,
+    designer: "路易斯·沙利文 / 丹克马尔·阿德勒",
+    year: "1891",
+    tags: ["定义摩天楼语言", "形式追随功能", "现代建筑先声"],
+    tags_en: ["Defined Skyscraper Language", "Form Follows Function", "Heralded Modern Architecture"],
+    dateConnection: "1856年9月3日，路易斯·沙利文（Louis Sullivan）出生于波士顿。美国国会图书馆把他称为摩天楼设计的先驱；35年后，他与工程师丹克马尔·阿德勒共同完成的 Wainwright Building，给这种全新的建筑类型第一次找到了清晰、完整的外形。",
+    designerBio: "路易斯·沙利文（1856–1924）是芝加哥学派最具思想锋芒的建筑师之一。他早年在 William Le Baron Jenney 的事务所短暂工作，之后与擅长声学和结构工程的丹克马尔·阿德勒合伙。两人的合作将建筑的艺术判断与工程现实绑在一起：Auditorium Building、芝加哥证券交易所和 Wainwright Building 都诞生于这段关系中。\n\n沙利文最常被引用的一句话是“form ever follows function”（形式永远追随功能）。这句话常被误读成反装饰口号。实际上，他的建筑充满复杂、植物般的纹样；他反对的不是美，而是把新型建筑伪装成旧式宫殿。他相信一座建筑必须先诚实地说出自己是什么，再让装饰从它的结构与用途里自然生长。",
+    story: "1890年前后，电梯、钢结构和城市土地价格共同催生了一种前所未有的建筑：高层办公楼。但早期做法往往仍把立面切成模仿古典建筑的底座、中段与屋顶，仿佛只是把一栋传统建筑硬拉高。St. Louis 的 Wainwright Building 提出了更大胆的问题：**如果楼真的很高，外观为什么不直接承认它的垂直性？**\n\n沙利文的答案是三段明确却彼此连贯的构图。底部两层服务于街道和商铺，采用更开敞、细节更密的处理；中间七层是重复的办公单元，成束的红砖竖向墩柱从下向上拉起视线；顶部则用一整道深刻的陶饰檐口收束。它不是在立面上贴“高”的感觉，而是让办公室的重复、结构的节奏和城市向上的力量共同成为造型。\n\n这种处理改变了摩天楼的视觉语法。建筑不再需要假装自己是一座被堆叠的文艺复兴宫殿；它可以作为一个完整的、向上生长的实体被阅读。Frank Lloyd Wright 后来称，这里是“tall building was born tall”，高楼第一次以高楼自身的方式诞生。\n\n图示一九九五年拍摄的温赖特大厦立面。下部基座、中间重复窗列和顶部檐口形成不同尺度的层次，竖向墩柱把视线往上带。照片记录的是已使用多年的建筑，而非一八九一年完工时的同期影像。\n\n图片：沿用原站存图，摄影或复制者及开放授权未核；本批未新增该图的使用许可。",
+    legacy: "• 为摩天楼建立由用途与垂直节奏驱动的立面语言\n• 让“形式追随功能”成为现代设计史最重要的命题之一\n• 证明结构逻辑与繁复装饰可以来自同一套设计思想\n• 深刻影响 Frank Lloyd Wright 及后来的现代建筑师\n• 让办公楼首次成为可被一眼读懂的现代城市符号",
+    significance: "Wainwright Building 的价值，不在于它看上去“像今天的玻璃高楼”，而在于它让建筑师停止替新技术穿旧时代的戏服。沙利文没有用工程取代审美，也没有用装饰掩盖工程；他先辨认出高层办公楼真正的秩序，再把秩序变成可感知的节奏。对所有做产品、界面、品牌的人而言，这仍是一条硬标准：当一个新事物出现时，别急着套用熟悉的外壳。先找到它内在的组织方式，然后让形式诚实地把它说出来。",
+    dateConnection_en: "Louis Sullivan was born in Boston on September 3, 1856. The Library of Congress calls him a pioneer of skyscraper design. Thirty-five years later, the Wainwright Building, made with engineer Dankmar Adler, gave this new building type one of its first clear, complete visual forms.",
+    designerBio_en: "Louis Sullivan (1856–1924) was one of the Chicago School’s most incisive architectural thinkers. After a brief early period in William Le Baron Jenney’s office, he partnered with Dankmar Adler, an engineer gifted in acoustics and structure. Their practice bound artistic judgement to engineering reality, producing the Auditorium Building, the Chicago Stock Exchange, and the Wainwright Building.\n\nSullivan is most often quoted for “form ever follows function.” The phrase is frequently mistaken for a ban on ornament. His buildings are full of intricate, vegetal pattern. What he opposed was not beauty, but disguising new building types as old palaces. A building, he believed, should first state honestly what it is; ornament could then grow naturally from its structure and purpose.",
+    story_en: "Around 1890, elevators, steel framing, and rising urban land values produced an unprecedented type: the tall office building. Yet many early examples still divided their façades into borrowed classical base, middle, and crown, as if a conventional building had simply been stretched upward. The Wainwright Building in St. Louis posed a bolder question: **if a building is truly tall, why should its appearance not admit its verticality?**\n\nSullivan’s answer was a three-part composition whose parts remain continuous. The lower two floors address the street and shops with more openness and detail. Seven repeated office floors follow, their bundled red-brick piers pulling the eye upward. A deep terracotta cornice gathers the whole at the top. Rather than applying a feeling of height to a façade, the design turns office repetition, structural rhythm, and the city’s upward force into form.\n\nThat move changed the skyscraper’s visual grammar. A building no longer needed to impersonate a Renaissance palazzo stacked taller; it could be read as one coherent body growing upward. Frank Lloyd Wright later wrote that here “the tall building was born tall.”\n\nThe façade photograph was made in 1995. Base, repeated window bays and cornice establish different scales, while vertical piers carry the eye upward. It records the building after decades of use, not its appearance photographed at completion in 1891.\n\nImage: existing site file retained. Photographer or reproducer and open permission remain unverified; this batch does not establish a new license for it.",
+    legacy_en: "• Established a façade language for skyscrapers driven by use and vertical rhythm\n• Made “form follows function” one of modern design history’s most enduring propositions\n• Showed that structural logic and rich ornament can arise from the same design idea\n• Profoundly influenced Frank Lloyd Wright and later modern architects\n• Let the office building become an instantly legible symbol of the modern city",
+    significance_en: "The Wainwright Building matters not because it resembles today’s glass towers, but because it stopped dressing new technology in the costume of an older age. Sullivan neither replaced aesthetics with engineering nor concealed engineering with ornament. He identified the tall office building’s inner order, then made that order perceptible as rhythm. The lesson still holds for product, interface, and brand designers: when something new appears, do not rush to give it a familiar shell. Find its organising logic first, then let form speak it honestly.",
   },
 
 
   {
-    id: '375',
-    date: '2026-09-04',
-    imageUrl: '/the-daily-object/images/google-main-page-1998.png',
-    fullImageUrl: '/the-daily-object/images/full/google-main-page-1998.png',
-    title: 'Google 1998 年主页面',
-    title_en: 'Google Main Page, 1998',
-    subtitle: 'Google 设计团队, 1998',
-    subtitle_en: 'Google Design Team, 1998',
-    category: 'software' as const,
-    designer: 'Google 设计团队',
-    year: '1998',
-    tags: ['定义搜索极简主义', '重塑信息入口', '网页速度新标准'],
-    tags_en: ['Defined Search Minimalism', 'Reshaped Information Access', 'Set a New Speed Standard'],
-
-    dateConnection: `1998年9月4日，Larry Page 与 Sergey Brin 在加州正式注册 Google Inc.。那时它还不是今天无所不在的平台，而是一张几乎空白的网页：一个彩色标志、一条搜索框、两个按钮。`,
-    designerBio: `Google 最初的界面并非由某位明星设计师署名，而是由创始人和早期工程、产品团队在资源极少的情况下共同塑造。Larry Page 与 Sergey Brin 的核心突破是 PageRank：不只匹配关键词，也借由网页之间的链接关系判断结果的重要性。但让这套技术成为日常习惯的，是它被包装成一个几乎无需说明的产品。
-
-1998年的 Google 仍带着一种车库创业公司的直接感：页面没有门户网站常见的新闻栏、频道入口、广告横幅或密集导航。它把全部注意力留给一个动作——输入问题，然后按下搜索。这个选择后来成为产品设计史上最有影响力的“删除”之一。`,
-    story: `90年代末的网页，常把首页做成信息广场：链接、天气、股票、新闻、邮箱入口争相占据视野。早期 Google 反其道而行。页面中央只有彩色的 **Google!** 标志、一个长输入框、“Google Search”和“I'm Feeling Lucky”两个按钮，底部甚至还标注着索引页数量。它看起来朴素得近乎未经设计，却把复杂的排序技术隐藏在一个可立即理解的界面背后。
-
-**真正的设计决定，是把搜索从“浏览一个网站”改写为“直接提出一个问题”。** 留白让输入框成为绝对焦点；按钮的文案分别服务于确定性与偶然性；极少的视觉噪音也让速度变成可感知的品质。当其他门户试图让用户停留，Google 的界面反而努力让用户尽快离开，抵达答案。这种把产品价值放在下一步而非当前页面的思路，后来重塑了人们进入互联网的方式。
-
-这份页面也保留了早期网络的粗粝细节：感叹号、蓝色下划线链接、计数器和 “Stanford Search” 提示。它们提醒我们，极简不是把一切变成无菌的白；极简是只保留完成核心任务所必需的东西。Google 后来经历过无数功能、品牌与商业模式的扩张，但那条搜索框始终是它最强的产品承诺。
-
-页面采用 Wikimedia Commons 收录的 Google 1998 年主页面原始存档截图，来源指向 1998年12月2日的网页存档。它直接展示标题所述的搜索页面本体，包括当年的标志、搜索框、按钮和链接；并非人物照、办公室照或氛围图，与 software 分类和本文故事精确一致。`,
-    legacy: `• 以单一搜索框建立互联网最广泛使用的信息入口
-• 证明留白与克制能让复杂技术变得可立即理解
-• 将“更快抵达结果”确立为网页体验的重要价值
-• 让搜索框成为后来浏览器、手机与应用的通用交互原型
-• 推动产品界面从门户堆叠转向任务优先的设计逻辑`,
-    significance: `Google 1998 年主页面值得反复看，不是因为它“简陋”，而是因为它极其明确。团队没有把搜索引擎的复杂性展示出来，也没有用内容把用户困在自己的首页；它只把最重要的能力放在最容易开始的地方。对今天的产品设计而言，这仍是一个锋利的问题：当你的产品终于有能力做很多事时，能不能仍让用户第一眼知道，自己该做什么？`,
-
-    dateConnection_en: `On September 4, 1998, Larry Page and Sergey Brin formally incorporated Google Inc. in California. It was not yet the platform that would become ubiquitous, but an almost blank page: a colourful logo, one search field, and two buttons.`,
-    designerBio_en: `Google’s early interface was not credited to a celebrity designer. It emerged from founders and an early engineering and product team working with very little. Larry Page and Sergey Brin’s central breakthrough was PageRank: ranking pages not merely by matching words, but by the authority implied by links between them. What made that technical idea a daily habit, however, was a product that needed almost no explanation.
-
-The 1998 Google carried the directness of a garage start-up. It lacked the news rails, channel directories, ads, and crowded navigation that filled contemporary portals. Instead it reserved attention for one action: enter a question and search. That decision became one of the most consequential acts of deletion in product-design history.`,
-    story_en: `In the late 1990s, web homepages were information plazas: links, weather, stocks, news, and mail competed for attention. Early Google did the opposite. Its centre held only a colourful **Google!** logo, one long text field, the “Google Search” and “I’m Feeling Lucky” buttons, and even a count of indexed pages below. It looked almost undesigned, yet it put complicated ranking technology behind an interface anyone could grasp at once.
-
-**Its essential design move was to turn search from “browsing a website” into “asking a question directly.”** Whitespace made the field the absolute focal point. The two buttons offered certainty and serendipity. The lack of visual noise made speed feel like a product quality. While portals tried to keep visitors inside, Google’s interface was designed to let them leave quickly with an answer. That idea—placing product value in the user’s next step rather than on the current page—changed how people entered the web.
-
-The page also preserves the rough edges of the early internet: the exclamation point, underlined blue links, a counter, and a “Stanford Search” note. Minimalism does not mean sterile emptiness; it means keeping what the core task requires. Google later added innumerable features, brands, and business models, but its search field remained its clearest product promise.
-
-The page uses an original archived screenshot of Google’s 1998 main page, held on Wikimedia Commons and credited to a December 2, 1998 web archive. It directly shows the named object itself—the period logo, search field, buttons, and links—not a person, office, or mood image. It precisely matches the software category and the story.`,
-    legacy_en: `• Established a single search field as the web’s most widely used gateway to information
-• Proved that whitespace and restraint can make complex technology immediately understandable
-• Made rapid arrival at a result a central value of web experience
-• Turned the search box into a shared interaction prototype for browsers, phones, and apps
-• Helped move interface design from portal accumulation toward task-first logic`,
-    significance_en: `Google’s 1998 main page remains worth studying not because it was “bare,” but because it was unambiguous. The team did not display the complexity of a search engine or trap users with homepage content. It put the most important capability in the easiest possible place to begin. For product design now, that remains a sharp question: once a product can do many things, can a user still see at first glance what to do?`,
+    id: "375",
+    date: "2026-09-04",
+    imageUrl: "/the-daily-object/images/google-1998-archive-canvas-c.png",
+    fullImageUrl: "/the-daily-object/images/full/google-1998-archive-canvas-c.png",
+    title: "Google 1998 年主页面",
+    title_en: "Google Main Page, 1998",
+    subtitle: "Google 设计团队, 1998",
+    subtitle_en: "Google Design Team, 1998",
+    category: "software" as const,
+    designer: "Google 设计团队",
+    year: "1998",
+    tags: ["定义搜索极简主义", "重塑信息入口", "网页速度新标准"],
+    tags_en: ["Defined Search Minimalism", "Reshaped Information Access", "Set a New Speed Standard"],
+    dateConnection: "1998年9月4日，Larry Page 与 Sergey Brin 在加州正式注册 Google Inc.。那时它还不是今天无所不在的平台，而是一张几乎空白的网页：一个彩色标志、一条搜索框、两个按钮。",
+    designerBio: "Google 最初的界面并非由某位明星设计师署名，而是由创始人和早期工程、产品团队在资源极少的情况下共同塑造。Larry Page 与 Sergey Brin 的核心突破是 PageRank：不只匹配关键词，也借由网页之间的链接关系判断结果的重要性。但让这套技术成为日常习惯的，是它被包装成一个几乎无需说明的产品。\n\n1998年的 Google 仍带着一种车库创业公司的直接感：页面没有门户网站常见的新闻栏、频道入口、广告横幅或密集导航。它把全部注意力留给一个动作，输入问题，然后按下搜索。这个选择后来成为产品设计史上最有影响力的“删除”之一。",
+    story: "90年代末的网页，常把首页做成信息广场：链接、天气、股票、新闻、邮箱入口争相占据视野。早期 Google 反其道而行。页面中央只有彩色的 **Google!** 标志、一个长输入框、“Google Search”和“I'm Feeling Lucky”两个按钮，底部甚至还标注着索引页数量。它看起来朴素得近乎未经设计，却把复杂的排序技术隐藏在一个可立即理解的界面背后。\n\n**真正的设计决定，是把搜索从“浏览一个网站”改写为“直接提出一个问题”。** 留白让输入框成为绝对焦点；按钮的文案分别服务于确定性与偶然性；极少的视觉噪音也让速度变成可感知的品质。当其他门户试图让用户停留，Google 的界面反而努力让用户尽快离开，抵达答案。这种把产品价值放在下一步而非当前页面的思路，后来重塑了人们进入互联网的方式。\n\n这份页面也保留了早期网络的粗粝细节：感叹号、蓝色下划线链接、计数器和 “Stanford Search” 提示。它们提醒我们，极简不是把一切变成无菌的白；极简是只保留完成核心任务所必需的东西。Google 后来经历过无数功能、品牌与商业模式的扩张，但那条搜索框始终是它最强的产品承诺。\n\n页面来自一九九八年十二月二日存档，晚于九月四日公司注册。展示仅增加上下白边，未改动搜索框、链接或页面内容。\n\n图片：Google Inc.; archive capture uploaded by CrowbarCatalyst；PD-textlogo (Commons classification)；[来源](https://commons.wikimedia.org/wiki/File:Google_Main_Page_in_1998.png)。展示增加白边并按源缩放；完整原图保留。",
+    legacy: "• 以单一搜索框建立互联网最广泛使用的信息入口\n• 证明留白与克制能让复杂技术变得可立即理解\n• 将“更快抵达结果”确立为网页体验的重要价值\n• 让搜索框成为后来浏览器、手机与应用的通用交互原型\n• 推动产品界面从门户堆叠转向任务优先的设计逻辑",
+    significance: "Google 1998 年主页面值得反复看，不是因为它“简陋”，而是因为它极其明确。团队没有把搜索引擎的复杂性展示出来，也没有用内容把用户困在自己的首页；它只把最重要的能力放在最容易开始的地方。对今天的产品设计而言，这仍是一个锋利的问题：当你的产品终于有能力做很多事时，能不能仍让用户第一眼知道，自己该做什么？",
+    dateConnection_en: "On September 4, 1998, Larry Page and Sergey Brin formally incorporated Google Inc. in California. It was not yet the platform that would become ubiquitous, but an almost blank page: a colourful logo, one search field, and two buttons.",
+    designerBio_en: "Google’s early interface was not credited to a celebrity designer. It emerged from founders and an early engineering and product team working with very little. Larry Page and Sergey Brin’s central breakthrough was PageRank: ranking pages not merely by matching words, but by the authority implied by links between them. What made that technical idea a daily habit, however, was a product that needed almost no explanation.\n\nThe 1998 Google carried the directness of a garage start-up. It lacked the news rails, channel directories, ads, and crowded navigation that filled contemporary portals. Instead it reserved attention for one action: enter a question and search. That decision became one of the most consequential acts of deletion in product-design history.",
+    story_en: "In the late 1990s, web homepages were information plazas: links, weather, stocks, news, and mail competed for attention. Early Google did the opposite. Its centre held only a colourful **Google!** logo, one long text field, the “Google Search” and “I’m Feeling Lucky” buttons, and even a count of indexed pages below. It looked almost undesigned, yet it put complicated ranking technology behind an interface anyone could grasp at once.\n\n**Its essential design move was to turn search from “browsing a website” into “asking a question directly.”** Whitespace made the field the absolute focal point. The two buttons offered certainty and serendipity. The lack of visual noise made speed feel like a product quality. While portals tried to keep visitors inside, Google’s interface was designed to let them leave quickly with an answer. That idea, placing product value in the user’s next step rather than on the current page, changed how people entered the web.\n\nThe page also preserves the rough edges of the early internet: the exclamation point, underlined blue links, a counter, and a “Stanford Search” note. Minimalism does not mean sterile emptiness; it means keeping what the core task requires. Google later added innumerable features, brands, and business models, but its search field remained its clearest product promise.\n\nThe page is archived on 2 December 1998, after the 4 September incorporation. Added top and bottom margins preserve all page content.\n\nImage: Google Inc.; archive capture uploaded by CrowbarCatalyst; PD-textlogo (Commons classification); [source](https://commons.wikimedia.org/wiki/File:Google_Main_Page_in_1998.png). display padded with white margins and resized from source; original retained.",
+    legacy_en: "• Established a single search field as the web’s most widely used gateway to information\n• Proved that whitespace and restraint can make complex technology immediately understandable\n• Made rapid arrival at a result a central value of web experience\n• Turned the search box into a shared interaction prototype for browsers, phones, and apps\n• Helped move interface design from portal accumulation toward task-first logic",
+    significance_en: "Google’s 1998 main page remains worth studying not because it was “bare,” but because it was unambiguous. The team did not display the complexity of a search engine or trap users with homepage content. It put the most important capability in the easiest possible place to begin. For product design now, that remains a sharp question: once a product can do many things, can a user still see at first glance what to do?",
   },
 
   {
-    id: '376',
-    date: '2026-09-05',
-    imageUrl: '/the-daily-object/images/bob-dylan-greatest-hits.jpg',
-    fullImageUrl: '/the-daily-object/images/full/bob-dylan-greatest-hits.jpg',
-    title: 'Bob Dylan’s Greatest Hits 专辑封面',
-    title_en: 'Bob Dylan’s Greatest Hits',
-    subtitle: 'Bob Cato / John Berg / Roland Scherman, 1967',
-    subtitle_en: 'Bob Cato / John Berg / Roland Scherman, 1967',
-    category: 'graphic' as const,
-    designer: 'Bob Cato / John Berg / Roland Scherman',
-    year: '1967',
-    tags: ['重塑专辑封面', '流行文化图腾', '唱片包装革命'],
-    tags_en: ['Redefined Album Covers', 'Pop-Culture Icon', 'Revolutionized Record Packaging'],
-
-    dateConnection: `1923年9月5日，平面设计师兼摄影师 Bob Cato 出生于新奥尔良。RIT Cary Graphic Arts Collection 记录，他在 Columbia Records 的十年间帮助把唱片封面从包装，变成一种独立的当代艺术形式；《Bob Dylan’s Greatest Hits》正是其中最持久的一张。`,
-    designerBio: `Bob Cato（1923—1999）不是只会给唱片“配张照片”的美术总监。少年时他曾在墨西哥向 Pablo O’Higgins 与 José Clemente Orozco 学习绘画，18岁即入选 Carnegie International；进入 CBS/Columbia Records 后，他把摄影、排版、艺术指导与艺人形象放进同一个画面里思考。
-
-1960年代的 Columbia 是流行音乐视觉语言的实验室。Cato 在那里创作或监督了一批决定时代面貌的封面，并在 1971 年出任 United Artists Records and Films 创意服务副总裁。RIT 的档案特别指出，他让地下漫画家 R. Crumb 为 Big Brother and the Holding Company 的《Cheap Thrills》作画；这种把作者性鲜明的视觉创作带进主流唱片工业的做法，改变了封面能承担什么。`,
-    story: `1967 年，Bob Dylan 已经从民谣歌手变成一整个时代的声音；这张精选集要把十首歌装进一个方形的纸套。摄影师 Roland Scherman 在 1965 年华盛顿的一场演出中拍下 Dylan 的侧影，Bob Cato 与 Columbia 艺术总监 John Berg 则没有把它当成一张普通肖像：他们把黑色轮廓推到近乎海报般的强度，让头发边缘炸开明亮的蓝、黄、红与白，并把厚重、紧凑的白字压在脸部中央。
-
-**这张封面的厉害之处，是它把“看不清脸”变成了更强的识别。** Dylan 的个体肖像被处理成一个带噪点、带光晕的符号；彩色从轮廓向外喷射，像扩音器里的电流，也像 60 年代正在失控扩张的青年文化。黑色、白色和高饱和色之间的极端对比，令它在唱片架上远距离仍能被一眼认出。
-
-作品没有靠复杂的信息层级取胜。歌名列表、厂牌标识、主标题都被放进同一个剪影系统中：标题不是浮在照片上的说明，而是肖像本身的一部分。这个决定也让封面在缩小到手机屏幕、放大到海报时仍然成立。它后来赢得第 10 届格莱美“最佳专辑封面”奖，证明唱片包装可以和音乐本身一样，进入公共记忆。
-
-本页采用 Apple Music 数字发行所使用的《Bob Dylan’s Greatest Hits》官方专辑封面图：直接呈现1967年原始封面的 Dylan 黑色剪影、爆裂色彩和完整排版，不是唱片实拍、演出现场照或人物肖像替代图，与标题、故事及 graphic 分类完全一致。`,
-    legacy: `• 以高度抽象的肖像建立摇滚史最易辨识的封面之一
-• 让“艺术指导 + 摄影 + 排版”成为专辑视觉的完整创作团队
-• 推动唱片封面从商品包装进入当代平面设计与流行文化史
-• 证明极少的色彩、文字和轮廓也能制造极强的货架识别
-• 为音乐品牌的跨尺度视觉系统留下经典范本`,
-    significance: `好的唱片封面不替音乐做插图，而是替音乐先建立一个可被记住的入口。《Bob Dylan’s Greatest Hits》没有试图画出每首歌，也没有把 Dylan 拍得更“真实”；它抓住了一个更抽象、也更准确的感受：一个人被时代的声音与颜色包围。Cato、Berg 与 Scherman 用一个剪影完成了这种转译。对今天做品牌的人来说，这张封面依然锋利：当信息越来越多时，最强的识别往往来自敢于删掉细节，只留下不会被误认的核心形状。`,
-
-    dateConnection_en: `Bob Cato, the graphic designer and photographer, was born in New Orleans on September 5, 1923. The RIT Cary Graphic Arts Collection records that his decade at Columbia Records helped turn album covers from packaging into a distinct form of contemporary art; Bob Dylan’s Greatest Hits is one of its most enduring examples.`,
-    designerBio_en: `Bob Cato (1923–1999) was not an art director who merely “added a photograph” to a record. As a teenager in Mexico he studied painting with Pablo O’Higgins and José Clemente Orozco; at eighteen he exhibited in the Carnegie International. At CBS/Columbia Records, he brought photography, typography, art direction, and an artist’s public image into a single visual thought.
-
-Columbia in the 1960s was a laboratory for pop music’s visual language. Cato created or supervised a body of era-defining sleeves before becoming vice president of creative services at United Artists Records and Films in 1971. The RIT archive notes one especially consequential move: bringing underground illustrator R. Crumb to Big Brother and the Holding Company’s *Cheap Thrills*. It expanded what an album cover could carry inside the mainstream record industry.`,
-    story_en: `In 1967, Bob Dylan had become more than a folk singer: he was a voice of an era. This compilation had to hold ten songs in one square sleeve. Photographer Roland Scherman had captured Dylan’s profile at a 1965 Washington performance. Bob Cato and Columbia art director John Berg did not treat it as an ordinary portrait: they drove the silhouette almost to poster intensity, exploding bright blue, yellow, red, and white around the hair while pressing heavy, compact white type into the centre of the face.
-
-**The cover’s power lies in making an unreadable face more recognisable.** Dylan’s individual likeness becomes a grainy, haloed sign. Colour bursts from its edge like current from an amplifier, or like the youth culture of the 1960s expanding beyond containment. The extreme contrast between black, white, and saturated colour means it can be recognised from across a record store.
-
-It does not win through a complicated information hierarchy. Track list, Columbia mark, and title all belong to one silhouette system: the typography is not an explanation floating over a photograph but part of the portrait itself. That decision lets the image survive as a small phone thumbnail or a large poster. It later won the 10th Grammy Award for Best Album Cover, demonstrating that record packaging could enter public memory as forcefully as the music it carried.
-
-This page uses the official *Bob Dylan’s Greatest Hits* cover artwork supplied with its Apple Music digital release. It directly shows the original 1967 design—the black Dylan silhouette, explosive colour, and complete typography—not a photograph of a record, a performance shot, or substitute portrait. It precisely matches the title, story, and graphic category.`,
-    legacy_en: `• Built one of rock history’s most recognisable sleeves from an abstracted portrait
-• Established art direction, photography, and typography as one integrated album-visual team
-• Helped move record covers from product packaging into graphic-design and pop-culture history
-• Proved that a few colours, words, and contours can create extraordinary shelf recognition
-• Left a classic model for music branding that works at every scale`,
-    significance_en: `A great album cover does not illustrate the music; it gives the music a memorable first entrance. *Bob Dylan’s Greatest Hits* does not attempt to picture every song or make Dylan look more “real.” It catches a more abstract and truer sensation: a person surrounded by the sound and colour of an era. Cato, Berg, and Scherman translate that sensation with one silhouette. The lesson remains sharp for brand designers: as information grows, the strongest identity often comes from removing detail until only the form that cannot be mistaken remains.`,
+    id: "376",
+    date: "2026-09-05",
+    imageUrl: "/the-daily-object/images/bob-dylan-greatest-hits.jpg",
+    fullImageUrl: "/the-daily-object/images/full/bob-dylan-greatest-hits.jpg",
+    title: "Bob Dylan’s Greatest Hits 专辑封面",
+    title_en: "Bob Dylan’s Greatest Hits",
+    subtitle: "Bob Cato / John Berg / Roland Scherman, 1967",
+    subtitle_en: "Bob Cato / John Berg / Roland Scherman, 1967",
+    category: "graphic" as const,
+    designer: "Bob Cato / John Berg / Roland Scherman",
+    year: "1967",
+    tags: ["重塑专辑封面", "流行文化图腾", "唱片包装革命"],
+    tags_en: ["Redefined Album Covers", "Pop-Culture Icon", "Revolutionized Record Packaging"],
+    dateConnection: "1923年9月5日，平面设计师兼摄影师 Bob Cato 出生于新奥尔良。RIT Cary Graphic Arts Collection 记录，他在 Columbia Records 的十年间帮助把唱片封面从包装，变成一种独立的当代艺术形式；《Bob Dylan’s Greatest Hits》正是其中最持久的一张。",
+    designerBio: "Bob Cato（1923–1999）不是只会给唱片“配张照片”的美术总监。少年时他曾在墨西哥向 Pablo O’Higgins 与 José Clemente Orozco 学习绘画，18岁即入选 Carnegie International；进入 CBS/Columbia Records 后，他把摄影、排版、艺术指导与艺人形象放进同一个画面里思考。\n\n1960年代的 Columbia 是流行音乐视觉语言的实验室。Cato 在那里创作或监督了一批决定时代面貌的封面，并在 1971 年出任 United Artists Records and Films 创意服务副总裁。RIT 的档案特别指出，他让地下漫画家 R. Crumb 为 Big Brother and the Holding Company 的《Cheap Thrills》作画；这种把作者性鲜明的视觉创作带进主流唱片工业的做法，改变了封面能承担什么。",
+    story: "1967 年，Bob Dylan 已经从民谣歌手变成一整个时代的声音；这张精选集要把十首歌装进一个方形的纸套。摄影师 Roland Scherman 在 1965 年华盛顿的一场演出中拍下 Dylan 的侧影，Bob Cato 与 Columbia 艺术总监 John Berg 则没有把它当成一张普通肖像：他们把黑色轮廓推到近乎海报般的强度，使深色侧影与蓝白背景形成鲜明对比，并把厚重、紧凑的白字压在脸部中央。\n\n**这张封面的厉害之处，是它把“看不清脸”变成了更强的识别。** Dylan 的个体肖像被处理成一个带噪点、带光晕的符号；浅色背景沿着轮廓显出边缘，蓝色与白色的变化突出头发和面部外缘。深色、白色和蓝色之间的对比，令它在唱片架上远距离仍能被一眼认出。\n\n作品没有靠复杂的信息层级取胜。歌名列表、厂牌标识、主标题都被放进同一个剪影系统中：标题不是浮在照片上的说明，而是肖像本身的一部分。这个决定也让封面在缩小到手机屏幕、放大到海报时仍然成立。它后来赢得第 10 届格莱美“最佳专辑封面”奖，证明唱片包装可以和音乐本身一样，进入公共记忆。\n\n图示沿用数字发行所用封面：深色侧影、蓝白背景和白色排字清楚可见。所用数字图与一九六七年具体地区、印次及色彩印刷之间的对应关系未独立锁定，不能称为已经核验的首版实物书衣，也不把其他海报的多色头发移到这张图上。\n\n图片：沿用原站存图，摄影或复制者及开放授权未核；本批未新增该图的使用许可。",
+    legacy: "• 以高度抽象的肖像建立摇滚史最易辨识的封面之一\n• 让“艺术指导 + 摄影 + 排版”成为专辑视觉的完整创作团队\n• 推动唱片封面从商品包装进入当代平面设计与流行文化史\n• 证明极少的色彩、文字和轮廓也能制造极强的货架识别\n• 为音乐品牌的跨尺度视觉系统留下经典范本",
+    significance: "好的唱片封面不替音乐做插图，而是替音乐先建立一个可被记住的入口。《Bob Dylan’s Greatest Hits》没有试图画出每首歌，也没有把 Dylan 拍得更“真实”；它抓住了一个更抽象、也更准确的感受：一个人被时代的声音与颜色包围。Cato、Berg 与 Scherman 用一个剪影完成了这种转译。对今天做品牌的人来说，这张封面依然锋利：当信息越来越多时，最强的识别往往来自敢于删掉细节，只留下不会被误认的核心形状。",
+    dateConnection_en: "Bob Cato, the graphic designer and photographer, was born in New Orleans on September 5, 1923. The RIT Cary Graphic Arts Collection records that his decade at Columbia Records helped turn album covers from packaging into a distinct form of contemporary art; Bob Dylan’s Greatest Hits is one of its most enduring examples.",
+    designerBio_en: "Bob Cato (1923–1999) was not an art director who merely “added a photograph” to a record. As a teenager in Mexico he studied painting with Pablo O’Higgins and José Clemente Orozco; at eighteen he exhibited in the Carnegie International. At CBS/Columbia Records, he brought photography, typography, art direction, and an artist’s public image into a single visual thought.\n\nColumbia in the 1960s was a laboratory for pop music’s visual language. Cato created or supervised a body of era-defining sleeves before becoming vice president of creative services at United Artists Records and Films in 1971. The RIT archive notes one especially consequential move: bringing underground illustrator R. Crumb to Big Brother and the Holding Company’s *Cheap Thrills*. It expanded what an album cover could carry inside the mainstream record industry.",
+    story_en: "In 1967, Bob Dylan had become more than a folk singer: he was a voice of an era. This compilation had to hold ten songs in one square sleeve. Photographer Roland Scherman had captured Dylan’s profile at a 1965 Washington performance. Bob Cato and Columbia art director John Berg did not treat it as an ordinary portrait: they drove the silhouette almost to poster intensity, contrasting the dark profile with a blue-and-white background while pressing heavy, compact white type into the centre of the face.\n\n**The cover’s power lies in making an unreadable face more recognisable.** Dylan’s individual likeness becomes a grainy, haloed sign. The lighter background defines the edge of the profile. Changes between blue and white bring out the hair and face. The contrast between dark tones, white and blue means it can be recognised from across a record store.\n\nIt does not win through a complicated information hierarchy. Track list, Columbia mark, and title all belong to one silhouette system: the typography is not an explanation floating over a photograph but part of the portrait itself. That decision lets the image survive as a small phone thumbnail or a large poster. It later won the 10th Grammy Award for Best Album Cover, demonstrating that record packaging could enter public memory as forcefully as the music it carried.\n\nThe retained digital-release artwork shows a dark profile, blue-and-white background and white lettering. Its exact relationship to a particular territory, pressing and colour reproduction of the 1967 physical sleeve remains unverified. It is not labelled as a verified first-pressing sleeve, nor described through a different multicoloured hair poster.\n\nImage: existing site file retained. Photographer or reproducer and open permission remain unverified; this batch does not establish a new license for it.",
+    legacy_en: "• Built one of rock history’s most recognisable sleeves from an abstracted portrait\n• Established art direction, photography, and typography as one integrated album-visual team\n• Helped move record covers from product packaging into graphic-design and pop-culture history\n• Proved that a few colours, words, and contours can create extraordinary shelf recognition\n• Left a classic model for music branding that works at every scale",
+    significance_en: "A great album cover does not illustrate the music; it gives the music a memorable first entrance. *Bob Dylan’s Greatest Hits* does not attempt to picture every song or make Dylan look more “real.” It catches a more abstract and truer sensation: a person surrounded by the sound and colour of an era. Cato, Berg, and Scherman translate that sensation with one silhouette. The lesson remains sharp for brand designers: as information grows, the strongest identity often comes from removing detail until only the form that cannot be mistaken remains.",
   },
 
 
   {
-    id: '377',
-    date: '2026-09-06',
-    imageUrl: '/the-daily-object/images/black-panther-costume-design.jpg',
-    fullImageUrl: '/the-daily-object/images/full/black-panther-costume-design.jpg',
-    title: '《Black Panther》服装设计',
-    title_en: 'Black Panther Costume Design',
-    subtitle: 'Ruth E. Carter, 2018',
-    subtitle_en: 'Ruth E. Carter, 2018',
-    category: 'film' as const,
-    designer: 'Ruth E. Carter',
-    year: '2018',
-    tags: ['重写超级英雄美学', '非洲未来主义范本', '奥斯卡服装突破'],
-    tags_en: ['Redefined Superhero Style', 'Afrofuturist Design Model', 'Oscar Costume Breakthrough'],
-
-    dateConnection: `2026年9月6日，费城非裔美国人博物馆（AAMP）的“Ruth E. Carter: Afrofuturism in Costume Design”展览在今日闭幕。展览回望 Carter 横跨数十年的创作，而《Black Panther》的服装正是她把非洲历史、当代时装与未来想象织进同一个银幕世界的代表作。`,
-    designerBio: `Ruth E. Carter 是美国电影史上最具影响力的服装设计师之一。她早年从剧场进入电影，长期与 Spike Lee、Steven Spielberg 和 Ryan Coogler 合作，作品包括《Malcolm X》《Amistad》《Selma》与《Black Panther》。她的工作从不把服装当成最后一道“造型工序”：人物的阶层、权力、迁徙经历和文化记忆，都先被她拆解成材质、色彩、轮廓与佩戴方式。
-
-2019年，Carter 凭《Black Panther》获得奥斯卡最佳服装设计，成为第一位获得该奖项的非裔美国人。这个历史性的奖项并不只是对一套华丽戏服的肯定；它认可的是一种世界构建能力：让观众相信 Wakanda 既拥有真实的文化根系，也从未被殖民历史规定它只能长成什么样子。`,
-    story: `《Black Panther》的难题，是为一个从未存在过的国家建立完整而可信的视觉文明。Wakanda 必须比现实世界更先进，却不能沦为“把银色金属贴到非洲纹样上”的科幻拼贴。Carter 从非洲大陆不同地区的服饰传统、珠饰、编织、身体装饰和仪式着装中研究出发，再把它们转译为有功能、有阶层、有地域差异的未来衣橱。
-
-**她没有设计一套“非洲风”服装，而是设计了一个拥有自身规则的社会。** Dora Milaje 的红色战甲将马赛传统、颈饰与铠甲逻辑结合，强烈却不暴露；Shuri 的实验室服装更轻、更明亮，带有年轻工程师的速度感；T’Challa 的黑色战衣则把豹的肌理、礼服的克制与纳米科技的想象压进同一条轮廓。每一种图案、金属和颜色，都帮助观众无需台词便读出角色属于哪个群体，以及他们如何理解力量。
-
-Carter 最聪明的地方，是拒绝把“未来”画成无色、光滑、去地方性的东西。Wakanda 的技术非常先进，但它仍然有布料的褶皱、手工的节奏、家族与仪式留下的痕迹。**未来不再等于抹掉文化，而是让文化拥有继续进化的权利。** 这使电影的视觉语言跳出了长期由欧美军事工业想象主导的超级英雄范式，也让 Afrofuturism 从概念标签成为可被观看、被穿着、被感受的设计系统。
-
-本页使用《Black Panther》2018年官方电影海报：画面直接呈现 T’Challa、Shuri、Nakia、Okoye 与 Dora Milaje 等核心角色的完整电影服装，并以 Wakanda 的几何建筑语言构成背景。它不是演员活动照、游客照或展览现场照，准确对应本页讨论的电影服装设计、角色关系与 film 分类。`,
-    legacy: `• 让超级英雄电影的服装从单一英雄造型扩展为完整文明的视觉系统
-• 证明历史研究、文化尊重与未来想象能够在商业大片中共存
-• 为 Afrofuturism 提供兼具大众传播力与细节深度的设计范本
-• 打开更多由黑人设计师主导的影视美术与服装叙事空间
-• 以奥斯卡历史性获奖确认服装设计是世界观构建的核心作者工作`,
-    significance: `《Black Panther》最值得设计师学习的，是 Carter 对“灵感”的处理方式。她没有把非洲当作可随手提取的纹样库，而是不断追问：这种材料属于谁？它为何这样佩戴？如果这个社会从未被切断发展，它会怎样继续变化？这些问题把引用变成了设计。真正有力量的未来感，也从来不是凭空出现的霓虹与金属；它来自对历史足够具体的理解，具体到能够让传统在新的世界里继续生长。`,
-
-    dateConnection_en: `On September 6, 2026, “Ruth E. Carter: Afrofuturism in Costume Design” closes at the African American Museum in Philadelphia. The exhibition surveys Carter’s decades of work; the costumes for Black Panther remain its defining example of weaving African history, contemporary fashion, and future imagination into one screen world.`,
-    designerBio_en: `Ruth E. Carter is one of the most influential costume designers in American film. Moving from theatre into cinema, she has worked extensively with Spike Lee, Steven Spielberg, and Ryan Coogler on films including Malcolm X, Amistad, Selma, and Black Panther. She does not treat costume as a finishing layer: a character’s class, power, migration, and cultural memory are first translated into material, colour, silhouette, and adornment.
-
-In 2019, Carter won the Academy Award for Best Costume Design for Black Panther, becoming the first African American winner in the category. The honour recognised more than spectacular garments. It acknowledged world-building: making Wakanda feel culturally rooted while refusing to let colonial history determine what its future could be.`,
-    story_en: `Black Panther faced a remarkable brief: build a complete, believable visual civilisation for a country that has never existed. Wakanda had to be more advanced than the contemporary world without becoming a sci-fi collage that simply pasted silver metal onto African motifs. Carter researched dress, beadwork, weaving, body adornment, and ceremonial clothing from across Africa, then translated them into a future wardrobe with function, hierarchy, and regional difference.
-
-**She did not make an “African look”; she designed a society with its own rules.** The Dora Milaje’s red armour brings together Maasai reference, neck-ring forms, and protective logic—powerful without sexualising its wearers. Shuri’s clothing is lighter and brighter, carrying the pace of a young engineer. T’Challa’s black suit compresses panther texture, formal restraint, and imagined nanotechnology into one silhouette. Pattern, metal, and colour let viewers read each group and its idea of power without exposition.
-
-Carter’s crucial move was refusing a future that is colourless, sleek, and placeless. Wakanda’s technology is advanced, yet its clothes retain folds of fabric, rhythms of handwork, and marks of family and ritual. **The future does not erase culture; it gives culture permission to keep evolving.** That shifted superhero imagery beyond a language long dominated by Euro-American military-industrial fantasy and made Afrofuturism a design system audiences could see and feel.
-
-This page uses the official 2018 Black Panther theatrical poster. It directly presents the period film costumes worn by T’Challa, Shuri, Nakia, Okoye, and the Dora Milaje, set within Wakanda’s geometric visual language. It is not an event, visitor, or exhibition photograph, and precisely matches the costume-design story and film category.`,
-    legacy_en: `• Expanded superhero costume from a single hero look into a visual system for an entire civilisation
-• Proved that historical research, cultural respect, and future imagination can coexist in a blockbuster
-• Offered Afrofuturism a model with both mass reach and extraordinary detail
-• Opened more space for Black-led costume and production-design storytelling
-• Confirmed through a historic Oscar that costume design is central authorship in world-building`,
-    significance_en: `Black Panther’s essential lesson is Carter’s treatment of “inspiration.” She did not use Africa as a pattern library to sample at will. She kept asking: who owns this material, why is it worn this way, and how might it evolve if this society had never been interrupted? Those questions turn reference into design. A powerful future is never just neon and metal invented from nothing; it grows from a history understood specifically enough to continue growing in a new world.`,
+    id: "377",
+    date: "2026-09-06",
+    imageUrl: "/the-daily-object/images/black-panther-costume-design.jpg",
+    fullImageUrl: "/the-daily-object/images/full/black-panther-costume-design.jpg",
+    title: "《Black Panther》服装设计",
+    title_en: "Black Panther Costume Design",
+    subtitle: "Ruth E. Carter, 2018",
+    subtitle_en: "Ruth E. Carter, 2018",
+    category: "film" as const,
+    designer: "Ruth E. Carter",
+    year: "2018",
+    tags: ["重写超级英雄美学", "非洲未来主义范本", "奥斯卡服装突破"],
+    tags_en: ["Redefined Superhero Style", "Afrofuturist Design Model", "Oscar Costume Breakthrough"],
+    dateConnection: "费城非裔美国人博物馆的正式往届展览档案，将“Ruth E. Carter: Afrofuturism in Costume Design”的展期列为2025年11月1日至2026年9月6日。今天关联的是这场后期回顾展的闭展日，而非二〇一八年《黑豹》的首映或服装首次亮相。",
+    designerBio: "Ruth E. Carter 是美国电影史上最具影响力的服装设计师之一。她早年从剧场进入电影，长期与 Spike Lee、Steven Spielberg 和 Ryan Coogler 合作，作品包括《Malcolm X》《Amistad》《Selma》与《Black Panther》。她的工作从不把服装当成最后一道“造型工序”：人物的阶层、权力、迁徙经历和文化记忆，都先被她拆解成材质、色彩、轮廓与佩戴方式。\n\n2019年，Carter 凭《Black Panther》获得奥斯卡最佳服装设计，成为第一位获得该奖项的非裔美国人。这个历史性的奖项并不只是对一套华丽戏服的肯定；它认可的是一种世界构建能力：让观众相信 Wakanda 既拥有真实的文化根系，也从未被殖民历史规定它只能长成什么样子。",
+    story: "《Black Panther》的难题，是为一个从未存在过的国家建立完整而可信的视觉文明。Wakanda 必须比现实世界更先进，却不能沦为“把银色金属贴到非洲纹样上”的科幻拼贴。Carter 从非洲大陆不同地区的服饰传统、珠饰、编织、身体装饰和仪式着装中研究出发，再把它们转译为有功能、有阶层、有地域差异的未来衣橱。\n\n**她没有设计一套“非洲风”服装，而是设计了一个拥有自身规则的社会。** Dora Milaje 的红色战甲将马赛传统、颈饰与铠甲逻辑结合，强烈却不暴露；Shuri 的实验室服装更轻、更明亮，带有年轻工程师的速度感；T’Challa 的黑色战衣则把豹的肌理、礼服的克制与纳米科技的想象压进同一条轮廓。每一种图案、金属和颜色，都帮助观众无需台词便读出角色属于哪个群体，以及他们如何理解力量。\n\nCarter 最聪明的地方，是拒绝把“未来”画成无色、光滑、去地方性的东西。Wakanda 的技术非常先进，但它仍然有布料的褶皱、手工的节奏、家族与仪式留下的痕迹。**未来不再等于抹掉文化，而是让文化拥有继续进化的权利。** 这使电影的视觉语言跳出了长期由欧美军事工业想象主导的超级英雄范式，也让 Afrofuturism 从概念标签成为可被观看、被穿着、被感受的设计系统。\n\n现图是二〇一八年电影的群像海报，原文件仅二百二十乘三百二十六像素。它能提供角色与影片的识别，无法呈现完整服装结构或面料细节；因此下文的服装分析不能被理解为都能从这张缩小海报直接读出。\n\n图片：沿用原站存图，摄影或复制者及开放授权未核；本批未新增该图的使用许可。",
+    legacy: "• 让超级英雄电影的服装从单一英雄造型扩展为完整文明的视觉系统\n• 证明历史研究、文化尊重与未来想象能够在商业大片中共存\n• 为 Afrofuturism 提供兼具大众传播力与细节深度的设计范本\n• 打开更多由黑人设计师主导的影视美术与服装叙事空间\n• 以奥斯卡历史性获奖确认服装设计是世界观构建的核心作者工作",
+    significance: "《Black Panther》最值得设计师学习的，是 Carter 对“灵感”的处理方式。她没有把非洲当作可随手提取的纹样库，而是不断追问：这种材料属于谁？它为何这样佩戴？如果这个社会从未被切断发展，它会怎样继续变化？这些问题把引用变成了设计。真正有力量的未来感，也从来不是凭空出现的霓虹与金属；它来自对历史足够具体的理解，具体到能够让传统在新的世界里继续生长。",
+    dateConnection_en: "The African American Museum in Philadelphia’s official past-exhibitions archive lists Ruth E. Carter: Afrofuturism in Costume Design from 1 November 2025 to 6 September 2026. Today marks that retrospective’s closing date, not the 2018 film’s premiere or the first appearance of its costumes.",
+    designerBio_en: "Ruth E. Carter is one of the most influential costume designers in American film. Moving from theatre into cinema, she has worked extensively with Spike Lee, Steven Spielberg, and Ryan Coogler on films including Malcolm X, Amistad, Selma, and Black Panther. She does not treat costume as a finishing layer: a character’s class, power, migration, and cultural memory are first translated into material, colour, silhouette, and adornment.\n\nIn 2019, Carter won the Academy Award for Best Costume Design for Black Panther, becoming the first African American winner in the category. The honour recognised more than spectacular garments. It acknowledged world-building: making Wakanda feel culturally rooted while refusing to let colonial history determine what its future could be.",
+    story_en: "Black Panther faced a remarkable brief: build a complete, believable visual civilisation for a country that has never existed. Wakanda had to be more advanced than the contemporary world without becoming a sci-fi collage that simply pasted silver metal onto African motifs. Carter researched dress, beadwork, weaving, body adornment, and ceremonial clothing from across Africa, then translated them into a future wardrobe with function, hierarchy, and regional difference.\n\n**She did not make an “African look”; she designed a society with its own rules.** The Dora Milaje’s red armour brings together Maasai reference, neck-ring forms, and protective logic, powerful without sexualising its wearers. Shuri’s clothing is lighter and brighter, carrying the pace of a young engineer. T’Challa’s black suit compresses panther texture, formal restraint, and imagined nanotechnology into one silhouette. Pattern, metal, and colour let viewers read each group and its idea of power without exposition.\n\nCarter’s crucial move was refusing a future that is colourless, sleek, and placeless. Wakanda’s technology is advanced, yet its clothes retain folds of fabric, rhythms of handwork, and marks of family and ritual. **The future does not erase culture; it gives culture permission to keep evolving.** That shifted superhero imagery beyond a language long dominated by Euro-American military-industrial fantasy and made Afrofuturism a design system audiences could see and feel.\n\nThe retained ensemble poster measures only 220 by 326 pixels. It identifies the film and characters but cannot show complete costume construction or fabric detail. It is not presented as adequate visual evidence for every feature discussed in the article.\n\nImage: existing site file retained. Photographer or reproducer and open permission remain unverified; this batch does not establish a new license for it.",
+    legacy_en: "• Expanded superhero costume from a single hero look into a visual system for an entire civilisation\n• Proved that historical research, cultural respect, and future imagination can coexist in a blockbuster\n• Offered Afrofuturism a model with both mass reach and extraordinary detail\n• Opened more space for Black-led costume and production-design storytelling\n• Confirmed through a historic Oscar that costume design is central authorship in world-building",
+    significance_en: "Black Panther’s essential lesson is Carter’s treatment of “inspiration.” She did not use Africa as a pattern library to sample at will. She kept asking: who owns this material, why is it worn this way, and how might it evolve if this society had never been interrupted? Those questions turn reference into design. A powerful future is never just neon and metal invented from nothing; it grows from a history understood specifically enough to continue growing in a new world.",
   },
 
   {
-    id: '378',
-    date: '2026-09-07',
-    imageUrl: '/the-daily-object/images/ipod-nano-first-generation.jpg',
-    fullImageUrl: '/the-daily-object/images/full/ipod-nano-first-generation.jpg',
-    title: '第一代 iPod nano',
-    title_en: 'iPod nano (1st generation)',
-    subtitle: 'Apple 工业设计团队, 2005',
-    subtitle_en: 'Apple Industrial Design Team, 2005',
-    category: 'industrial' as const,
-    designer: 'Apple 工业设计团队',
-    year: '2005',
-    tags: ['口袋音乐新尺度', '定义极简消费电子', '闪存播放器转折'],
-    tags_en: ['A New Pocket Music Scale', 'Defined Minimal Consumer Tech', 'Flash Player Turning Point'],
-
-    dateConnection: `2005年9月7日，Apple 正式发布第一代 iPod nano。它以闪存取代硬盘，把当时最畅销的 iPod mini 直接停产；Steve Jobs 从牛仔裤那只小口袋里掏出它的瞬间，产品的尺度、携带方式和“随身音乐”的想象都被重新画了一遍。`,
-    designerBio: `第一代 iPod nano 出自 Apple 工业设计团队，开发发生在 Jonathan Ive 领导的设计文化已成熟的时期。这个团队不把产品外观视为功能完成后的包装，而是从握持、口袋、屏幕、接口到包装开箱一起处理。iPod 已经让数字音乐成为日常物件，nano 的任务则更刁钻：它要比 iPod mini 更小、更轻，同时不能失去人们已习惯的屏幕、Click Wheel 和一眼可认的 iPod 秩序。
-
-Apple 在这一阶段形成了一套极少见的硬件语言：正面留给内容与操作，边界尽可能安静，材料与制造精度负责传达价值。nano 的黑白高对比正面、镜面不锈钢背壳和薄到近乎不合常理的机身，正是这套语言的浓缩版本。它不是靠复杂的造型博眼球，而是把“更少”做到足够具体。`,
-    story: `2005年，iPod mini 正在热卖。按通常的产品逻辑，Apple 本可以继续迭代一代更便宜、更多颜色的 mini；但 nano 选择了更激进的路线：放弃微型硬盘，转向闪存。这个技术决定首先改变的不是参数表，而是体积。第一代 nano 只有约 6.5 毫米厚，重量约 42 克，却保留了彩色屏幕和完整的 Click Wheel 操作。它把播放器从“装在包里的电子设备”压缩成真正可以忘在口袋里的物件。
-
-**nano 最漂亮的地方，是把缩小做成了秩序，而不是拥挤。** 正面只有一块屏幕和一个圆形控制盘，两者沿着同一条中轴排列；白色款几乎像一张被切开的卡片，黑色款则把屏幕融进深色面板。Click Wheel 没有为小尺寸而变成一堆微小按键，仍让拇指通过旋转、轻触与确认完成浏览。身体记忆被保留下来，尺寸却突然跳到新的量级。
-
-这种克制也伴随着争议。镜面背壳容易留下指纹，早期黑色款的表面耐刮问题曾引发“nano scratch”的讨论。但这些瑕疵没有掩盖它的影响：nano 让消费者第一次直观感到，数字设备的进步可以不是“更多功能”，而是同一种体验被压到更轻、更薄、更愿意每天带着走。
-
-本页使用的图片直接呈现一台白色第一代 iPod nano 的完整正面：窄长机身、彩色屏幕区域与灰色 Click Wheel 均清晰可辨。它是作品本身的产品图，不是人物使用照、展览现场照或其他代际 iPod，与标题、故事和 industrial 分类严格对应。`,
-    legacy: `• 以闪存取代硬盘，推动随身音乐播放器进入超薄时代
-• 把 Click Wheel 与中轴构图固化为 2000 年代消费电子的识别符号
-• 证明“缩小”可以是一种完整的体验与制造策略，而非规格竞赛
-• 让口袋尺度成为数字产品设计的重要评价维度
-• 为后来 iPhone、iPod touch 的轻薄化与无按键化建立用户预期`,
-    significance: `第一代 iPod nano 的价值，不在于它今天还能装下多少首歌，而在于它展示了产品设计怎样把技术变化翻译成身体感受。闪存本身不是故事；当它让一件东西薄到几乎消失在衣袋里，故事才开始。Apple 没有用更多装饰来强调这种突破，反而用极少的元素把它放大：一个屏幕、一个圆盘、一条边缘。对今天的设计师来说，nano 仍提醒我们，真正有分量的极简不是删掉细节，而是知道哪些细节必须留下。`,
-
-    dateConnection_en: `On September 7, 2005, Apple introduced the first-generation iPod nano. Replacing the then-best-selling iPod mini with flash storage, it reset the scale, portability, and cultural image of “music in your pocket.”`,
-    designerBio_en: `The first iPod nano came from Apple’s industrial design team at a point when the design culture led by Jonathan Ive was fully established. The team treated grip, pocketability, screen, connector, and unboxing as one product thought—not a shell added after engineering. The nano faced a difficult brief: become smaller and lighter than the popular iPod mini without losing the screen, Click Wheel, and instantly legible order users already knew.
-
-Apple’s hardware language of the period was unusually disciplined: the front belonged to content and interaction; edges stayed quiet; materials and manufacturing precision carried the sense of value. The nano’s high-contrast black-or-white face, mirror-polished steel back, and almost implausibly thin body are a concentrated version of that language.`,
-    story_en: `In 2005, the iPod mini was selling brilliantly. A conventional roadmap would have made it cheaper or offered more colours. The nano took a sharper path: it replaced the miniature hard drive with flash storage. That engineering choice changed not only a specification but the product’s physical scale. At roughly 6.5 mm thin and 42 g, the first nano retained a colour screen and full Click Wheel. It turned the music player from an electronic device carried in a bag into an object that could disappear into a pocket.
-
-**The nano’s elegance is that miniaturisation became order, not crowding.** Its front contains only a screen and a circular controller, aligned on one central axis. The white version reads almost as a sliced card; the black one merges the screen into a dark plane. Rather than replacing the wheel with tiny buttons, it preserved thumb-based browsing through rotation, touch, and confirmation. The body memory stayed; the scale made a sudden leap.
-
-That restraint had trade-offs. The mirror back collected fingerprints, and early black units drew criticism over surface scratches. Yet its influence was unmistakable: nano made consumers feel that digital progress could mean not more features, but a familiar experience compressed into something lighter, thinner, and more willing to travel every day.
-
-This page uses a product image directly showing the complete front of a white first-generation iPod nano: its narrow body, colour-screen area, and grey Click Wheel are all clearly visible. It is the object itself—not a user, exhibition, or different-generation iPod image—and precisely matches the title, story, and industrial category.`,
-    legacy_en: `• Replaced hard drives with flash storage and accelerated the ultra-thin portable-music era
-• Made the Click Wheel and central-axis composition a defining consumer-electronics signature of the 2000s
-• Showed that miniaturisation can be a complete experience and manufacturing strategy, not a specification race
-• Made pocket-scale a central measure of digital product design
-• Set expectations for the thinness and reduced controls of later iPhone and iPod touch devices`,
-    significance_en: `The first iPod nano matters less for how many songs it can hold today than for how clearly it translated a technical change into a bodily feeling. Flash storage was not the story by itself; the story began when it let an object nearly vanish into a pocket. Apple amplified that breakthrough not with ornament, but with very few elements: one screen, one wheel, one edge. For designers now, nano still makes the point that meaningful minimalism is not deleting detail—it is knowing exactly which details must remain.`,
+    id: "378",
+    date: "2026-09-07",
+    imageUrl: "/the-daily-object/images/ipod-nano-first-gen-lit-dock-c.png",
+    fullImageUrl: "/the-daily-object/images/full/ipod-nano-first-gen-lit-dock-c.png",
+    title: "第一代 iPod nano",
+    title_en: "iPod nano (1st generation)",
+    subtitle: "Apple 工业设计团队, 2005",
+    subtitle_en: "Apple Industrial Design Team, 2005",
+    category: "industrial" as const,
+    designer: "Apple 工业设计团队",
+    year: "2005",
+    tags: ["口袋音乐新尺度", "定义极简消费电子", "闪存播放器转折"],
+    tags_en: ["A New Pocket Music Scale", "Defined Minimal Consumer Tech", "Flash Player Turning Point"],
+    dateConnection: "2005年9月7日，Apple 正式发布第一代 iPod nano。它以闪存取代硬盘，把当时最畅销的 iPod mini 直接停产；Steve Jobs 从牛仔裤那只小口袋里掏出它的瞬间，产品的尺度、携带方式和“随身音乐”的想象都被重新画了一遍。",
+    designerBio: "第一代 iPod nano 出自 Apple 工业设计团队，开发发生在 Jonathan Ive 领导的设计文化已成熟的时期。这个团队不把产品外观视为功能完成后的包装，而是从握持、口袋、屏幕、接口到包装开箱一起处理。iPod 已经让数字音乐成为日常物件，nano 的任务则更刁钻：它要比 iPod mini 更小、更轻，同时不能失去人们已习惯的屏幕、Click Wheel 和一眼可认的 iPod 秩序。\n\nApple 在这一阶段形成了一套极少见的硬件语言：正面留给内容与操作，边界尽可能安静，材料与制造精度负责传达价值。nano 的黑白高对比正面、镜面不锈钢背壳和薄到近乎不合常理的机身，正是这套语言的浓缩版本。它不是靠复杂的造型博眼球，而是把“更少”做到足够具体。",
+    story: "2005年，iPod mini 正在热卖。按通常的产品逻辑，Apple 本可以继续迭代一代更便宜、更多颜色的 mini；但 nano 选择了更激进的路线：放弃微型硬盘，转向闪存。这个技术决定首先改变的不是参数表，而是体积。第一代 nano 只有约 6.5 毫米厚，重量约 42 克，却保留了彩色屏幕和完整的 Click Wheel 操作。它把播放器从“装在包里的电子设备”压缩成真正可以忘在口袋里的物件。\n\n**nano 最漂亮的地方，是把缩小做成了秩序，而不是拥挤。** 正面只有一块屏幕和一个圆形控制盘，两者沿着同一条中轴排列；白色款几乎像一张被切开的卡片，黑色款则把屏幕融进深色面板。Click Wheel 没有为小尺寸而变成一堆微小按键，仍让拇指通过旋转、轻触与确认完成浏览。身体记忆被保留下来，尺寸却突然跳到新的量级。\n\n这种克制也伴随着争议。镜面背壳容易留下指纹，早期黑色款的表面耐刮问题曾引发“nano scratch”的讨论。但这些瑕疵没有掩盖它的影响：nano 让消费者第一次直观感到，数字设备的进步可以不是“更多功能”，而是同一种体验被压到更轻、更薄、更愿意每天带着走。\n\n图示白色初代 nano 与后配底座，屏幕处于菜单状态；不是二〇〇五年发布现场的照片，底座不代表所有机器均随盒附送。\n\n图片：Keeleysam；[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)；[来源](https://commons.wikimedia.org/wiki/File:IPod_Nano_in_its_Dock.png)。直接复制。 展示衍生版沿用同一许可。",
+    legacy: "• 以闪存取代硬盘，推动随身音乐播放器进入超薄时代\n• 把 Click Wheel 与中轴构图固化为 2000 年代消费电子的识别符号\n• 证明“缩小”可以是一种完整的体验与制造策略，而非规格竞赛\n• 让口袋尺度成为数字产品设计的重要评价维度\n• 为后来 iPhone、iPod touch 的轻薄化与无按键化建立用户预期",
+    significance: "第一代 iPod nano 的价值，不在于它今天还能装下多少首歌，而在于它展示了产品设计怎样把技术变化翻译成身体感受。闪存本身不是故事；当它让一件东西薄到几乎消失在衣袋里，故事才开始。Apple 没有用更多装饰来强调这种突破，反而用极少的元素把它放大：一个屏幕、一个圆盘、一条边缘。对今天的设计师来说，nano 仍提醒我们，真正有分量的极简不是删掉细节，而是知道哪些细节必须留下。",
+    dateConnection_en: "On September 7, 2005, Apple introduced the first-generation iPod nano. Replacing the then-best-selling iPod mini with flash storage, it reset the scale, portability, and cultural image of “music in your pocket.”",
+    designerBio_en: "The first iPod nano came from Apple’s industrial design team at a point when the design culture led by Jonathan Ive was fully established. The team treated grip, pocketability, screen, connector, and unboxing as one product thought, not a shell added after engineering. The nano faced a difficult brief: become smaller and lighter than the popular iPod mini without losing the screen, Click Wheel, and instantly legible order users already knew.\n\nApple’s hardware language of the period was unusually disciplined: the front belonged to content and interaction; edges stayed quiet; materials and manufacturing precision carried the sense of value. The nano’s high-contrast black-or-white face, mirror-polished steel back, and almost implausibly thin body are a concentrated version of that language.",
+    story_en: "In 2005, the iPod mini was selling brilliantly. A conventional roadmap would have made it cheaper or offered more colours. The nano took a sharper path: it replaced the miniature hard drive with flash storage. That engineering choice changed not only a specification but the product’s physical scale. At roughly 6.5 mm thin and 42 g, the first nano retained a colour screen and full Click Wheel. It turned the music player from an electronic device carried in a bag into an object that could disappear into a pocket.\n\n**The nano’s elegance is that miniaturisation became order, not crowding.** Its front contains only a screen and a circular controller, aligned on one central axis. The white version reads almost as a sliced card; the black one merges the screen into a dark plane. Rather than replacing the wheel with tiny buttons, it preserved thumb-based browsing through rotation, touch, and confirmation. The body memory stayed; the scale made a sudden leap.\n\nThat restraint had trade-offs. The mirror back collected fingerprints, and early black units drew criticism over surface scratches. Yet its influence was unmistakable: nano made consumers feel that digital progress could mean not more features, but a familiar experience compressed into something lighter, thinner, and more willing to travel every day.\n\nThe first-generation white nano is shown with a dock and active menu. This is not a photograph of its 2005 launch, and the dock is not claimed as standard bundled equipment.\n\nImage: Keeleysam; [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/); [source](https://commons.wikimedia.org/wiki/File:IPod_Nano_in_its_Dock.png). unchanged copy. The display derivative is offered under the same license.",
+    legacy_en: "• Replaced hard drives with flash storage and accelerated the ultra-thin portable-music era\n• Made the Click Wheel and central-axis composition a defining consumer-electronics signature of the 2000s\n• Showed that miniaturisation can be a complete experience and manufacturing strategy, not a specification race\n• Made pocket-scale a central measure of digital product design\n• Set expectations for the thinness and reduced controls of later iPhone and iPod touch devices",
+    significance_en: "The first iPod nano matters less for how many songs it can hold today than for how clearly it translated a technical change into a bodily feeling. Flash storage was not the story by itself; the story began when it let an object nearly vanish into a pocket. Apple amplified that breakthrough not with ornament, but with very few elements: one screen, one wheel, one edge. For designers now, nano still makes the point that meaningful minimalism is not deleting detail, it is knowing exactly which details must remain.",
   },
   {
-    id: '379',
-    date: '2026-09-08',
-    imageUrl: '/the-daily-object/images/ray-gun-issue-22.jpg',
-    fullImageUrl: '/the-daily-object/images/full/ray-gun-issue-22.jpg',
-    title: 'Ray Gun Issue 22',
-    title_en: 'Ray Gun Issue 22',
-    subtitle: 'David Carson, 1995',
-    subtitle_en: 'David Carson, 1995',
-    category: 'graphic' as const,
-    designer: 'David Carson',
-    year: '1995',
-    tags: ['颠覆杂志排版', '定义九十年代视觉', '让字体成为情绪'],
-    tags_en: ['Disrupted Magazine Layout', 'Defined Nineties Visual Culture', 'Made Type Carry Emotion'],
-
-    dateConnection: `1955年9月8日，David Carson 出生于美国得州 Corpus Christi。今天选择他担任艺术总监的《Ray Gun》22期：这张以 Keith Richards 为主角的封面，浓缩了 Carson 在1990年代将版式、音乐与青年文化重新接线的方式。`,
-    designerBio: `David Carson 进入平面设计很晚。成为设计师之前，他是职业冲浪者、加州高中社会学教师；26岁才去上了一门两周的商业设计课。这个“不按正规路径进入行业”的起点，反而让他对既有的网格、层级和排版规矩保持了天然的不服从。此后他在《Transworld Skateboarding》《Beach Culture》等刊物工作，把冲浪文化里粗粝、偶发、贴近身体的感觉带进编辑设计。
-
-1992年至1995年，Carson 出任音乐与另类文化杂志《Ray Gun》的艺术总监。他不把文字当作透明的信息容器，而把字母的密度、残缺、重叠与失真当成图像来使用。Britannica 将他的实践概括为在1990年代革新视觉传播；而他后来获得 AIGA Medal，也说明这种曾被视为“破坏阅读”的做法，最终进入了平面设计的正典。`,
-    story: `《Ray Gun》不是一本把音乐新闻放进整齐版面的杂志。它本身就是1990年代另类音乐的视觉现场：噪声、犹疑、反商业的姿态，以及突然闯入的一记重音。1995年的第22期以 Keith Richards 的肖像为中心。Carson 没有把它处理成标准的明星封面：红色背景像被刮擦过，巨大而断开的 RAYGUN 字样压过头顶，人物的乱发和视线把版面中央搅成一团不稳定的张力。
-
-**这张封面最厉害的地方，是它并不追求“清楚”，却有极强的辨识度。** 杂志名被切到边缘，部分字母几乎出界；期号、条码和售价没有被藏起来，却也不再服从传统封面上规整的资讯层级。信息仍在，但每一项都像乐队演奏里的一个声部：有的刺耳，有的后退，有的故意不让你一次听明白。
-
-这不是任性地把秩序打碎。Carson 先抓住人物、音乐气质和读者注意力的核心，再让排版承担情绪。Keith Richards 的脸正面、冷静，周围却是红色、黑色与白色的碰撞；那种“控制中的失控”恰好贴合摇滚的魅力。字体不再只是讲述 Keith Richards 的标签，它和肖像一起塑造了他。
-
-《Ray Gun》最有争议的一次实验，是 Carson 曾把 Bryan Ferry 的采访全文排成 Zapf Dingbats，只因他觉得文章乏味。这个故事常被当作设计史轶闻，但真正留下来的不是“让文字不可读”的噱头，而是一个更严肃的问题：当所有媒介都在争抢注意力时，版式能否先让人感到，再让人阅读？第22期给出的答案很直接：可以，但每一处混乱都必须有自己的节奏。
-
-本页使用 David Carson 个人网站发布的《Ray Gun》22期原始封面图，直接呈现 Keith Richards 肖像、红色底色、RAYGUN 刊名、期号与条码。它不是杂志实拍、展览照或设计师肖像，准确对应本页讨论的特定刊物封面与 graphic 分类。`,
-    legacy: `• 把杂志封面从资讯容器推向具有作者性的视觉作品
-• 让破碎字体、非网格与重叠影像成为九十年代的重要视觉语汇
-• 证明“可读性”并非编辑设计唯一的价值尺度
-• 把独立音乐的声音、态度与不确定性转译为平面语言
-• 影响后来的音乐视觉、时尚编辑、数字媒体与实验排版`,
-    significance: `今天重看《Ray Gun》，最值得警惕的不是模仿它的“乱”，而是看清 Carson 对情绪与媒介的判断。他知道这本杂志面对的不是等待被教育的读者，而是一群先凭直觉决定是否靠近的人。因此他让封面先制造摩擦，再把信息留给愿意停下的人。好的平面设计不必永远温顺；但它必须清楚自己要打破什么、为什么打破，以及怎样让每一次破坏仍然指向同一个声音。`,
-
-    dateConnection_en: `David Carson was born in Corpus Christi, Texas, on September 8, 1955. Today’s object is Ray Gun issue 22, art-directed by Carson: its Keith Richards cover condenses the way he rewired layout, music, and youth culture in the 1990s.`,
-    designerBio_en: `David Carson came to graphic design late. Before becoming a designer, he was a competitive surfer and a California high-school sociology teacher; at twenty-six, he took a two-week commercial-design class. That unconventional beginning left him instinctively sceptical of inherited grids, hierarchies, and typographic rules. At Transworld Skateboarding and Beach Culture, he brought the roughness, contingency, and physical immediacy of surf culture into editorial design.
-
-From 1992 to 1995, Carson was art director of Ray Gun, a magazine of music and alternative culture. He treated letters not as transparent vessels for information but as images with density, damage, collision, and mood. Britannica describes his work as revolutionising visual communication in the 1990s; his later AIGA Medal confirms that what was once considered an attack on reading entered the graphic-design canon.`,
-    story_en: `Ray Gun was not a magazine that placed music news into obedient pages. It was a visual venue for 1990s alternative music: noise, doubt, anti-commercial attitude, and the sudden impact of a loud note. Issue 22 from 1995 centres on Keith Richards. Carson refuses the standard celebrity-cover treatment: a scraped-looking red ground, enormous broken RAYGUN lettering across the top, and the subject’s wild hair and direct gaze turn the centre into a deliberately unstable tension.
-
-**Its force lies in being less than fully “clear,” yet immediately recognisable.** The masthead is cut by the edge; letters almost leave the page. Issue number, barcode, and price remain visible, but no longer obey a conventional cover hierarchy. Information is still there, each element acting like a voice in a band: some harsh, some recessed, some intentionally not understood at first listen.
-
-This is not order broken for its own sake. Carson first locates the core of the subject, the music, and the reader’s attention, then makes typography carry the emotion. Richards’ face is frontal and calm; red, black, and white crash around it. That controlled loss of control is close to rock’s allure. Type does not merely label Keith Richards; it makes him with the portrait.
-
-Carson’s most notorious Ray Gun experiment set a Bryan Ferry interview entirely in Zapf Dingbats because he found the text dull. The anecdote is often reduced to a gimmick. Its enduring question is more serious: when every medium fights for attention, can layout make us feel before it asks us to read? Issue 22 answers yes—but only when every disturbance has its own rhythm.
-
-This page uses the original Ray Gun issue 22 cover image published on David Carson’s own website. It directly shows the Keith Richards portrait, red field, RAYGUN masthead, issue number, and barcode—not a photographed magazine, exhibition image, or designer portrait—and precisely matches this specific cover and its graphic category.`,
-    legacy_en: `• Pushed the magazine cover from information container to authored visual work
-• Made fractured type, anti-grid composition, and image overlap a defining 1990s visual language
-• Demonstrated that legibility is not editorial design’s only measure of value
-• Translated independent music’s sound, attitude, and uncertainty into graphic form
-• Influenced later music visuals, fashion editorials, digital media, and experimental typography`,
-    significance_en: `What matters in Ray Gun now is not copying its messiness, but recognising Carson’s judgment about emotion and medium. He understood that this magazine faced readers who would decide by instinct whether to come closer. The cover therefore creates friction first, then leaves information for those willing to pause. Graphic design need not always be polite. It must, however, know what it breaks, why it breaks it, and how every break still points toward one voice.`,
+    id: "379",
+    date: "2026-09-08",
+    imageUrl: "/the-daily-object/images/enterprise-tos-conservation-2015-c.jpg",
+    fullImageUrl: "/the-daily-object/images/full/enterprise-tos-conservation-2015-c.jpg",
+    title: "星际迷航：进取号 NCC-1701",
+    title_en: "Star Trek: USS Enterprise NCC-1701",
+    subtitle: "Walter “Matt” Jefferies & studio model team，1964–1966",
+    subtitle_en: "Walter “Matt” Jefferies & studio model team, 1964–1966",
+    category: "film" as const,
+    designer: "Walter “Matt” Jefferies & studio model team",
+    year: "1964–1966",
+    tags: ["让功能成为轮廓", "三部分构成星舰", "模型撑起未来世界"],
+    tags_en: ["Function in the Silhouette", "Three Parts Make a Starship", "A Future Built as a Model"],
+    dateConnection: "1966年9月8日，《星际迷航》在美国全国广播公司首播。今天借这次美国电视播出，观看原剧进取号的外形设计。加拿大此前已播出该剧，因此不能称作全球第一次亮相；进取号也不是九月十七日出厂的同名真实航天飞机，两者是不同对象。",
+    designerBio: "美术设计师沃尔特·马特·杰弗里斯根据吉恩·罗登伯里的要求探索星舰形态。他需要创造一艘让观众相信能够长途工作的船，同时避免让它只是当代火箭的放大版本。能够在电视画面中迅速识别，是造型必须承担的任务。\n\n设计从小模型逐步发展为拍摄用实物。模型制作师理查德·达廷与制作团队参与放大、加工与细节工作，摄影和灯光又决定它怎样出现在银幕上。博物馆保存的十一英尺模型，是这些协作留下的物证；它不是已经飞行的航空器，也不能与后来的电影改装造型混称。",
+    story: "进取号由几个非常容易分辨的体量组成：前上方是圆碟形主体，下方连接细长的次级舰体，两只发动机舱被支撑臂举到后侧。即使暂时看不清窗格和编号，这种分离而相连的关系仍能勾勒出它的身份。\n\n**功能分区被写进了远距离可读的轮廓。** 碟形部分像一个可以居住和工作的集体空间，发动机则与之保持距离。观众未必懂虚构技术，仍能从体量和连接方式推测不同部分的任务。细节因此有了依附的结构，不必靠说明台词承担全部可信度。\n\n实体模型还必须适应拍摄。表面的色调、窗格、灯光与比例会在镜头里被重新阅读，真实尺寸不大，却要让人感到它是一艘庞大的船。今天在修复工作间看见支架与未被隐藏的背景，反而能理解这种视觉效果来自具体材料和工艺。\n\n原剧之后，进取号出现过许多改装版本和同名后继舰。本文聚焦原剧的圆碟、圆筒发动机舱与连接结构，不把后来更尖锐的电影版细节倒写进早期设计。保存模型的意义，也在于让观众能够将屏幕记忆与可检查的物件重新对应。\n\n图为二〇一五年修复工作间中的原剧进取号模型，圆碟与圆筒发动机舱明确区别于电影改装版；背景保留工作台与托架。\n\n图片：FlugKerl2；[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)；[来源](https://commons.wikimedia.org/wiki/File:NCC-1701_Prop.jpg)。直接复制。 展示衍生版沿用同一许可。",
+    legacy: "• 用少数清楚体量建立远距离识别，让小尺寸电视画面仍能传达星舰身份\n• 将虚构功能分区转化为外形关系，使观众能够凭观察理解空间的组织\n• 把模型制作与摄影结合，以实体工艺支持长期流传的未来世界想象\n• 为后继舰和不同版本提供比较基准，经典轮廓成为变化时的重要参照\n• 通过馆藏保存与修复留下制作证据，让影视美术能够被当作设计物件研究",
+    significance: "进取号的说服力来自一套看得见的关系。它不需要符合真实航天工程的全部条件，却需要让观众感觉内部有秩序，使用者有位置，动力有去处。这是影视设计独特的工作：用有限的画面信息支持一个更大的世界。把原剧模型与复制品、改装舰和真实航天飞机分清，能够让这项工作得到更准确的理解。",
+    dateConnection_en: "Star Trek premiered on NBC in the United States on 8 September 1966. Canada had already broadcast it, so this is not a worldwide first. The fictional Enterprise is also distinct from the real Space Shuttle Enterprise associated with 17 September.",
+    designerBio_en: "Walter “Matt” Jefferies developed a starship around Gene Roddenberry’s requirements. It had to suggest a working vessel while remaining recognisable on a television screen.\n\nRichard Datin and the model-building team translated the design into filming objects. The Smithsonian’s eleven-foot model records that collaboration with lighting and photography. It is neither a flight vehicle nor the later film-refit design.",
+    story_en: "The saucer, secondary hull and paired engine nacelles make a clear arrangement. Their separation and connections remain recognisable even when windows and markings disappear at small scale.\n\n**Functional distinctions become readable in the silhouette.** Viewers can infer a place for people and a separate place for propulsion without understanding fictional engineering. Detail gains credibility from that larger organisation.\n\nA physical model also has to work for the camera. Colour, lighting and proportion must make a relatively small object suggest a large ship. A conservation-workshop photograph exposes the material labour behind the screen image.\n\nLater Enterprises altered this language. This article concerns the original series’ saucer, cylindrical nacelles and connecting structure. Museum preservation allows that specific design to be compared with the many versions that followed.\n\nThe 2015 workshop photograph shows the original-series form, with its saucer and cylindrical nacelles rather than the film-refit geometry. Workbenches and supports remain visible.\n\nImage: FlugKerl2; [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); [source](https://commons.wikimedia.org/wiki/File:NCC-1701_Prop.jpg). unchanged copy. The display derivative is offered under the same license.",
+    legacy_en: "• Established recognition through a few distinct volumes\n• Made fictional functions legible in external relationships\n• Joined model-making and photography in a durable imagined world\n• Provided a reference for later versions\n• Preserved physical evidence of television production design",
+    significance_en: "The Enterprise persuades through visible organisation. It need not satisfy every requirement of real spacecraft engineering, but it gives viewers a sense of where people live and power belongs. Production design uses limited screen information to support a much larger world. Distinguishing the original model from replicas and later ships helps explain that work accurately.",
   },
 
   {
-    id: '380',
-    date: '2026-09-09',
-    imageUrl: '/the-daily-object/images/sony-playstation-scph-1000.jpg',
-    fullImageUrl: '/the-daily-object/images/full/sony-playstation-scph-1000.jpg',
-    title: '初代 PlayStation',
-    title_en: 'Sony PlayStation (SCPH-1000)',
-    subtitle: 'Sony Computer Entertainment / Teiyu Goto, 1994',
-    subtitle_en: 'Sony Computer Entertainment / Teiyu Goto, 1994',
-    category: 'software' as const,
-    designer: 'Sony Computer Entertainment / Teiyu Goto',
-    year: '1994',
-    tags: ['重塑游戏机语言', '定义数字娱乐品牌', '几何按键成符号'],
-    tags_en: ['Reshaped Console Language', 'Defined Digital Entertainment Brand', 'Made Geometry an Interface Icon'],
-
-    dateConnection: `1995年9月9日，Sony PlayStation 在北美正式发售。它以 299 美元进入市场，并把光盘、3D 图形与面向年轻成人的品牌姿态，装进一台与传统玩具式游戏机明显不同的灰色机器里。`,
-    designerBio: `初代 PlayStation 的诞生，来自 Sony 对互动娱乐的一次高风险转身。Ken Kutaragi 推动公司把音频与图形技术带入游戏主机；工业设计师 Teiyu Goto 则负责让这项野心拥有可被握住、被看见的外形。他们面对的不是一台普通家电，而是一个需要让开发者、玩家和零售货架都愿意相信的新平台。\n\nGoto 的思路并不只是“做得未来一点”。在黑色、棱角分明的消费电子占主流的年代，他选择浅灰机身、圆形光盘盖与克制的圆角，让 CD 这一新媒介成为视觉中心。控制器上的三角、圆形、叉与方形也没有沿用字母编号：它们被设计成可以被眼睛快速辨认的几何关系，后来成为整个 PlayStation 品牌最持久的图形资产。`,
-    story: `初代 PlayStation 最厉害的设计决定，是把“游戏机”从玩具和计算机配件之间拎出来，做成一种独立的文化物件。机身不靠夸张的轮廓或炫目的颜色吸引注意：一个低矮的方形底座、一块居中的圆形光盘盖、两侧平衡的按钮与接口，组成了极其稳定的视觉秩序。它像一台精简过的音乐设备，也暗示着游戏可以与电影、音乐并列进入客厅。\n\n**真正改变行业的，是硬件、控制器和品牌被当作同一个系统来设计。** CD-ROM 让游戏能容纳更长的影像、音乐与世界；手柄的握把让长时间游玩更自然；四个彩色几何按键则替代了抽象的 A、B、C。三角代表视角，方形对应菜单或文件般的概念，圆与叉在日式语境中分别表示确认与否定。它们既是输入，也是一套不用翻译的视觉语法。\n\n北美上市日的价格策略同样成了设计史的一部分：299 美元，比 Sega Saturn 低 100 美元。Sony 没有只卖运算能力，而是用产品造型、CD 媒介、广告语“U R NOT E”和夜生活般的传播语气，告诉一代年轻人：这不是父母客厅里那种旧式电子游戏。此后，游戏主机开始承担生活方式品牌的角色。\n\n初代 PlayStation 最终成为第一台全球销量突破一亿台的家用游戏机。它的灰色、圆盖与四个符号今天看起来或许朴素，却正因为朴素，容得下无数游戏世界。**好产品语言不是替内容抢戏，而是建立一套足够清楚的舞台，让内容在上面不断生长。**\n\n本页使用 Wikimedia Commons 收录的 Sony PlayStation SCPH-1000 与原版控制器原图：白底画面清晰呈现圆形光盘盖、双手柄接口和四色几何按键。它直接展示页面讨论的具体硬件与交互部件，不是人物使用照、展览照或其他代际主机，和标题、故事及 software 分类严格对应。`,
-    legacy: `• 让 CD-ROM 与 3D 图形成为主机体验的主流基底\n• 以四个几何按键建立跨语言、跨世代的交互符号\n• 将游戏主机塑造成可与音乐、时尚并行的文化品牌\n• 推动开发者从卡带限制走向电影化叙事与更大规模的游戏世界\n• 用克制的工业设计证明，硬件可以成为平台身份最稳定的容器`,
-    significance: `初代 PlayStation 的价值不止于卖出了多少台机器。它展示了“平台设计”真正的难度：不是把性能、按钮和广告分别做好，而是让它们说同一种语言。圆形光盘盖告诉你媒介是什么，握把告诉你它会陪你多久，四色符号让你第一次拿起手柄就有方向感。三十年后，很多设备仍在追逐这种一致性。`,
-
-    dateConnection_en: `On September 9, 1995, Sony PlayStation launched in North America. At $299, it brought CD-ROM, 3D graphics, and a confident young-adult brand posture into a grey machine unlike the toy-like consoles that came before it.`,
-    designerBio_en: `The original PlayStation was Sony’s high-stakes turn toward interactive entertainment. Ken Kutaragi drove the company to bring audio and graphics expertise into a console; industrial designer Teiyu Goto helped give that ambition a form people could hold and recognise. They were not making an ordinary appliance, but a platform that developers, players, and retailers needed to believe in.\n\nGoto’s idea was not simply to make it look more futuristic. While black, angular consumer electronics dominated, he chose a light-grey body, a circular disc lid, and restrained radii, making the CD—the new medium—visually central. The controller’s triangle, circle, cross, and square abandoned letter labels in favour of geometry that could be recognised at a glance. They became PlayStation’s most durable graphic asset.`,
-    story_en: `The original PlayStation’s boldest move was to pull the game console out from between toy and computer peripheral, and make it a distinct cultural object. Its body avoids flamboyant form and loud colour: a low square base, centred circular disc lid, and balanced buttons and ports create a remarkably stable visual order. It resembles a distilled music device, suggesting that games could sit beside film and music in the living room.\n\n**What changed the industry was the way hardware, controller, and brand were designed as one system.** CD-ROM made room for longer image, music, and worlds; controller grips made long sessions more natural; four coloured geometric buttons replaced abstract A, B, and C labels. Triangle suggests a viewpoint, square a menu- or paper-like concept, while circle and cross conventionally mean yes and no in Japan. They were both inputs and a visual grammar that needed no translation.\n\nIts North American launch price was also part of the design story: $299, $100 below Sega Saturn. Sony sold more than computing power. Through the object, the CD medium, the “U R NOT E” campaign, and a nightlife-inflected voice, it told a generation this was not their parents’ old video game. The console became a lifestyle brand.\n\nThe original PlayStation became the first home game console to pass 100 million units worldwide. Its grey plastic, circular lid, and four symbols may now look modest, but that modesty left room for countless game worlds. **A good product language does not compete with its content; it builds a stage clear enough for content to keep growing.**\n\nThis page uses a Wikimedia Commons original image of the Sony PlayStation SCPH-1000 with its original controller. Against a clean white background, it clearly shows the circular disc lid, dual controller ports, and coloured geometric buttons. It directly presents the exact hardware and interaction components discussed here—not a user, exhibition, or different-generation console image—and precisely matches the title, story, and software category.`,
-    legacy_en: `• Made CD-ROM and 3D graphics the mainstream foundation of console experience\n• Established four geometric buttons as interaction symbols across languages and generations\n• Turned the game console into a cultural brand alongside music and fashion\n• Helped developers move beyond cartridge limits toward cinematic stories and larger game worlds\n• Proved that restrained industrial design can be the most stable vessel for a platform identity`,
-    significance_en: `The original PlayStation matters for more than its sales. It shows the real challenge of platform design: not perfecting performance, buttons, and advertising separately, but making them speak one language. The circular lid tells you the medium, the grips tell you how long it can stay with you, and the coloured symbols give you bearings the moment you pick it up. Thirty years later, many devices still chase that kind of coherence.`,
+    id: "380",
+    date: "2026-09-09",
+    imageUrl: "/the-daily-object/images/playstation-scph1000-canvas-c.jpg",
+    fullImageUrl: "/the-daily-object/images/full/playstation-scph1000-canvas-c.jpg",
+    title: "初代 PlayStation",
+    title_en: "Sony PlayStation (SCPH-1000)",
+    subtitle: "Sony Computer Entertainment / Teiyu Goto, 1994",
+    subtitle_en: "Sony Computer Entertainment / Teiyu Goto, 1994",
+    category: "software" as const,
+    designer: "Sony Computer Entertainment / Teiyu Goto",
+    year: "1994",
+    tags: ["重塑游戏机语言", "定义数字娱乐品牌", "几何按键成符号"],
+    tags_en: ["Reshaped Console Language", "Defined Digital Entertainment Brand", "Made Geometry an Interface Icon"],
+    dateConnection: "1995年9月9日，PlayStation 在北美发售，定价二百九十九美元。图示 SCPH-1000 则是日本于一九九四年十二月三日首发的型号；北美早期对应 SCPH-1001。今天纪念同一代平台的北美上市，不能将日本实物误写为当天发售的北美机器。",
+    designerBio: "初代 PlayStation 的诞生，来自 Sony 对互动娱乐的一次高风险转身。Ken Kutaragi 推动公司把音频与图形技术带入游戏主机；工业设计师 Teiyu Goto 则负责让这项野心拥有可被握住、被看见的外形。他们面对的不是一台普通家电，而是一个需要让开发者、玩家和零售货架都愿意相信的新平台。\n\nGoto 的思路并不只是“做得未来一点”。在黑色、棱角分明的消费电子占主流的年代，他选择浅灰机身、圆形光盘盖与克制的圆角，让 CD 这一新媒介成为视觉中心。控制器上的三角、圆形、叉与方形也没有沿用字母编号：它们被设计成可以被眼睛快速辨认的几何关系，后来成为整个 PlayStation 品牌最持久的图形资产。",
+    story: "初代 PlayStation 最厉害的设计决定，是把“游戏机”从玩具和计算机配件之间拎出来，做成一种独立的文化物件。机身不靠夸张的轮廓或炫目的颜色吸引注意：一个低矮的方形底座、一块居中的圆形光盘盖、两侧平衡的按钮与接口，组成了极其稳定的视觉秩序。它像一台精简过的音乐设备，也暗示着游戏可以与电影、音乐并列进入客厅。\n\n**真正改变行业的，是硬件、控制器和品牌被当作同一个系统来设计。** CD-ROM 让游戏能容纳更长的影像、音乐与世界；手柄的握把让长时间游玩更自然；四个彩色几何按键则替代了抽象的 A、B、C。三角代表视角，方形对应菜单或文件般的概念，圆与叉在日式语境中分别表示确认与否定。它们既是输入，也是一套不用翻译的视觉语法。\n\n北美上市日的价格策略同样成了设计史的一部分：299 美元，比 Sega Saturn 低 100 美元。Sony 没有只卖运算能力，而是用产品造型、CD 媒介、广告语“U R NOT E”和夜生活般的传播语气，告诉一代年轻人：这不是父母客厅里那种旧式电子游戏。此后，游戏主机开始承担生活方式品牌的角色。\n\n初代 PlayStation 最终成为第一台全球销量突破一亿台的家用游戏机。它的灰色、圆盖与四个符号今天看起来或许朴素，却正因为朴素，容得下无数游戏世界。**好产品语言不是替内容抢戏，而是建立一套足够清楚的舞台，让内容在上面不断生长。**\n\n图示日版 SCPH-1000 与 SCPH-1010 手柄；拍摄于二〇一四年。留白画布调整展示比例，不改变硬件，也不将它称为北美首发实物。\n\n图片：Evan-Amos；PD-self / unconditional permission；[来源](https://commons.wikimedia.org/wiki/File:PlayStation-SCPH-1000-with-Controller.jpg)。展示增加白边并按源缩放；完整原图保留。",
+    legacy: "• 让 CD-ROM 与 3D 图形成为主机体验的主流基底\n• 以四个几何按键建立跨语言、跨世代的交互符号\n• 将游戏主机塑造成可与音乐、时尚并行的文化品牌\n• 推动开发者从卡带限制走向电影化叙事与更大规模的游戏世界\n• 用克制的工业设计证明，硬件可以成为平台身份最稳定的容器",
+    significance: "初代 PlayStation 的价值不止于卖出了多少台机器。它展示了“平台设计”真正的难度：不是把性能、按钮和广告分别做好，而是让它们说同一种语言。圆形光盘盖告诉你媒介是什么，握把告诉你它会陪你多久，四色符号让你第一次拿起手柄就有方向感。三十年后，很多设备仍在追逐这种一致性。",
+    dateConnection_en: "PlayStation launched in North America on 9 September 1995 at $299. The pictured SCPH-1000 is the Japanese launch model released on 3 December 1994; the early North American counterpart was SCPH-1001. This is a regional anniversary of the same platform, not the pictured model’s release date.",
+    designerBio_en: "The original PlayStation was Sony’s high-stakes turn toward interactive entertainment. Ken Kutaragi drove the company to bring audio and graphics expertise into a console; industrial designer Teiyu Goto helped give that ambition a form people could hold and recognise. They were not making an ordinary appliance, but a platform that developers, players, and retailers needed to believe in.\n\nGoto’s idea was not simply to make it look more futuristic. While black, angular consumer electronics dominated, he chose a light-grey body, a circular disc lid, and restrained radii, making the CD, the new medium, visually central. The controller’s triangle, circle, cross, and square abandoned letter labels in favour of geometry that could be recognised at a glance. They became PlayStation’s most durable graphic asset.",
+    story_en: "The original PlayStation’s boldest move was to pull the game console out from between toy and computer peripheral, and make it a distinct cultural object. Its body avoids flamboyant form and loud colour: a low square base, centred circular disc lid, and balanced buttons and ports create a remarkably stable visual order. It resembles a distilled music device, suggesting that games could sit beside film and music in the living room.\n\n**What changed the industry was the way hardware, controller, and brand were designed as one system.** CD-ROM made room for longer image, music, and worlds; controller grips made long sessions more natural; four coloured geometric buttons replaced abstract A, B, and C labels. Triangle suggests a viewpoint, square a menu- or paper-like concept, while circle and cross conventionally mean yes and no in Japan. They were both inputs and a visual grammar that needed no translation.\n\nIts North American launch price was also part of the design story: $299, $100 below Sega Saturn. Sony sold more than computing power. Through the object, the CD medium, the “U R NOT E” campaign, and a nightlife-inflected voice, it told a generation this was not their parents’ old video game. The console became a lifestyle brand.\n\nThe original PlayStation became the first home game console to pass 100 million units worldwide. Its grey plastic, circular lid, and four symbols may now look modest, but that modesty left room for countless game worlds. **A good product language does not compete with its content; it builds a stage clear enough for content to keep growing.**\n\nThe Japanese SCPH-1000 and SCPH-1010 controller were photographed in 2014. Added margins change the presentation ratio, not the hardware or its region.\n\nImage: Evan-Amos; PD-self / unconditional permission; [source](https://commons.wikimedia.org/wiki/File:PlayStation-SCPH-1000-with-Controller.jpg). display padded with white margins and resized from source; original retained.",
+    legacy_en: "• Made CD-ROM and 3D graphics the mainstream foundation of console experience\n• Established four geometric buttons as interaction symbols across languages and generations\n• Turned the game console into a cultural brand alongside music and fashion\n• Helped developers move beyond cartridge limits toward cinematic stories and larger game worlds\n• Proved that restrained industrial design can be the most stable vessel for a platform identity",
+    significance_en: "The original PlayStation matters for more than its sales. It shows the real challenge of platform design: not perfecting performance, buttons, and advertising separately, but making them speak one language. The circular lid tells you the medium, the grips tell you how long it can stay with you, and the coloured symbols give you bearings the moment you pick it up. Thirty years later, many devices still chase that kind of coherence.",
   },
 
   {
@@ -10962,61 +10090,49 @@ This page uses the V&A’s collection image of Shoe Hat. It directly presents th
   {
     id: '383',
     date: '2026-09-12',
-    imageUrl: '/the-daily-object/images/almaty-museum-of-arts.jpg',
-    fullImageUrl: '/the-daily-object/images/full/almaty-museum-of-arts.jpg',
-    title: '阿拉木图艺术博物馆',
-    title_en: 'Almaty Museum of Arts',
-    subtitle: 'Chapman Taylor, 2025',
-    subtitle_en: 'Chapman Taylor, 2025',
-    category: 'architecture' as const,
-    designer: 'Chapman Taylor',
-    year: '2025',
-    tags: ['重塑中亚文化地标', '让山城进入建筑', '连接本土与全球艺术'],
-    tags_en: ['Reframed a Central Asian Landmark', 'Brought Mountains into Architecture', 'Connected Local and Global Art'],
+    imageUrl: '/the-daily-object/images/voyager-cover-1977.jpg',
+    fullImageUrl: '/the-daily-object/images/full/voyager-cover-1977.jpg',
+    title: '旅行者金唱片：封套上的读取说明',
+    title_en: 'Voyager Golden Record: The Playback Instructions',
+    subtitle: 'Carl Sagan主持的委员会；Frank Drake、Jon Lomberg等参与图示，1977',
+    subtitle_en: 'Carl Sagan’s committee; Frank Drake, Jon Lomberg and colleagues, 1977',
+    category: 'graphic' as const,
+    designer: 'Carl Sagan主持的委员会；Frank Drake、Jon Lomberg等参与图示',
+    year: '1977',
+    tags: ["给陌生者写说明","让单位跨越语言","把地球变成坐标"],
+    tags_en: ["Instructions for Strangers","Units Beyond Language","Earth as a Coordinate"],
+    dateConnection: '二〇一三年九月十二日，NASA 公布旅行者一号已进入星际空间的判断，越过日界层的时间则追溯到二〇一二年八月。今天借这次消息看一九七七年的金唱片封套：探测器远行之后，一张没有共同语言的说明书，要怎样让陌生读者开始阅读？这一天并非唱片发行日。',
+    designerBio: `卡尔·萨根主持的委员会为旅行者任务选择声音与图像，封套图示由弗兰克·德雷克、乔恩·隆伯格等人共同参与。唱片的内容与读取方法分属不同问题：前者决定我们想说什么，后者先处理对方怎样知道这里有话可读。
 
-    dateConnection: `2025年9月12日，Almaty Museum of Arts 在哈萨克斯坦阿拉木图向公众开放。这座由英国建筑事务所 Chapman Taylor 设计的博物馆，以两组交错的 L 形体量，把天山山脉与快速生长的城市并置进同一座建筑。`,
-    designerBio: `Chapman Taylor 是一家成立于1959年的英国建筑与设计事务所，长期处理城市综合体、文化设施与公共空间。阿拉木图艺术博物馆并不是一件孤立的雕塑式建筑：团队面对的是一个同时拥有苏联现代主义遗产、草原文化记忆和迅速全球化都市景观的城市。他们先把问题收回到场地本身——前方是城市交通与街道，远处是天山山脉——再以两个材质、尺度和情绪不同的体量回应。
+这是一项没有目标用户访谈可做的设计。团队无法假定对方认识字母、数字写法或地球的计时单位，只能从物理现象寻找共享参照。图形因此同时承担索引、尺子和操作指南，作者身份也应保留为跨学科协作。`,
+    story: `看看金色封套左上角：唱片与唱针的轮廓先指出播放动作，旁边的二进制数字给出转速所需的时间。陌生读者仍须理解图与实物之间的关系，但这至少给了一个可尝试的入口。**说明书先交代怎样读，再交代读到什么。** 没有商标式的大标题，也没有一种自然语言被假定为全宇宙的默认语言。
 
-这家事务所没有把“当地性”简化成装饰纹样，也没有以一座抢眼的奇观压过收藏。设计的起点是两种力量的相遇：山脉的地质感与都市生活的流动感。浅色石材的重量、金属表皮的反光，以及室内连续的公共动线，分别承担了这种关系的一部分。建筑因此拥有明确形象，却不依赖单一、夸张的轮廓来被记住。
+时间从哪里来？右下角的氢原子图给出基本参照，其能级跃迁所对应的时间被用作刻度。右上部分进一步解释如何把信号还原为图像，圆形校验图则帮助判断画面有没有被拉长。设计者知道，成功接收到数据并不等于成功看懂数据；连图像比例这样在人类设备之间常被忽略的小事，也必须显式交代。
 
-博物馆由企业家、慈善家兼收藏家 Nurlan Smagulov 发起。他历经三十余年收藏的七百多件作品，将最终赠予城市。建筑因此承担双重任务：既要让现代与当代艺术被妥善观看，也要成为市民可进入、可停留、可反复使用的公共目的地。对于一座新成立的艺术机构而言，这比制造一个开幕瞬间更难：它必须在多年之后仍能容纳不同尺度的展览、教育活动、表演和普通人的日常相遇。`,
-    story: `阿拉木图艺术博物馆最清楚的设计动作，是把一座文化建筑拆成两种彼此咬合的“地貌”。一侧是浅色 Jura 石灰岩，厚重、稳定，呼应背后的天山；另一侧覆以铝板，表面更轻、更冷，像阿拉木图不断变化的都市立面。两者都不是对山形的拙劣模仿，而是以材料和比例建立一组可读的对照：自然与城市、沉积与速度、地方性与当代性。
+左下的脉冲星图把太阳的位置放进另一套参照关系。播放、计时、定位与校验挤在同一片圆形金属表面，线条的稀密和分区帮助读者逐步辨认任务。它没有证明外星读者一定能解码，却把传播中平时隐藏的前提暴露出来。照片只呈现封套及读取图示，不包含唱片录音的使用授权。
+图片：NASA/JPL；[美国公版](https://commons.wikimedia.org/wiki/Template:PD-USGov-NASA)，来源：[维基共享资源](https://commons.wikimedia.org/wiki/File:The_Sounds_of_Earth_Record_Cover_-_GPN-2000-001978.jpg)。仅用封套照片，唱片中的录音、歌曲及其他影像不在本图授权范围内；未裁切，展示版从原图缩放压缩。`,
+    legacy: `• 让播放动作、时间单位和图像校验共处一面，使信息设计成为任务系统的一部分。
+• 以物理现象代替地方性的计量习惯，提示单位本身也需要被解释。
+• 把出错后的辨认机制放进说明，接收信息与验证信息因此能够分开。
+• 通过层次与位置组织多种图示，让有限表面容纳不同阅读步骤。
+• 留下一件可以反问日常界面的设计：那些看似自然的约定究竟属于谁。`,
+    significance: `金唱片封套最耐看的地方，是它对默认知识的警觉。我们熟悉的播放键、文字方向和图片比例，都依赖共同训练；失去共同背景，设计必须重新搭桥。这个对象把宏大的宇宙想象落到非常具体的责任：给出一个起点，标明单位，再让读者检查自己是否读对。它的魅力也来自诚实，说明可以认真准备，理解却从来无法被保证。`,
+    dateConnection_en: `On 12 September 2013, NASA announced that Voyager 1 had entered interstellar space, dating the crossing to August 2012. The anniversary leads us to the 1977 Golden Record cover, not to a record release: how can instructions invite a reader with no shared language to begin?`,
+    designerBio_en: `Carl Sagan chaired the committee selecting the record’s sounds and images; Frank Drake, Jon Lomberg and colleagues contributed to its explanatory graphics. Choosing what to say and explaining how to retrieve it were separate design problems.
 
-**它没有用一个封闭的白盒子保存艺术，而是把“Art Street”做成贯穿建筑的明亮脊柱。** 这条玻璃中庭把入口、展厅、教育空间、演讲厅、商店、咖啡馆和花园串起来，同时把山景和日光带入内部。参观者不必立刻进入展厅；可以先穿过一段公共街道式的空间，感受建筑如何把看展、会面、休息和城市漫游重新编排。
+With no possible user interviews, the team sought common ground in physical phenomena rather than alphabets or Earth-based units. The cover had to function as an index, a measuring reference and an operating guide at once.`,
+    story_en: `At the upper left, a record and stylus suggest a physical action. Binary notation supplies the timing needed for playback. The reader still has to connect the diagram to the object, but now has something to try. **The instructions explain how to read before explaining what will be read.** No natural language is assumed to be universal.
 
-9月12日开馆时，馆内既有哈萨克斯坦现代艺术，也有 Almagul Menlibayeva、Richard Serra、Yayoi Kusama、Bill Viola 等艺术家的作品与长期展示。室外公共区域则放置 Alicja Kwade、Jaume Plensa、Yinka Shonibare 的委任雕塑。这个配置很有分寸：建筑没有抢走艺术的声音，却通过石、铝、玻璃、树木和连续的步行路径，为作品和人都提供了尺度。
+The hydrogen diagram at the lower right supplies a fundamental timing reference. The upper-right graphics explain how recorded signals reconstruct an image, with a circle allowing the reader to check its proportions. Receiving data and interpreting it correctly are different achievements. Even an image’s aspect ratio must be made explicit.
 
-一座新博物馆很容易沦为城市营销的照片背景；这座建筑更值得注意的地方，是它将“地标”做成了可被使用的结构。石灰岩翼让人感到山的重量，铝板翼捕捉城市的光，中央走廊则留给人与日常。入口附近的户外雕塑并非附带装饰：它让街道上的人先遇见艺术，再决定是否进入馆内；而花园、咖啡馆和演讲厅又让参观结束后仍有停留的理由。
-
-**好的文化建筑不只是收藏作品，它也为一座城市练习如何相遇、如何观看、如何把自己的位置重新说出来。** 当山景、交通、收藏与普通脚步被组织到同一段旅程里，建筑的影响就不止发生在照片中。
-
-本页使用博物馆官方发布的建筑原图：画面直接呈现石灰岩与铝板两翼、入口及馆方委任的户外雕塑。它是作品本体的专业建筑摄影，不是游客照、展览现场照或氛围图；图片、标题、故事与 architecture 分类一致。`,
-    legacy: `• 以石灰岩与铝板的双体量，把山地地景转译为当代公共建筑语言
-• 为中亚现代与当代艺术建立面向公众的长期文化基础设施
-• 用贯通式 Art Street 把展览、教育、表演、花园与日常停留编织为一条体验路径
-• 让私人成熟收藏走向城市公共资源，扩大区域艺术的可见度
-• 证明新文化地标可以不靠夸张造型，而以材料、尺度和开放性建立身份`,
-    significance: `阿拉木图艺术博物馆的价值，不在于把“山”做成一个可消费的造型符号，而在于它认真处理了建筑如何属于一个具体的城市。石材、金属、光线和动线都在回答同一个问题：当一座城市想把自己的艺术放进世界对话时，应当以什么样的空间邀请人们进入？Chapman Taylor 给出的答案克制而清晰——先让建筑听见场地，再让场地成为文化的一部分。`,
-
-    dateConnection_en: `On September 12, 2025, the Almaty Museum of Arts opened to the public in Almaty, Kazakhstan. Designed by British practice Chapman Taylor, its two interlocking L-shaped volumes set the Tian Shan mountains and a fast-growing city into one architectural composition.`,
-    designerBio_en: `Founded in 1959, Chapman Taylor is a British architecture and design practice with longstanding work in urban, cultural, and public projects. For the Almaty Museum of Arts, the team faced a city shaped at once by Soviet-modern heritage, steppe memory, and rapid globalisation. Their response began with the site: city traffic and streets before it, the Tian Shan range beyond it.
-
-Entrepreneur, philanthropist, and collector Nurlan Smagulov founded the museum around a collection of more than 700 works that will ultimately be gifted to the city. The building therefore needed to protect art while also becoming a civic place to enter, pause, and return to.`,
-    story_en: `The Almaty Museum of Arts makes one clear move: it divides a cultural building into two interlocking landscapes. One is clad in pale Jura limestone—heavy and settled, answering the Tian Shan behind it. The other is clad in aluminium, lighter and cooler, like the changing face of the city. Neither crudely imitates a mountain; material and proportion instead establish a readable dialogue between nature and city, sediment and speed, locality and contemporaneity.
-
-**Rather than sealing art in a white box, it makes Art Street a luminous spine through the building.** This glazed corridor links entry, galleries, education rooms, auditorium, shop, café, and gardens, bringing daylight and mountain views inside. Visitors can first move through a civic, street-like space before entering an exhibition.
-
-At its September 12 opening, the museum brought together Kazakh modern and contemporary art with works and long-term rooms by Almagul Menlibayeva, Richard Serra, Yayoi Kusama, and Bill Viola. Outdoor commissions by Alicja Kwade, Jaume Plensa, and Yinka Shonibare extend the experience into the plaza. Architecture does not overpower the art; stone, aluminium, glass, trees, and walking routes give it—and its audiences—scale.
-
-A new museum can easily become a background image for civic marketing. This one is more interesting for making landmark status usable. The limestone wing registers mountain weight; the aluminium wing catches city light; the central corridor belongs to everyday people. **A good cultural building does not only collect works. It gives a city a way to meet, look, and restate its place in the world.**
-
-This page uses an official museum architectural image. It directly shows the limestone and aluminium wings, the entrance, and a commissioned outdoor sculpture: professional photography of the work itself, not a visitor, exhibition, or mood image, and an exact match for the title, story, and architecture category.`,
-    legacy_en: `• Translated mountain landscape into a contemporary public language through limestone and aluminium volumes
-• Established long-term public infrastructure for modern and contemporary art in Central Asia
-• Wove exhibition, education, performance, gardens, and everyday pause into one Art Street experience
-• Turned a mature private collection into a civic resource and expanded regional art’s visibility
-• Showed that a new cultural landmark can build identity through material, scale, and openness rather than spectacle`,
-    significance_en: `The museum’s value is not in making “mountain” a consumable formal symbol. It seriously asks how architecture can belong to a particular city. Stone, metal, light, and circulation all answer one question: when a city places its art into global conversation, what kind of space should invite people in? Chapman Taylor’s answer is restrained and clear—listen to the site first, then let the site become part of culture.`,
+At the lower left, the pulsar map locates the Sun through another set of references. Playback, measurement, location and verification share one circular surface. Their arrangement offers a sequence of questions rather than a promise of successful alien communication. The photograph shows the protective cover and its instructions; it conveys no licence to the recorded music or other contents.
+Image: NASA/JPL; [U.S. public domain](https://commons.wikimedia.org/wiki/Template:PD-USGov-NASA), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Sounds_of_Earth_Record_Cover_-_GPN-2000-001978.jpg). Cover photograph only; no rights to the record’s music, recordings or other contents are implied. Display resized and compressed from the original; no additional crop.`,
+    legacy_en: `• Integrates operation, units and verification into one information surface.
+• Uses physical phenomena to explain measurement conventions.
+• Separates receiving information from checking its interpretation.
+• Gives different tasks distinct positions within a restricted format.
+• Makes everyday assumptions about interface literacy visible.`,
+    significance_en: `The cover remains compelling because it questions what a reader already knows. Playback symbols, orientation and image proportions all depend on learned conventions. Here design offers a starting point, defines a unit and supplies a check. It can prepare carefully for understanding without guaranteeing that understanding will occur.`,
   },
   {
     id: '384',
@@ -11187,8 +10303,8 @@ This page uses a Wikimedia Commons object image of the Superleggera. Against a w
   {
     id: '388',
     date: '2026-09-17',
-    imageUrl: '/the-daily-object/images/space-shuttle-enterprise.jpg',
-    fullImageUrl: '/the-daily-object/images/full/space-shuttle-enterprise.jpg',
+    imageUrl: '/the-daily-object/images/enterprise-free-flight-1977.jpg',
+    fullImageUrl: '/the-daily-object/images/full/enterprise-free-flight-1977.jpg',
     title: '航天飞机企业号',
     title_en: 'Space Shuttle Enterprise',
     subtitle: 'NASA / Rockwell International, 1976',
@@ -11196,42 +10312,38 @@ This page uses a Wikimedia Commons object image of the Superleggera. Against a w
     category: 'industrial' as const,
     designer: 'NASA 与 Rockwell International',
     year: '1976',
-    tags: ['定义可重复航天', '让科幻走进现实', '重写太空交通想象'],
-    tags_en: ['Defined Reusable Spaceflight', 'Brought Sci-Fi into Reality', 'Reimagined Space Transport'],
+    tags: ["定义可重复航天","让科幻走进现实","重写太空交通想象"],
+    tags_en: ["Defined Reusable Spaceflight","Brought Sci-Fi into Reality","Reimagined Space Transport"],
+    dateConnection: '1976年9月17日，NASA 在加州帕姆代尔公开推出第一架完整的航天飞机轨道器原型 Enterprise。它没有进入太空，却以一次公开亮相把“可重复使用的飞船”从工程图纸变成了人人都能看见、能想象的物体。',
+    designerBio: `Enterprise 的设计不是某一位作者的签名，而是一套横跨 NASA、主承包商 Rockwell International 和大量工程团队的系统设计。一九七二年确定的航天飞机方案要求轨道器像火箭一样进入轨道，又像飞机一样滑翔落地。轨道器需要同时处理空气动力、热防护、维护、人机界面和公众形象。
 
-    dateConnection: `1976年9月17日，NASA 在加州帕姆代尔公开推出第一架完整的航天飞机轨道器原型 Enterprise。它没有进入太空，却以一次公开亮相把“可重复使用的飞船”从工程图纸变成了人人都能看见、能想象的物体。`,
-    designerBio: `Enterprise 的设计不是某一位作者的签名，而是一套横跨 NASA、主承包商 Rockwell International 和大量工程团队的系统设计。1972年，NASA 选择“有翼轨道器＋可回收飞船”的总体方案：它必须像火箭一样进入轨道，也必须像飞机一样滑翔落地。这个选择把航天器从一次性、纯功能性的舱体，推进为一种需要同时处理空气动力、热防护、维护、人机界面和公众形象的复杂工业产品。
-
-Rockwell 位于加州帕姆代尔的工厂负责把方案变成全尺寸实物。Enterprise 是 OV-101，也是后来整个航天飞机家族的轮廓原点：黑白相间的耐热外观、短翼、垂直尾翼与宽大的货舱门，共同形成了一种立即可辨认的二十世纪后半叶图标。`,
+Rockwell 位于加州帕姆代尔的工厂负责把方案变成全尺寸实物。Enterprise 是 OV-101，也是后来整个航天飞机家族的轮廓原点：黑白相间的模拟热防护的外观、短翼、垂直尾翼与宽大的货舱门，共同形成了一种立即可辨认的二十世纪后半叶图标。`,
     story: `Enterprise 原本计划取名为 **Constitution**，以呼应美国建国二百周年。但《星际迷航》粉丝发起写信运动，希望它能以星舰 Enterprise 命名；总统福特随后支持改名。于是，1976年9月17日，第一架完整轨道器从帕姆代尔厂房推出时，Leonard Nimoy 等《星际迷航》剧组成员也到场。一次国家航天计划的工业亮相，意外地与流行文化完成了握手。
 
-它的真正设计野心，在于把两个本来矛盾的物种缝合在一起。传统火箭要尽可能轻、尽可能直接地向上；飞机则要有机翼、起落架和可控的返航姿态。航天飞机把两种逻辑装进同一个轮廓：发射时依赖外部燃料箱和助推器，返回时自己滑翔降落；机身既是载人的飞船，也是可打开的太空货车。**它让航天第一次拥有了“回来、检修、再出发”的产品叙事。**
+它的真正设计野心，在于把两个本来矛盾的物种缝合在一起。传统火箭要尽可能轻、尽可能直接地向上；飞机则要有机翼、起落架和可控的返航姿态。航天飞机把两种逻辑装进同一个轮廓：发射时依赖外部燃料箱和助推器，返回时自己滑翔降落；机身既是载人的飞船，也是可打开的太空货车。**它把“回来、检修、再出发”变成醒目的产品叙事。**
 
 Enterprise 从未安装用于太空飞行的主发动机和热防护系统，因此从来没有进入轨道；但它承担了更适合原型机的工作。1977年的进近与着陆测试中，它被背在改装 Boeing 747 上升空，再释放出来完成无动力滑翔。每一次试飞都在回答一件极其具体的事：一架从太空返回、没有第二次机会的飞行器，能否被飞行员像飞机那样安全带回跑道？
 
-**Enterprise 最动人的地方，是它证明原型并不只是“未完成品”。** 它让抽象的系统被看见、被命名、被公众拥有，也为 Columbia 以及后来五架实际进入太空的轨道器铺出验证路径。它最后没有抵达太空，却成功地改变了人们对于太空旅行应该长成什么样子的想象。
-
-本页使用 NASA 于1976年9月17日拍摄的官方原图：画面完整呈现刚公开亮相的 Enterprise 本体、机翼、机鼻、尾翼与 NASA 标识，前景为进近与着陆测试团队。它不是展览现场、游客照或概念图，直接对应本文讨论的具体原型机与 industrial 分类。`,
+**Enterprise 最动人的地方，是它证明原型并不只是“未完成品”。** 它让抽象的系统被看见、被命名、被公众拥有，也为 Columbia 及其后四架实际进入太空的轨道器铺出验证路径。它最后没有抵达太空，却成功地改变了人们对于太空旅行应该长成什么样子的想象。
+图片：NASA，[美国公版](https://commons.wikimedia.org/wiki/Template:PD-USGov-NASA)，来源：[Enterprise_free_flight.jpg](https://commons.wikimedia.org/wiki/File:Enterprise_free_flight.jpg)。一九七七年九月二十六日进近着陆试飞，尾部带整流锥，非一九七六年推出现场；展示版缩放压缩。 [NASA 原图](https://images-assets.nasa.gov/image/EC77-8611/EC77-8611~orig.jpg)。`,
     legacy: `• 将“可重复使用的航天器”塑造成可被公众一眼识别的工业产品
 • 把火箭的上升逻辑与飞机的返航逻辑整合进同一套外形和系统
 • 通过无动力滑翔测试验证航天飞机最关键的返航体验
 • 用粉丝命名事件连接国家工程、流行文化与公共想象
 • 为后续轨道器的载荷运输、空间站建设与在轨维修奠定原型基础`,
     significance: `Enterprise 的影响并不取决于它有没有飞进太空。它是一个极其罕见的设计案例：工程复杂性没有把形象压扁，反而诞生出一件人人都能读懂的物体。它的轮廓告诉我们，宏大的技术系统也需要一个能被记住的面孔；而好的原型，不只是验证性能，也会先把未来变成一种共同的视觉语言。`,
-
     dateConnection_en: `On September 17, 1976, NASA publicly rolled out Enterprise, the first complete Space Shuttle orbiter prototype, in Palmdale, California. It never reached space, yet made reusable spaceflight visible as an object people could recognize and imagine.`,
     designerBio_en: `Enterprise is not the signature of one author but a systems-design achievement spanning NASA, prime contractor Rockwell International, and many engineering teams. In 1972, NASA chose the reusable winged-orbiter concept: a vehicle that had to reach orbit like a rocket and return in a controlled glide like an aircraft. That decision turned spacecraft design into an industrial problem of aerodynamics, thermal protection, maintenance, human factors, and public identity.
 
-Rockwell’s Palmdale plant translated that system into full scale. Enterprise, OV-101, established the silhouette for the Shuttle family: black-and-white thermal surfaces, short wings, vertical tail, and a broad payload bay, forming one of the late twentieth century’s most instantly recognizable industrial icons.`,
+Rockwell’s Palmdale plant translated that system into full scale. Enterprise, OV-101, established the silhouette for the Shuttle family: black-and-white surfaces simulating thermal protection, short wings, vertical tail, and a broad payload bay, forming one of the late twentieth century’s most instantly recognizable industrial icons.`,
     story_en: `Enterprise was initially to be named **Constitution**, echoing the U.S. Bicentennial. A letter-writing campaign by *Star Trek* fans asked for the name Enterprise instead, and President Ford supported the change. When the first complete orbiter rolled out in Palmdale on September 17, 1976, cast members including Leonard Nimoy were there. A public moment for national engineering unexpectedly became a handshake with popular culture.
 
 Its core design ambition was to join two seemingly contradictory species. A conventional rocket wants to be as light and direct as possible on the way up; an aircraft needs wings, landing gear, and a controllable return. The Shuttle placed both logics in one form: it launched with an external tank and boosters, then returned under its own glide; its fuselage was both a crewed spacecraft and a space-going cargo truck. **It gave spaceflight a product story of return, maintenance, and departure again.**
 
 Enterprise never received the main engines or thermal-protection system needed for orbital flight. Instead, it did exactly what a prototype should. In the 1977 Approach and Landing Tests, it was carried aloft on a modified Boeing 747, released, and flown in unpowered glides. The question was concrete: could a vehicle returning from space, with no second chance, be brought safely to a runway like an aircraft?
 
-**Enterprise shows that a prototype is not merely an unfinished thing.** It made a complex system visible, nameable, and publicly shareable, while validating the path to Columbia and the five orbiters that followed into space. It never travelled beyond the atmosphere, yet fundamentally reshaped the popular image of what space travel could look like.
-
-This page uses NASA’s official photograph made on September 17, 1976. It fully shows the newly rolled-out Enterprise—its nose, wings, tail, and NASA markings—with the Approach and Landing Test team in the foreground. It is neither an exhibition view, tourist photograph, nor concept art, but a direct match for the specific prototype and industrial-design story discussed here.`,
+**Enterprise shows that a prototype is not merely an unfinished thing.** It made a complex system visible, nameable, and publicly shareable, while validating the path to Columbia and the four orbiters that followed into space. It never travelled beyond the atmosphere, yet fundamentally reshaped the popular image of what space travel could look like.
+Image: NASA, [U.S. public domain](https://commons.wikimedia.org/wiki/Template:PD-USGov-NASA), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Enterprise_free_flight.jpg). Approach and Landing Test, 26 September 1977, with tail cone fitted; not the 1976 rollout. Display resized and compressed. [NASA original](https://images-assets.nasa.gov/image/EC77-8611/EC77-8611~orig.jpg).`,
     legacy_en: `• Made reusable spaceflight legible as an industrial object the public could recognize
 • Combined the ascent logic of a rocket and the return logic of an aircraft in one form and system
 • Validated the Shuttle’s most consequential return experience through unpowered glide testing
@@ -11437,163 +10549,143 @@ This page uses Tolkien Gateway’s original image of the 1937 first-edition dust
   {
     id: '393',
     date: '2026-09-22',
-    imageUrl: '/the-daily-object/images/sabrina-1954-poster.jpg',
-    fullImageUrl: '/the-daily-object/images/full/sabrina-1954-poster.jpg',
-    title: '《龙凤配》电影海报',
-    title_en: 'Sabrina Film Poster',
-    subtitle: 'Paramount Pictures 设计团队, 1954',
-    subtitle_en: 'Paramount Pictures Design Team, 1954',
-    category: 'film' as const,
-    designer: 'Paramount Pictures 设计团队',
-    year: '1954',
-    tags: ['定义银幕时尚转身', '让服装推动叙事', '好莱坞海报范本'],
-    tags_en: ['Defined a Screen-Fashion Turn', 'Let Costume Drive Narrative', 'A Hollywood Poster Template'],
+    imageUrl: '/the-daily-object/images/tgv-sud-est-1984.jpg',
+    fullImageUrl: '/the-daily-object/images/full/tgv-sud-est-1984.jpg',
+    title: 'TGV Sud-Est：初代橙色高速列车',
+    title_en: 'TGV Sud-Est: The Original Orange Train',
+    subtitle: 'Jacques Cooper；Alsthom、SNCF设计与工程团队，1981',
+    subtitle_en: 'Jacques Cooper; Alsthom and SNCF, 1981',
+    category: 'industrial' as const,
+    designer: 'Jacques Cooper；Alsthom、SNCF设计与工程团队',
+    year: '1981',
+    tags: ["让高速成为日常","橙色建立识别","车头表达速度"],
+    tags_en: ["High Speed for Everyday Travel","Identity in Orange","A Nose Shaped by Speed"],
+    dateConnection: '一九八一年九月二十二日，法国总统密特朗乘坐 TGV 为巴黎至里昂高速线路揭幕；面向公众的商业服务在九月二十七日开始。今天的主角是初代 Sud-Est 橙色列车，配图为一九八四年七月的运营照片，并非揭幕当天。仪式、服务和照片各有自己的时间。',
+    designerBio: `雅克·库珀负责的造型工作，与 Alsthom、SNCF 的设计及工程团队一起形成初代列车。高速车辆需要应对空气阻力、设备布置、乘坐条件和维护，车头形状只是这些关系在外部最醒目的结果。
 
-    dateConnection: `1954年9月22日，Billy Wilder 执导的《龙凤配》（*Sabrina*）在美国上映。它表面上是一则浪漫喜剧，真正改变流行视觉文化的却是 Audrey Hepburn 从车夫女儿到巴黎归来时的造型转身：服装在这里不是装饰，而是人物获得新身份时最先被看见的语言。`,
-    designerBio: `《龙凤配》的视觉作者并非一个可以被简单写成单人名字的署名。Paramount 的服装主管 Edith Head 负责电影服装部门，并以本片获得奥斯卡最佳服装设计奖；年轻的 Hubert de Givenchy 则为 Audrey Hepburn 提供了几套巴黎段落最关键的成衣，却没有出现在片尾署名中。这段复杂而不完全公平的协作史，恰好揭示了经典电影设计从来不是孤立天才的成果，而是演员、制片厂、服装部门、摄影与剪辑共同塑造的形象系统。
+铁路产品也必须让普通旅客愿意走近。车窗、涂装和车厢连续的轮廓，把庞大的技术系统变成一件可以辨认、可以找到入口的公共用品。库珀的署名说明造型贡献，不能代替工程与运营团队的共同工作。`,
+    story: `橙色车头从轨道上驶来，斜面与深色风挡先把方向交代清楚。照片中的列车并不靠满身装饰表达先进：车头收束，车身低而长，色带沿着车厢继续延伸。**速度被做成一个从头到尾可以读下去的形象。** 高速铁路需要公众信任，稳定的整体感比孤立的漂亮车鼻更有用。
 
-对 Hepburn 而言，这是一次决定性的相遇。她在拍摄期间主动前往巴黎寻找 Givenchy；误会她是 Katharine Hepburn 的设计师最初并未见她，随后才被她的气质打动。两人由此展开跨越数十年的合作。Head 的好莱坞职业系统与 Givenchy 的巴黎高级成衣在同一角色身上相遇，让 Sabrina 的变化既能服务镜头，也能被观众带回现实世界模仿。`,
-    story: `海报把这部电影的核心关系压缩得很干净：黄色底色像橱窗灯光，Humphrey Bogart、Audrey Hepburn 与 William Holden 的名字以红黑大写字排成舞台般的层级；中间的 Hepburn 身着无肩白礼服，站在两位男性之间。她不是被两位明星夹住的附属物，而是画面唯一真正明亮、垂直、稳定的轴心。**这正是《龙凤配》最敏锐的视觉判断：浪漫喜剧的转折不必先由台词发生，也可以先由一个人如何进入画面发生。**
+Sud-Est 的编组把动车与客车组织为一个系统，相邻客车共享转向架的铰接关系也是其中一环。它影响车厢之间的连接和车辆运行特性，外观的连续性背后有具体结构支撑。对旅客而言，最直接的变化是城市之间的时间距离缩短，原本需要郑重安排的长途移动可以进入更普通的生活计划。
 
-电影开头的 Sabrina 穿着宽松衣物、在车库与树上躲藏；巴黎归来后，她以修长的黑色长裤、白色刺绣礼服和利落线条重新出现。变化并不是“换了一条漂亮裙子”那么简单。服装重置了身体的比例、步态与他人看她的方式，也重置了她看自己的方式。镜头让观众先看见轮廓的改变，再理解性格的成长；服装因此承担了叙事中的时间跳跃和心理转折。
+图中橙色列车正处在使用环境里，轨道、沿线地面和略带年代感的色调，说明它已经从展示走进服务。这样的画面不适合被说成无瑕的产品棚拍，却让设计与日常发生了联系。后续 TGV 的外形、配色与设备不断变化，今天回看的正是这一代车的视觉身份，不能把其他高速列车的成绩全部归给它。
+图片：joost j. bakker；[CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)，来源：[维基共享资源](https://commons.wikimedia.org/wiki/File:TGV_Train_à_Grande_Vitesse.jpg)。一九八四年七月运营照，历史色调保留，非一九八一年揭幕现场；原文件保留，展示版从原图缩放压缩，未再裁切。`,
+    legacy: `• 用鲜明涂装为新服务建立稳定识别，让旅客在铁路环境中迅速认出列车。
+• 把车头、窗带和长编组组织为整体，使工业形态与公共形象彼此支持。
+• 让高速运输成为可重复使用的服务体验，设计随日常旅行被不断接触。
+• 将造型与铰接编组等工程选择放在同一系统内，避免把速度简化成装饰。
+• 为后来车系留下可比较的第一代形象，同时提醒观看者分清型号与年代。`,
+    significance: `初代 TGV 的设计力量，在于它同时面对远看与近用。橙色和斜鼻让公众记住一种新交通，内部编组与运营安排则把印象转成真实行程。一辆高速列车的美感因此不止发生在宣传照片里，还发生在它再次准时出现在站台、把乘客带到另一座城市的时候。这里可以谈形式，也必须记住形式服务于移动的人。`,
+    dateConnection_en: `On 22 September 1981, President François Mitterrand inaugurated the Paris–Lyon high-speed route aboard a TGV. Public commercial service began on 27 September. The subject is the first-generation orange Sud-Est train; the photograph shows it in service in July 1984, not at the inauguration.`,
+    designerBio_en: `Jacques Cooper’s styling formed part of a larger effort by Alsthom and SNCF designers and engineers. Aerodynamics, equipment, maintenance and passengers all shaped the train; the nose was their most visible meeting point.
 
-**Edith Head 与 Givenchy 的分工争议，反而让这部电影成为服装设计史的重要案例。** 好莱坞制片厂体系里，服装通常以部门与片厂的方式被组织；巴黎高级时装则强调设计师的个人签名。《龙凤配》把两套逻辑碰撞在银幕上。它让 Givenchy 的名字第一次和 Hepburn 的形象紧密相连，也让人重新追问：当一个角色的视觉魅力来自多人共同劳动，署名究竟应如何分配？
+Windows, livery and the continuous body also made an immense technical system approachable. Crediting Cooper’s form-making should preserve, rather than eclipse, the contribution of the engineering and operating teams.`,
+    story_en: `The sloping nose and dark windscreen make the train’s direction immediately legible. Its body is low and long, with colour continuing through the coaches. **Speed becomes an image that can be read from end to end.** A coherent whole helps establish confidence in a new public service.
 
-这张原版电影海报同样体现了1950年代商业平面设计的节制。它没有堆叠场景或复杂修辞，而是用大面积黄、红色片名条、清楚的三人构图和戏剧性的姓名秩序，完成类型、明星与欲望的即时识别。**海报没有解释所有故事，却已经把“她回来了，而且不同了”这件事放到观众眼前。**
+The Sud-Est trainset joined power cars and passenger vehicles into a coordinated system. Shared bogies between adjoining coaches gave the articulated formation a structural basis. For passengers, the more consequential change was the shrinking time between cities: a long journey could become part of a more ordinary schedule.
 
-本页采用 Wikimedia Commons 收录的1954年《Sabrina》原版电影海报。画面直接呈现本片的正式平面视觉：Hepburn 的白色礼服、三位主角、片名与 Paramount 出品信息完整可见；它不是剧照、游客照或展览现场，且与电影设计、服装叙事和 film 分类严格一致。`,
-    legacy: `• 让 Audrey Hepburn 的巴黎衣橱成为战后银幕时尚的持久模板
-• 证明服装可以承担人物成长与叙事转折，而非仅仅服务年代背景
-• 开启 Hepburn 与 Givenchy 长达数十年的标志性合作，影响红毯与高级成衣文化
-• 使服装署名、制片厂制度与设计师个人创作之间的关系成为持续讨论
-• 用黄色、红色与居中人物的海报结构，留下好莱坞明星电影的经典视觉记忆`,
-    significance: `《龙凤配》最值得记住的不是谁最终选择了谁，而是它如何让观众相信一个人可以先通过被设计出来的形象，练习成为新的自己。好的电影设计从不只是“好看”：它安排视线、调整权力关系，也让角色在尚未说出口之前，就已经拥有了新的位置。`,
-
-    dateConnection_en: `On September 22, 1954, Billy Wilder’s *Sabrina* opened in the United States. It is ostensibly a romantic comedy, but its most durable contribution to visual culture is Audrey Hepburn’s transformation from a chauffeur’s daughter into a woman returned from Paris: costume is not decoration here, but the first visible language of a new identity.`,
-    designerBio_en: `*Sabrina* cannot be reduced to a single, uncomplicated visual credit. Paramount costume chief Edith Head led the film’s costume department and received the Academy Award for Best Costume Design; the young Hubert de Givenchy supplied several of Audrey Hepburn’s crucial Paris wardrobe pieces but was not credited onscreen. That complicated and not wholly fair history reveals a larger truth: classic film design is a system shaped by performers, studios, costume departments, cinematography, and editing—not a solitary signature.
-
-For Hepburn, it was a decisive meeting. During production, she went to Paris to find Givenchy. Initially expecting Katharine Hepburn, he almost declined; once they met, he was struck by her presence. Their collaboration lasted for decades. Head’s Hollywood production logic and Givenchy’s Parisian ready-to-wear met in one character, creating an image that worked for the camera and was immediately imitated beyond it.`,
-    story_en: `The poster compresses the film’s central relation with remarkable clarity. A yellow field works like shop-window light. Humphrey Bogart, Audrey Hepburn, and William Holden appear in red-and-black capitals with theatrical hierarchy; Hepburn, in a strapless white gown, stands between the two men. She is not an accessory trapped by two stars. She is the only bright, vertical, stable axis in the image. **That is *Sabrina*’s sharpest visual decision: a romantic comedy’s turning point need not begin in dialogue; it can begin with how someone enters the frame.**
-
-At the start, Sabrina hides in loose clothes around the garage and in trees. After Paris, she returns in a slender black trouser suit, a white embroidered gown, and sharply edited lines. This is not simply a prettier dress. Costume resets proportion, gait, the way other people look at her, and the way she looks at herself. The camera lets us register a changed silhouette before we fully understand a changed character. Costume carries the narrative time jump and the psychological turn.
-
-**The contested division between Edith Head and Givenchy makes the film a key case in costume-design history.** Hollywood’s studio system organized costume as a department; Paris couture emphasized the individual author’s signature. *Sabrina* brings those logics into contact onscreen. It welded Givenchy’s name to Hepburn’s image while asking an unresolved question: when a character’s visual force is made through collective labor, how should authorship be credited?
-
-The original poster is equally disciplined. Instead of stacking scenes or elaborate rhetoric, it uses a broad yellow field, a red title block, a clear three-figure composition, and a dramatic order of names to identify genre, stars, and desire at once. **It does not explain every plot point; it already tells us, “she has returned, and she is different.”**
-
-This page uses the original 1954 *Sabrina* film poster held on Wikimedia Commons. It directly shows the film’s official graphic object: Hepburn’s white gown, the three principals, title, and Paramount credit are fully visible. It is neither a still, visitor photograph, nor exhibition view, and precisely matches the film-design story and film category.`,
-    legacy_en: `• Turned Audrey Hepburn’s Paris wardrobe into an enduring template for postwar screen fashion
-• Proved costume can carry character development and narrative reversal rather than merely establish period
-• Began the landmark Hepburn–Givenchy partnership that shaped red-carpet and couture culture for decades
-• Kept authorship, studio systems, and individual fashion design in active discussion through its contested credits
-• Left an iconic Hollywood-star image through the poster’s yellow field, red title band, and centered figure`,
-    significance_en: `What matters most about *Sabrina* is not who ends up with whom, but how the film lets an image designed for a person become a rehearsal for becoming someone new. Good film design is never only beautiful: it organizes looking, shifts power, and gives a character a new position before she has spoken it aloud.`,
+This photograph places the orange train on a working railway. Track, landscape and the period colour rendering connect the design to use. It is not a flawless studio image, and its identity belongs to this generation. Later TGV liveries and equipment should not be folded into one undifferentiated object.
+Image: joost j. bakker; [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:TGV_Train_à_Grande_Vitesse.jpg). July 1984 service photograph; not the 1981 inauguration. Display resized and compressed from the original; no additional crop.`,
+    legacy_en: `• Made a new service recognizable through a distinctive livery.
+• Linked nose, window band and trainset into one visual whole.
+• Brought high-speed travel into repeated everyday experience.
+• Connected form to articulated engineering rather than decoration alone.
+• Established a first-generation identity against which later trains can be compared.`,
+    significance_en: `The original TGV addresses both distant recognition and close use. Its orange body and sloping nose establish an image; engineering and service turn that image into a journey. Its design is encountered repeatedly on platforms and between cities, where form has to serve people in motion.`,
   },
   {
     id: '394',
     date: '2026-09-23',
-    imageUrl: '/the-daily-object/images/emile-galle-autumn-crocus-vase.jpg',
-    fullImageUrl: '/the-daily-object/images/full/emile-galle-autumn-crocus-vase.jpg',
-    title: '秋番红花花瓶',
-    title_en: 'Autumn Crocus Vase',
-    subtitle: '埃米尔·加莱, 约1900',
-    subtitle_en: 'Émile Gallé, ca. 1900',
-    category: 'industrial' as const,
-    designer: '埃米尔·加莱',
-    year: '约1900',
-    tags: ['定义新艺术玻璃', '让自然进入器物', '融合工艺与科学'],
-    tags_en: ['Defined Art Nouveau Glass', 'Brought Nature into Objects', 'United Craft and Science'],
+    imageUrl: '/the-daily-object/images/firefox-157-opensuse.webp',
+    fullImageUrl: '/the-daily-object/images/full/firefox-157-opensuse.webp',
+    title: 'Firefox 浏览器：独立浏览器与标签阅读',
+    title_en: 'Firefox: The Standalone Browser',
+    subtitle: 'Dave Hyatt、Joe Hewitt、Blake Ross；Mozilla及贡献者，2002起',
+    subtitle_en: 'Dave Hyatt, Joe Hewitt, Blake Ross; Mozilla and contributors, from 2002',
+    category: 'software' as const,
+    designer: 'Dave Hyatt、Joe Hewitt、Blake Ross；Mozilla及贡献者',
+    year: '2002起',
+    tags: ["让浏览回到轻巧","把阅读分成标签","让工具可以扩展"],
+    tags_en: ["A Lighter Browser","Reading Across Tabs","Tools Open to Extension"],
+    dateConnection: '二〇〇二年九月二十三日，Firefox 的前身 Phoenix 零点一公开发布。这个日期属于独立浏览器的发展起点，并非 Firefox 一点零发布日。配图为二〇二六年的一五七点零点一版，在 openSUSE 上打开英文维基百科，展示后来延续的交互结构，不能当作二〇〇二年的界面。',
+    designerBio: `戴夫·海厄特、乔·休伊特、布莱克·罗斯等开发者参与了早期项目，后续 Firefox 则由 Mozilla 及贡献者持续维护。独立浏览器的构想来自对庞大互联网套件的反思：访问网页这件常用的事，值得拥有更集中、更容易理解的工具。
 
-    dateConnection: `1904年9月23日，法国新艺术运动的关键设计师埃米尔·加莱在南锡逝世。今天选这只约1900年的《秋番红花花瓶》：它把植物学观察、玻璃化学和工业化工坊组织成一个会发光的日常物件。`,
-    designerBio: `埃米尔·加莱（Émile Gallé，1846—1904）生于法国南锡，父亲经营陶器与家具事业。他学习过哲学、植物学与绘画，又在默桑塔尔的玻璃厂做过学徒；这几条看似分岔的路径，后来都沉进了他的作品。花瓣的形态、茎叶的生长方向与昆虫的触角，在他手中从不是泛泛的装饰，而是经由观察后被重新编排的自然语言。
+这段历史承接 Mozilla 与 Netscape 的技术谱系，不能把标签页或网络浏览的发明重新记在 Firefox 名下。团队的重要选择，是取舍功能、组织入口，并让开放标准和可扩展性成为用户实际能够接触的产品特征。`,
+    story: `打开一个网页，再打开另一个，阅读很快变成多条线索同时进行。标签页把这些线索留在同一个窗口里，让标题充当回到某处的路标。**浏览器设计的对象，也包括人怎样保留尚未读完的事情。** 相比散落的窗口，标签带给阅读一个可扫视的边界，但数量一多，拥挤又会成为新的问题。
 
-1873年，加莱建立自己的玻璃工作室，随后接管家族的玻璃与陶瓷工厂。他把艺术家的判断放进可协作的生产系统：工匠完成吹制、套色、雕刻和蚀刻，作品需经他认可才使用签名。1901年，他参与创建并出任南锡学派首任主席，使这一地区的玻璃、家具、陶瓷与金工成为法国新艺术最有力的共同体之一。`,
-    story: `这只《秋番红花花瓶》首先用轮廓让人停下。它从圆润、沉稳的深色底座向上收紧，再舒展成细长的透明躯干；几朵橙色与紫色的番红花像从器壁内部穿出。植物并非被贴在表面，而像被困在一段正在上升的光里。**加莱真正改变的，是花瓶不再只是盛放花的容器，它本身也成为一片被凝固的花地。**
+Firefox 选择把常用浏览操作保持在核心，把更多需求交给扩展。用户能够根据自己的工作增添能力，也因此需要判断附加工具是否值得信任。开放的产品并不等于毫无约束的产品，入口的位置、默认行为和权限说明仍然影响控制权真正落在谁手里。这里最值得看的，是精简与可变之间不断调整的关系。
 
-花瓶的美感来自多层材料之间的配合。透明玻璃中有极细的粉红竖线；底部以紫、洋红和褐色逐层加深；花瓣则以饱和的橙与紫对照出现。套色玻璃、热加工、雕刻与表面处理让色彩既有深度，又不会遮住光。观者绕着它移动，花茎与底座的暗色会随反光改变位置，器物因此不是一张固定图案，而是一种缓慢发生的视觉经验。
+截图展示后期版本的标签、地址栏与网页正文，窗口边界使浏览工具和阅读内容保持区分。它可以辅助观察这套组织方式，却无法证明早期版本已经拥有今天的全部功能。网页中的 Firefox 标志与维基百科内容也各有权利来源；真实截图并不会把浏览器、网页和商标自动变成同一种授权对象。
+图片：Mozilla/Wikimedia贡献者；截图VulcanSphere；[MPL 2.0；CC BY-SA 4.0；GPL](https://commons.wikimedia.org/wiki/File:Firefox_157.0.1_opening_English_Wikipedia_article_on_openSUSE_Linux_screenshot.webp)，来源：[维基共享资源](https://commons.wikimedia.org/wiki/File:Firefox_157.0.1_opening_English_Wikipedia_article_on_openSUSE_Linux_screenshot.webp)。二〇二六年十月十一日截图，浏览器及页面文字分别依所列开源许可使用，标志商标另计；保留原文件，展示版原样复制。`,
+    legacy: `• 将独立浏览作为清楚的产品边界，让日常访问网页不必依赖庞大套件。
+• 用标签和地址入口组织多线阅读，使返回、比较与继续浏览更容易定位。
+• 给扩展留下空间，让不同使用者能够形成各自的工具组合。
+• 以开放开发维持一种可检查、可讨论的产品过程，改动并非只藏在公司内部。
+• 暴露简洁界面与复杂能力之间的长期张力，少按钮也需要认真安排规则。`,
+    significance: `Firefox 的价值可以从一个朴素愿望理解：浏览网页的工具应当帮助人进入内容，也让人知道自己仍能控制工具。这个愿望不会因为一次改版就完成。标签越来越多、扩展不断增加，都会重新考验清晰度。把二〇〇二年的起点与今天的截图分开，反而能看见持续设计的真实工作：在变化中维护一个仍然可理解的日常入口。`,
+    dateConnection_en: `Phoenix 0.1, the predecessor of Firefox, was released on 23 September 2002. This marks the standalone browser’s beginnings, not the release of Firefox 1.0. The image shows Firefox 157.0.1 on openSUSE in 2026, displaying English Wikipedia; it is not the 2002 interface.`,
+    designerBio_en: `Dave Hyatt, Joe Hewitt, Blake Ross and others participated in the early project; Mozilla and its contributors continued the work. A focused browser emerged from dissatisfaction with a large internet suite. Visiting pages deserved a more concentrated tool.
 
-这也解释了加莱为何如此重要。19世纪末的工业生产常把装饰简化为可复制的表皮；他反而把材料、工艺与图案重新绑在一起。**花的形态决定了颜色如何分层，玻璃的透光决定了线条如何留下，生产技术则决定这种复杂能否在工坊中持续实现。** 这不是把艺术“加”到产品上，而是从一开始就让制造服务于感知。
+Firefox inherited the Mozilla and Netscape lineage. It did not invent browsing or tabs. Its contribution lies in choosing what belongs in the core and making extensibility and open web standards part of a usable product.`,
+    story_en: `One page leads to another, and reading soon has several unfinished threads. Tabs keep those threads in one window, using titles as return points. **A browser also designs how people retain things they have not finished reading.** This makes navigation more legible, although too many tabs introduce their own congestion.
 
-番红花尤其适合这个命题：它在秋天开放，短暂、低矮，却以强烈色彩切开阴冷的地面。加莱没有把它处理成博物学插图，而是选择延长、拉伸、略带梦幻的姿态。自然在这里既真实又被设计；这正是新艺术最动人的野心——让现代生活中的一只器物，仍保留生长、季节与时间的感觉。
+Firefox kept common browsing tasks in the core while allowing extensions to add capabilities. Personalization also asks users to decide what additional software to trust. Defaults, permissions and the position of controls continue to determine how much control a person actually has. Simplicity and adaptability need continual negotiation.
 
-本页使用大都会艺术博物馆开放馆藏的《秋番红花花瓶》原图。画面完整、明亮地呈现约1900年加莱设计的玻璃花瓶本体及其橙紫番红花纹样；不是展厅、游客或氛围照片，与标题、故事和 industrial 分类严格对应。`,
-    legacy: `• 以多层玻璃与植物纹样确立法国新艺术玻璃的标志性语言
-• 让花瓶从实用容器扩展为能组织光线、色彩与观看路径的设计对象
-• 将植物学观察转译为可制造的纹样系统，提升装饰艺术的知识密度
-• 证明工坊协作与作者判断可以并存，影响后来的工作室生产模式
-• 通过南锡学派连接玻璃、家具、陶瓷与金工，推动整体设计观念`,
-    significance: `加莱的花瓶告诉我们，工业设计的诗意不来自多余的装饰，而来自对材料与生命的同等尊重。一只物件可以被量产、被使用，也可以让人意识到光正穿过它、季节正停在它上面。把这种感知做进制造里，才是他留给设计史最耐看的部分。`,
-
-    dateConnection_en: `Émile Gallé, a defining designer of French Art Nouveau, died in Nancy on September 23, 1904. Today’s object is his ca. 1900 *Autumn Crocus Vase*, where botanical observation, glass chemistry, and a workshop production system become one luminous everyday object.`,
-    designerBio_en: `Émile Gallé (1846–1904) was born in Nancy, France, to a father who worked in ceramics and furniture. He studied philosophy, botany, and drawing, then apprenticed at the Meisenthal glassworks. Those apparently separate paths converged in his work. Petals, stems, leaves, and insects were never generic ornament to Gallé; they were natural forms observed closely and redesigned as a visual language.
-
-Gallé founded his glass studio in 1873 and later took over his family’s glass and ceramics factory. He placed an artist’s judgment inside a collaborative production system: craftsmen blew, layered, carved, and etched the glass, while his signature was used only after approval. In 1901 he helped found and became the first president of the École de Nancy, the collective that made the region’s glass, furniture, ceramics, and metalwork a force in French Art Nouveau.`,
-    story_en: `The *Autumn Crocus Vase* first holds attention through its silhouette. A rounded, dark foot narrows upward into a long translucent body; orange and violet crocuses seem to rise from inside the vessel wall. The plants are not pasted onto the surface. They appear suspended in an ascending column of light. **Gallé’s decisive shift was to make the vase more than a container for flowers: it became a field of flowers held in glass.**
-
-Its beauty depends on the coordination of layers. Hairline pink verticals run through clear glass; violet, magenta, and brown deepen at the foot; saturated orange and purple create the blossoms. Layered glass, hot working, carving, and surface treatment give color depth without blocking light. As the viewer moves, reflections shift the stems and dark base, so the vessel is not a fixed pattern but a slow visual event.
-
-That is why Gallé matters. Late nineteenth-century industry often reduced decoration to a reproducible skin. He instead bound material, technique, and image together. **The flower’s form guides the color layers; glass transparency governs how the lines remain visible; production technology makes the complexity sustainable in a workshop.** This is not art added to a product after the fact. Manufacturing serves perception from the start.
-
-The autumn crocus is an apt motif: low and brief, it cuts through cold ground with intense color. Gallé did not treat it as botanical illustration, but lengthened and dreamt its stance. Nature remains recognizable while being designed. That was Art Nouveau’s most moving ambition—to let an object of modern life retain a sense of growth, season, and time.
-
-This page uses The Metropolitan Museum of Art’s open-access collection image of Gallé’s *Autumn Crocus Vase*. It clearly and completely shows the ca. 1900 glass object itself and its orange-and-violet crocus decoration—not a gallery, visitor, or mood image—and precisely matches the title, story, and industrial-design category.`,
-    legacy_en: `• Defined a signature language for French Art Nouveau glass through layered color and botanical motifs
-• Expanded the vase from practical container into an object that choreographs light, color, and viewing movement
-• Translated botanical observation into manufacturable pattern systems, giving decorative arts unusual knowledge depth
-• Demonstrated that workshop collaboration and authorial judgment can coexist, influencing later studio-production models
-• Connected glass, furniture, ceramics, and metalwork through the École de Nancy and advanced an integrated design vision`,
-    significance_en: `Gallé’s vase shows that industrial design becomes poetic not through surplus decoration, but through equal respect for material and life. An object can be made in a workshop and used in a home while making us notice light moving through it and a season resting on its surface. Making that perception part of manufacture is the most durable part of his legacy.`,
+The later screenshot distinguishes browser controls from page content through the tab strip, address bar and window boundaries. It illustrates an organizing approach without proving that the early releases had every modern feature. Browser code, Wikipedia content and visible trademarks also have distinct rights; a screenshot does not collapse them into one licence.
+Image: Mozilla and Wikimedia contributors; screenshot by VulcanSphere; [MPL 2.0; CC BY-SA 4.0; GPL](https://commons.wikimedia.org/wiki/File:Firefox_157.0.1_opening_English_Wikipedia_article_on_openSUSE_Linux_screenshot.webp), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Firefox_157.0.1_opening_English_Wikipedia_article_on_openSUSE_Linux_screenshot.webp). Screenshot dated 11 October 2026. Firefox code, Wikipedia text and MediaWiki have separate licences; trademarks remain distinct. Original and display copies unchanged.`,
+    legacy_en: `• Established a focused product boundary around web browsing.
+• Organized parallel reading through tabs and a clear address entry.
+• Allowed users to assemble capabilities through extensions.
+• Made development open to inspection and discussion.
+• Kept the tension between a simple surface and complex functions visible.`,
+    significance_en: `Firefox expresses a practical ambition: help people reach content while retaining control of their tool. No single redesign finishes that job. More tabs and more extensions continually test clarity. Separating the 2002 beginning from a current screenshot makes the ongoing work of maintaining an understandable everyday interface easier to see.`,
   },
   {
     id: '395',
     date: '2026-09-24',
-    imageUrl: '/the-daily-object/images/patrick-kelly-button-dress.jpg',
-    fullImageUrl: '/the-daily-object/images/full/patrick-kelly-button-dress.jpg',
-    title: '纽扣连衣裙',
-    title_en: 'Button Dress',
-    subtitle: '帕特里克·凯利, 1986',
-    subtitle_en: 'Patrick Kelly, 1986',
-    category: 'fashion' as const,
-    designer: '帕特里克·凯利',
-    year: '1986',
-    tags: ['改写巴黎成衣史', '把记忆缝进时装', '让黑人快乐可见'],
-    tags_en: ['Rewrote Paris Ready-to-Wear', 'Stitched Memory into Fashion', 'Made Black Joy Visible'],
+    imageUrl: '/the-daily-object/images/routemaster-rml2468-2014.jpg',
+    fullImageUrl: '/the-daily-object/images/full/routemaster-rml2468-2014.jpg',
+    title: 'AEC Routemaster：伦敦经典双层巴士',
+    title_en: 'AEC Routemaster',
+    subtitle: 'Douglas Scott；London Transport、AEC、Park Royal团队，1954原型／1956运营',
+    subtitle_en: 'Douglas Scott; London Transport, AEC and Park Royal, 1954 prototype',
+    category: 'industrial' as const,
+    designer: 'Douglas Scott；London Transport、AEC、Park Royal团队',
+    year: '1954原型／1956运营',
+    tags: ["让上车成为动作","把维修纳入造型","红色形成城市识别"],
+    tags_en: ["Boarding as an Experience","Maintenance Shapes the Vehicle","A City Recognized in Red"],
+    dateConnection: '一九五四年九月二十四日，Routemaster 的 RM1 原型在伦敦伯爵宫商用车展亮相，后续运营从一九五六年开始。今天看这款经典双层巴士，图中却是二〇一四年五月十五日在布赖顿拍到的加长型 RML2468；它说明车型的延续，不能冒充首展原型。',
+    designerBio: `道格拉斯·斯科特参与车身造型，London Transport、AEC 与 Park Royal 的团队共同完成车辆设计。巴士面对的需求很琐碎：载客、上下车、转弯、检修以及在拥挤街道中反复停靠，任何一个环节都可能推翻漂亮的草图。
 
-    dateConnection: `1954年9月24日，帕特里克·凯利（Patrick Kelly）出生于美国密西西比州维克斯堡。今天这条1986年的黑色纽扣连衣裙，将他从祖母针线盒里记住的零碎纽扣，转化为巴黎时装最鲜明、也最带笑意的视觉语言。`,
-    designerBio: `帕特里克·凯利（1954—1990）在密西西比州长大，最早的衣物记忆来自祖母 Ethel Rainey：家里衣服破了，她会用颜色、大小并不相同的旧纽扣缝补。那不是奢华时装的开端，却让凯利理解了一件重要的事：衣服可以携带家庭、修补与幽默，也可以把资源匮乏留下的痕迹变成风格。
+设计团队让车身、机械和运营分工彼此配合。半驾驶室、后部开放平台与两层乘客空间形成明确布局，轻量结构和可维护性则回应长期使用。把它归给一位造型师，容易漏掉公共交通产品真正复杂的集体作者身份。`,
+    story: `红色车身先被看见，随后是几乎排列成节奏的两层窗口和独立伸出的驾驶室。照片中的加长型仍保留这套识别语法，增加长度也没有把轮廓变成陌生对象。**经典外形常常来自操作关系长期稳定地暴露在外。** 人坐在哪里、司机看向哪里、乘客从哪里进入，都能够从车外找到线索。
 
-他先在 Jackson State University 学习艺术史和非裔美国人历史，1974年到亚特兰大，1979年又前往纽约和巴黎。1985年，他的首个“Patrick Kelly Paris”商业系列登上法国《ELLE》。随后，他成为第一位获准加入法国成衣业协会 Chambre Syndicale du Prêt-à-Porter 的美国设计师。这个门槛背后，不只是职业成功，也意味着一位来自美国南方的黑人设计师把自己的经验带进了巴黎时装体系。`,
-    story: `这条裙子的构成非常克制：贴身的黑色针织裙，深V露背，肩部是简洁的宽带。但在腰部，密密缝满的彩色纽扣突然把整件作品点亮。红、黄、蓝、粉、绿和白色不按宝石般的对称排列，而更像一个被认真保留下来的针线盒。**凯利没有把贫乏的记忆藏起来；他把“修补”变成了礼服的中心。**
+后部开放平台把上车变成一个直接动作，也让售票员和驾驶员承担不同任务。这种便利有自己的时代条件，并不意味着行驶中上下车值得模仿。台阶、开放边界与楼梯对不同身体的乘客也并不平等。设计史若只留下红色巴士的浪漫轮廓，就会错过便利与风险同时存在的那一面。
 
-这不是怀旧式的乡愁。凯利知道时装经常把“精致”定义为无痕、昂贵、不可触碰，而不匹配的纽扣恰好反其道而行：它们有旧衣服的亲密感，也有手工留下的节奏。黑色裙身提供了近乎雕塑般的轮廓，腰间的颜色则像笑声从严肃结构里冒出来。两者相遇，让这件衣服既性感又轻快，既属于巴黎夜晚，也保留美国南方家居空间的温度。
+车辆需要在街上反复工作，零件更换与检修因此进入设计的核心。耐用并非简单地做得更厚重，而是让结构、机械和维护步骤一起服务于持续运营。图中的车辆拍摄于布赖顿，不是伦敦原线路的历史瞬间；它让我们看到存留下来的实际车型，同时提醒人们，一座城市的视觉记忆可以由每天重复使用的工具形成。
+图片：Les Chatfield；[CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)，来源：[维基共享资源](https://commons.wikimedia.org/wiki/File:Routemaster_RML2468_(JJD_468D),_Brighton,_15_May_2014_(1).jpg)。二〇一四年布赖顿的加长型车辆，非首展原型；摄影许可与车辆设计、广告和商标分开，展示版从原图缩放压缩，未裁切。`,
+    legacy: `• 将上层载客、驾驶室和后平台组织为可辨布局，使车辆外形直接表达服务关系。
+• 把轻量结构与维修需求一起考虑，让公共产品的寿命进入设计判断。
+• 用红色和窗口节奏维持城市交通识别，车型延伸仍能保留家族特征。
+• 让乘车动作成为评价交通工具的一部分，车身漂亮不能替代上下车体验。
+• 留下关于台阶、安全与无障碍的对照，使经典也能够接受当代使用条件的检验。`,
+    significance: `Routemaster 值得记住，因为它把日常使用变成了鲜明的公共形象。辨识度来自颜色，也来自空间分工和动作路径。今天再看，既可以欣赏它的比例和工程耐心，也应看到开放平台及台阶的局限。这样理解经典，才有可能把其中值得延续的经验带进新产品，而不必连同每一种旧限制一起复制。`,
+    dateConnection_en: `The RM1 Routemaster prototype appeared at the Earl’s Court Commercial Motor Show on 24 September 1954; service followed from 1956. The photograph instead shows the longer RML2468 in Brighton on 15 May 2014, a later example rather than the unveiling prototype.`,
+    designerBio_en: `Douglas Scott contributed body styling alongside the London Transport, AEC and Park Royal teams. Passenger capacity, boarding, turning, inspection and repeated stops all imposed design demands.
 
-**凯利的厉害之处，是从不把身份处理成沉重说明。** 他的秀场会以后台祈祷开始，在舞台上喷绘一颗心，并在结尾成为庆祝；纽扣、蝴蝶结、夸张轮廓与流行文化引用，都是让观众先感到愉悦，再意识到其中的历史重量。他将黑人南方的民间记忆、时装的身体语言与巴黎成衣的速度并置，使“快乐”不再是一种轻浮姿态，而是一种可被看见的坚持。
+The half-cab, rear platform and two passenger decks made a clear arrangement. Lightweight construction and maintainability addressed prolonged service. This was a collective transport product, not simply one stylist’s signature.`,
+    story_en: `Red arrives first, followed by two rhythms of windows and the projecting cab. The longer RML retains this recognizable grammar. **An enduring shape can emerge from operating relationships made visible.** From outside, one can infer where passengers sit, where the driver looks and how people enter.
 
-这张 Museum at FIT 的馆藏正面作品图，完整呈现1986年这件黑色针织纽扣裙的露背结构、修身轮廓与彩色纽扣腰饰。它是作品本身的专业馆藏摄影，而非秀场、展览或氛围照片；与标题、故事和 fashion 分类严格一致。`,
-    legacy: `• 以不匹配的彩色纽扣，将家庭修补记忆转化为高级成衣的标志性语言
-• 成为首位获准加入法国成衣业协会的美国设计师，拓宽巴黎时装系统的作者面貌
-• 用幽默、身体与流行符号，让黑人南方经验进入国际时装叙事
-• 证明极简轮廓可以承载复杂的身份、记忆与社会历史，而不失轻盈
-• 持续影响强调自我叙事、手工痕迹与包容表达的当代设计师`,
-    significance: `凯利让人看见，真正有力量的时装并不需要抹去来处。它可以承认衣服曾被修补、记忆并不整齐、身份也从不只有一种表情；然后把这些真实组织成一个人愿意穿进人群里的形状。纽扣在这里不是装饰性细节，而是设计把私人经验变成公共语言的证据。`,
+The open rear platform made boarding direct and divided work between conductor and driver. That convenience depended on its historical setting; it does not endorse boarding a moving vehicle. Steps, stairs and an open edge also serve different bodies unequally. The familiar silhouette should not conceal those limitations.
 
-    dateConnection_en: `Patrick Kelly was born in Vicksburg, Mississippi, on September 24, 1954. This 1986 black button dress turns the mismatched buttons he remembered from his grandmother’s sewing box into one of Paris fashion’s most immediate—and joyful—visual languages.`,
-    designerBio_en: `Patrick Kelly (1954–1990) grew up in Mississippi, where his earliest clothing memories came from his grandmother, Ethel Rainey. When garments needed mending, she used old buttons of different colors and sizes. It was not a luxurious beginning, but it taught Kelly that clothing can carry family, repair, and humor—and that traces of scarcity can become style.
-
-He studied art history and African American history at Jackson State University, moved to Atlanta in 1974, and went on to New York and Paris in 1979. In 1985, his first “Patrick Kelly Paris” commercial collection received a six-page spread in French *ELLE*. He later became the first American designer admitted to the Chambre Syndicale du Prêt-à-Porter. It was not simply professional success: a Black designer from the American South had brought his own experience into the Parisian fashion system.`,
-    story_en: `The dress is spare in construction: a body-skimming black knit, a deep V back, and broad, simple shoulder straps. Then a densely sewn belt of colored buttons abruptly ignites the waist. Red, yellow, blue, pink, green, and white do not behave like symmetrical jewels. They feel more like a sewing box carefully kept. **Kelly did not hide a memory of mending; he made repair the center of an evening dress.**
-
-This is not nostalgia. Kelly understood that fashion often defines refinement as seamless, expensive, and untouchable. Mismatched buttons do the opposite: they retain domestic intimacy and the rhythm of a hand at work. The black dress gives a nearly sculptural outline; the color at the waist is laughter breaking through a serious structure. Together, they make the garment both sensual and light—ready for a Paris night while retaining the warmth of a Southern home.
-
-**Kelly’s brilliance was never to turn identity into a burden of explanation.** His shows began with backstage prayer, spray-painted a heart onstage, and ended in celebration. Buttons, bows, exaggerated shapes, and pop-cultural references let audiences feel delight before confronting the history beneath it. By placing Black Southern memory, fashion’s language of the body, and the velocity of Paris ready-to-wear together, he made joy not a frivolous pose but a visible form of insistence.
-
-This Museum at FIT collection image directly shows the 1986 black knit button dress: its open back, fitted silhouette, and colored-button waist. It is professional object photography of the work itself—not a runway, exhibition, visitor, or mood image—and precisely matches the title, story, and fashion category.`,
-    legacy_en: `• Turned mismatched colored buttons and family memories of mending into a signature language of ready-to-wear
-• Became the first American designer admitted to the Chambre Syndicale du Prêt-à-Porter, widening who could author Paris fashion
-• Brought Black Southern memory into international fashion through humor, body, and popular symbols
-• Showed that a minimal silhouette can carry layered identity, memory, and social history without losing lightness
-• Continues to influence designers who foreground self-narration, visible craft, and inclusive expression`,
-    significance_en: `Kelly shows that fashion at its strongest need not erase where it comes from. It can admit that clothing has been mended, that memory is not tidy, and that identity has more than one expression—then organize those truths into a shape someone wants to wear into a crowd. Here, buttons are not decorative details. They are evidence of design turning private experience into public language.`,
+Repeated street service put replacement and maintenance at the centre of design. Durability meant coordinating structure, mechanics and repair, not simply making everything heavier. This surviving vehicle was photographed in Brighton, not during an original London service. It shows how an everyday tool can become a city’s shared visual memory.
+Image: Les Chatfield; [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Routemaster_RML2468_(JJD_468D),_Brighton,_15_May_2014_(1).jpg). 2014 Brighton photograph of the longer RML; not the RM1 prototype. Vehicle design, advertising and trademarks are separate from the photo licence. Display resized and compressed from the original; no additional crop.`,
+    legacy_en: `• Makes the vehicle’s operating arrangement legible from outside.
+• Connects lightweight construction with long-term maintenance.
+• Sustains identity through red livery and window rhythm.
+• Makes the boarding action part of the design judgement.
+• Provides a useful comparison for safety and accessibility today.`,
+    significance_en: `Routemaster turns repeated use into public identity. Colour matters, but so do spatial roles and movement. Appreciating its proportions and engineering need not conceal the limitations of stairs and an open platform. A useful reading of a classic separates enduring lessons from conditions that should change.`,
   },
 
 
@@ -11656,158 +10748,146 @@ This page uses Wikimedia Commons’ original FDA Nutrition Facts Label graphic. 
   {
     id: '397',
     date: '2026-09-26',
-    imageUrl: '/the-daily-object/images/campari-soda-cone-bottle.jpg',
-    fullImageUrl: '/the-daily-object/images/full/campari-soda-cone-bottle.jpg',
-    title: 'Campari Soda 锥形瓶',
-    title_en: 'Campari Soda Cone Bottle',
-    subtitle: 'Fortunato Depero, 1932',
-    subtitle_en: 'Fortunato Depero, 1932',
-    category: 'graphic' as const,
-    designer: '福图纳托·德佩罗',
-    year: '1932',
-    tags: ['未来主义走进日常', '开创即饮包装美学', '百年不改的瓶身'],
-    tags_en: ['Put Futurism in Daily Life', 'Pioneered Ready-to-Drink Packaging', 'A Century of Unchanged Form'],
+    imageUrl: '/the-daily-object/images/levis-type-iii-2021.jpg',
+    fullImageUrl: '/the-daily-object/images/full/levis-type-iii-2021.jpg',
+    title: 'Levi’s Type III Trucker 牛仔夹克',
+    title_en: 'Levi’s Type III Trucker Jacket',
+    subtitle: 'Levi Strauss & Co. 设计团队，1960年代',
+    subtitle_en: 'Levi Strauss & Co. design team, 1960s',
+    category: 'fashion' as const,
+    designer: 'Levi Strauss & Co. 设计团队',
+    year: '1960年代',
+    tags: ["接缝塑造身体","工装进入日常","版型持续被辨认"],
+    tags_en: ["Seams Shape the Body","Workwear Becomes Everyday","A Recognizable Cut"],
+    dateConnection: '一九〇二年九月二十六日，李维·施特劳斯去世。今天以品牌创办者的逝世纪念，回看六十年代形成的 Type III 牛仔夹克；这是间接的品牌史关联，创办者并非这件衣服的设计者。不同资料给出的始年并不一致，因此只写六十年代，照片则是二〇二一年拍摄的延续款。',
+    designerBio: `这件夹克署名 Levi Strauss & Co. 设计团队。一个延续多年的成衣版型，包含打版、缝制、面料、五金与生产调整；目前证据不足以把所有贡献集中给一位作者，更不能让十九世纪的创办者跨年代代签。
 
-    dateConnection: `1892年9月26日，福图纳托·德佩罗（Fortunato Depero）出生于意大利丰塔内莱。四十年后，他为 Campari Soda 画出的那只锥形玻璃瓶，把未来主义对速度、几何与现代生活的迷恋，压缩进一件可以握在手里的日常物品。`,
-    designerBio: `福图纳托·德佩罗（1892—1960）是意大利未来主义艺术家、平面设计师、舞台与空间创作者。与许多把艺术留在画布上的同代人不同，他一直想把新的视觉语言带进真实生活：广告、家具、纺织、书籍、剧场、店铺陈设，都可以成为实验场。
+Type III 与前代牛仔夹克之间有可见区别。成对翻盖胸袋、向下收拢的前片接缝与腰部比例共同建立形象。这里讨论的是这套具体结构，不把同品牌五〇一牛仔裤的发明故事借来填补夹克的历史。`,
+    story: `把衣服平挂起来，最先吸引视线的是胸袋下方两道斜线。它们向腰部收拢，把一块原本容易显得平直的牛仔布表面分成有方向的区域。**接缝既负责组织布片，也参与塑造身体的视觉比例。** 左右口袋让上身获得稳定的横向基准，斜线再把目光带向下摆，工作服于是有了鲜明的轮廓。
 
-1919年，他在罗韦雷托成立 Casa d’Arte Futurista；1928年又把这间“未来主义之家”带到纽约。Mart 博物馆保存的资料显示，他的实践横跨海报、装饰、家具、舞台与传播。他不把商业委托当成艺术的降级，而当作让色彩、节奏和几何进入公众生活的机会。`,
-    story: `1932年，Davide Campari 请德佩罗为一款预先调好比例的 Campari 加苏打水设计瓶子。它不是一张印在瓶上的标签，而是一整个容器的构思：瓶身向下张开的锥体，像一只倒扣的酒杯，也像未来主义海报里被拉伸的透视线。饮料的深红色透过带纹理的玻璃发亮，让液体、材质与轮廓成为一个不可拆开的图形。
+这些线条并不是画在衣服上的标志。门襟要打开，袖口要扣合，腰部要适应动作；金属扣、明线与布料厚度都参与日常穿着。磨损会出现在常被折叠和摩擦的位置，让成衣逐渐记录身体的使用。无需把每一道褪色都解释成设计师的预谋，衣服本来就会与穿着者共同改变。
 
-**这只瓶子的聪明，首先在于删掉了多余的解释。** 它没有复杂肩线、没有装饰性把手，也不依赖一张大面积纸标来告诉你是谁。锥形本身就是识别：从远处看像一个红色感叹号，近看则能读到压印的 CAM­PARI SODA 与小瓶图标。德佩罗把品牌标识嵌进容器，而不是贴在容器上；这让瓶身在冰桶、吧台或一排货架里都能保持完整的视觉句子。
+照片里的夹克完整呈现正面、袖口与胸袋，属于后来的延续款，并未核定具体货号。它不能证明六十年代某个首批版本的全部细节，却足以让我们观察仍在延续的版型语法。Type III 的独立性也正在这里：即使暂时遮住小小的品牌旗标，那些接缝、口袋和收腰关系仍能让熟悉服装的人认出它。
+图片：ajay_suresh；[CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)，来源：[维基共享资源](https://commons.wikimedia.org/wiki/File:Denim_Jacket_(51079649933).jpg)。二〇二一年拍摄的延续款，具体货号未核；摄影许可不代替服装设计与商标权，展示版从原图缩放压缩，未裁切。`,
+    legacy: `• 让结构接缝同时承担视觉任务，把耐用衣物的制作方法变成可辨形象。
+• 以双胸袋和收拢线条协调身体比例，使工装进入更广泛的日常穿着。
+• 保留门襟、袖口和腰部的操作细节，形式始终与身体动作发生联系。
+• 让布料随穿着留下变化，使批量生产的衣服逐渐出现个人使用痕迹。
+• 建立能跨越不同延续款的版型识别，同时要求历史叙述分清具体年代与货号。`,
+    significance: `看这件夹克，不妨先离开品牌传奇，沿着一条接缝看它怎样到达口袋与下摆。经典在这里不是抽象声望，而是一组被反复使用、仍能让身体看起来有精神的比例关系。它也说明服装设计的作者性可以是集体的、连续的；承认年份与署名的证据边界，并不会削弱对实物的观察，反而使我们更准确地知道自己正在欣赏什么。`,
+    dateConnection_en: `Levi Strauss died on 26 September 1902. This is an indirect company-history anniversary for the Type III jacket, whose form emerged in the 1960s; the founder did not design it. Conflicting starting dates are kept at decade precision. The photograph shows a continuation model photographed in 2021.`,
+    designerBio_en: `Authorship is credited to the Levi Strauss & Co. design team. Pattern cutting, fabric, hardware, sewing and production revisions all contribute to a long-running garment. The available evidence does not justify assigning all of that work to one individual.
 
-它也把包装的角色改写了。Campari 官方将它称为最早一批 ready-to-enjoy 的单人份即饮产品：比例、气泡与饮用场景都在出厂时确定。设计不只是让商品更好卖，而是替一种新的城市节奏设计了使用方式——不必调酒，不必量取，打开即可进入 aperitivo。**形式服务于行为，却没有牺牲形式的野心。**
+The Type III’s paired flap pockets, tapering front seams and waist proportions distinguish it from earlier jackets. Its story concerns that construction, rather than borrowing the history of the company’s 501 jeans.`,
+    story_en: `On a hanging jacket, the seams beneath the pockets immediately draw the eye downward. They divide a potentially flat denim surface into directional panels. **A seam organizes cloth and shapes the body’s apparent proportions at the same time.** The pockets establish a horizontal reference; the tapering lines lead toward the hem.
 
-近一个世纪后，Campari Soda 仍沿用这枚锥形瓶。它当然经历过不同年代的印刷与瓶盖细节，但核心轮廓没有被更新潮的包装语言替代。这张 Wikimedia Commons 的正面产品图完整呈现瓶身、压印文字、红色液体与锥形比例；它是作品本身的专业摄影，不是酒吧氛围、游客照或展览现场，与标题、故事和 graphic 分类严格一致。`,
-    legacy: `• 让未来主义的几何语言从海报与舞台进入可被购买、开启和握持的日常物
-• 将瓶身轮廓本身变成品牌识别，减少对外加标签与文字说明的依赖
-• 为单人份即饮产品建立“形式、内容与使用方式一体化”的包装范式
-• 证明商业包装能够保有作者性，并在近百年后仍不显得陈旧
-• 成为意大利设计文化中最易辨认的日常物件之一`,
-    significance: `好的包装不是在产品外面再加一层漂亮外衣，而是让产品在被拿起、看见、开启之前就已经完成表达。德佩罗把未来主义最擅长的速度感和几何感，做成一枚不需要说明书的锥体：它像酒杯，也像路标，还像一件微型雕塑。设计史里少有物件能如此清楚地证明，最持久的识别度往往不来自更多元素，而来自一个再也替换不了的轮廓。`,
+These are working elements, not printed symbols. The front opens, cuffs fasten and the waist accommodates movement. Buttons, stitching and fabric weight all contribute to wear. Creasing and friction gradually record the owner’s habits; not every faded mark needs to be attributed to an original design intention.
 
-    dateConnection_en: `Fortunato Depero was born in Fondo, Italy, on September 26, 1892. Forty years later, his cone-shaped glass bottle for Campari Soda compressed Futurism’s fascination with speed, geometry, and modern life into an everyday object made to be held.`,
-    designerBio_en: `Fortunato Depero (1892–1960) was an Italian Futurist artist, graphic designer, and creator of stage and spatial works. Unlike contemporaries who kept art on the canvas, he wanted a new visual language to enter ordinary life: advertising, furniture, textiles, books, theatre, and retail interiors were all sites for experiment.
-
-In 1919 he founded the Casa d’Arte Futurista in Rovereto, then opened a New York branch in 1928. Material preserved by Mart shows a practice spanning posters, decoration, furniture, stage work, and communication. He did not treat commercial commissions as a demotion of art; he treated them as a way to bring colour, rhythm, and geometry into public life.`,
-    story_en: `In 1932, Davide Campari asked Depero to design a bottle for a pre-mixed Campari-and-soda drink. The result was not a label applied to a container but a complete proposition: a cone widening toward the base, like an overturned drinking glass and like the stretched perspective lines of a Futurist poster. The drink’s deep red glows through textured glass, making liquid, material, and outline one inseparable graphic form.
-
-**Its intelligence begins with what it removes.** There is no complicated shoulder, ornamental handle, or large paper label that has to announce the brand. The cone itself does the recognition work: from a distance, it reads as a red exclamation mark; up close, embossed CAM­PARI SODA lettering and the bottle icon come into view. Depero built identity into the container rather than attaching it to the outside, so the object remains a complete visual sentence in an ice bucket, on a bar, or across a shelf.
-
-It also rewrote packaging’s role. Campari calls it an early ready-to-enjoy, single-serve drink: proportion, carbonation, and occasion were decided before it left the factory. The design did more than make a product saleable; it designed a new urban ritual—no mixing, no measuring, simply open and enter aperitivo. **Form served behaviour without surrendering its ambition.**
-
-Nearly a century later, Campari Soda still uses the cone. Printing and cap details have changed across decades, but the core silhouette has not been replaced by a more fashionable packaging language. This front-facing Wikimedia Commons product photograph fully shows the bottle, embossed lettering, red liquid, and cone proportion. It is professional object photography of the work itself—not a bar mood shot, visitor photograph, or exhibition view—and precisely matches the title, story, and graphic category.`,
-    legacy_en: `• Brought Futurist geometry out of posters and stages into an everyday object that could be bought, opened, and held
-• Made the bottle’s silhouette itself a brand identifier, reducing reliance on added labels and explanatory copy
-• Established an integrated packaging model in which form, contents, and use scenario work as one
-• Proved that commercial packaging can retain authorship and still resist looking dated a century later
-• Became one of the most recognisable everyday objects in Italian design culture`,
-    significance_en: `Great packaging is not a beautiful layer added around a product. It lets the product express itself before it is even picked up or opened. Depero turned Futurism’s sense of speed and geometry into a cone that needs no instruction manual: part glass, part signpost, part miniature sculpture. Few objects make the point so clearly that enduring recognition rarely comes from more elements; it comes from one outline that cannot be replaced.`,
+The photograph clearly shows the front, pockets and cuffs of a later continuation model. Its exact product code is unverified. It cannot establish every detail of an early 1960s version, but it does show the enduring pattern. Even without the small brand tab, the arrangement remains recognizable to someone familiar with clothing.
+Image: ajay_suresh; [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Denim_Jacket_(51079649933).jpg). Continuation jacket photographed in 2021; exact product code unverified. Clothing design and trademarks are separate. Display resized and compressed from the original; no additional crop.`,
+    legacy_en: `• Gives structural seams a visible compositional role.
+• Uses paired pockets and tapering panels to balance the body.
+• Keeps opening, fastening and movement integral to the form.
+• Allows mass-produced clothing to acquire individual wear patterns.
+• Sustains identity while requiring care over dates and model details.`,
+    significance_en: `Following a seam from pocket to hem reveals more than a brand legend. The classic is a set of proportions repeatedly put to use. It also shows how authorship can be collective and continuous. Acknowledging uncertainty over dates and individual credit makes the observation of the garment more precise.`,
   },
 
   {
     id: '398',
     date: '2026-09-27',
-    imageUrl: '/the-daily-object/images/museum-of-arts-and-design-columbus-circle.jpg',
-    fullImageUrl: '/the-daily-object/images/full/museum-of-arts-and-design-columbus-circle.jpg',
-    title: '哥伦布圆环艺术与设计博物馆',
-    title_en: 'Museum of Arts and Design at Columbus Circle',
-    subtitle: 'Brad Cloepfil / Allied Works, 2008',
-    subtitle_en: 'Brad Cloepfil / Allied Works, 2008',
-    category: 'architecture' as const,
-    designer: '布拉德·克洛普菲尔与 Allied Works',
-    year: '2008',
-    tags: ['把改造变成公共辩论', '为手工艺打开城市界面', '重写博物馆建筑外皮'],
-    tags_en: ['Made Renovation a Public Debate', 'Opened Craft to the City', 'Rewrote the Museum Facade'],
+    imageUrl: '/the-daily-object/images/china-flag-official-4096.png',
+    fullImageUrl: '/the-daily-object/images/full/china-flag-official-4096.png',
+    title: '中华人民共和国国旗：五星红旗',
+    title_en: 'Flag of the People\'s Republic of China',
+    subtitle: '曾联松提出原设计；中国人民政治协商会议第一届全体会议审定，1949',
+    subtitle_en: 'Zeng Liansong; adopted by the CPPCC, 1949',
+    category: 'graphic' as const,
+    designer: '曾联松提出原设计；中国人民政治协商会议第一届全体会议审定',
+    year: '1949',
+    tags: ["大小建立层级","方向组织关系","标准维持识别"],
+    tags_en: ["Hierarchy Through Scale","Direction Creates Relationships","Standards Sustain Identity"],
+    dateConnection: '一九四九年九月二十七日，中国人民政治协商会议第一届全体会议通过五星红旗方案；十月一日的升旗属于后续历史节点。今天看的是这面国旗的平面构成，使用中国人大网发布的网络标准图，保持完整比例。二〇二一年发布的数字文件不是一九四九年的旗帜实物照片。',
+    designerBio: `曾联松提出原设计，方案经讨论与修改，由中国人民政治协商会议第一届全体会议审定。公共标识进入长期使用，往往既有个人构思，也有制度性的选择与规范，二者的作用应当分别说清。
 
-    dateConnection: `2008年9月27日，纽约 Museum of Arts and Design（MAD）在哥伦布圆环 2 号的新馆向公众免费开放。建筑由 Brad Cloepfil 领导的 Allied Works 完成改造；它把一栋长期充满争议的1964年建筑，重新组织成一座以材料、工艺与当代创作为核心的城市博物馆。`,
-    designerBio: `Brad Cloepfil 是美国建筑师、Allied Works 的创始人。他的工作常从既有场所的结构、光线与城市关系出发，而不是把博物馆当作可以孤立摆放的雕塑。MAD 项目尤其困难：原建筑由 Edward Durell Stone 于1964年设计，曾被称作“Huntington Hartford building”，白色大理石外墙和圆形窗洞让它成为纽约现代主义保存争议的焦点。
+旗帜必须在不同尺度和环境里反复出现。图形不能只在一张画稿上成立，还要能够制作、辨认和保持一致。标准规定旗面比例、星的位置与朝向，让不在同一地点工作的人也能制作指向同一对象的图案。`,
+    story: `红色矩形上，黄色五星集中在靠旗杆一侧的上方。大星与小星的尺寸差异先建立主次，四颗小星再通过位置与朝向形成围合关系。**层级不仅由大小表达，也由方向表达。** 它们没有铺满整面旗，大片红色留白让符号在远处仍然集中，不必依靠文字才能被识别。
 
-MAD 在2002年委托 Allied Works 为此处设计新馆。Cloepfil 面对的并不是一张白纸：需要保留既有体量，同时增加展厅、教育空间、公开艺术家工作室，以及一座能够与哥伦布圆环、中央公园和中城人流重新发生关系的公共机构。设计因此不是“翻新”这么简单，而是一场关于何为保存、何为更新的建筑编辑。`,
-    story: `今天看到的外立面，最容易被误读成一块干净的浅蓝色盒子。靠近以后才会发现，表面由约两万八千块带起伏纹理的釉面陶砖组成；它们并不试图模仿原来的白色大理石，而是用细密、带光泽的颗粒感，让体量在纽约强烈的日光与阴影里变得更轻。**这是一张建筑尺度的织物：不靠一个夸张姿态夺目，而靠重复、纹理和光线持续工作。**
+观察小星时，不能把它们简单排成同一个角度。各有一角朝向大星中心，视觉关系因此具有明确指向。旗面采用三比二的长宽关系，标准制图将抽象描述转成可以重复执行的坐标。真正困难的地方是让简洁持续成立：一颗星移位、方向改变或比例走样，都会改变熟悉的整体。
 
-更关键的是，Cloepfil 没有只替建筑换皮。他在原有结构中切开纵向与横向的开口，把自然光和城市视线引入深处；楼层之间不再完全隔绝，参观者能感到上方、下方和街道同时存在。馆方在2008年开放时获得了此前约三倍的使用面积，得以首次为永久馆藏设置专属展厅，并把艺术家开放工作室、教育项目和当代首饰中心置入同一座建筑。空间本身成为一种论点：工艺不应只在橱窗里被观看，也可以被看见正在发生。
+网络标准图把这种一致性带到屏幕。这里使用官方发布的完整文件，不裁掉边缘，不重新着色，也不把图形拆成装饰元素。它的观看方式很平实：五颗星、两种主要颜色和一个矩形，共同承担公共识别。图案的历史意义与政治象征有专门解释，设计观察则可以落到每个元素怎样被安排、怎样在重复中保持清楚。
+图片：曾联松（原设计）／中国人大网（官方网络标准图发布）；[公版依据及国旗使用规范](https://commons.wikimedia.org/wiki/File:Flag_of_the_People%27s_Republic_of_China.svg)，来源：[中国人大网](http://www.npc.gov.cn/npc/c191/gqgggh/202101/t20210101_309577.html)。曾联松原设计，中国人大网发布网络标准文件；图形完整不裁改，原文件及展示版均原样复制，国旗法使用限制另行适用。`,
+    legacy: `• 以大小差异建立明确主次，让很少的图形元素承担稳定的视觉层级。
+• 通过四颗小星的朝向表达相互关系，使方向成为可以读出的信息。
+• 让红色留白包围集中符号，为远距离观看保留清楚而简洁的整体。
+• 以比例与制图规范支持重复制作，跨材料传播仍有共同的校对依据。
+• 将公共标识的数字版本标准化，提醒使用者完整图案与任意装饰有不同要求。`,
+    significance: `这面旗提供了一次观察公共图形的机会：简单并不意味着可以随意画。越少的元素，越需要对大小、位置和朝向负责；长期稳定的识别依靠的是这些细节被不断准确复制。官方标准文件适合帮助我们看清这种关系，使用时也须遵守国旗规范。作品的公版依据与国旗作为公共象征的使用限制，应当分别理解，不能由一项推出另一项。`,
+    dateConnection_en: `The First Plenary Session of the Chinese People’s Political Consultative Conference adopted the five-star red flag on 27 September 1949. The flag-raising on 1 October was a later event. This entry uses the complete online standard published by the National People’s Congress website in 2021, not a photograph of a 1949 textile flag.`,
+    designerBio_en: `Zeng Liansong proposed the original design, which was discussed, modified and formally adopted. Personal authorship and institutional selection both belong to the history of a public symbol.
 
-这次改造当然有代价。保护人士反对拆除 Stone 标志性的立面，认为一座有争议的现代建筑也应获得被保存的权利；支持者则认为新博物馆终于把一栋封闭、闲置的建筑重新接回城市。**争议没有让它变成失败案例，反而说明建筑遗产从来不只是“原样不动”或“彻底推倒”两种选项。** MAD 让人看见，改造可以承认旧建筑的轮廓与尺度，同时彻底改变它如何被使用、被看见和被讨论。
+A flag must remain identifiable across sizes and materials. Standards for proportion, position and orientation allow people working separately to reproduce the same design accurately.`,
+    story_en: `Yellow stars occupy the upper hoist-side area of a red rectangle. One large star establishes hierarchy; four smaller stars form a relationship through their positions and orientations. **Direction carries information alongside size.** The substantial red space keeps the emblem concentrated and legible at a distance.
 
-本页采用 Wikimedia Commons 的竖幅建筑照片：画面完整展示 MAD 在哥伦布圆环的釉面立面、体量与城市位置，是建筑本身的清晰外观摄影，而非展览现场、游客自拍或氛围配图；与标题、故事和 architecture 分类严格一致。`,
-    legacy: `• 将一栋争议性现代建筑改造为讨论“保存是否等于原样保留”的代表案例
-• 用带纹理的釉面陶砖，证明外立面可以同时承担尺度、光线与城市识别
-• 将展览、馆藏、教育与开放工作室整合，扩展设计博物馆的公共角色
-• 以垂直开口和自然光重组既有体量，让博物馆与街道重新建立视觉联系
-• 让建筑改造从技术更新进入公众文化讨论，影响人们理解现代遗产的方式`,
-    significance: `MAD 的价值不在于替纽约增加了一张更漂亮的立面，而在于它把“旧建筑应该怎样活下去”变成了一件可被亲身体验的事。外墙的陶砖、内部的切口、开放的工作室都在说明：设计并非总要发明一件全新的物体。有时更艰难也更有意义的工作，是接住已有的历史，在不抹去冲突的前提下，为它重新安排光线、用途与公众。`,
+The smaller stars do not share an arbitrary common angle: one point of each faces the centre of the large star. The flag’s 3:2 proportions and construction grid turn a description into repeatable coordinates. A shifted star, changed angle or distorted rectangle alters a familiar whole.
 
-    dateConnection_en: `On September 27, 2008, New York’s Museum of Arts and Design (MAD) opened its new home at 2 Columbus Circle to the public with free admission. The redesign by Brad Cloepfil’s Allied Works transformed a long-contested 1964 building into a museum for materials, craft, and contemporary making.`,
-    designerBio_en: `Brad Cloepfil is the American architect and founder of Allied Works. His buildings often begin with an existing site’s structure, light, and urban relationships rather than treating a museum as an isolated sculpture. MAD was an unusually charged commission: Edward Durell Stone’s 1964 Huntington Hartford building had become a flashpoint in debates about preserving contested Modernism.
-
-Commissioned in 2002, Allied Works had to retain the existing mass while creating galleries, education spaces, public artist studios, and a civic connection among Columbus Circle, Central Park, and Midtown. Cloepfil treated the project as architectural editing rather than cosmetic renovation.`,
-    story_en: `At first glance, the facade can look like a clean pale-blue box. Up close, it is made from roughly 28,000 textured, glazed terracotta tiles. Rather than imitate the former white marble, the tiles use repetition, texture, and light to make the building’s mass feel more responsive to the city. **It is an architectural textile: not one spectacular gesture, but a surface continually activated by light.**
-
-The redesign was more than a new skin. Cloepfil cut vertical and horizontal openings into the existing structure, pulling daylight and views of the city deep inside. With roughly triple its previous space, MAD could establish dedicated collection galleries, open artist studios, education programs, and a contemporary jewelry center. The space argues that craft should not only be viewed in vitrines; it can be seen in the act of being made.
-
-The project also carried a real preservation cost. Critics opposed removing Stone’s iconic facade; supporters argued that the shuttered building had been returned to the city. **Its significance lies in refusing the false choice between freezing a building unchanged and replacing it entirely.** MAD retains the old building’s scale while radically changing how it is used, seen, and debated.
-
-This page uses a vertical Wikimedia Commons architecture photograph that clearly shows MAD’s textured facade, overall mass, and urban setting. It is an exterior view of the building itself—not an exhibition, visitor snapshot, or mood image—and precisely matches the title, story, and architecture category.`,
-    legacy_en: `• Made a contested Modernist building a key case study in whether preservation must mean leaving everything unchanged
-• Used textured glazed terracotta to show how a facade can carry scale, light, and urban identity
-• Combined galleries, collection displays, education, and visible studios to expand a design museum’s public role
-• Reworked an existing envelope with daylight cuts and city views, reconnecting museum and street
-• Brought architectural reuse out of technical discourse and into a wider civic conversation`,
-    significance_en: `MAD matters not because it gave New York a prettier facade, but because it makes the question of how an old building can live again physically experienceable. Its tiles, interior cuts, and public studios argue that design does not always mean inventing a new object. Sometimes its harder, more meaningful work is to receive an existing history and rearrange its light, use, and public life without pretending the conflict was never there.`,
+The official digital standard extends that consistency to screens. The file is shown complete, without cropping, recolouring or extracting decorative fragments. Design analysis can stay close to the arrangement of five stars, a rectangle and two principal colours, while keeping historical and political interpretation distinct from visual construction.
+Image: Zeng Liansong (original design); National People’s Congress website (standard file); [Public-domain basis; flag-use rules apply](https://commons.wikimedia.org/wiki/File:Flag_of_the_People%27s_Republic_of_China.svg), [NPC website](http://www.npc.gov.cn/npc/c191/gqgggh/202101/t20210101_309577.html). Original design by Zeng Liansong; official online standard published by the NPC website. National-flag use restrictions remain applicable. Original and display copies unchanged.`,
+    legacy_en: `• Establishes hierarchy through a controlled difference in scale.
+• Uses orientation to express relationships among elements.
+• Preserves concentrated recognition through extensive red space.
+• Makes reproduction checkable through proportions and a construction standard.
+• Extends consistency into digital use without treating the emblem as arbitrary decoration.`,
+    significance_en: `Few elements require careful decisions about position, size and direction. Consistent recognition depends on their accurate repetition. The official file makes those relationships inspectable. Copyright status and the legal rules governing use of a national flag remain separate matters; one does not cancel the other.`,
   },
 
 
   {
     id: '399',
     date: '2026-09-28',
-    imageUrl: '/the-daily-object/images/bonnie-cashin-carry-for-coach.jpg',
-    fullImageUrl: '/the-daily-object/images/full/bonnie-cashin-carry-for-coach.jpg',
-    title: 'Cashin Carry for Coach',
-    title_en: 'Cashin Carry for Coach',
-    subtitle: 'Bonnie Cashin, 1962',
-    subtitle_en: 'Bonnie Cashin, 1962',
-    category: 'fashion' as const,
-    designer: '邦妮·卡欣',
-    year: '1962',
-    tags: ['定义美式运动装', '把五金变成语言', '重写手袋实用性'],
-    tags_en: ['Defined American Sportswear', 'Made Hardware a Language', 'Redefined Useful Handbags'],
+    imageUrl: '/the-daily-object/images/cray-one-epfl.jpg',
+    fullImageUrl: '/the-daily-object/images/full/cray-one-epfl.jpg',
+    title: 'Cray-1：C形机柜与环形座椅',
+    title_en: 'Cray-1: The C-Shaped Cabinet',
+    subtitle: 'Seymour Cray与Cray Research团队，1976',
+    subtitle_en: 'Seymour Cray and Cray Research, 1976',
+    category: 'industrial' as const,
+    designer: 'Seymour Cray与Cray Research团队',
+    year: '1976',
+    tags: ["让计算显出形体","把线长变成曲线","底座容纳维护"],
+    tags_en: ["Computing Takes Shape","Cable Length Becomes a Curve","A Base Built for Service"],
+    dateConnection: '一九二五年九月二十八日，西摩·克雷出生。今天借设计者生日看一九七六年的 Cray-1，日期不是这台机器的交付日。配图为二〇一一年在洛桑联邦理工学院保存的实物照片，呈现机柜和底座的关系；它是一台真实机器，并非三维效果图。',
+    designerBio: `克雷与 Cray Research 团队面对的是计算速度、连接距离和散热相互牵制的问题。机器做得越复杂，内部信号越不能无限绕路；形体不只由房间大小决定，也受到电路之间距离的约束。
 
-    dateConnection: `1907年9月28日，邦妮·卡欣（Bonnie Cashin）出生于加州弗雷斯诺。她后来为 Coach 设计的 Cashin Carry，把一只结实、可天天使用的皮革手袋，变成美国现代运动装精神最清楚的一种缩影。`,
-    designerBio: `邦妮·卡欣（1907—2000）是20世纪美国时装设计最有影响力的名字之一。她从舞台和电影服装起步，二战期间为女性军人及航空公司设计制服，之后在成衣领域建立起一种与巴黎高级时装不同的价值：衣服不必像仪式用品那样被供起来，它可以移动、分层、收纳，也可以陪人穿过日常生活。
+团队把设备组织成带开口的环状机柜，基座容纳电源与相关设施，上方软垫又形成可坐的边缘。这种近似家具的样子并非给普通办公电脑放大一个外壳，而是从大型计算设备自身的条件长出来。`,
+    story: `第一眼看到 Cray-1，很容易以为它是一圈座椅围着某种装置。靠近才发现，竖向机柜本身围成字母 C 的形状，底座和软垫沿着同一弧线延续。**内部连接的距离，被转译成了可以从外面看懂的曲线。** 机柜之间更紧凑的关系有助于缩短信号路径，同时保留开口让人进入机器组织出的空间。
 
-“运动装”在她手里并不等于运动服，而是一整套关于自由的设计方法。她偏爱毛呢、皮革、针织和结实五金；她让口袋、拉链、按扣和可拆卸部件显露在外，不把功能藏成羞怯的内衬。1950年，她因层搭服装获得 Neiman Marcus 奖。1961年至1974年间，她作为 Coach 的首席设计师，把这种思路压缩进一系列皮革配饰，也为这个纽约皮具品牌留下至今仍可辨认的轮廓与金属语言。`,
-    story: `1962年的 Cashin Carry 是一只看上去几乎过于朴素的袋子：深棕色皮革、宽而直接的提带、没有多余装饰的袋身。但它的比例并不僵硬。上宽下略收的轮廓像一只可以随手拎起的工具袋，皮革在使用中会变软、留下折痕，于是物件不是在出厂那一刻完成，而是在主人的手里慢慢变得更有表情。
+紧凑也带来热。高速电子部件、电源与冷却必须共同安排，不能只把计算元件塞得更密。底座的体量让原本容易被忽略的辅助系统获得位置，座垫则使这部分体积形成可接近的边界。它看似轻松的家具气质，背后是一整套严肃的设备布置。
 
-**卡欣最重要的动作，是让五金从“配件”变成设计语言。** 她为 Coach 建立的一整套金属扣件语言，来自邮差包、零钱包等工作与日常用品的启发；它们让开合动作获得清晰、利落的视觉重心。眼前这只 Cashin Carry 的弧形 kiss-lock 口金并不伪装成珠宝，而是把“怎样打开、怎样取用”直接画在物件表面。金属于是成为一个品牌理解耐用、轻松和城市生活的符号。
+照片中部分机柜打开，内部线路和外部表皮同时可见。黑色背景让 C 形轮廓清楚，却没有把实物伪装成封闭的纯雕塑。这样的观察角度很有用：它让我们看到性能约束怎样形成空间，也看到工作人员如何接近设备。这里讨论机柜、维护和身体尺度，不用运算纪录替代对这件工业产品的理解。
+图片：Rama；[CC BY-SA 2.0 France](https://creativecommons.org/licenses/by-sa/2.0/fr/)，来源：[维基共享资源](https://commons.wikimedia.org/wiki/File:Cray_1_IMG_9126.jpg)。洛桑联邦理工学院保存的实物，部分机柜打开以显示构造；摄影许可与产品权利分开，展示版从原图缩放压缩，完整保留机柜和基座。`,
+    legacy: `• 把信号连接距离纳入整体布局，使电子系统的要求直接参与外部形态。
+• 通过开放的环状结构组织设备，避免把大型计算机理解为任意排列的箱体。
+• 给电源与冷却等辅助设施明确位置，让系统完整性成为外形的一部分。
+• 以软垫基座带入身体尺度，使巨大设备拥有一种出人意料的可接近感。
+• 留下可以辨认的计算产品形象，提醒设计者性能与视觉身份能够来自同一约束。`,
+    significance: `Cray-1 的好看并不需要从技术成就之外另找一层装饰。线长、热量、设备体积和人的接近方式，已经足以产生鲜明轮廓。它也让我们重新看待所谓后台：电源、冷却和检修入口往往被排除在产品照片的主角之外，在这里却共同决定了对象是什么样子。机器因此拥有清楚的身份，而这种身份仍然可以追问其内部理由。`,
+    dateConnection_en: `Seymour Cray was born on 28 September 1925. His birthday leads to the 1976 Cray-1, not to this machine’s delivery anniversary. The photograph records a real machine preserved at EPFL in 2011; it is not a rendering.`,
+    designerBio_en: `Cray and the Cray Research team had to negotiate processing speed, connection length and heat. Growing complexity could not be accommodated by indefinitely lengthening signal paths.
 
-Cashin Carry 也拒绝当时女包常见的精致拘谨。它不像晚宴包那样要求主人小心捧着，也不依靠夸张徽标来建立身份。它的皮革、空间与提带都在说同一句话：把需要的东西放进去，走出去。**这正是卡欣对美国时装的贡献：她没有把功能当成美的让步，而是证明了实用本身可以有节奏、触感和姿态。**
+The open ring of cabinets and the equipment-filled base make those constraints visible. Cushions give the base a seat-like edge. The form grew from a large computer’s requirements rather than from enlarging a desktop enclosure.`,
+    story_en: `At first it can look like seating around a mysterious installation. The upright cabinets form a C, and the upholstered base follows that curve. **Connection distance becomes a shape visible from outside.** Bringing sections together shortened paths while the opening preserved access to the space they enclosed.
 
-本页采用 Wikimedia Commons 收录的 1962 年 Cashin Carry for Coach 馆藏级产品摄影。画面完整呈现该手袋本体、皮革袋身、提带与比例，是作品本身的清晰原图，不是游客照、展览现场或泛化的 Coach 广告；与标题、故事及 fashion 分类严格一致。`,
-    legacy: `• 以口袋、五金和可移动结构定义了美国运动装的功能美学
-• 以 turnlock、kiss-lock 等可见五金，建立延续数十年的 Coach 品牌语言
-• 让手袋从需被小心维护的配饰，变成能够参与日常移动的工具
-• 用厚实皮革与简洁轮廓建立“越使用越有价值”的耐用观
-• 证明时装设计可以从身体、动作与收纳需求出发，而不牺牲形式感`,
-    significance: `Cashin Carry 的厉害，不在于它用一个新奇的造型抢走注意力，而在于它把“怎样被使用”处理得像一种风格。卡欣让皮革会老、五金会响、袋子会随着主人行动；这些原本被视作琐碎的细节，合在一起便成了现代生活的设计肖像。真正耐看的配饰，并不要求人迁就它，而是让人更自在地成为自己。`,
+Density also creates heat. Electronic components, power and cooling had to be arranged together. The base gives supporting equipment room, while its padded upper surface establishes an approachable boundary. The furniture-like appearance rests on a demanding equipment layout.
 
-    dateConnection_en: `Bonnie Cashin was born in Fresno, California, on September 28, 1907. Her Cashin Carry for Coach turned a tough, everyday leather bag into one of the clearest expressions of modern American sportswear.`,
-    designerBio_en: `Bonnie Cashin (1907–2000) was one of the most consequential American fashion designers of the twentieth century. After beginning in theatre and film costume, she designed uniforms for women in the military and for airlines during World War II, then developed a philosophy of ready-to-wear unlike Paris couture: clothes could move, layer, carry things, and take part in ordinary life.
-
-For Cashin, “sportswear” was not athletic clothing but a language of freedom. She celebrated wool, leather, knitwear, pockets, zippers, and visible hardware. A Neiman Marcus Award in 1950 recognised her influential approach to layering. As Coach’s lead designer from 1961 to 1974, she condensed those ideas into leather accessories and gave the New York brand a vocabulary it still recognises.`,
-    story_en: `The 1962 Cashin Carry looks almost radically plain: dark leather, a direct handle, and a bag body without unnecessary ornament. Yet it is not stiff. Its generous, tool-bag-like outline is made to be lifted without ceremony, and the leather is allowed to soften and crease with use. The object is not finished at the factory; it acquires expression in its owner’s hands.
-
-**Cashin’s key move was to make hardware a design language rather than a finishing detail.** Her wider language of Coach hardware drew from working and everyday bags, giving acts of opening and carrying a crisp visual centre. The arched kiss-lock frame on this Cashin Carry is not jewellery added to signal luxury; it makes the act of use visible. This approach to visible hardware became a compact emblem of durability, ease, and urban life.
-
-Cashin Carry also rejected the preciousness of many contemporary handbags. It did not ask to be cradled like an evening bag, nor did it need an oversized logo to create identity. Its leather, capacity, and handles make a simple proposition: put what you need inside and leave. **Cashin showed that function is not a concession to beauty; it can have rhythm, tactility, and poise of its own.**
-
-This page uses a Wikimedia Commons collection-quality product photograph of the 1962 Cashin Carry for Coach. It clearly presents the bag itself—its leather body, handles, and proportions—not a visitor photograph, exhibition view, or generic Coach campaign. It precisely matches the title, story, and fashion category.`,
-    legacy_en: `• Defined a functional American-sportswear aesthetic through pockets, hardware, and mobile construction
-• Used visible turnlocks and kiss-locks to establish a lasting Coach hardware language
-• Recast the handbag as a tool for daily movement rather than a delicate accessory
-• Made sturdy leather and simple form an argument for objects that improve through use
-• Showed that fashion can begin with the body’s movement and carrying needs without losing form`,
-    significance_en: `Cashin Carry matters not because it shouts with a novel shape, but because it turns use into style. Cashin allowed leather to age, hardware to click, and a bag to move with its owner. Details that can seem mundane become a portrait of modern life. The best accessories do not demand that people adapt to them; they make it easier to be oneself.`,
+Opened sections in the photograph expose circuitry alongside the exterior. The dark background clarifies the silhouette without turning the machine into an abstract sculpture. It shows how performance constraints organize space and how a person can approach the equipment. The design story concerns enclosure, service and scale, not a list of computing records.
+Image: Rama; [CC BY-SA 2.0 France](https://creativecommons.org/licenses/by-sa/2.0/fr/), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cray_1_IMG_9126.jpg). Preserved EPFL machine with opened cabinets; product rights are separate from photography. Display resized and compressed from the original; no additional crop.`,
+    legacy_en: `• Lets signal-path requirements participate in overall form.
+• Organizes cabinets through an accessible open ring.
+• Gives power and cooling a visible place in the complete system.
+• Introduces bodily scale through the upholstered base.
+• Establishes an identity that can be traced to functional constraints.`,
+    significance_en: `Cray-1 needs no separate decorative story. Connections, heat, volume and access already produce a memorable silhouette. Equipment normally left out of product portraits helps determine the whole object here. Its identity remains open to explanation through the system inside.`,
   },
   {
     id: '400',
@@ -12022,111 +11102,97 @@ This page uses an official BIG project photograph of the 8 House courtyard. Its 
   {
     id: '404',
     date: '2026-10-03',
-    imageUrl: '/the-daily-object/images/ming-cho-lee-stage-maquette.jpg',
-    fullImageUrl: '/the-daily-object/images/full/ming-cho-lee-stage-maquette.jpg',
-    title: 'Ming Cho Lee 舞台设计模型',
-    title_en: 'Ming Cho Lee Stage Design Maquette',
-    subtitle: 'Ming Cho Lee, 1960s–2000s',
-    subtitle_en: 'Ming Cho Lee, 1960s–2000s',
-    category: 'film' as const,
-    designer: '李名觉（Ming Cho Lee）',
-    year: '1960s–2000s',
-    tags: ['重塑美国舞台空间', '让模型成为剧场语言', '培育几代舞台设计师'],
-    tags_en: ['Reshaped American Stage Space', 'Made Maquettes a Theatre Language', 'Mentored Generations of Designers'],
+    imageUrl: '/the-daily-object/images/mclaren-p1-2015.jpg',
+    fullImageUrl: '/the-daily-object/images/full/mclaren-p1-2015.jpg',
+    title: '迈凯伦 P1',
+    title_en: 'McLaren P1',
+    subtitle: 'Frank Stephenson领导的McLaren设计团队，2013',
+    subtitle_en: 'Frank Stephenson and McLaren design team, 2013',
+    category: 'industrial' as const,
+    designer: 'Frank Stephenson领导的McLaren设计团队',
+    year: '2013',
+    tags: ["以空气塑造车身","负形组织力量","混动改变布局"],
+    tags_en: ["Air Shapes the Body","Power Through Negative Space","Hybrid Packaging"],
+    dateConnection: '一九五九年十月三日，汽车设计师弗兰克·斯蒂芬森出生。今天以他的生日回看迈凯伦 P1 的设计，车型于二〇一三年投入生产，配图摄于二〇一五年的蒙特雷汽车周。照片中的黑色量产车打开车门，并非概念车发布现场，也不是赛道专用的 P1 GTR。',
+    designerBio: `斯蒂芬森领导迈凯伦设计团队时，需要把高性能汽车的机械需求组织为可辨的整体。P1 的作者包含造型、空气动力、结构和动力系统团队，设计师的工作并不止于在工程完成后画一层漂亮外皮。
 
-    dateConnection: `1930 年 10 月 3 日，李名觉出生于上海。这个从中国水墨、现代雕塑与欧洲战后视觉语言中吸收养分的舞台设计师，后来用一个个可以被走进、被攀爬、被灯光切开的空间，改变了美国剧场如何想象“布景”。`,
-    designerBio: `李名觉（Ming Cho Lee，1930–2020）出生于上海，1949 年赴美求学，先后在 Occidental College 与 UCLA 接受训练，之后在百老汇大师 Jo Mielziner 身边工作。他没有把舞台理解成画框中的背景，而是把它当成演员、灯光、声音与观众共同进入的立体结构；抽象、建筑感与行动路线，成了他的基本词汇。
+这款车把混合动力系统放进紧凑的双座超跑布局，冷却、进排气和车身表面必须协同。今天选择它，是因为这些关系可以在实体形态中找到线索，不必用品牌声望、售价或最高速度来代替设计评价。`,
+    story: `P1 车身最有意思的部分，往往是看起来被挖掉的地方。深色开口与隆起的轮拱互相切入，驾驶舱像一个紧密包裹人的核心，外围表面则顺着气流和设备需求展开。**车的形象由实体与空隙一起组成。** 如果只描一条外轮廓，很容易漏掉这些负形如何改变体量感。
 
-从 1960 年代起，他为戏剧、歌剧与舞蹈创作了数百个舞台设计，也长期任教于耶鲁戏剧学院，担任设计系共同主任。2002 年，他获美国国家艺术奖章；2013 年获 Tony 终身成就奖。很多美国剧场设计师都把他称作老师：他的影响不只在一件舞台装置，而在于他把“空间也能推动剧情”变成了整整几代人的共同常识。`,
-    story: `这件舞台设计模型不是一幅用来说明布景的缩略图，而是一座小型、可推演的剧场。黑色背景把周围世界拿走，只留下不规则的岩石质感、细密的竖杆、深处的开口与脚下的平台。它没有用一面完整墙去交代地点，也没有把故事锁进写实的房间；**空间被拆成悬置的碎片、空隙、层次和方向，让戏在演员踏上去之前就有了压力。**
+空气动力要求并不自动产生唯一的漂亮形状。团队仍须决定曲面怎样收束、开口怎样连接、车灯如何进入前脸，以及视线经过车辆时在哪里停顿。照片里打开的车门使这种关系更清楚：门同时属于车侧轮廓和进入驾驶舱的动作，开启之后，原本连续的表面会重新分解为空间。
 
-李名觉最重要的贡献，是让美国舞台从“平面布景”转向“可行动的环境”。他常以模型测试高度、遮挡、视线和人物的路线：演员会在哪里停住，灯光从缝隙穿过时会怎样切开身体，观众是否能同时感到危险、距离与欲望。模型因此不是制作流程里会被丢掉的草稿，而是设计思考真正发生的地方。**每一根杆、每一块悬置的表面，都在决定戏如何呼吸。**
+混动技术和主动空气动力装置让外形背后有更多工作状态。静态照片能说明比例、进气开口与车门关系，却不能独自证明下压力或驾驶表现。二〇一五年的实车影像把这一局限保留下来：我们可以认真看清所见，也应把看不见的工程性能交给相应资料。这样的区分，让形式分析不用依附夸张的速度神话。
+图片：Axion23；Tony Patt裁切；[CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)，来源：[维基共享资源](https://commons.wikimedia.org/wiki/File:McLaren_P1.jpg)。Axion23 原摄影，Tony Patt 源站裁切版；二〇一五年量产车影像，非概念车发布现场；展示版从该原文件缩放压缩，未另裁切。`,
+    legacy: `• 以负形和开口组织复杂车身，让空气与设备需求成为可见的造型线索。
+• 将紧凑驾驶舱和外围机械体量区分开，使高性能汽车保持明确的视觉重心。
+• 把混动系统纳入产品布局，动力组合的变化也推动冷却与结构协调。
+• 让车门的开启动作参与整体形象，车辆设计不止存在于关闭时的姿态。
+• 提供一个可检验的观看方法：区分照片里的形态证据与需要测试的性能主张。`,
+    significance: `P1 的设计价值可以从空隙开始读。它用曲面围出风路、设备和人的位置，让一辆复杂机器在外部仍有清楚的秩序。欣赏这种形式，不必先同意超跑的消费文化，也不必把强烈视觉等同于日常适用。具体对象值得留下，是因为它把极端条件下的取舍做得可见，让我们知道某条曲线为什么会出现在那里。`,
+    dateConnection_en: `Frank Stephenson was born on 3 October 1959. His birthday leads to the McLaren P1, which entered production in 2013. This photograph shows a black production car with its doors open at Monterey Car Week in 2015, not a concept unveiling or the track-only P1 GTR.`,
+    designerBio_en: `Stephenson led McLaren’s design team in coordinating a high-performance car’s demands. Styling, aerodynamics, structure and powertrain all contributed; appearance was not a final skin applied to completed engineering.
 
-这种方法在 1960、70 年代显得尤其大胆。当商业舞台仍常依赖具象内景与绘制幕布时，李名觉把雕塑、建筑和拼贴带进剧场；舞台不再假装是一栋房子，而成为一台制造关系的机器。它可以压低人物、把人物隔开，也可以让一次上升、一段绕行或一道光，变成叙事的一部分。后来他为纽约莎士比亚戏剧节、纽约市歌剧院和大都会歌剧院完成的作品，都不断证明：观众记住的未必是一件家具，而是身体突然意识到空间正在改变自己时的那一刻。
+The hybrid system occupied a compact two-seat package. Cooling, airflow and body surfaces had to work together. Those relationships offer a design story without relying on price, brand prestige or top-speed claims.`,
+    story_en: `The most revealing parts of the P1 can be the apparent absences. Dark openings cut into raised wheel arches, while the cabin forms a closely wrapped core. **Solid surfaces and negative spaces establish its identity together.** A simple outline misses much of that organization.
 
-这也是为什么他在教学中如此重要。他不是把学生训练成复制某种“李名觉风格”的人，而是逼他们先问：这部戏需要怎样的空间逻辑？什么应该留白？什么必须被看见？**好的舞台设计不是替演员抢戏，而是让演员与观众拥有一条比台词更早抵达的情感路径。**
+Aerodynamics does not dictate one inevitable attractive shape. Designers still decide how a surface ends, where openings connect and how lamps enter the face. The raised doors make another relationship visible: a panel belongs both to the closed silhouette and to the act of entering the cabin. Opening it turns a surface back into space.
 
-本页采用纽约美国华人博物馆（MOCA）“Stage Design by Ming Cho Lee”回顾展所展示的原始舞台设计模型图。画面直接呈现模型的结构、材料、悬置关系与舞台开口，不是设计师肖像、游客照或泛化剧场氛围图；与标题、故事及 film（电影／舞台设计）分类严格对应。`,
-    legacy: `• 将抽象雕塑、建筑结构与演员动线融合为美国舞台设计的现代语法
-• 让立体模型从制作辅助，成为推演戏剧节奏与观看关系的核心工具
-• 用层次、空隙与垂直结构取代单一写实背景，扩展舞台叙事能力
-• 通过耶鲁戏剧学院长期教学，塑造数代舞台、灯光与服装设计师
-• 证明舞台空间不是装饰，而是能与表演共同推进剧情的叙事角色`,
-    significance: `李名觉留下的不是一套可复制的造型，而是一种更锋利的空间意识：舞台上每一处空白都不是空的，每一次遮挡都在说话。今天回看这些模型，仍能感到它们的力量——它们用极少的实体，预先容纳了演员的身体、观众的目光，以及一场戏尚未发生的全部可能。`,
-
-    dateConnection_en: `Ming Cho Lee was born in Shanghai on October 3, 1930. Drawing on Chinese ink painting, modern sculpture, and postwar European visual language, he changed how American theatre imagined scenery: as space to enter, climb, split with light, and act within.`,
-    designerBio_en: `Ming Cho Lee (1930–2020) was born in Shanghai and moved to the United States in 1949. After studies at Occidental College and UCLA, he worked with Broadway master Jo Mielziner. Lee treated the stage not as a framed backdrop but as a three-dimensional structure shared by performers, light, sound, and audience.
-
-From the 1960s onward, he designed hundreds of productions across theatre, opera, and dance, while teaching for decades at the Yale School of Drama. He received the National Medal of Arts in 2002 and a Tony Award for Lifetime Achievement in 2013. His influence is not only in individual sets, but in making the idea that space can move drama forward common sense for generations of theatre-makers.`,
-    story_en: `This maquette is not a miniature illustration of scenery. It is a small theatre in which a performance can be tested. Against blackness, rough rock-like planes, slender verticals, openings, and platforms replace a complete wall or a literal room. **Space becomes suspended fragments, gaps, layers, and directions—creating pressure before an actor enters.**
-
-Lee’s decisive contribution was moving American scenography from painted background toward inhabitable environment. He used models to test height, occlusion, sightlines, and movement: where a performer stops, how light cuts through a gap, whether an audience feels distance or danger. The maquette was not disposable preparation; it was where design thinking happened. **Every rod and every suspended plane helps decide how a play breathes.**
-
-In the 1960s and 70s, this was a radical alternative to naturalistic interiors and painted flats. Lee brought sculpture, architecture, and collage into theatre. A stage no longer pretended to be a room; it became a machine for relationships. It could diminish a body, separate two bodies, or turn an ascent, detour, or beam of light into narrative.
-
-That is why his teaching mattered so much. Rather than reproduce a “Ming Cho Lee style,” he made students ask what spatial logic a play requires, what must remain blank, and what must be seen. **Great stage design does not compete with performers; it gives performers and audiences an emotional route that arrives before dialogue.**
-
-This page uses an original stage-design maquette image presented in the Museum of Chinese in America’s Stage Design by Ming Cho Lee retrospective. It directly shows the model’s structure, materials, suspended relationships, and stage opening—not a portrait, visitor snapshot, or generic theatre atmosphere—and precisely matches the title, story, and film/theatre-design category.`,
-    legacy_en: `• Merged abstract sculpture, architectural structure, and performer movement into a modern grammar for American stage design
-• Made the physical maquette a core tool for testing dramatic rhythm and viewing relationships
-• Replaced single naturalistic backdrops with layers, gaps, and vertical structures that expand theatrical narration
-• Shaped generations of scenic, lighting, and costume designers through long-term teaching at Yale
-• Demonstrated that stage space is not decoration but a narrative actor that advances a performance`,
-    significance_en: `Lee did not leave a style to copy. He left a sharper spatial awareness: no blank space onstage is empty, and every obstruction speaks. These models still carry that force. With very little material, they already contain an actor’s body, an audience’s gaze, and all the possibility of a performance yet to happen.`,
+Hybrid power and active aerodynamic devices introduce operating states a static image cannot demonstrate. The photograph supports an account of proportions, intakes and access, not an independent claim about downforce or handling. Keeping that boundary clear gives form analysis something firmer than a performance myth.
+Image: Axion23; source crop by Tony Patt; [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:McLaren_P1.jpg). Axion23 photograph, source crop by Tony Patt; 2015 production car, not a concept unveiling. Display resized and compressed from the original; no additional crop.`,
+    legacy_en: `• Makes airflow and equipment demands legible through openings.
+• Distinguishes the cabin from surrounding mechanical volumes.
+• Integrates hybrid packaging with cooling and structure.
+• Includes door movement in the car’s visual organization.
+• Separates visible evidence from performance requiring measurement.`,
+    significance_en: `The P1 can be read through the spaces it encloses for air, machinery and people. Appreciating that organization need not endorse every aspect of supercar culture or confuse visual impact with everyday suitability. Its value lies in making decisions under extreme constraints visible.`,
   },
 
   {
     id: '405',
     date: '2026-10-04',
-    imageUrl: '/the-daily-object/images/iphone-4s.jpg',
-    fullImageUrl: '/the-daily-object/images/full/iphone-4s.png',
-    title: 'iPhone 4S',
-    title_en: 'iPhone 4S',
-    subtitle: 'Apple 工业设计团队，2011',
-    subtitle_en: 'Apple Industrial Design Team, 2011',
-    category: 'software' as const,
-    designer: 'Apple 工业设计团队',
-    year: '2011',
-    tags: ['让语音成为主界面', '定义手机摄影跃迁', '开启云端设备协同'],
-    tags_en: ['Made Voice a Main Interface', 'Advanced Mobile Photography', 'Started Cloud Device Sync'],
-    dateConnection: `2011 年 10 月 4 日，Apple 发布 iPhone 4S、iOS 5 与 iCloud。外观几乎延续 iPhone 4，但 Siri 首次被放到普通用户手中：手机从等待触摸的玻璃界面，开始尝试理解一句自然语言。`,
-    designerBio: `iPhone 4S 出自 Apple 工业设计、软件与工程团队的协作，而非一位单独署名的作者。当时由 Jonathan Ive 领导的工业设计团队，已经以 iPhone 4 的不锈钢边框、双面玻璃与紧凑比例建立了一种近乎建筑化的手机语言；4S 选择保留这副外壳，把变化放进用户看不见、却每天会遇到的相机、芯片、天线与系统里。
+    imageUrl: '/the-daily-object/images/statue-liberty-front.jpg',
+    fullImageUrl: '/the-daily-object/images/full/statue-liberty-front.jpg',
+    title: '自由女神像',
+    title_en: 'Statue of Liberty',
+    subtitle: 'Frédéric Auguste Bartholdi；结构由Gustave Eiffel团队等参与，1886',
+    subtitle_en: 'Frédéric Auguste Bartholdi; Gustave Eiffel and team, 1886',
+    category: 'art' as const,
+    designer: 'Frédéric Auguste Bartholdi；结构由Gustave Eiffel团队等参与',
+    year: '1886',
+    tags: ["让姿态成为地标","薄铜与骨架协作","远望也能读懂"],
+    tags_en: ["A Gesture Becomes a Landmark","Copper Skin and Iron Frame","Legibility at a Distance"],
+    dateConnection: '一九〇四年十月四日，雕塑家弗雷德里克·奥古斯特·巴托尔迪在巴黎去世。今天以作者逝世纪念回看自由女神像，雕像于一八八六年落成，十月四日并非落成周年。配图是纽约原作的现代正面照片，火炬、人物与上层基座可见，不包含整座岛屿。',
+    designerBio: `巴托尔迪负责造型构想，古斯塔夫·埃菲尔及其团队参与内部结构，早期方案还经历了其他工程师的工作。如此巨大的公共雕塑，需要把可读的姿态转成能够承受风与自身重量的实体，作者名单因此不能只剩一位英雄。
 
-这正是 Apple 当时最有影响力的产品方法：硬件并不只是承载软件的盒子，软件也不只是屏幕里的功能清单。按钮、麦克风、相机、通知、同步和语言被视为同一件产品的连续体验。4S 是这个方法的一个分水岭：它看似是一次迭代，却把“对着设备说话”变成了大众可以立刻尝试的交互动作。`,
-    story: `iPhone 4S 的表面几乎没有制造一场视觉革命。3.5 英寸 Retina 屏幕、黑白玻璃与不锈钢天线框，仍然延续 iPhone 4 的克制结构；正因为外形稳定，变化才更集中地落在体验本身。A5 双核芯片让系统更快，800 万像素相机与 1080p 视频让手机摄影跨过一个实用门槛，iCloud 则开始把照片、联系人与购买内容从单台设备的记忆，变成跨设备持续存在的服务。
+铜皮负责呈现衣褶、面部与手势，骨架则在内部承担支撑。造型和工程通过连接细节相遇，既要保持形象，又不能忽略材料随环境变化的运动。外部的平静，依靠内部相当复杂的协调。`,
+    story: `远远望去，抬起的火炬先于面部细节进入视线。冠冕扩展头部轮廓，长袍把身体收成稳定的大形，持书板的手又形成另一处重心。**公共造型需要在尚看不清细节时，先让姿态成立。** 它面对的不只是站在脚下的观众，还有从水面、岸边和城市远处望来的人。
 
-**真正改变产品叙事的是 Siri。** 长按 Home 键后，用户不必先找到一个图标、学习一套菜单，再输入关键词；可以直接问“明天深圳会下雨吗？”或说“提醒我六点给妈妈打电话”。它当然不总能听懂，功能也远不完整，但设计意义已经很清楚：自然语言被摆进主界面，而不再是实验室里的演示。
+靠近之后，巨大的表面显出衣褶和铜片组织出的层次。坚实印象并不意味着它是一块实心金属：薄铜外壳与内部支撑分工，使造型得以放大。表皮需要连接，也需要应对风和温度的影响。这种皮肤与骨架的关系，让雕塑成为结构、制造、运输和现场组装共同完成的公共对象。
 
-这种设计并不等于用声音替代触摸。4S 的价值恰恰在于两者的分工：屏幕仍适合浏览、比较和确认；语音则适合在手忙、眼忙或不知道入口在哪时直接表达意图。**界面从一组固定控件，变成了可以在触摸、文字、通知与语言之间切换的多通道系统。** 此后语音助手、车载语音、智能音箱与生成式对话界面的普及，都沿着这条问题继续展开：机器要怎样理解人，而不只是等待人理解机器？
+照片里的绿色来自铜表面长期形成的铜锈，不能当作最初就涂好的颜色。熟悉的形象也在时间中改变。今天它所承载的自由、移民与国家象征，既来自设计中的姿态，也来自后来的公共历史。认真看这件作品，需要分清物体如何制成与社会如何持续赋予它意义，避免把所有后来的理解都写成作者预先完成的计划。
+图片：AskALotl；[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)，来源：[维基共享资源](https://commons.wikimedia.org/wiki/File:Front_view_of_Statue_of_Liberty_(cropped).jpg)。纽约原作现代摄影，含火炬、人物及上层基座；原作与摄影权利分别核对，展示版从原图缩放压缩，未另裁切。`,
+    legacy: `• 以火炬、冠冕和长袍建立远距离轮廓，让巨大尺度上的公共形象保持清楚。
+• 通过铜皮与骨架分工协调重量、表面与支撑，造型依赖工程协作才得以成立。
+• 把制造、运输和组装纳入作品的实现过程，雕塑也有完整的产品系统。
+• 让水面与城市中的多种观看距离参与设计，细节和整体承担不同任务。
+• 留下会被社会不断解释的公共符号，提醒设计意义并不完全由作者控制。`,
+    significance: `自由女神像在这里作为公共造型来读。它用几件极清楚的视觉元素，把复杂意义托在一个可辨的身体上；工程则让这个身体真正站住。年代久远并不自动构成设计价值，值得保留的理由是姿态、结构和公共观看之间仍能互相解释。熟悉也不是停止观察的理由，恰恰可以从那层已经看惯的绿色表面，重新走回它被制造出来的过程。`,
+    dateConnection_en: `Frédéric Auguste Bartholdi died in Paris on 4 October 1904. This is the sculptor’s anniversary, not the dedication of the Statue of Liberty in 1886. The modern photograph shows the New York original, its torch, figure and upper pedestal, rather than the whole island.`,
+    designerBio_en: `Bartholdi developed the sculptural form; Gustave Eiffel and his team contributed the internal structure, following earlier engineering work. A monumental gesture had to become an object able to carry its weight and resist wind.
 
-2011 年的 iPhone 4S 也提醒人们，成熟设计并不总靠重新画一个轮廓来证明自己。它将既有的、已被认出的硬件形态当作稳定容器，把创新投入相机计算、云端协同和自然语言等行为层。今天回看，它的玻璃与钢仍然足够准确地指向那个时代；而 Siri 的出现，则让一块屏幕第一次更明确地拥有了“耳朵”。
+Copper presents the folds and features while the framework supports them. Connections mediate between form, material and movement. A calm silhouette depends on complex collaboration.`,
+    story_en: `The raised torch is legible before the face. The crown broadens the head’s outline, the robe stabilizes the body and the tablet provides another visual weight. **A public monument must establish its gesture before its details can be seen.** Its audience includes people on the water and distant shores as well as visitors below.
 
-本页采用 Wikimedia Commons 的 iPhone 4S 正面无阴影产品图，完整展示黑色玻璃面板、前置镜头、听筒、圆形 Home 键与不锈钢边框；没有人物、展览环境或泛化手机氛围照，和标题、故事与 software 分类精确对应。`,
-    legacy: `• 让自然语言语音助手首次成为主流智能手机的核心功能
-• 将触摸、语音、通知与云同步整合为连续的设备体验
-• 以 800 万像素与 1080p 视频推动手机作为日常创作工具
-• 证明外观延续也能承载交互范式的重大转变
-• 为智能音箱、车载语音与后来的对话式界面建立大众预期`,
-    significance: `iPhone 4S 最值得被记住的，不是它多了一项功能，而是它重新分配了“谁需要适应谁”。过去，人先学习机器的按钮与路径；Siri 虽然笨拙，却提出了反方向的承诺：设备应当努力理解人的表达。这个承诺至今仍未完全兑现，但从那天起，语音不再只是电话的内容，也成为界面的形状。`,
-    dateConnection_en: `On October 4, 2011, Apple introduced iPhone 4S, iOS 5, and iCloud. Its exterior largely retained the iPhone 4, but Siri reached ordinary users for the first time: a glass interface built for touch began trying to understand a sentence spoken in natural language.`,
-    designerBio_en: `iPhone 4S was a collaboration across Apple’s industrial design, software, and engineering teams, rather than the signature of one person. The industrial design group led by Jonathan Ive had already established the iPhone 4’s almost architectural grammar of stainless-steel banding, glass faces, and compact proportion. The 4S kept that shell, placing its changes in the camera, chip, antenna, and system—the parts users encounter every day without always seeing.
+Up close, folds and joined copper sections reveal how the surface is made. Apparent solidity does not mean a solid metal body. A thin skin and internal support divide the work, accommodating wind and temperature. Manufacturing, transport and assembly are part of the monument’s realization.
 
-This was Apple’s influential product method at the time: hardware was not merely a software container, and software was not a list of screen features. Buttons, microphone, camera, alerts, sync, and language formed one continuous experience. The 4S marked a turn in that method: it looked like an iteration, but made speaking to a device a mainstream interaction anyone could try.`,
-    story_en: `iPhone 4S did not stage a visual revolution on its surface. Its 3.5-inch Retina display, black-or-white glass, and stainless-steel antenna band continued the iPhone 4’s restrained structure. That stability concentrated change in experience: the A5 chip sped up the system, the 8-megapixel camera and 1080p video made phone photography more capable, and iCloud began turning photos, contacts, and purchases into a service that persisted across devices.
-
-**Siri changed the product’s story.** By holding the Home button, a person no longer had to locate an icon, learn a menu, and type a keyword before acting. They could ask about tomorrow’s weather or say, “Remind me to call Mum at six.” It was imperfect and incomplete, but its design significance was immediate: natural language had entered the primary interface rather than remaining a laboratory demonstration.
-
-This did not mean voice replaced touch. The 4S mattered because it assigned each a role: screens are better for browsing, comparing, and confirming; voice helps when hands or eyes are occupied, or when the right entry point is unclear. **The interface became a multi-channel system, moving among touch, text, notifications, and speech rather than remaining a fixed set of controls.** Voice assistants, in-car voice systems, smart speakers, and later conversational interfaces all extend the question that began here: how should a machine understand people rather than only require people to understand it?
-
-iPhone 4S also shows that mature design does not always prove itself by redrawing a silhouette. It treated a recognised hardware form as a stable vessel and invested innovation in behavioural layers—computational imaging, cloud continuity, and language. Its glass and steel still locate it precisely in its era; Siri gave that slab of glass a more explicit pair of ears.
-
-This page uses a Wikimedia Commons no-shadow front product image of iPhone 4S. It clearly shows the black glass face, front camera, earpiece, circular Home button, and stainless-steel edge—with no person, exhibition context, or generic phone mood shot—and precisely matches the title, story, and software category.`,
-    legacy_en: `• Put a natural-language voice assistant at the centre of a mainstream smartphone
-• Joined touch, voice, notifications, and cloud sync into one continuous device experience
-• Helped make phone cameras a practical everyday creation tool through 8-megapixel capture and 1080p video
-• Showed that an interaction shift can be major even when an exterior remains familiar
-• Set public expectations for smart speakers, in-car voice, and later conversational interfaces`,
-    significance_en: `iPhone 4S is worth remembering not because it added a feature, but because it redistributed who should adapt to whom. Before it, people learned a machine’s buttons and routes. Siri, however imperfect, made the opposite promise: the device should make an effort to understand human expression. That promise remains unfinished, but from that day on, voice was no longer only what happened inside a phone call—it became a shape an interface could take.`,
+The familiar green developed as copper patinated; it was not its original painted colour. Meaning has changed over time as well. Liberty, immigration and national symbolism arise from both the designed gesture and later public history. They should not all be described as a completed prediction by the sculptor.
+Image: AskALotl; [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Front_view_of_Statue_of_Liberty_(cropped).jpg). Modern photograph of the New York original, including the figure and upper pedestal. Display resized and compressed from the original; no additional crop.`,
+    legacy_en: `• Establishes recognition at a distance through a few strong elements.
+• Coordinates surface and support through copper skin and framework.
+• Integrates manufacture, transport and assembly into realization.
+• Addresses viewers at multiple distances around a harbour.
+• Makes a public symbol available to continuing social interpretation.`,
+    significance_en: `Read as public form, the statue holds complex meanings in an unmistakable body. Engineering makes that body stand. Its continuing design interest lies in the connection between gesture, structure and viewing, rather than age alone. Familiarity is a reason to look more closely at how it was made.`,
   },
 
   {
@@ -12187,57 +11253,49 @@ This page uses Maya Lin’s original winning competition proposal held by the Li
   {
     id: '407',
     date: '2026-10-06',
-    imageUrl: '/the-daily-object/images/paula-scher-shakespeare-in-the-park-2015.jpg',
-    fullImageUrl: '/the-daily-object/images/full/paula-scher-shakespeare-in-the-park-2015.jpg',
-    title: 'Shakespeare in the Park 2015 Campaign',
-    title_en: 'Shakespeare in the Park 2015 Campaign',
-    subtitle: 'Paula Scher，2015',
-    subtitle_en: 'Paula Scher, 2015',
-    category: 'graphic' as const,
-    designer: 'Paula Scher（葆拉·舍尔）',
-    year: '2015',
-    tags: ['重塑公共剧场语言', '让导视成为表演', '定义纽约排版能量'],
-    tags_en: ['Redefined Public Theatre Language', 'Turned Signage into Performance', 'Defined New York Typographic Energy'],
+    imageUrl: '/the-daily-object/images/london-eye-2014.jpg',
+    fullImageUrl: '/the-daily-object/images/full/london-eye-2014.jpg',
+    title: '伦敦眼',
+    title_en: 'London Eye',
+    subtitle: 'Julia Barfield与David Marks／Marks Barfield Architects及工程团队，1999／2000',
+    subtitle_en: 'Julia Barfield and David Marks; Marks Barfield Architects, 1999 / 2000',
+    category: 'architecture' as const,
+    designer: 'Julia Barfield与David Marks／Marks Barfield Architects及工程团队',
+    year: '1999／2000',
+    tags: ["把观看变成旅程","结构打开城市视野","共同设计公共体验"],
+    tags_en: ["Looking Becomes a Journey","Structure Opens the View","A Shared Public Experience"],
+    dateConnection: '二〇一七年十月六日，伦敦眼共同设计者戴维·马克斯去世。今天以他的逝世纪念回看这座观景设施，朱莉娅·巴菲尔德必须同时署名。伦敦眼于一九九九年揭幕、二〇〇〇年向公众开放；照片摄于二〇一四年，不能把今天的日期写成开放周年。',
+    designerBio: `马克斯与巴菲尔德共同经营 Marks Barfield Architects。伦敦眼把建筑、结构和机械运动放在同一件公共设施里，设计团队还需要与工程及制造团队协作，使巨大的轮体、支撑和乘坐舱真正协调运行。
 
-    dateConnection: `1948 年 10 月 6 日，Paula Scher 出生于华盛顿特区。她以 The Public Theater 长达数十年的视觉工作，把高声量、快节奏、属于纽约街头的排版，带进了剧场的海报、门票、导视和城市空间。`,
-    designerBio: `Paula Scher（葆拉·舍尔，1948—）是 Pentagram 纽约合伙人，也是当代平面设计最有辨识度的声音之一。她早年为 CBS Records 与 Atlantic Records 设计唱片封面，随后把唱片设计的直觉，转化成品牌、环境图形与公共文化项目。
+两位建筑师关心的是人怎样重新观看城市。与登上一座固定高楼不同，缓慢旋转的轮体让视点持续改变；轮外的乘坐舱则尽量减少结构对视线的遮挡。形体的识别度由此与一种具体体验相连。`,
+    story: `从河岸看，伦敦眼像一个轻轻立起的大圆，细密辐条把轮缘与中心联系起来，倾斜支撑则把力量带向地面。这张现代实景照片完整收入轮体、外置舱和支撑，使我们能够把看似轻盈的形象与实际受力关系放在一起。**轻盈感来自结构被清楚组织，而不是结构真的消失。**
 
-她从不把字体当作中性的容器。粗重、倾斜、挤压、交叠的字词在她手中具有音量、速度和性格；文字既传递信息，也像演员一样占据舞台。Scher 为 The Public Theater、纽约市公园、MoMA、纽约爱乐等机构建立的作品，被 MoMA、Cooper Hewitt、V&A 等收藏。她证明平面设计能让公共机构说话，也让城市里的陌生人感到被邀请进来。`,
-    story: `Shakespeare in the Park 是纽约夏季最民主的剧场传统之一：在中央公园的 Delacorte Theater，观众领取免费门票，在夜色与树影里观看莎士比亚。2015 年，Paula Scher 为这一季《冬天的故事》和《威尼斯商人》做的，不是一张孤立的海报，而是一套会在排队、入场、问路、看戏时不断开口的视觉系统。
+乘坐舱设置在轮缘外侧，人在缓慢升高时获得不断展开的视野。泰晤士河、桥梁和建筑的关系随高度变化，城市不再只是一连串街道中的局部画面。一次观景被安排成有开始、上升、停留感与返回的时间过程；运动速度及舱的位置，都参与这种空间叙事。
 
-画面中，亮粉色的巨大字母被切分、旋转、交叉；黑色斜体信息像演员从字形间冲出。GATE、TICKETS REQUIRED、SHAKESPEARE IN THE PARK、NO PERFORMANCE TODAY——这些本来只该被快速略过的功能信息，被编排成有节奏、有碰撞的动作。**她没有把导视藏起来，而是让导视本身开始表演。** 当“2 GATES”变成两个人形般的粉色数字，当箭头穿过 RESTROOMS，观众甚至在抵达座位前，就已进入一种夸张、机敏、略带混乱的戏剧状态。
+它的巨大轮廓也进入了城市的日常背景。没有乘坐的人同样会从桥上、列车里或河岸看见它，因此公共设施的影响不限于购票者的体验。这里也有商业运营与共享景观之间的关系，需要持续讨论。图中二〇一四年的伦敦眼能够说明结构与轮廓，不能独自证明内部感受，更不能替所有游客给出一致评价。
+图片：Diego Delso；[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)，来源：[维基共享资源](https://commons.wikimedia.org/wiki/File:Ojo_de_Londres,_Londres,_Inglaterra,_2014-08-07,_DD_028.JPG)。摄影署名 Diego Delso, delso.photo；完整轮体与外置乘坐舱，二〇一四年伦敦实景；摄影许可与永久结构的全景自由分开，展示版从原图缩放压缩。`,
+    legacy: `• 把连续变化的视点设计成一段旅程，让观看城市拥有明确的时间结构。
+• 以外置乘坐舱协调观景和轮体运动，使机械布置直接影响空间体验。
+• 让辐条、轮缘与倾斜支撑共同形成识别，结构逻辑成为城市形象的一部分。
+• 在固定建筑之间引入缓慢运动的地标，使城市天际线具有可感知的变化。
+• 保留两位共同作者与工程团队的贡献，提醒大型公共体验来自多种专业协作。`,
+    significance: `伦敦眼把一个熟悉的游乐设施原型放大并重新组织，赋予城市观看新的节奏。它的价值不仅是圆形轮廓容易记住，还在于轮廓与乘坐方式互相解释。好的公共设计需要兼顾走进去的人和从外面经过的人：一个人在舱内获得视野，许多人在岸边共享形象。两种经验都应该进入对这座设施的评价。`,
+    dateConnection_en: `David Marks, co-designer of the London Eye, died on 6 October 2017. Julia Barfield shares the design credit. The Eye was inaugurated in 1999 and opened to the public in 2000; this photograph dates from 2014, not the opening.`,
+    designerBio_en: `Marks and Barfield’s practice joined architectural thinking to structural and mechanical engineering. The wheel, support and capsules had to operate together through extensive collaboration.
 
-这套设计的力量，来自它同时处理了两件通常彼此矛盾的事：极其明确的信息与极其强烈的个性。免费演出意味着观众并不全是熟悉剧场规则的人；入口、无障碍通道、领票、禁拍都必须一秒读懂。Scher 用高对比的黑、白、荧光粉，极大的词和明确的箭头建立优先级，却拒绝让系统变得温吞。**易读不是把语气拿掉；真正的公共设计，能在清楚之外保留态度。**
+Their proposition concerned a changing view of London. A slowly rotating wheel differs from a fixed tower: the viewpoint continuously moves, while capsules outside the rim reduce obstruction.`,
+    story_en: `From the river, a broad circle appears surprisingly light. Fine spokes connect rim and hub, while inclined supports bring forces to the ground. The complete wheel in this photograph lets appearance and support be read together. **Lightness is an effect of organized structure, not its absence.**
 
-它把莎士比亚从“需要小心对待的经典”拉回纽约当下。剧本仍然来自数百年前，视觉语言却像海报、涂写、演唱会和城市警示牌彼此碰撞。Scher 不用仿古字体向权威致敬，而是用活着的语言告诉人们：这些戏本来就是给广场上的人看的，有欲望、有误会、有笑声，也有大声说出来的冲突。
+Capsules outside the rim carry people through a gradually unfolding view. River, bridges and buildings become relationships rather than isolated street-level fragments. Arrival, ascent and return turn observation into a timed spatial experience. Movement and capsule placement both contribute.
 
-本页采用 Pentagram 档案中该项目的官方原始图像，直接呈现 2015 Shakespeare in the Park 的导视与传播版式，包括粉色字形、黑色斜排信息、箭头和功能标识；它不是剧场游客照、展览照或泛化舞台氛围图，与标题、故事及 graphic 分类完全对应。`,
-    legacy: `• 将海报、导视、票务提示与现场体验统一为同一套戏剧化语言
-• 证明高密度排版可以同时保持城市级可读性与鲜明个性
-• 让免费公共剧场的入口信息也成为文化体验的一部分
-• 用非怀旧的当代视觉语言重新打开莎士比亚的公共性
-• 影响剧场、音乐、艺术机构如何用品牌系统制造参与感`,
-    significance: `Paula Scher 的厉害，不是把文字做得“很酷”，而是知道文字在现实世界里会遇到什么：人群、时间压力、方向、噪音和犹豫。Shakespeare in the Park 2015 把这些摩擦都变成了设计材料。它让人明白，一套真正成熟的视觉系统不该只在屏幕截图里好看；它要能在城市中指路、制造情绪，并把陌生人推向同一个夜晚的舞台。`,
-
-    dateConnection_en: `Paula Scher was born in Washington, D.C., on October 6, 1948. Through decades of work for The Public Theater, she brought loud, fast, street-level New York typography into theatre posters, tickets, signage, and urban space.`,
-    designerBio_en: `Paula Scher (born 1948) is a Pentagram partner in New York and one of contemporary graphic design’s most distinctive voices. After designing album covers for CBS Records and Atlantic Records, she translated the music industry’s need to seize attention at a glance into brands, environmental graphics, and public-cultural projects at a larger scale.
-
-For Scher, type is never neutral. Heavy, slanted, compressed, and overlapping words carry volume, speed, and personality; they communicate, but they also occupy a stage. Her work for The Public Theater, NYC Parks, MoMA, the New York Philharmonic, and many others is held by institutions including MoMA, Cooper Hewitt, and the V&A. She changed a field often mistaken for decoration: graphic design can give public institutions a voice and make strangers in a city feel immediately invited in.`,
-    story_en: `Shakespeare in the Park is one of New York’s most democratic summer rituals. At Central Park’s Delacorte Theater, people queue for free tickets, then watch Shakespeare among night air, trees, and the noise of the city. For the 2015 season of *The Winter’s Tale* and *The Merchant of Venice*, Paula Scher made not an isolated poster but a visual system that kept speaking while people queued, entered, asked directions, and watched.
-
-Huge hot-pink letterforms are cut, rotated, and crossed by black italic information. GATE, TICKETS REQUIRED, SHAKESPEARE IN THE PARK, NO PERFORMANCE TODAY—functional messages normally skimmed in seconds—become actions with rhythm and collision. **Scher does not hide signage; she lets signage perform.** “2 GATES” becomes almost two pink figures; an arrow cuts through RESTROOMS. Before reaching a seat, visitors have entered an exaggerated, quick-witted, slightly unruly theatrical condition.
-
-The system resolves two needs that often conflict: absolute clarity and forceful character. A free performance attracts people who do not all know theatre etiquette, so gates, accessibility, ticket collection, and photography rules must be legible immediately. Scher builds hierarchy with black, white, fluorescent pink, giant words, and explicit arrows, yet refuses blandness. **Legibility does not require removing tone; public design can be clear and still have an attitude.**
-
-It also returns Shakespeare from carefully preserved “classic” to contemporary New York. The texts are centuries old; the visual language collides posters, graffiti, concert graphics, and city warnings. Scher does not honour authority through antique typography. She uses a living language to say that these plays were always for people in a public square: full of desire, mistakes, laughter, and conflict said out loud.
-
-This page uses an official original project image from Pentagram’s archive. It directly shows the 2015 Shakespeare in the Park signage and campaign layouts—pink letterforms, black diagonal messages, arrows, and operational signs—not a theatre visitor photo, exhibition view, or generic stage atmosphere. It exactly matches the title, story, and graphic category.`,
-    legacy_en: `• Unified posters, wayfinding, ticket instructions, and on-site experience in one theatrical language
-• Proved dense typography can retain city-scale legibility and a strong personality at once
-• Made entry information part of the cultural experience of free public theatre
-• Reopened Shakespeare’s public character through a contemporary, non-nostalgic visual language
-• Influenced how theatres, music, and art institutions use systems to create participation`,
-    significance_en: `Scher’s strength is not merely making words look “cool.” It is knowing what words encounter in the real world: crowds, time pressure, directions, noise, and hesitation. Shakespeare in the Park 2015 turns those frictions into design material. A mature visual system should not only look good in a screenshot; it should direct people in a city, create feeling, and move strangers toward a shared stage on one night.`,
+The wheel also belongs to the everyday background of people who never ride it. They see it from bridges, trains and the riverbank. Commercial operation and a shared cityscape therefore coexist. The 2014 exterior image supports an account of form and structure, not a universal judgement about the experience inside.
+Image: Diego Delso, delso.photo; [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ojo_de_Londres,_Londres,_Inglaterra,_2014-08-07,_DD_028.JPG). Credit: Diego Delso, delso.photo. Complete wheel and capsules, photographed in 2014; UK panorama rules and photo licence are recorded separately. Display resized and compressed from the original; no additional crop.`,
+    legacy_en: `• Gives changing viewpoints a deliberate temporal sequence.
+• Connects capsule placement to the quality of viewing.
+• Makes structural organization part of civic recognition.
+• Introduces slow movement into a skyline of fixed buildings.
+• Demonstrates shared authorship across architecture and engineering.`,
+    significance_en: `The Eye reorganizes a familiar wheel into a particular way of seeing a city. Its silhouette and its use explain each other. A public structure should be judged by both people entering it and people passing outside: the view from the capsule and the shared image from the bank are both part of its design.`,
   },
 
   {
@@ -12252,20 +11310,44 @@ This page uses an official original project image from Pentagram’s archive. It
     category: 'industrial' as const,
     designer: 'Ford Motor Company 工程与生产团队',
     year: '1913',
-    tags: ['发明现代大规模生产', '让汽车进入大众生活', '重写工业工作节奏'],
-    tags_en: ['Invented Modern Mass Production', 'Put Cars Into Everyday Life', 'Redefined Industrial Work Rhythms'],
+    tags: ["整合连续化生产","让汽车走向大众","重写工业节奏"],
+    tags_en: ["Integrated Flow Production","Brought Cars to More People","Redefined Industrial Rhythm"],
+    dateConnection: '1913 年 10 月 7 日，福特 Highland Park 工厂让 Model T 底盘首次在连续移动的生产线上完成装配。产品不再由工人围着静止的车架移动；车架被绳索与电机牵引，按固定节拍从一道工位流向下一道。这一天成为现代汽车制造的重要节点。',
+    designerBio: `这套系统来自 Ford Motor Company 的工程、工装与生产管理团队：Henry Ford 设定“为大众造车”的目标，Charles E. Sorensen、William Klann 等人把可互换零件、工序拆分、传送装置和工位布局不断推到可以稳定运行的程度。福特没有凭空发明流水线；肉类加工、面粉厂与罐头厂早已有连续流动的生产方法。突破在于把这些分散的工业经验组织成一整套汽车生产系统。
 
-    dateConnection: `1913 年 10 月 7 日，福特 Highland Park 工厂让 Model T 底盘首次在连续移动的生产线上完成装配。产品不再由工人围着静止的车架移动；车架被绳索与电机牵引，按固定节拍从一道工位流向下一道。这一天改变的并不只是一辆车，而是此后一个世纪里“如何把东西造出来”的默认答案。`,
-    designerBio: `这不是单一设计师的署名作品。它来自 Ford Motor Company 的工程、工装与生产管理团队：Henry Ford 设定“为大众造车”的目标，Charles E. Sorensen、William Klann 等人把可互换零件、工序拆分、传送装置和工位布局不断推到可以稳定运行的程度。福特没有凭空发明流水线；肉类加工、面粉厂与罐头厂早已有连续流动的生产方法。真正的突破，是把这些分散的工业经验组织成一整套汽车生产系统。\n\n从设计史看，这支团队设计的不是一个孤立产品，而是一种关系：零件如何抵达，人如何站位，动作如何重复，信息如何决定节拍，最终产品如何以更低成本抵达更多人手中。它把工业设计从“物的外形”推进到“物如何被系统地制造与分配”。`,
-    story: `Model T 在 1908 年推出时已比许多汽车更可靠、易修且价格较低，但它仍不是大多数家庭能够轻易购买的物件。旧式装配要让一组工人围着一台静止底盘，从头做到尾；技术熟练，却慢，也难以持续降价。1913 年，福特先在飞轮磁电机、发动机和变速箱等环节试验移动工序，随后把最关键的底盘装配接入连续运动的线体。\n\n10 月 7 日的 Highland Park，车架由电机和绳索牵引，以稳定速度经过每位工人。工人不再追着车跑，而是在自己的位置只完成极少数、被精确安排的动作。**设计的对象从汽车本身，扩大成一条可被计算的时间轴：每一个零件、工具、手势和停顿，都必须在正确的时刻出现。** 这种分解让效率急剧提升；到 1914 年，一辆 Model T 的装配时间已从旧方式所需的十二个半小时左右缩短至约九十三分钟。\n\n结果极其具体：更高产量摊薄成本，Model T 的价格持续下降，汽车从富人的机械玩具逐步变成普通家庭可以设想的交通工具。道路、郊区、零售、旅游和加油站随之重组。与此同时，流水线也给工人带来单调、强制节拍与高流动率；福特后来提高工资、缩短工时，既是福利叙事，也是在为一套高强度系统留住人。**这件“作品”提醒我们：设计可以让生活更可及，也会重写人的身体如何度过一天。**\n\n它的影响远超汽车。家电、食品、服装、电子产品乃至今天的仓储与物流，都继承了同一个问题：怎样用标准化、节拍与流动，把复杂物件稳定地复制千万次。数字时代的自动化似乎离 1913 年很远，但它仍在延续那条生产线的基本逻辑——把复杂性前置到系统设计里，让终端结果变得可负担、可预测、可规模化。\n\n本页采用 1913 年福特 Highland Park 工厂的同期档案照片。画面直接记录工人在移动线上组装 Model T 飞轮磁电机：飞轮、零件盒、传送轨道和连续工位清晰可见。这不是游客照、博物馆陈列或泛化工厂氛围图，而是本条目所讲生产系统本身的原始影像，与标题、故事和 industrial 分类严格对应。`,
-    legacy: `• 将可互换零件、工序拆分与连续运输整合为可复制的生产系统\n• 把汽车从少数人的昂贵机器推向普通家庭可获得的日用品\n• 让“节拍、工位、动作”成为工业设计中与造型同等重要的语言\n• 重塑全球制造、零售、物流与消费社会的成本结构\n• 同时暴露效率与劳动自主性之间长期存在的张力`,
-    significance: `Ford 的移动装配线之所以仍值得放进设计日历，不是因为它看起来优雅，而是因为它把设计的尺度彻底放大了。它证明一个产品的意义不只在车身、材料和按钮，也在看不见的流程、制度与时间里。今天我们讨论“系统设计”，其实仍站在 1913 年那条线的余波中：当一个系统让东西更便宜、更快地抵达世界，它也在决定谁要适应它、以什么节奏生活。`,
+这支团队安排了一整套关系：零件如何抵达，人如何站位，动作如何重复，信息如何决定节拍，最终产品如何以更低成本抵达更多人手中。它把工业设计从“物的外形”推进到“物如何被系统地制造与分配”。`,
+    story: `Model T 在 1908 年推出时已比许多汽车更可靠、易修且价格较低，但它仍不是大多数家庭能够轻易购买的物件。旧式装配要让一组工人围着一台静止底盘，从头做到尾；技术熟练，却慢，也难以持续降价。一九一三年四月，福特先在飞轮磁电机装配中试验移动工序，随后扩展到发动机与变速箱，随后把最关键的底盘装配接入连续运动的线体。
 
+10 月 7 日的 Highland Park，车架由电机和绳索牵引，以稳定速度经过每位工人。工人不再追着车跑，而是在自己的位置只完成极少数、被精确安排的动作。**设计的对象从汽车本身，扩大成一条可被计算的时间轴：每一个零件、工具、手势和停顿，都必须在正确的时刻出现。** 这种分解让效率急剧提升；到 1914 年，一辆 Model T 的装配时间已从旧方式所需的十二个半小时左右缩短至约九十三分钟。
+
+结果极其具体：更高产量摊薄成本，Model T 的价格持续下降，汽车从富人的机械玩具逐步变成普通家庭可以设想的交通工具。与此同时，流水线也给工人带来单调、强制节拍与高流动率；福特后来提高工资、缩短工时，既是福利叙事，也是在为一套高强度系统留住人。**这件“作品”提醒我们：设计可以让生活更可及，也会重写人的身体如何度过一天。**
+
+家电与电子产品生产同样需要协调零件、动作和时间。自动化继续面对这项取舍：提高产量的同时，如何给操作者保留处理异常与停下来的空间。
+图片：Ford Motor Company Photographic Department，[美国公版](https://commons.wikimedia.org/wiki/File:Ford_assembly_line_-_1913.jpg)，经 Wikimedia Commons；馆藏日期为一九一三年四月，磁电机与飞轮装配线，非十月七日底盘线现场。沿用原图及已缩放压缩的展示版。`,
+    legacy: `• 将可互换零件、工序拆分与连续运输整合为可复制的生产系统
+• 把汽车从少数人的昂贵机器推向普通家庭可获得的日用品
+• 让“节拍、工位、动作”成为工业设计中与造型同等重要的语言
+• 重塑全球制造、零售、物流与消费社会的成本结构
+• 同时暴露效率与劳动自主性之间长期存在的张力`,
+    significance: `福特的移动装配线把设计的尺度扩大到流程、制度与时间。车身、材料和按钮决定汽车怎样使用，生产节拍则决定它怎样抵达使用者手中。今天讨论系统设计，仍须同时追问产量和人的处境：一个系统让东西更便宜、更快地抵达世界，也会决定谁要适应它，以什么节奏生活。`,
     dateConnection_en: `On October 7, 1913, Ford’s Highland Park plant completed Model T chassis assembly on a continuously moving line for the first time. Instead of workers moving around a stationary chassis, a motor and rope pulled the chassis from station to station. The day changed more than a car: it changed the default answer to how the modern world makes things.`,
-    designerBio_en: `This is not a work with one designer’s signature. It came from Ford Motor Company’s engineering, tooling, and production teams: Henry Ford set the goal of a car for the multitude; Charles E. Sorensen, William Klann, and colleagues pushed interchangeable parts, divided tasks, conveyors, and workstation layout into a reliably operating system. Ford did not invent flow production from nothing. Meatpacking plants, flour mills, and canneries already used continuous movement. The breakthrough was organizing those scattered industrial lessons into a complete automotive system.\n\nIn design-history terms, the team designed not a standalone object but a relationship: how parts arrive, where bodies stand, how gestures repeat, how information sets tempo, and how a finished product reaches more people at a lower cost. It moved industrial design beyond the appearance of things toward the systems through which things are made and distributed.`,
-    story_en: `When the Model T arrived in 1908, it was already more reliable, repairable, and affordable than many cars. Yet it was still beyond easy reach for most families. Conventional assembly had a team circle a stationary chassis from start to finish: skilled, but slow, and difficult to keep making cheaper. In 1913, Ford first tested moving work on flywheel magnetos, engines, and transmissions, then connected the crucial chassis to a continuously moving line.\n\nAt Highland Park on October 7, a motor and rope pulled the chassis at a steady speed past workers. Rather than chasing the car, each worker stayed in position and completed only a few precisely arranged actions. **The design object expanded from the automobile to a calculable timeline: every part, tool, gesture, and pause had to arrive at the right moment.** By 1914, the method had cut Model T assembly from roughly twelve and a half hours under the old system to about ninety-three minutes.\n\nThe consequence was concrete: higher volume lowered costs, and the Model T became imaginable for ordinary households. Roads, suburbs, retail, tourism, and filling stations reorganized around it. The line also imposed monotony, relentless pace, and high turnover on workers. Ford’s later wage increase and shorter workday were both a benefit and a way to keep people in an intense system. **This work shows that design can expand access while also rewriting how a body spends its day.**\n\nIts influence reached far beyond cars. Appliances, food, clothing, electronics, and today’s warehousing and logistics all inherit the same question: how can standardization, tempo, and flow reproduce a complex object reliably millions of times? Digital automation may look far from 1913, but it continues the line’s logic—move complexity into system design so the result becomes affordable, predictable, and scalable.\n\nThis page uses a period archival photograph from Ford’s Highland Park plant in 1913. It directly shows workers assembling Model T flywheel magnetos on the moving line: flywheels, bins of parts, conveyor rails, and sequential stations are visible. It is neither a visitor image, museum display, nor generic factory atmosphere, but an original image of the production system described here, precisely matching the title, story, and industrial category.`,
-    legacy_en: `• Combined interchangeable parts, divided tasks, and continuous transport into a reproducible production system\n• Helped move the automobile from an expensive machine for a few to an everyday possibility for many\n• Made tempo, workstation, and gesture as important to industrial design as form\n• Reshaped the cost structure of global manufacturing, retail, logistics, and consumer society\n• Exposed the lasting tension between efficiency and workers’ autonomy`,
-    significance_en: `Ford’s moving assembly line belongs on a design calendar not because it looks elegant, but because it radically enlarged design’s scale. It showed that a product lives not only in its body, materials, and controls, but in invisible flows, institutions, and time. When a system makes things arrive cheaper and faster, it also decides who must adapt to it—and at what pace they live.`,
+    designerBio_en: `This is not a work with one designer’s signature. It came from Ford Motor Company’s engineering, tooling, and production teams: Henry Ford set the goal of a car for the multitude; Charles E. Sorensen, William Klann, and colleagues pushed interchangeable parts, divided tasks, conveyors, and workstation layout into a reliably operating system. Ford did not invent flow production from nothing. Meatpacking plants, flour mills, and canneries already used continuous movement. The breakthrough was organizing those scattered industrial lessons into a complete automotive system.
+
+In design-history terms, the team designed not a standalone object but a relationship: how parts arrive, where bodies stand, how gestures repeat, how information sets tempo, and how a finished product reaches more people at a lower cost. It moved industrial design beyond the appearance of things toward the systems through which things are made and distributed.`,
+    story_en: `When the Model T arrived in 1908, it was already more reliable, repairable, and affordable than many cars. Yet it was still beyond easy reach for most families. Conventional assembly had a team circle a stationary chassis from start to finish: skilled, but slow, and difficult to keep making cheaper. In April 1913, Ford tested moving work on flywheel magnetos, then extended the approach to engines and transmissions, then connected the crucial chassis to a continuously moving line.
+
+At Highland Park on October 7, a motor and rope pulled the chassis at a steady speed past workers. Rather than chasing the car, each worker stayed in position and completed only a few precisely arranged actions. **The design object expanded from the automobile to a calculable timeline: every part, tool, gesture, and pause had to arrive at the right moment.** By 1914, the method had cut Model T assembly from roughly twelve and a half hours under the old system to about ninety-three minutes.
+
+The consequence was concrete: higher volume lowered costs, and the Model T became imaginable for ordinary households. The line also imposed monotony, relentless pace, and high turnover on workers. Ford’s later wage increase and shorter workday were both a benefit and a way to keep people in an intense system. **This work shows that design can expand access while also rewriting how a body spends its day.**
+
+Appliance and electronics production face the same need to coordinate parts, actions and time. Automation still has to balance output against an operator’s ability to address an exception or stop the process.
+Image: Ford Motor Company Photographic Department, [U.S. public domain via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ford_assembly_line_-_1913.jpg). April 1913 magneto/flywheel assembly, not the 7 October chassis line. Original and previously resized/compressed display retained.`,
+    legacy_en: `• Combined interchangeable parts, divided tasks, and continuous transport into a reproducible production system
+• Helped move the automobile from an expensive machine for a few to an everyday possibility for many
+• Made tempo, workstation, and gesture as important to industrial design as form
+• Reshaped the cost structure of global manufacturing, retail, logistics, and consumer society
+• Exposed the lasting tension between efficiency and workers’ autonomy`,
+    significance_en: `Ford’s moving line enlarged design to include flows, institutions and time. The body and controls determine how a car is used; production determines how it reaches its owner. A system that makes products cheaper and faster also determines who must adapt to it, and at what pace.`,
   },
 
   {
@@ -12335,46 +11417,38 @@ This page uses a professional front-view photograph from Wikimedia Commons. It d
     category: 'music' as const,
     designer: '小野洋子与乔治·马丘纳斯',
     year: '1971',
-    tags: ['把和平变成视觉符号', '定义极简唱片封套', '让观念艺术走向大众'],
-    tags_en: ['Turned Peace into a Visual Symbol', 'Defined Minimal Album Sleeves', 'Brought Conceptual Art to the Masses'],
+    tags: ["让云层表达想象","以留白组织封套","让观念进入唱片"],
+    tags_en: ["Clouds Express Imagination","Space Organizes the Sleeve","Concepts Enter the Record"],
+    dateConnection: '1940 年 10 月 9 日，John Lennon 出生于利物浦。三十一年后，他的专辑 *Imagine* 以一张几乎要消失在云层里的脸，替一首关于想象共同世界的歌找到了视觉形式。封套由 Yoko Ono 负责设计与摄影，George Maciunas 完成排版；它也是两位观念艺术家把唱片当作思想媒介的一次精准合作。',
+    designerBio: `Yoko Ono（小野洋子，1933年生）是横跨诗歌、行为、影像、声音与观念艺术的创作者。她在 1960 年代参与纽约与东京前卫艺术现场，作品常以简短指令邀请观者补全：想象一朵云、倾听一个声音、完成一个动作。简短指令让观众参与作品。
 
-    dateConnection: `1940 年 10 月 9 日，John Lennon 出生于利物浦。三十一年后，他的专辑 *Imagine* 以一张几乎要消失在云层里的脸，替一首关于想象共同世界的歌找到了视觉形式。封套由 Yoko Ono 负责设计与摄影，George Maciunas 完成排版；它也是两位观念艺术家把唱片当作思想媒介的一次精准合作。`,
-    designerBio: `Yoko Ono（小野洋子，1933—）是横跨诗歌、行为、影像、声音与观念艺术的创作者。她在 1960 年代参与纽约与东京前卫艺术现场，作品常以简短指令邀请观者补全：想象一朵云、倾听一个声音、完成一个动作。对她而言，艺术不是展示一个封闭的答案，而是启动观众的意识。
-
-George Maciunas（乔治·马丘纳斯，1931—1978）是 Fluxus 运动的发起人之一，也是极具实验精神的平面设计师。他用极低成本的印刷、目录、包装与版式，让艺术像日常信息一样流通。*Imagine* 的署名看似朴素，却浓缩了两条重要脉络：Ono 用影像和文字打开想象，Maciunas 用排版让这种想象被清晰地送到唱片店、客厅和无数人的手里。`,
+George Maciunas（乔治·马丘纳斯，1931至1978）是 Fluxus 运动的发起人之一，也是极具实验精神的平面设计师。他用极低成本的印刷、目录、包装与版式，让艺术像日常信息一样流通。*Imagine* 的署名看似朴素，却浓缩了两条重要脉络：Ono 用影像和文字打开想象，Maciunas 用排版让这种想象被清晰地送到唱片店、客厅和无数人的手里。`,
     story: `1971 年的 *Imagine* 不是一张把歌手摆在画面正中央、用醒目字标出“明星”的唱片封面。Yoko Ono 拍下戴圆框眼镜的 John Lennon，又让云层叠进他的脸。标题与姓名被压缩成左侧一小块深色文字，周围留出大片灰蓝、乳白和雾气。**它把“Imagine”最核心的动作——看见尚未存在的东西——直接变成了图像。**
 
-封面的妙处是它没有把和平画成标志、鸽子或口号。云既遮住 Lennon，也让他融入天空；人没有被抹去，却不再占据世界的中心。那是一种克制的视觉叙事：一个具体的人，正试图把自己放进更大的共同体。与音乐里极简、缓慢、几乎像公共祈愿的钢琴旋律一样，画面拒绝夸张，反而让观看者有空间把自己的愿望投射进去。
+封面的妙处是它没有把和平画成标志、鸽子或口号。云既遮住 Lennon，也让他融入天空；人没有被抹去，却不再占据世界的中心。克制的画面给观看者留下投射愿望的空间。
 
-背面收录了 Ono 1963 年《Grapefruit》中的一句指令诗：“imagine the clouds dripping. dig a hole in your garden to put them in.” 这不是附加装饰，而是封套结构的一部分：正面先让云进入人的脸，背面再要求读者把云想象成可以触摸、可以安放的事物。**唱片封套由此不只是音乐的包装，而是一件从图像、文字到聆听体验连续展开的观念作品。**
+背面收录了小野洋子一九六三年的《云的作品》，这首指令诗收入一九六四年出版的《Grapefruit》：“imagine the clouds dripping. dig a hole in your garden to put them in.” 这句诗参与封套结构：正面先让云进入人的脸，背面再要求读者把云想象成可以触摸、可以安放的事物。**唱片封套由此不只是音乐的包装，而是一件从图像、文字到聆听体验连续展开的观念作品。**
 
-Maciunas 的排版同样重要。小写、紧凑、几乎没有装饰的字与柔软的云形成反差；它不解释情绪，也不抢走照片的注意力，而是像一个安静的标签。视觉秩序被压到最少，却让“imagine / john lennon”成为可复制、可辨认、可进入公共记忆的符号。后来无数专辑封面都学习过这种信任留白的方式：少放一点，不是少表达一点。
-
-这张封套也提醒我们，流行文化与前卫艺术之间并没有绝对的墙。Ono 的观念写作、Maciunas 的 Fluxus 设计语言，原本属于小规模实验网络；借由 Lennon 的巨大公众影响，它们进入全球唱片架。今天人们记得 *Imagine*，不只因为旋律，也因为那张云中的脸已经替歌曲完成了第一句无声的邀请：先把世界看成可以不同。
-
-本页使用 John Lennon 官方档案发布的 1971 年 *Imagine* 原始正面封套图。画面直接呈现 Ono 摄影、设计与 Maciunas 排版所构成的作品本身；不是 Lennon 肖像照、现场演出照或泛化云景，与标题、故事及 music 分类严格对应。`,
+Maciunas 的排版同样重要。小写、紧凑、几乎没有装饰的字与柔软的云形成反差；它不解释情绪，也不抢走照片的注意力，而是像一个安静的标签。视觉秩序被压到最少，却让“imagine / john lennon”成为可复制、可辨认、可进入公共记忆的符号。 流行文化与前卫艺术在这张封套上相遇。Ono 的观念写作、Maciunas 的 Fluxus 设计语言，原本属于小规模实验网络；借由 Lennon 的巨大公众影响，它们进入全球唱片架。今天人们记得 *Imagine*，不只因为旋律，也因为那张云中的脸已经替歌曲完成了第一句无声的邀请：先把世界看成可以不同。
+图片：小野洋子摄影与设计、乔治·马丘纳斯排版；[John Lennon 官方档案](https://www.johnlennon.com/music/albums/imagine/)。沿用站点现图，不另交付图像；封套版权保留，未核得开放许可。本次仅校正诗作与书籍年份，不表示图像已获授权。`,
     legacy: `• 把“想象”这一抽象动作转化为一眼可认的云中肖像
 • 证明流行唱片封套可以承载观念艺术，而不必牺牲大众可读性
 • 将摄影、排版、指令诗与音乐组织为一个连续体验
 • 以极少元素建立了摇滚史上最持久的和平视觉符号之一
 • 让 Fluxus 的低调设计语言进入全球流行文化的共同记忆`,
     significance: `*Imagine* 封套的力量，不在于它替歌曲画了一张“漂亮插图”，而在于它让视觉与音乐说同一种语气：轻、开放、没有把答案塞给你。Yoko Ono 与 George Maciunas 把一张 12 英寸纸套设计成了一个入口——先让人看见云穿过一张脸，再让人意识到，边界、身份和现实本身都可以被重新想象。`,
-
     dateConnection_en: `John Lennon was born in Liverpool on October 9, 1940. Thirty-one years later, *Imagine* gave its invitation to imagine a shared world a visual form: a face almost dissolving into clouds. Yoko Ono designed and photographed the sleeve, while George Maciunas set its typography—a precise collaboration between two conceptual artists using a record as a vehicle for thought.`,
     designerBio_en: `Yoko Ono (born 1933) is an artist whose work moves among poetry, performance, film, sound, and conceptual art. In the 1960s she worked in the avant-garde scenes of New York and Tokyo, often using brief instructions that ask a viewer to complete the work: imagine a cloud, listen to a sound, perform an action. For Ono, art does not display a sealed answer; it activates consciousness.
 
 George Maciunas (1931–1978), a founder of Fluxus, was also an exceptionally inventive graphic designer. Through low-cost printing, catalogues, packaging, and typography, he made art circulate with the directness of everyday information. The modest credit on *Imagine* joins two crucial practices: Ono opening imagination through image and text; Maciunas making that imagination legible enough to travel through record shops, living rooms, and millions of hands.`,
     story_en: `The 1971 *Imagine* sleeve is not a conventional star portrait with the artist centered and the name shouted in large type. Yoko Ono photographed John Lennon in round glasses and layered clouds across his face. The title and name shrink into a small dark block at left, surrounded by blue-grey haze and white light. **It turns the central act of “Imagine”—seeing what does not yet exist—into an image.**
 
-Its intelligence is that it does not illustrate peace with a dove, a logo, or a slogan. Clouds partly veil Lennon while making him part of the sky; a specific person remains present without occupying the centre of the world. It is restrained visual storytelling: one person attempting to place himself within a larger common field. Like the song’s spare, slow piano line, the image does not overstate feeling. It leaves enough room for the viewer to project a wish into it.
+Its intelligence is that it does not illustrate peace with a dove, a logo, or a slogan. Clouds partly veil Lennon while making him part of the sky; a specific person remains present without occupying the centre of the world. Its restraint leaves room for viewers to project a wish into it.
 
-The reverse sleeve carries Ono’s 1963 instruction poem from *Grapefruit*: “imagine the clouds dripping. dig a hole in your garden to put them in.” This is not decoration. The front lets cloud enter a face; the back asks the reader to imagine cloud as touchable and placeable. **The sleeve becomes more than music packaging: it is a conceptual work unfolding across image, text, and listening.**
+The reverse sleeve carries Ono’s 1963 “Cloud Piece,” collected in *Grapefruit*, first published in 1964: “imagine the clouds dripping. dig a hole in your garden to put them in.” This is not decoration. The front lets cloud enter a face; the back asks the reader to imagine cloud as touchable and placeable. **The sleeve becomes more than music packaging: it is a conceptual work unfolding across image, text, and listening.**
 
-Maciunas’s typography matters equally. Its small, compact, nearly unadorned letters oppose the softness of the clouds. It neither explains the emotion nor competes with the photograph; it acts as a quiet label. With almost nothing, the layout makes “imagine / john lennon” reproducible, recognizable, and available to public memory. Many later album sleeves learned the same lesson: using less does not mean expressing less.
-
-The work also erases a false wall between pop culture and the avant-garde. Ono’s instruction writing and Maciunas’s Fluxus design language had grown in small experimental networks; Lennon’s public reach carried them onto record shelves around the world. *Imagine* endures not only because of its melody. The clouded face gives the song its first silent invitation: see the world as capable of being otherwise.
-
-This page uses the original 1971 front sleeve image published in John Lennon’s official archive. It directly shows the work itself—Ono’s photograph and design with Maciunas’s typography—not a Lennon portrait, concert image, or generic cloud scene. It precisely matches the title, story, and music category.`,
+Maciunas’s typography matters equally. Its small, compact, nearly unadorned letters oppose the softness of the clouds. It neither explains the emotion nor competes with the photograph; it acts as a quiet label. With almost nothing, the layout makes “imagine / john lennon” reproducible, recognizable, and available to public memory.  Pop culture and the avant-garde meet on this sleeve. Ono’s instruction writing and Maciunas’s Fluxus design language had grown in small experimental networks; Lennon’s public reach carried them onto record shelves around the world. *Imagine* endures not only because of its melody. The clouded face gives the song its first silent invitation: see the world as capable of being otherwise.
+Image: photography/design by Yoko Ono, typography by George Maciunas; [John Lennon archive](https://www.johnlennon.com/music/albums/imagine/). Existing site image retained; no image files supplied. Copyright reserved; no open licence verified. Correcting the poem/book dates does not clear image rights.`,
     legacy_en: `• Turned the abstract act of imagining into an instantly recognizable clouded portrait
 • Proved a popular album sleeve could carry conceptual art without losing public legibility
 • Joined photography, typography, instruction poetry, and music into one continuous experience
@@ -12699,104 +11773,96 @@ This page uses Ralph Lauren official product photography that directly shows a w
   {
     id: '416',
     date: '2026-10-16',
-    imageUrl: '/the-daily-object/images/walsh-street-house.jpg',
-    fullImageUrl: '/the-daily-object/images/full/walsh-street-house.jpg',
-    title: 'Walsh Street House',
-    title_en: 'Walsh Street House',
-    subtitle: 'Robin Boyd, 1957',
-    subtitle_en: 'Robin Boyd, 1957',
-    category: 'architecture' as const,
-    designer: '罗宾·博伊德（Robin Boyd）',
-    year: '1957',
-    tags: ['澳洲现代主义地标', '重写住宅空间关系', '建筑批评的实践'],
-    tags_en: ['Australian Modernist Landmark', 'Reframed Domestic Space', 'Built Architectural Critique'],
+    imageUrl: '/the-daily-object/images/steamboat-willie-1928-frame.png',
+    fullImageUrl: '/the-daily-object/images/full/steamboat-willie-1928-frame.png',
+    title: '汽船威利号：让动作听得见',
+    title_en: 'Steamboat Willie: Motion You Can Hear',
+    subtitle: 'Walt Disney、Ub Iwerks 与动画及声音团队，1928',
+    subtitle_en: 'Walt Disney, Ub Iwerks and the animation team, 1928',
+    category: 'film' as const,
+    designer: 'Walt Disney、Ub Iwerks 与动画及声音团队',
+    year: '1928',
+    tags: ["让动作听得见","以轮廓建立角色","把节拍组织成故事"],
+    tags_en: ["Motion You Can Hear","Character Through Silhouette","Rhythm Becomes a Story"],
+    dateConnection: '一九二三年十月十六日，华特与罗伊·迪士尼创立迪士尼兄弟卡通工作室。今天借机构成立日回看一九二八年的《汽船威利号》，这是间接关联，影片实际于十一月十八日公映。它不是最早制作的米奇短片，也不能被说成世界第一部有声动画；这里讨论的是具体影片的动作与声音组织。',
+    designerBio: `华特·迪士尼与乌布·伊沃克斯共同执导，伊沃克斯承担主要动画工作，声音和音乐也由团队协作完成。一个圆耳朵角色能够被记住，既依靠造型，也依靠它在画面里怎样移动、怎样与声音同时出现。
 
-    dateConnection: `1971 年 10 月 16 日，澳大利亚建筑师、作家与公共知识分子罗宾·博伊德（Robin Boyd）逝世。今天回看他在 1957 年为自己一家设计的 Walsh Street House：它不是把现代主义摆成一个干净的盒子，而是用砖、木、书、钢琴与连续变化的高度，做成一座真正被生活占据的实验室。`,
-    designerBio: `罗宾·博伊德（Robin Boyd，1919—1971）是战后澳大利亚现代建筑最有力的声音之一。他既设计住宅与公共建筑，也持续写作、讲学、参与公共讨论；1960 年的《The Australian Ugliness》尤其尖锐地批评了郊区蔓延、视觉混乱与对土地的漫不经心。对他而言，建筑不是独立的造型，而是日常生活、城市伦理和公共品味交会的地方。
+早期有声电影提供了新的可能，动画师则要把画出的动作与可重复播放的节奏结合。角色、背景、物件与声轨不再各自工作，整段表演必须经过时间上的安排；作者身份也不能只归给后来最著名的公司名称。`,
+    story: `米奇站在舵轮旁，圆耳朵与黑色身体先形成清楚剪影，手、嘴和身体的摆动再让轮廓活起来。有限的灰阶要求角色与背景有足够区别，重复的形状也方便观众迅速辨认。**造型的任务包含在运动中继续被认出来。** 静态画面能够展示这一点，却无法独自重现声音同步带来的观看经验。
 
-他并不把现代主义理解为一套冷硬的国际风格。博伊德关心光线、地形、材料触感和家庭怎样使用空间；他相信现代住宅应该开放、克制，却绝不能把人的杂乱与亲密排除在外。Walsh Street House 正是这套立场最私人也最完整的一次实践。`,
-    story: `1957 年，博伊德在墨尔本南雅拉一块狭长、下沉的城市地块上，为自己的家庭建造了这栋房子。它从街道看去非常低调，进入后却顺着地势逐层展开。砖墙承担重量，细钢柱与玻璃把空间拉开；不同高度的地面、夹层和开口让厨房、起居、工作与休息彼此可见，却不必被墙硬切成一个个房间。**它把“开放平面”从一种口号，变成了家庭成员能真实占用的空间关系。**
+影片把汽船上的物件和动物不断变成节奏来源，动作的停顿、反弹与声响共同制造笑料。声音因此进入动作的组织，观众会等待下一次碰撞与下一拍回应。这样的编排有明显时代局限，对动物的粗暴戏谑不应被当作今天的行为示范；它仍能作为具体例子，说明时间怎样成为动画设计的材料。
 
-最动人的地方，在于它没有把生活藏起来。书墙、餐桌、钢琴、地毯、旧家具和明亮的窗景都不是后来布置的舞台，而是房屋结构的一部分。粗粝的灰色砖、深色木材和白色顶面保持了材料的诚实；高窗与面向花园的玻璃又让光线在一天里不断改变房间的重心。现代主义在这里不追求无菌般的纯粹，而是允许书籍堆积、孩子奔跑、朋友聚会。
+本页使用原片中的真实画格，保留黑白影像与完整画面，没有用后来彩色米奇或周年海报替代。一张图适合看轮廓、空间和姿态，声音设计仍需要回到影片理解。这部短片与后来《幻想曲》的角色表演属于不同作品，不能因为都出现米奇就合并，也不能把整个迪士尼公司的影响都转给这几分钟的影片。
+图片：Walt Disney、Ub Iwerks 及动画团队；[美国公版](https://commons.wikimedia.org/wiki/File:Steamboat_Willie_(1928)_by_Walt_Disney.webm)，来源：[维基共享资源](https://commons.wikimedia.org/wiki/File:Steamboat_Willie_(1928)_by_Walt_Disney.webm)。原片真实画格，未加入新图形或另行裁切；原始影片来源及抽帧位置记录于制作说明，展示版由完整画格制作。公版范围限美国，商标与其他辖区权利另计。源影片：[Internet Archive](https://archive.org/download/steamboat-willie-1928-by-walt-disney-and-ub-iwerks_202401/Steamboat_Willie_%281928%29_by_Walt_Disney_and_Ub_Iwerks.webm)，第三十秒完整画格无损抽取，展示版原样复制。`,
+    legacy: `• 让动作与声响共同承担叙事，使声音成为动画节奏的组成部分。
+• 以简单而清楚的轮廓支持角色识别，让形象在连续运动中保持可读。
+• 用日常物件组织重复、停顿与回应，把时间关系转成观众能够期待的笑料。
+• 留下一部具体且有保存记录的早期有声动画，作品地位不依赖泛称品牌传奇。
+• 提供静态图像与时间媒介的边界案例，单帧展示需要明确说明自己能证明什么。`,
+    significance: `这部影片适合设计讨论的部分，是形状怎样获得时间。圆耳朵让角色容易辨认，动作与声音则让观众知道它何时发力、何时停顿、何时惹出麻烦。它的历史并不需要一个夸大的“第一”来成立。把公司成立日、公映日和画格来源分别交代清楚之后，我们仍能认真观察这种编排，也能保留对早期娱乐观念的当代距离。`,
+    dateConnection_en: `Walt and Roy Disney founded the Disney Brothers Cartoon Studio on 16 October 1923. This is an indirect institutional anniversary for Steamboat Willie, released on 18 November 1928. It was neither the first Mickey short produced nor the world’s first sound cartoon. The subject is this film’s organization of motion and sound.`,
+    designerBio_en: `Walt Disney and Ub Iwerks co-directed the short, with Iwerks responsible for much of the animation and a team contributing music and sound. Recognition depends on both a character’s shape and the way that shape performs.
 
-Walsh Street House 也像博伊德对澳大利亚住宅的一次反驳：与其把房子当作面向街道展示身份的立面，不如让它成为应对气候、地形和社交的容器。它小，却不局促；开放，却有停靠之处；节制，却从不贫乏。**真正成熟的住宅设计，不是删掉生活的复杂性，而是给复杂性一套清晰的秩序。**
+Sound cinema offered new possibilities. Animation had to coordinate drawings with repeatable timing so that character, setting, objects and soundtrack could operate as one performance.`,
+    story_en: `At the wheel, Mickey’s round ears and dark body establish a readable silhouette before gesture animates it. Limited tones require separation from the setting. **A character must remain recognizable while moving.** A still can show that visual arrangement, but cannot reproduce synchronized sound.
 
-本页采用 Architecture Australia 发布的专业建筑摄影，画面直接呈现 Walsh Street House 的室内核心：灰砖承重墙、下沉起居区、整面书架、钢琴、木质夹层与面向庭院的大窗同时可见。它不是参观者随拍或活动现场照，而是作品本体的专业摄影；空间、材料与故事所讲的住宅逻辑准确对应。`,
-    legacy: `• 让澳大利亚现代住宅摆脱国际风格的冷漠复制
-• 用错层、视线与材质组织开放而可居住的家庭空间
-• 证明建筑评论可以在一栋住宅里被实践和检验
-• 持续影响澳大利亚对气候、场地与日常生活的住宅想象
-• 保留为 Robin Boyd Foundation 的重要建筑遗产`,
-    significance: `Walsh Street House 的影响力不在于造型有多夸张，而在于它把“住得进去”当成最高的现代性。博伊德没有把建筑和家具、阅读和社交、秩序和偶然分开处理：它们共同构成房子的节奏。对今天的设计师而言，这栋房子提醒我们，最好的系统不是消灭人的痕迹，而是让人的痕迹有地方自然发生。`,
+Objects and animals aboard the boat become sources of rhythm. Pauses, rebounds and noises create expectations for the next action. Sound participates in staging rather than simply accompanying it. The rough treatment of animals also belongs to an entertainment convention that should not be endorsed as conduct today.
 
-    dateConnection_en: `Robin Boyd—Australian architect, writer, and public intellectual—died on October 16, 1971. His 1957 family home, Walsh Street House, is a fitting way to revisit his work: not a pristine modernist box, but a lived-in laboratory of brick, timber, books, piano, shifting levels, and daylight.`,
-    designerBio_en: `Robin Boyd (1919–1971) was one of the most persuasive voices in postwar Australian architecture. He designed homes and public buildings while writing, teaching, and participating in public debate; his 1960 book *The Australian Ugliness* was a fierce critique of suburban sprawl, visual disorder, and careless attitudes to land. For Boyd, architecture was not isolated form. It was where daily life, civic ethics, and public taste met.
-
-He did not treat modernism as a hard, international style. Boyd cared about light, terrain, material texture, and the ways families actually occupied rooms. A modern house, in his view, could be open and disciplined without excluding intimacy and mess. Walsh Street House is the most personal and complete demonstration of that position.`,
-    story_en: `In 1957, Boyd built this house for his family on a narrow, falling site in South Yarra, Melbourne. It is deliberately quiet from the street, then unfolds with the terrain once inside. Brick walls carry the weight; slender steel and glass pull space open. Split levels, mezzanines, and carefully placed openings let cooking, living, working, and resting remain visually connected without being chopped into sealed rooms. **It turns the “open plan” from a slogan into a set of relationships a family can actually inhabit.**
-
-Its most affecting quality is that it does not hide life. The book wall, dining table, piano, rugs, furniture, and changing garden light are not later styling; they belong to the architecture. Rough grey brick, dark timber, and white ceilings keep materials legible, while high openings and garden-facing glass change the room’s centre of gravity throughout the day. This is modernism without sterility: a home that permits books to accumulate, children to move, and friends to gather.
-
-Walsh Street House also reads as Boyd’s answer to Australian domestic convention. Instead of treating the house as a status façade facing the street, he made it a vessel for climate, terrain, and sociability. It is small but never cramped, open but never without places to settle, restrained but never impoverished. **Mature residential design does not remove the complexity of life; it gives that complexity a lucid order.**
-
-This page uses professional architectural photography published by *Architecture Australia*. It directly shows the core interior of Walsh Street House: load-bearing grey brick, the sunken living area, a full book wall, piano, timber mezzanine, and garden-facing glazing. It is neither a visitor snapshot nor an event image, but a professional view of the work itself, accurately matching the house, its story, and the architecture category.`,
-    legacy_en: `• Helped free Australian modern homes from impersonal copies of the International Style
-• Used split levels, sightlines, and material contrast to make open family space inhabitable
-• Demonstrated that architectural criticism can be tested in a built home
-• Continues to shape Australian ideas about climate, site, and daily domestic life
-• Preserved as a key architectural legacy of the Robin Boyd Foundation`,
-    significance_en: `Walsh Street House matters not because it makes an extravagant shape, but because it treats inhabitation as modernism’s highest test. Boyd did not separate architecture from furniture, reading, sociability, order, or accident; together they form the house’s rhythm. For designers now, it is a reminder that the best systems do not erase human traces. They make room for those traces to happen naturally.`,
+The illustration is a real frame from the black-and-white film, with its complete composition retained. It is not a later colour Mickey or anniversary poster. The frame supports discussion of pose and silhouette; timing requires the film itself. This short and Fantasia are distinct works despite sharing a character, and the company’s whole influence cannot be assigned to this single film.
+Image: Walt Disney, Ub Iwerks and the animation team; [U.S. public domain](https://commons.wikimedia.org/wiki/File:Steamboat_Willie_(1928)_by_Walt_Disney.webm), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Steamboat_Willie_(1928)_by_Walt_Disney.webm). Authentic complete film frame; source and extraction time documented. U.S. public domain only; trademarks and other jurisdictions remain separate. Complete 00:30 frame decoded losslessly from the [archived source video](https://archive.org/download/steamboat-willie-1928-by-walt-disney-and-ub-iwerks_202401/Steamboat_Willie_%281928%29_by_Walt_Disney_and_Ub_Iwerks.webm); display copied unchanged.`,
+    legacy_en: `• Makes action and sound jointly responsible for rhythm.
+• Sustains character recognition through clear moving silhouettes.
+• Turns everyday objects into timed patterns of anticipation and response.
+• Offers a specific preserved work rather than a generic brand legend.
+• Makes the limits of a still illustration explicit.`,
+    significance_en: `The design question is how a shape acquires time. Recognizable ears establish the character; motion and sound tell us when it acts, pauses or encounters trouble. An exaggerated claim to being first is unnecessary. Distinguishing the company’s founding, the film’s release and the illustration’s source leaves room for close observation and critical distance.`,
   },
   {
     id: '417',
     date: '2026-10-17',
-    imageUrl: '/the-daily-object/images/le-coq-dor-curtain.jpg',
-    fullImageUrl: '/the-daily-object/images/full/le-coq-dor-curtain.jpg',
-    title: 'Le Coq d’Or: Curtain Design',
-    title_en: 'Le Coq d’Or: Curtain Design',
-    subtitle: '娜塔莉亚·冈察洛娃，1914',
-    subtitle_en: 'Natalia Goncharova, 1914',
-    category: 'film' as const,
-    designer: '娜塔莉亚·冈察洛娃（Natalia Goncharova）',
-    year: '1914',
-    tags: ['重塑舞台视觉语言', '俄国先锋艺术核心', '让民间图像现代化'],
-    tags_en: ['Reimagined Stage Language', 'Russian Avant-Garde Core', 'Modernized Folk Imagery'],
+    imageUrl: '/the-daily-object/images/regency-tr-one-red.jpg',
+    fullImageUrl: '/the-daily-object/images/full/regency-tr-one-red.jpg',
+    title: 'Regency TR-1：口袋晶体管收音机',
+    title_en: 'Regency TR-1 Transistor Radio',
+    subtitle: 'Richard Koch／I.D.E.A.与Texas Instruments；外观Painter, Teague & Petertil，1954',
+    subtitle_en: 'I.D.E.A. and Texas Instruments; Painter, Teague & Petertil, 1954',
+    category: 'industrial' as const,
+    designer: 'Richard Koch／I.D.E.A.与Texas Instruments；外观Painter, Teague & Petertil',
+    year: '1954',
+    tags: ["让收听进入口袋","把技术转成操作","彩壳改变电子形象"],
+    tags_en: ["Listening in a Pocket","Technology Becomes Controls","Colour Changes Electronics"],
+    dateConnection: '这一天采用明示的邻近日关联：Regency TR-1 实际在一九五四年十月十八日宣布，比今天晚一天，十一月一日才开始在纽约和洛杉矶销售。它并未在十月十七日发布或开售。今天回看这台口袋收音机，照片为红色 TR-1 保存实物，不能与后来的 TR-1G 混用。',
+    designerBio: `Texas Instruments 与 I.D.E.A. 共同推进这款收音机，理查德·科赫参与电路设计，外观由 Painter, Teague & Petertil 负责。把晶体管做成能够出售的日用品，需要电子元件、声学、外壳与生产协同，不只是证明实验室里能够接收到声音。
 
-    dateConnection: `1962 年 10 月 17 日，娜塔莉亚·冈察洛娃在巴黎逝世。今天选择她为 1914 年 Ballets Russes《Le Coq d’Or》绘制的幕布设计：这不是一张“为舞台服务”的背景图，而是一座由色彩、民间图案和锐利结构搭起的独立视觉宇宙。`,
-    designerBio: `娜塔莉亚·冈察洛娃（Natalia Goncharova，1881—1962）是俄国先锋艺术最不肯被单一媒介定义的人之一。她画画、做版画、写作，也为歌剧与芭蕾设计服装、布景和整体舞台图像。她与米哈伊尔·拉里奥诺夫共同发展“光线主义”，却从不把现代主义理解为脱离地方文化的抽象游戏；圣像画、民间木版年画、刺绣、招牌和乡村织物，都进入了她的形式词汇。
+当体积缩小，人的手并不会同比缩小。调谐刻度、转盘、扬声器孔阵和电池所需空间必须重新协调。工业设计在这里承担翻译工作，让一种新技术拥有普通消费者可以理解的操作表面。`,
+    story: `红色机壳像一块可以握住的小砖，正面上方是圆形调谐盘，下方密集孔阵指向发声区域。两种不同的几何结构把操作与聆听分开，使用者无需先理解内部电路，就能判断手该碰哪里。**小型化的成果，需要通过外壳和控制件才能进入日常。** 体积本身只是开始，清楚的操作安排让它成为产品。
 
-1914 年，佳吉列夫邀请她为 Rimsky-Korsakov 的《Le Coq d’Or》设计舞台与服装。她面对的不是一张画布，而是一种会被音乐、演员、灯光和观众视线共同激活的图像系统。冈察洛娃把俄罗斯民间艺术的平面性、节奏与夸张色彩，转译成可在剧场里呼吸的现代设计。`,
-    story: `《Le Coq d’Or》的故事来自普希金讽刺童话：一个昏庸的国王、一个预言危险的金鸡，以及一座随时可能崩塌的王国。冈察洛娃没有用写实布景去复制宫殿或风景。她把画面处理成一张被放大的民间版画：红、赭、金和蓝以近乎不讲透视的方式并置；房屋、山峰、花纹和图腾被切成斜向的块面；边框像连续的舞台花边，把整座世界牢牢框住。
+TR-1 被记为首款商业晶体管收音机，但这不意味着它在声音、价格与使用时间上已经解决所有问题。早期电子产品往往在限制中寻找新的生活位置。能够放进口袋的机身改变了收听与身体的关系：声音可以随人移动，收音机也从房间中的设备变成更私人的随身物品。
 
-**这张幕布最厉害的地方，是它同时像一幅画、一个建筑立面和一台机器。** 反复出现的圆形、矩形与尖角不是装饰填充，而是节奏装置。观众尚未看见演员，就已经被带进一个不稳定的王国：图案在跳跃，建筑在倾斜，色彩像声音一样互相追赶。它为整场演出先设定了规则——这里的真实不靠逼真，而靠视觉强度。
+彩色外壳进一步改变人对电子器材的预期。它保留规整刻度和清楚标记，却不必像一块实验仪表那样面对使用者。照片中的磨损提醒我们看到的是历经使用的实物，不是重新制作的广告效果图；正面和侧缘完整，可观察转盘与机壳比例。它的历史意义来自一件明确型号的产品，不能把此后全部便携音频的发展都压在这一台机器上。
+图片：Joe Haupt；[CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)，来源：[维基共享资源](https://commons.wikimedia.org/wiki/File:Vintage_Regency_TR-1_4-Transistor_Radio,_Mandarin_Red,_Made_in_USA,_Circa_1954_(8622359295).jpg)。红色初代型号实物，孔阵、转盘与机身侧缘完整，保留年代磨损；摄影许可与产品设计分开，展示版从原图缩放压缩，未裁切。`,
+    legacy: `• 让晶体管的小型化优势进入可购买的日用品，技术与生活通过具体产品相接。
+• 以转盘和孔阵建立操作层级，人的手和耳朵在小表面上各有清楚位置。
+• 把收听设备带到口袋尺度，使使用场景从固定房间向个人移动延伸。
+• 通过彩色外壳减轻电子器材的仪表感，形式参与新技术的公众接受。
+• 留下可以区分型号与版本的实物证据，首发日期和后续改款不应互相替代。`,
+    significance: `TR-1 让我们看到，技术变化并不会自己完成产品变化。元件缩小之后，仍有人要决定转盘多大、刻度放哪、声音从哪里出来，以及外壳给人什么感觉。正是这些决定让新能力变得可接近。把宣布日、销售日和今天使用的弱关联说清楚，也是在尊重同一原则：让读者能够准确理解面前的对象，而不靠一个好听但错误的周年故事。`,
+    dateConnection_en: `This slot uses an explicit adjacent-day connection. Regency TR-1 was announced on 18 October 1954, one day after 17 October; sales in New York and Los Angeles began on 1 November. It was neither announced nor put on sale on this calendar date. The photograph shows a red TR-1, not the later TR-1G.`,
+    designerBio_en: `Texas Instruments and I.D.E.A. developed the product together. Richard Koch contributed circuit design, while Painter, Teague & Petertil designed the exterior. A saleable radio required components, acoustics, enclosure and production to work together.
 
-冈察洛娃并没有把“传统”当作怀旧素材。她把民间图像中扁平、重复、强对比的特征推到现代主义的极限，让它们与立体主义式的切割、未来主义式的动势发生碰撞。**舞台设计因此不再是剧情背后的布，而成为能与音乐和身体平等对话的主角。** 后来的戏剧、时装、动画和视觉传播反复借用这种方法：用一个统一而大胆的图像语法，把世界观在第一眼就说清楚。
+Hands do not shrink when electronics do. Dial, markings, speaker grille and battery space still need a workable arrangement. Industrial design translated a technical change into a surface a consumer could understand.`,
+    story_en: `The red case is a small, graspable block. A round tuning dial and a dense grille establish distinct zones for operation and sound. **Miniaturization enters everyday use through an enclosure and controls.** Small dimensions alone are not a complete product proposition.
 
-本页使用冈察洛娃 1914 年为《Le Coq d’Or》第三幕绘制的原始幕布设计图。画面直接展示作品本体，而非舞台演出、展览或参观者照片；完整的红金蓝配色、民间装饰边框与几何化建筑均清晰可见，与标题、故事和 film 分类中的舞台视觉设计方向精确对应。`,
-    legacy: `• 把俄国民间图像转化为国际先锋舞台语言
-• 证明布景与服装可以共同建立完整叙事世界
-• 让平面性、重复纹样与高饱和色成为现代剧场的主动选择
-• 深刻影响 Ballets Russes 之后的歌剧、时装与舞台美术
-• 为跨媒介视觉系统提供“先定语法，再展开故事”的范本`,
-    significance: `《Le Coq d’Or》幕布提醒我们：设计并不总要模拟现实，才有力量。冈察洛娃用最不“真实”的方式，制造了最强烈的在场感。她让图案成为空间，让色彩成为节奏，让一张静止的图先于演员开口。对今天的设计师来说，它仍是一堂关于视觉世界观的课：当每个元素都服从同一种语言，舞台还没开演，故事已经开始。`,
+The TR-1 is recognized as the first commercial transistor radio, not as the solution to every problem of sound, cost or battery life. Its pocket scale nevertheless changed the relationship between listening and the body. A radio could accompany a person instead of occupying a fixed place in a room.
 
-    dateConnection_en: `Natalia Goncharova died in Paris on October 17, 1962. Her 1914 curtain design for the Ballets Russes production of *Le Coq d’Or* is not mere scenery: it is an autonomous visual universe built from colour, folk ornament, and sharp structure.`,
-    designerBio_en: `Natalia Goncharova (1881–1962) was one of the Russian avant-garde’s least containable figures. She painted, made prints, wrote, and designed costumes, sets, and whole stage worlds for opera and ballet. With Mikhail Larionov she developed Rayonism, yet she never treated modernism as an abstract language severed from place. Icons, lubok prints, embroidery, shop signs, and rural textiles all entered her vocabulary.
-
-In 1914 Sergei Diaghilev invited her to design Rimsky-Korsakov’s *Le Coq d’Or*. Her medium was no longer a single canvas but an image system activated by music, performers, light, and an audience. Goncharova translated the flatness, rhythm, and intensified colour of Russian folk art into a modern language that could breathe in a theatre.`,
-    story_en: `Pushkin’s satirical fairy tale gives *Le Coq d’Or* a foolish king, a prophetic golden rooster, and a kingdom poised to collapse. Goncharova refused naturalistic palace scenery. Instead, she made the stage read like an enlarged folk print: red, ochre, gold, and blue sit in almost anti-perspectival fields; houses, mountains, motifs, and totems are cut into diagonal planes; a scalloped border frames the entire world.
-
-**The curtain works at once as painting, façade, and machine.** Repeating circles, rectangles, and acute angles are not filler; they are rhythmic instruments. Before performers appear, the audience enters an unstable kingdom: patterns jump, structures lean, and colours chase one another like sound. The image establishes the evening’s rule—truth here comes not from realism but from visual intensity.
-
-Goncharova did not use tradition as nostalgia. She pushed the flatness, repetition, and contrast of folk imagery to a modernist extreme, colliding them with Cubist fragmentation and Futurist motion. **Stage design ceased to be fabric behind the plot; it became an equal protagonist speaking with music and bodies.** Theatre, fashion, animation, and visual communication would repeatedly inherit this lesson: a coherent, bold visual grammar can make a world legible at first glance.
-
-This page uses Goncharova’s original 1914 curtain design for Act III of *Le Coq d’Or*. It depicts the work itself—not a performance, exhibition, or visitor photograph—with its red-gold-blue palette, folk-art border, and geometric architecture clearly visible. It precisely matches the title, story, and the stage-visual-design dimension of the film category.`,
-    legacy_en: `• Turned Russian folk imagery into an international avant-garde stage language
-• Showed that sets and costumes can jointly construct a whole narrative world
-• Made flatness, repeated motifs, and saturated colour active choices in modern theatre
-• Influenced opera, fashion, and scenography after the Ballets Russes
-• Offered cross-media designers a model: establish a visual grammar before the story unfolds`,
-    significance_en: `The *Le Coq d’Or* curtain shows that design need not imitate reality to feel powerfully present. Goncharova made pattern into space and colour into rhythm; the static image begins speaking before any actor does. It remains a lesson in world-building: when every element answers to the same visual language, the story has started before the curtain rises.`,
+Coloured cases also changed expectations of electronic equipment. The face retained legible markings without resembling a laboratory instrument. Wear on the photographed object marks it as a surviving product rather than a recreated advertisement. Its front and edge reveal proportions clearly. This specific model has a consequential history, but should not be made responsible for all portable audio that followed.
+Image: Joe Haupt; [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vintage_Regency_TR-1_4-Transistor_Radio,_Mandarin_Red,_Made_in_USA,_Circa_1954_(8622359295).jpg). Red TR-1, not TR-1G; wear retained. Product rights are separate from photography. Display resized and compressed from the original; no additional crop.`,
+    legacy_en: `• Turns transistor miniaturization into a consumer product.
+• Separates tuning and sound through clear geometric zones.
+• Moves listening toward the scale of a personal carried object.
+• Uses colour to make electronics more approachable.
+• Requires precise distinctions between announcement, sale and later models.`,
+    significance_en: `Smaller components do not design a product by themselves. Someone still decides how large a dial should be, where its markings belong and how a case meets the hand. Those decisions make a new capability approachable. Clear dates and version boundaries serve the same purpose: they let a reader understand the object without a misleading anniversary.`,
   },
   {
     id: '418',
@@ -12852,57 +11918,49 @@ This page uses Disney’s official vertical artwork for *The Jungle Book* (1967)
   {
     id: '419',
     date: '2026-10-19',
-    imageUrl: '/the-daily-object/images/powerbook-duo-210.jpg',
-    fullImageUrl: '/the-daily-object/images/full/powerbook-duo-210.jpg',
-    title: 'PowerBook Duo 210 / 230',
-    title_en: 'PowerBook Duo 210 / 230',
-    subtitle: 'Apple Computer, 1992',
-    subtitle_en: 'Apple Computer, 1992',
-    category: 'industrial' as const,
-    designer: 'Apple 工业设计团队（Apple Industrial Design Team）',
-    year: '1992',
-    tags: ['定义模块化笔电', '重构移动办公方式', '预演混合计算体验'],
-    tags_en: ['Defined Modular Laptops', 'Reframed Mobile Work', 'Anticipated Hybrid Computing'],
+    imageUrl: '/the-daily-object/images/boccioni-unique-forms-bronze.jpg',
+    fullImageUrl: '/the-daily-object/images/full/boccioni-unique-forms-bronze.jpg',
+    title: '空间连续性的独特形式',
+    title_en: 'Unique Forms of Continuity in Space',
+    subtitle: 'Umberto Boccioni，1913造型；后铸铜件',
+    subtitle_en: 'Umberto Boccioni, 1913 form; posthumous bronze cast pictured',
+    category: 'art' as const,
+    designer: 'Umberto Boccioni',
+    year: '1913造型；后铸铜件',
+    tags: ["让运动进入形体","用负形连接空间","把观看变成绕行"],
+    tags_en: ["Motion Enters Form","Negative Space Connects Volumes","Looking by Moving Around"],
+    dateConnection: '一八八二年十月十九日，翁贝托·波丘尼出生。今天借作者生日看《空间连续性的独特形式》：一九一三年指造型创作，图片所示为作者身后制作的铜铸件。不能因为文件名带有一九一三，就说这件铜像由作者当年亲自铸造，作品与版本的时间需要分开。',
+    designerBio: `波丘尼参与意大利未来主义运动，尝试把速度、力与现代城市经验转成绘画和雕塑语言。他关心一个身体怎样与周围环境相遇，静止的外轮廓是否足以描述行走中的人。
 
-    dateConnection: `1992 年 10 月 19 日，Apple 推出 PowerBook Duo 210 与 230，同时推出能让它们变身桌面机的 Duo Dock。今天回看这对产品，最值得记住的不是当年的处理器参数，而是一个异常清楚的设计判断：电脑不必在“能带走”和“能扩展”之间二选一。`,
-    designerBio: `PowerBook Duo 来自 1990 年代初 Apple 对便携计算的一次大胆分工。彼时笔记本若想拥有桌面机的软驱、硬盘、显示器、网络与扩展槽，往往只能变得又厚又重；若要真正轻便，又必须接受接口、存储和性能上的妥协。Apple 没有试图在单一机身里塞进一切，而是把系统拆成两个明确角色：一台可以随身携带的超薄 PowerBook，和一台留在桌面的 Dock。
+这件作品以石膏原型建立形态，后来出现不同铜铸版本。今天讨论的是可辨的整体造型，而非把某一馆藏铸件单独包装成另一件名作。作者一九一六年去世，后续铸造与原始创作属于不同工作，也有不同记录。`,
+    story: `人物正在向前迈步，却没有用手指、衣纹或面孔来讲述动作。大腿、腿肚与躯干被扩展成相互穿插的块面，边缘像被气流推开。**行走的姿态被组织成身体与周围空间共同形成的形状。** 两只脚踏在分开的底座上，稳定支点反而衬出上方轮廓的向前趋势。
 
-这是产品设计而非单纯工程规格的胜利。Duo 210 与 230 的机身比同时代全功能笔记本更薄、更轻，移除了内置软驱和大量端口；这些“缺失”并不是偷工减料，而是为移动状态重新分配重量、体积与注意力。回到办公室后，用户把笔记本推进 Duo Dock，原本轻巧的便携机立即接入外接显示器、键盘、鼠标、存储与网络。`,
-    story: `Duo 的核心不是一台小电脑，而是一种**在不同场景之间切换同一台电脑身份**的方法。今天看起来理所当然的“带着电脑出门，回到桌前接大屏和外设”，在 1992 年仍是反直觉的产品架构。多数厂商把笔记本当成缩小版桌面机：该有的接口、驱动器和部件都塞进去。Apple 则承认移动与固定使用的需求本来不同，并用物理连接器把两种状态设计成一个连续系统。
+沿着雕塑观看，凸出的表面会变成遮挡，凹下去的部分又把视线带向后方。一个方向上的连续，在另一个方向可能被切开。它让观看者通过移动去理解体积，不能只靠正面一张图就把全部关系读完。作品的设计启发可以落在这里：形式不是封闭外壳，空隙和观众的位置同样参与组织。
 
-这也解释了它为什么叫 Duo。机身本身采用了极紧凑的深灰色“PowerBook”语言：前置掌托、居中的轨迹球、内凹的键盘区域、短而平的前缘，让手腕与指针操作在有限宽度里仍有清晰秩序。屏幕下方的彩色 Apple 标志与右侧型号字样并不抢戏，却让严肃的工业灰保留了品牌识别。它合上时像一本硬壳笔记本，打开后又把显示、输入和掌托排成对称而可读的工作界面。
+铜的光泽强化了面与面的转折，也让后来铸件的观看经验与石膏原型有所不同。图中保留完整身体与双底座，馆内背景仍然可见；它是后铸实物的照片，不能假装为一九一三年的工作室记录。这件作品常被用来谈运动形态，但不能据此推导它发明汽车空气动力学，或让所有流线产品都成为它的后代。
+图片：Wmpearl；原作Umberto Boccioni；[摄影者公版声明；原造型公版](https://commons.wikimedia.org/wiki/File:%27Unique_Forms_of_Continuity_in_Space%27,_1913_bronze_by_Umberto_Boccioni.jpg)，来源：[维基共享资源](https://commons.wikimedia.org/wiki/File:'Unique_Forms_of_Continuity_in_Space',_1913_bronze_by_Umberto_Boccioni.jpg)。原作波丘尼，摄影 Wmpearl；图为后铸铜件而非作者当年亲铸，原始图片及展示版原样复制，不将某一铸件另立题名。`,
+    legacy: `• 将行走组织为连续体块，让运动可以通过实体轮廓被讨论和比较。
+• 以凸凹与开口连接身体和环境，负形获得与实心部分同样的观察价值。
+• 要求观看者改变位置，使理解空间成为一个包含身体移动的过程。
+• 为造型教育提供明确案例，能够分析节奏、重心、方向与表面转折。
+• 留下原型与后铸版本的差别，提醒作品年份、材料与实物年代不能混写。`,
+    significance: `把波丘尼放进设计日历，需要比赞美速度更具体。这件雕塑提供的是一种观看和组织形体的方法：体积如何接续，空隙如何带动视线，稳定底座如何与向前姿态形成张力。它首先属于雕塑史，设计上的价值来自这些可以观察和讨论的关系。承认这条边界，既保留了名作的力量，也避免用艺术史声望替未经证实的影响链背书。`,
+    dateConnection_en: `Umberto Boccioni was born on 19 October 1882. The anniversary leads to Unique Forms of Continuity in Space. The form dates to 1913; the photograph shows a posthumous bronze cast, not a bronze personally cast by Boccioni that year.`,
+    designerBio_en: `As an Italian Futurist, Boccioni explored how speed, forces and urban experience could enter painting and sculpture. A fixed outline seemed insufficient to describe a moving body’s relation to its environment.
 
-真正聪明的决定发生在桌面端。Duo Dock 并不只是一个“充电座”，而是把本应拖累机身的功能留在办公室：额外驱动器、端口、扩展能力与桌面显示都由它承担。用户不是复制两台机器里的文件，也不需要为出门和回办公室改变工作环境；同一套系统被放进不同的物理外壳。**Duo 把可移动性从“缩小所有东西”改写成“只带走当下需要的东西”。**
+The form was established in plaster, with bronze casts produced later. This entry addresses the recognizable work rather than treating one museum cast as a separately famous design. Boccioni died in 1916; creation and later casting require different records.`,
+    story_en: `The figure strides without relying on a detailed face or hands to explain the action. Legs and torso expand into intersecting volumes, their edges apparently pushed by air. **Movement becomes a form jointly defined by the body and surrounding space.** Separate foot-blocks establish stability beneath the forward impulse.
 
-这种逻辑对后来产品影响很深。超极本、USB-C 扩展坞、桌面模式手机乃至混合办公的热插拔显示器，都继续回答同一个问题：怎样让一个人的数字工作在多个地点保持连续？它们当然比 Duo 快得多，但产品思想相似——不要把所有场景压进一个对象，而要为不同场景设计诚实、顺手的连接关系。
+As the viewer moves, a projecting surface becomes an obstruction and a recess opens a new view. Continuity from one angle may break from another. The work asks for movement rather than a single frontal reading. Its relevance to design lies in that observable relationship between volume, void and viewpoint.
 
-本页采用 Wikimedia Commons 的 PowerBook Duo 210 原始产品摄影。画面直接展示 1992 年首发型号的正面机身、灰色外壳、轨迹球、键盘布局、屏幕边框与清晰的“PowerBook Duo 210”型号标识；它是作品本体的独立产品照，不是游客照、展览照或氛围图，与标题、故事和 industrial 分类准确对应。`,
-    legacy: `• 以“笔记本＋Dock”建立早期模块化移动计算范式
-• 让轻薄不再等于永久放弃桌面扩展能力
-• 把同一工作环境在移动与固定场景间无缝延续
-• 预演扩展坞、外接显示器与混合办公的日常逻辑
-• 证明删减端口与部件也可以是积极的设计选择`,
-    significance: `PowerBook Duo 最迷人的地方，是它没有把“完整”误解为“什么都装进来”。它把真正重要的体验放在用户如何移动、何时停下、在哪里继续工作上，再让硬件为这种节奏服务。对今天的设计师而言，它仍是一则很好的提醒：系统设计不是让每个部分各自最强，而是让它们在不同情境里恰好接得上。`,
-
-    dateConnection_en: `On October 19, 1992, Apple introduced the PowerBook Duo 210 and 230 alongside the Duo Dock that could turn them into desktop systems. Their lasting lesson is not a processor specification, but a remarkably clear design decision: computing did not have to choose between portability and expansion.`,
-    designerBio_en: `The PowerBook Duo was Apple’s early-1990s answer to a difficult contradiction in portable computing. A laptop with the drives, ports, display support, networking, and expansion of a desktop was usually thick and heavy; a truly light machine usually meant accepting severe compromise. Apple did not force every feature into one enclosure. Instead, it split the system into two legible roles: an ultra-compact PowerBook for travel and a Dock for the desk.
-
-That was a product-design decision, not merely an engineering trick. Duo 210 and 230 were thinner and lighter than contemporary full-feature notebooks because they removed the internal floppy drive and many ports. Those absences were not negligence: they reassigned weight, volume, and attention for the mobile state. Back at a desk, sliding the notebook into a Duo Dock connected it to an external display, keyboard, mouse, storage, and networking.`,
-    story_en: `The Duo’s real subject was not a small computer but **one computer identity across different situations**. Carrying a machine away, then reconnecting it to a larger screen and peripherals at a desk now feels ordinary; in 1992, it was a counterintuitive product architecture. Most manufacturers treated a laptop as a shrunken desktop, cramming every drive and port inside. Apple acknowledged that mobile and fixed work asked for different things, then designed a physical connector to make those states continuous.
-
-Its name explains the proposition. The compact dark-grey chassis follows a concentrated PowerBook language: forward palm rests, a centred trackball, a recessed keyboard field, and a short, flat front edge that bring clear order to a limited width. The coloured Apple mark and model name beneath the screen are restrained but legible. Closed, it resembles a hardbound notebook; opened, display, input, and palm rest form a readable working surface.
-
-The most intelligent choice sits at the desk. The Duo Dock was not merely a charger: it held the drives, ports, expansion, and desktop-display capability that would otherwise burden the portable machine. Users did not maintain two computers or change environments when they returned to work. One system moved between different physical shells. **Duo reframed portability from “make everything smaller” to “carry only what the current situation needs.”**
-
-That logic runs through later ultrabooks, USB-C docks, phone desktop modes, and the hot-plug displays of hybrid work. Their technology is far faster, but the product question is the same: how can a person’s digital work remain continuous across places? The answer is not to compress every condition into one object, but to design honest, graceful connections among conditions.
-
-This page uses an original Wikimedia Commons product photograph of the PowerBook Duo 210. It directly shows a launch-era model’s front-facing chassis, grey housing, trackball, keyboard arrangement, screen bezel, and clearly legible “PowerBook Duo 210” marking. It is an independent photograph of the object itself—not a visitor, exhibition, or atmosphere image—and precisely matches the title, story, and industrial category.`,
-    legacy_en: `• Established an early modular-computing model through “notebook plus dock”
-• Showed that thin portability need not permanently sacrifice desktop expansion
-• Kept one work environment continuous between mobile and fixed settings
-• Anticipated today’s docks, external displays, and hybrid-work routines
-• Proved that removing ports and components can be an affirmative design choice`,
-    significance_en: `The PowerBook Duo is compelling because it did not confuse “complete” with “everything inside.” It began with how people move, pause, and resume work, then made hardware serve that rhythm. It remains a useful lesson for designers: system design is not making every component independently maximal. It is making the components meet exactly when and where people need them to.`,
+Bronze reflections sharpen changes of plane and distinguish a later cast’s appearance from plaster. The photograph includes the body and both bases in a gallery setting. It is not a record of the 1913 studio. The sculpture can inform discussion of motion without being credited with inventing automotive aerodynamics or causing every later streamlined product.
+Image: Wmpearl; original work by Umberto Boccioni; [PD-self photograph; public-domain original form](https://commons.wikimedia.org/wiki/File:%27Unique_Forms_of_Continuity_in_Space%27,_1913_bronze_by_Umberto_Boccioni.jpg), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:'Unique_Forms_of_Continuity_in_Space',_1913_bronze_by_Umberto_Boccioni.jpg). Original form by Boccioni; photograph by Wmpearl. Posthumous cast, not a bronze cast by the artist in 1913. Original and display copies unchanged.`,
+    legacy_en: `• Makes bodily motion discussable through connected volumes.
+• Gives negative space an active role in the form.
+• Requires changing viewpoints to understand the object.
+• Offers a concrete study of rhythm, balance and direction.
+• Makes the distinction between original form and later cast essential.`,
+    significance_en: `Its design interest should be more precise than a celebration of speed. Connected volumes, directed voids and stable bases can all be inspected. The work belongs first to sculpture history; its usefulness to designers lies in those spatial relationships, without requiring an unsupported chain of influence.`,
   },
 
   {
@@ -13186,57 +12244,49 @@ This page uses an original Cassina Nuage product photograph from Wikimedia Commo
   {
     id: '425',
     date: '2026-10-25',
-    imageUrl: '/the-daily-object/images/windows-xp.png',
-    fullImageUrl: '/the-daily-object/images/full/windows-xp.png',
-    title: 'Windows XP',
-    title_en: 'Windows XP',
-    subtitle: 'Microsoft，2001',
-    subtitle_en: 'Microsoft, 2001',
-    category: 'software' as const,
-    designer: 'Microsoft 用户体验与视觉设计团队',
-    year: '2001',
-    tags: ['定义千禧桌面美学', '让电脑变得亲近', '软件界面的共同记忆'],
-    tags_en: ['Defined Millennium Desktop Style', 'Made Computing Feel Personal', 'A Shared UI Memory'],
+    imageUrl: '/the-daily-object/images/pinacoteca-glass-courtyard.jpg',
+    fullImageUrl: '/the-daily-object/images/full/pinacoteca-glass-courtyard.jpg',
+    title: '圣保罗州立美术馆改造',
+    title_en: 'Pinacoteca do Estado: The 1998 Renovation',
+    subtitle: 'Paulo Mendes da Rocha、Eduardo Colonelli、Weliton Ricoy Torres，1993–1998',
+    subtitle_en: 'Paulo Mendes da Rocha, Eduardo Colonelli and Weliton Ricoy Torres, 1993–1998',
+    category: 'architecture' as const,
+    designer: 'Paulo Mendes da Rocha、Eduardo Colonelli、Weliton Ricoy Torres',
+    year: '1993–1998',
+    tags: ["钢桥重组参观","让旧砖继续工作","玻璃接入新光线"],
+    tags_en: ["Bridges Reorganize the Visit","Old Brick, Continued Use","Glass Brings New Light"],
+    dateConnection: '一九二八年十月二十五日，保罗·门德斯·达·罗查出生。今天以他的生日回看圣保罗州立美术馆一九九三至一九九八年的改造，主角是这次空间重组，而非老楼最初建造。这里的 Pinacoteca 与莉娜·博·巴尔迪设计的 MASP 是两座不同建筑，不能用含混的“圣保罗美术馆”把它们合并。',
+    designerBio: `门德斯·达·罗查与爱德华多·科洛内利、韦利顿·里科伊·托雷斯共同参与改造。他们面对既有砖建筑，不需要从一张空白纸重新安排一切，而要判断哪些部分继续使用，哪些关系必须改变。
 
-    dateConnection: `2001 年 10 月 25 日，Windows XP 正式面向公众发布。它带着蓝绿圆润的 Luna 视觉系统和那片名为 Bliss 的草坡，替一代人定义了“电脑看起来应该是什么样子”。`,
-    designerBio: `Windows XP 由 Microsoft 在 Whistler 项目中开发，是 Windows NT 系列第一次真正面向普通家庭的大规模统一版本。它把此前分开的消费级 Windows 与专业级 Windows 收到同一条产品线里；稳定性是底层承诺，而人们每天真正接触到的，是窗口、任务栏、开始菜单、图标、声音和开机画面组成的视觉语言。
+这项工作把入口、路线、庭院和采光放在一起考虑。保存并不只是留住外立面，新的交通与空间条件还要使博物馆能够继续工作。建筑师的贡献因此可以从人怎样穿过旧建筑来理解。`,
+    story: `照片中的砖墙保留着拱口、纹理和厚重感，上方玻璃屋面则把原本露天的庭院转为可以使用的内部空间。新材料没有模仿旧砖，而以轻薄、透光的方式加入。**旧建筑的延续，发生在新旧关系重新被安排的地方。** 视线能够同时辨认墙的重量和屋顶的透明。
 
-XP 的设计并非只靠一个软件工程团队完成。Microsoft 的用户体验、视觉设计、品牌与产品团队必须把复杂的文件、网络、设备和应用程序重新组织成可被初学者理解的路径。名称中的 XP 是 “eXPerience”：它承诺的不是某一个功能，而是更完整、更有人情味的使用体验。`,
-    story: `在 XP 之前，个人电脑界面往往带着办公室工具的硬朗感：灰色、直角、密集的菜单与小图标。Luna 反其道而行。它用饱和的蓝色任务栏、绿色 Start 按钮、圆润的窗口边角和高光按钮，让一台复杂的机器显得更友好、更有情绪。今天回看，它甚至有点大胆；但在 2001 年，这种色彩、材质与留白明确告诉用户：电脑不必只属于懂技术的人。
+改造用钢桥跨越庭院，重新组织参观方向，也调整入口与周围城市的关系。桥的意义不仅是多一条路，它让原本分开的空间有了连续的读法。观众在行走中不断看到砖墙的开口与相邻区域，建筑的历史厚度不再只是站在门外观看的对象，而成为日常穿行的背景。
 
-**XP 最厉害的地方，是把“可用”变成一种可被记住的气氛。** Start 菜单把常用程序、个人文件和系统任务分区；任务栏分组降低了窗口混乱；控制面板、图片文件夹和安装向导也被赋予一致的蓝绿语言。它并没有消灭复杂性，却用重复的形状、颜色与层级，让人逐渐学会系统的语法。对无数第一次拥有电脑的人来说，操作系统不再是一堵命令墙，而是一张可以走进去的桌面。
+图中主要可见玻璃顶、砖墙和拱口，不能把并未完整入镜的所有桥梁都说成照片证据。这张建成后的庭院照也不是九十年代施工记录。项目获得的专业认可可以说明改造的地位，但真正值得观察的仍是具体动作：引入光，连接路径，调整使用，让一栋有历史的建筑在新的要求下继续接纳公众。
+图片：Wilfredo Rodríguez（Wilfredor）；[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)，来源：[维基共享资源](https://commons.wikimedia.org/wiki/File:Courtyard_with_arched_openings_under_the_glass_roof_of_the_Pinacoteca_de_São_Paulo.jpg)。玻璃屋顶和砖墙庭院的建成后实景，非施工照；摄影许可与巴西建筑影像使用条件分开，展示版从原图缩放压缩，未裁切。`,
+    legacy: `• 以新的参观线路连接原有空间，使改造直接改变公众使用建筑的方式。
+• 让钢桥表达新的交通层次，新增构件与旧墙能够被分别辨认。
+• 用玻璃覆盖庭院，把采光、遮蔽与室内连续性放在同一项设计中处理。
+• 保留砖墙和开口的物质感，使历史不只表现为被保护起来的立面。
+• 为适应性再利用提供具体案例，保存与改变可以通过空间工作共同完成。`,
+    significance: `这次改造的吸引力，在于它没有要求旧建筑先恢复成一个想象中的完美年代，才允许继续被使用。新增材料承担新的任务，旧墙继续提供尺度、重量和记忆。设计的判断落实在路线与光线这样的日常条件里。看完照片再想象走过庭院，比只记住建筑师的名字更接近这件作品的价值：保护一处空间，也可以让它更好地加入现在。`,
+    dateConnection_en: `Paulo Mendes da Rocha was born on 25 October 1928. This entry addresses the Pinacoteca’s 1993–1998 renovation, not the original building. Pinacoteca and Lina Bo Bardi’s MASP are different São Paulo museums and must not be conflated.`,
+    designerBio_en: `Mendes da Rocha worked with Eduardo Colonelli and Weliton Ricoy Torres. Existing brickwork imposed a productive question: what should continue to work, and which relationships needed to change?
 
-Bliss 壁纸是这套体验的情绪锚点。照片本身来自加州 Sonoma 的草坡，并非电脑生成；XP 把它放到数亿台设备的起点。明亮的蓝天、饱和的绿地和没有尽头的小路，把“启动”从技术动作变成一种乐观的邀请。与此同时，开机画面上四格 Windows 标志与橙色 XP 字样又保留了品牌的明确识别：一面是自然和亲近，一面是软件系统的秩序。
+Entrance, circulation, courtyards and daylight were considered together. Preservation involved making a museum usable, not merely keeping its façade. The architects’ contribution is visible in how people can move through the old building.`,
+    story_en: `Brick arches and textured walls retain their weight beneath a transparent glass roof. The courtyard gains shelter without the new construction pretending to be old masonry. **Continuity comes through a newly organized relationship between old and new.** Weight and transparency remain distinguishable.
 
-它也留下了值得反思的遗产。Luna 的渐变、高光和体积感，后来被扁平化潮流取代；Windows XP 的安全与长期支持问题也提醒我们，亲切的表面不能替代系统维护。但 **XP 证明了软件界面可以拥有公共记忆。** 人们记住它，不只是因为使用时间长，而是因为每次开机、点击和等待都被编排成同一种清晰、鲜明且有温度的体验。
+Steel bridges reconnect the courtyards and reshape the visiting route; the entrance also changes the building’s relation to the city. A bridge does more than add a shortcut: it permits formerly separate spaces to be understood as a sequence. History becomes part of passage rather than something seen only from outside.
 
-本页采用 Wikimedia Commons 的 Windows XP x64 原始启动画面截图：黑色底面上完整呈现 Windows XP 标志、四色窗口图形、加载条与 Microsoft 标识。它是软件本体的直接截图，不是电脑实拍、展览照或氛围图；图片与 Windows XP 的标题、发布故事和 software 分类精确对应。`,
-    legacy: `• 让消费级电脑界面从工具感走向情绪化与亲和力
-• 以开始菜单与任务栏组织建立大众可学习的操作路径
-• 将品牌色彩、图标、窗口与声音整合为完整体验系统
-• 使“桌面”成为一代人共同拥有的视觉记忆
-• 为后来的拟物化与跨设备体验设计提供参照`,
-    significance: `Windows XP 并不只是一个旧系统。它让软件设计露出一个关键事实：用户首先感受的不是架构，而是秩序是否可读、操作是否有节奏、机器是否愿意迎接人。Luna 的价值正在于此——它把无形的软件变成了有表情的日常环境。`,
-
-    dateConnection_en: `Windows XP reached the public on October 25, 2001. With its rounded blue-and-green Luna visual system and the Bliss hill, it defined what a computer was supposed to look like for a generation.`,
-    designerBio_en: `Developed by Microsoft under the Whistler project, Windows XP was the first large-scale consumer unification of the Windows NT line. Its technical promise was stability; what people met every day was a visual language of windows, taskbars, Start menus, icons, sounds, and the boot screen.
-
-XP was not authored by engineering alone. Microsoft’s experience, visual-design, brand, and product teams had to turn files, networks, devices, and applications into a path a new user could understand. XP meant “eXPerience”: not one feature, but a more complete and human experience of computing.`,
-    story_en: `Before XP, personal-computer interfaces often felt like hard office tools: grey, angular, and dense with menus. Luna deliberately went another way. Saturated blue taskbars, a green Start button, rounded window edges, and highlighted controls made a complicated machine appear more approachable. In 2001, that colour, material, and whitespace said clearly that computing need not belong only to technical people.
-
-**XP’s achievement was making usability into an atmosphere people could remember.** The Start menu separated frequent programs, personal files, and system tasks; taskbar grouping reduced window chaos; the Control Panel, picture folders, and setup wizards inherited the same blue-and-green language. Complexity remained, but recurring forms, colours, and hierarchy taught users the system’s grammar.
-
-The Bliss wallpaper became the experience’s emotional anchor. It was a photograph of a Sonoma, California hill—not computer-generated—and XP placed it at the beginning of hundreds of millions of devices. Bright sky, saturated grass, and an open path turned booting from a technical act into an optimistic invitation. The four-pane Windows mark and orange XP lettering kept the system unmistakably branded.
-
-Luna’s gradients, highlights, and volume were later replaced by flat design, while XP’s security and support history showed that friendliness cannot replace maintenance. Yet **XP proved that a software interface can become a shared public memory.** It is remembered not merely because it lasted, but because booting, clicking, and waiting were orchestrated into a clear, vivid, humane experience.
-
-This page uses a direct Wikimedia Commons screenshot of the Windows XP x64 boot screen. Against black it clearly shows the Windows XP wordmark, four-colour window graphic, loading bar, and Microsoft mark. It is a direct image of the software—not a computer photograph, exhibition view, or atmosphere image—and precisely matches the title, release story, and software category.`,
-    legacy_en: `• Shifted consumer PC interfaces from tool-like severity toward emotional accessibility
-• Established learnable mainstream navigation through Start-menu and taskbar organisation
-• Joined colour, iconography, windows, and sound into a coherent experience system
-• Made the desktop a shared visual memory for a generation
-• Offered a reference point for later skeuomorphic and cross-device experience design`,
-    significance_en: `Windows XP was more than an old operating system. It surfaced a lasting truth of software design: people first feel whether order is legible, action has rhythm, and a machine seems ready to welcome them. Luna made invisible software into an everyday environment with an expression.`,
+The photograph primarily shows glazing, brick and arched openings. It does not show every bridge or document the construction period. Professional recognition supports the project’s standing, but its design argument remains concrete: admit light, connect routes and adapt an inherited structure for continued public use.
+Image: Wilfredo Rodríguez (Wilfredor); [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Courtyard_with_arched_openings_under_the_glass_roof_of_the_Pinacoteca_de_São_Paulo.jpg). Post-renovation courtyard, not a construction photograph. Brazilian architectural-image conditions are separate from CC0 photography. Display resized and compressed from the original; no additional crop.`,
+    legacy_en: `• Changes public use through a reorganized route.
+• Makes new circulation legible through steel bridges.
+• Coordinates daylight and shelter with glazed courtyards.
+• Preserves material character beyond the façade alone.
+• Demonstrates adaptive reuse through practical spatial decisions.`,
+    significance_en: `The renovation does not require the building to return to an imagined perfect moment before it can be used again. New materials perform new tasks; brick retains scale and memory. Its value lies in ordinary conditions such as walking and daylight. Protecting a place can also mean helping it participate more fully in the present.`,
   },
 
   {
@@ -13410,57 +12460,49 @@ This page uses an original *Rear Window* publicity still. Grace Kelly wears Lisa
   {
     id: '429',
     date: '2026-10-29',
-    imageUrl: '/the-daily-object/images/call-of-duty-2003-cover.jpg',
-    fullImageUrl: '/the-daily-object/images/full/call-of-duty-2003-cover.jpg',
-    title: 'Call of Duty',
-    title_en: 'Call of Duty',
-    subtitle: 'Infinity Ward, 2003',
-    subtitle_en: 'Infinity Ward, 2003',
-    category: 'software' as const,
-    designer: 'Infinity Ward / Activision',
-    year: '2003',
-    tags: ['重写战争游戏视角', '定义电影化关卡叙事', '改变多人游戏文化'],
-    tags_en: ['Reframed War-Game Perspective', 'Defined Cinematic Level Design', 'Changed Multiplayer Culture'],
+    imageUrl: '/the-daily-object/images/rolex-learning-center-2012.jpg',
+    fullImageUrl: '/the-daily-object/images/full/rolex-learning-center-2012.jpg',
+    title: '劳力士学习中心',
+    title_en: 'Rolex Learning Center',
+    subtitle: 'SANAA：Kazuyo Sejima与Ryue Nishizawa，2010',
+    subtitle_en: 'SANAA: Kazuyo Sejima and Ryue Nishizawa, 2010',
+    category: 'architecture' as const,
+    designer: 'SANAA：Kazuyo Sejima与Ryue Nishizawa',
+    year: '2010',
+    tags: ["把地面变成路径","用起伏组织相遇","让空洞引入光线"],
+    tags_en: ["Ground Becomes a Route","Slopes Organize Encounters","Voids Admit Light"],
+    dateConnection: '一九五六年十月二十九日，妹岛和世出生。今天借共同设计者的生日回看二〇一〇年启用的劳力士学习中心，西泽立卫同样参与设计，二人共同组成 SANAA。日期与腕表品牌没有周年关系；配图为二〇一二年外观夜景，不是开馆现场。',
+    designerBio: `SANAA 的这项作品位于洛桑联邦理工学院。妹岛和世与西泽立卫面对图书馆、学习和交流等不同活动，尝试减少普通走廊与房间对空间的切割，用连贯地面建立另一种组织方式。
 
-    dateConnection: `2003 年 10 月 29 日，Infinity Ward 制作、Activision 发行的《Call of Duty》Windows 版在北美正式发布。它没有把战争写成单一英雄的个人传奇，而是把镜头交给美军、英军与苏军士兵；这一结构选择，连同电影化的关卡节奏，改变了此后第一人称射击游戏的视觉语言。`,
-    designerBio: `Infinity Ward 成立于 2002 年，创始成员此前参与过《Medal of Honor: Allied Assault》。他们离开既有系列后，并没有只想做一款更大的二战射击游戏，而是重新思考第一人称视角能让玩家感受到什么：不是永远置身于最强英雄的位置，而是被放进一支部队、一段行动和一场难以掌控的混乱里。
+连续并不表示没有区别。安静阅读、移动、停留和交谈仍需要各自条件，设计要让这些活动既能相遇，也能保留距离。建筑与结构团队必须把图上的缓坡真正做成可使用的地面，并考虑不同身体的通行。`,
+    story: `夜景中，玻璃后的灯光勾出一条起伏边界，地面和屋顶像两张彼此呼应的薄片。某些位置抬起，形成建筑下方可以望穿的空间；另一些位置贴近地面，带来不同的接近方式。**楼板在这里同时承担地形和交通组织。** 它不只负责把人托住，也影响人朝哪里走、在哪里停下。
 
-这让《Call of Duty》从一开始就带有鲜明的设计立场。它把关卡、声音、脚本事件、队友移动和画面构图当作同一套体验系统来处理。后来人们常用“电影化”形容它，但更准确地说，它的目标是让玩家在可操作的空间里感到战争的规模、速度和不确定性。`,
-    story: `2003 年的《Call of Duty》并不是第一款二战第一人称射击游戏，却是一次关键的重排。它用美军、英军和苏军三条战役并置，拒绝把战争缩减为一个全能主角的连续胜利。玩家在不同制服、不同语言、不同地形和不同命令中切换，才意识到“同一场战争”从来不是同一个视角。这种多视角编排，后来成为系列叙事的基本骨架。
+中庭孔洞让光和外部景象进入大面积内部，曲线与斜坡把不同区域连接起来。少了常见的直走廊，使用者需要借助视线、地面变化和家具理解位置。这样的开放有吸引力，也有实际要求：缓坡、路线长度与无障碍安排必须共同工作，形式上的连续不能代替所有人的到达能力。
 
-**它最深的设计突破，是把玩家从射击靶场带进一个正在运转的场景。** 队友会越过壕沟、在炮火里推进、呼喊指令；远处的爆炸、近处的枪声和不断变化的掩体共同塑造注意力。游戏不只让人瞄准目标，也持续安排人该往哪里看、何时移动、该相信谁。这种对节奏、视线与声场的综合控制，让第一人称射击从“关卡里的连续遭遇”变成了一段被亲身穿过的行动。
+照片清楚显示外部起伏及透亮的玻璃边界，却无法独自展示内部全部路线和学习活动。我们可以从这张夜景理解建筑如何离地、如何与地面接触，再由项目资料补足内部组织。它的名字容易令人想到赞助品牌，设计评价仍应回到建筑本身：怎样把一个校园公共空间变成可以移动、读书和相遇的地形。
+图片：Mikado1201；[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)，来源：[维基共享资源](https://commons.wikimedia.org/wiki/File:Rolex_Learning_center.jpg)。二〇一二年外观夜景，原生一〇二四像素宽，原图与展示版原样复制，不放大；摄影许可与瑞士永久建筑全景自由分别记录。`,
+    legacy: `• 让楼板起伏参与功能分区，路径与空间不再完全依赖走廊和隔墙。
+• 以中庭孔洞为大片内部引入光和方向线索，使开放空间仍能建立位置感。
+• 把阅读、停留与交流放进连续环境，让校园活动有更多可见的相邻关系。
+• 使结构、地形和使用共同决定形态，外部曲线能够追问内部的实际任务。
+• 提供无障碍与自由流动之间的讨论案例，开放的形象仍须接受身体经验检验。`,
+    significance: `学习中心最值得看的，是地面从背景变成了设计的主动部分。人在坡面上移动，视线和距离跟着变化，建筑由此获得区别于平面房间的节奏。这种方法不必被当作适用于所有图书馆的答案，却是一件足够具体的空间实验。它让我们能够讨论连续性带来什么，又要求付出什么，而不是只把一条优美曲线当成完成的论证。`,
+    dateConnection_en: `Kazuyo Sejima was born on 29 October 1956. The anniversary leads to the Rolex Learning Center, opened in 2010 and designed with Ryue Nishizawa as SANAA. It is not a watch-brand anniversary. The exterior photograph dates from 2012.`,
+    designerBio_en: `At EPFL, SANAA explored how library, study and social activities might be organized without relying on conventional corridors and separated rooms. A continuous floor offered another possibility.
 
-封面也准确压缩了这种方法：断桥、烟尘、逼近镜头的士兵与远处的火光构成由前景到背景的纵深；标题像一块冷硬的金属压在战场上方。它并不试图用一张英雄肖像概括游戏，而是先交代环境的重量。**人物不是站在战争外面供人观看，而是被战争的空间吞没。**
+Continuity does not remove differences. Quiet study, circulation and conversation still need suitable conditions. Architecture and engineering had to turn slopes into usable ground, including access for different bodies.`,
+    story_en: `At night, illuminated glazing traces an undulating edge. Roof and floor seem to answer one another; raised areas permit views beneath the building, while lower sections meet the ground. **The floor acts as both terrain and circulation.** It influences where a person moves or pauses as well as supporting them.
 
-《Call of Duty》之后，第一人称射击游戏更普遍地使用脚本化的行动段落、强烈的声画调度和多人协作的战场想象。它当然也开启了后来被反复复制的公式；但在 2003 年，它首先证明了一件事：交互叙事的力量不只来自让玩家“做更多”，也来自让世界在玩家身边以精确的节奏发生。
+Courtyard openings introduce daylight and exterior references into the broad interior. Curves, slopes and furniture help people read their location without a conventional straight corridor. That openness has practical demands: route length, gradients and accessible alternatives must work together. Formal continuity alone does not ensure access.
 
-本页采用《Call of Duty》2003 年 Windows 版原始游戏封面。画面直接呈现该作的二战战场、步兵与官方标识，是作品本身的发行视觉资产，不是玩家截图、展会照或氛围图；与标题、故事和 software 分类完全对应。`,
-    legacy: `• 用多国士兵视角取代单一超级英雄式战争叙事
-• 将关卡、音效、队友行为与脚本事件组织为统一的电影化体验
-• 让“被卷入战场”的空间感成为第一人称射击的重要设计目标
-• 推动多人协作、快节奏遭遇与可读战场信息成为主流语言
-• 为此后二十余年的动作游戏建立了可被继承也值得反思的叙事模板`,
-    significance: `《Call of Duty》的历史地位，不只来自它后来成为多大的系列，更来自它重新安排了玩家与场景的关系。它把战场做成一种持续施压的视觉、听觉与行动环境：你并非观看一场被设计好的戏，而是在有限控制里穿过它。好的交互设计从不只是堆叠功能；它能用节奏与视角，让人真正感到自己身在何处。`,
-
-    dateConnection_en: `On October 29, 2003, the Windows edition of *Call of Duty*, developed by Infinity Ward and published by Activision, launched in North America. Rather than frame war as one hero’s personal legend, it moved across American, British, and Soviet soldiers. That structural choice, together with its cinematic pacing, reshaped the visual language of the first-person shooter.`,
-    designerBio_en: `Infinity Ward was founded in 2002 by developers who had worked on *Medal of Honor: Allied Assault*. Their aim was not simply to make a larger World War II shooter, but to reconsider what first-person perspective could make a player feel: not permanently positioned as the strongest hero, but placed inside a unit, an operation, and a confusion no one person can fully command.
-
-That gave *Call of Duty* a clear design position from the start. Levels, sound, scripted events, squad movement, and composition were treated as one experience system. “Cinematic” is the usual shorthand, but the more precise ambition was to make players feel war’s scale, speed, and uncertainty through an operable space.`,
-    story_en: `*Call of Duty* was not the first World War II first-person shooter, but it made a crucial rearrangement. Its American, British, and Soviet campaigns refuse to reduce the war to one invincible protagonist’s victory streak. Moving among uniforms, languages, terrain, and chains of command reveals that the same war is never one point of view. That multi-perspective structure became a foundation for the series.
-
-**Its deepest design break was to move the player from a shooting gallery into a scene already in motion.** Squadmates cross trenches, advance through artillery, and shout instructions; distant blasts, nearby fire, and shifting cover direct attention. The game does not only ask players to aim. It continuously choreographs where to look, when to move, and whom to trust. That integrated control of pace, sightline, and sound field turned an FPS from consecutive encounters into an operation you pass through.
-
-The cover compresses that method precisely: a broken bridge, smoke, soldiers pressing into the foreground, and fire in the distance create depth from front to back; the title sits like cold metal over the battlefield. It does not summarize the game with a solitary hero portrait. It establishes the weight of the environment first. **The soldiers are not standing outside war for us to inspect; they are swallowed by its space.**
-
-After *Call of Duty*, scripted action sequences, forceful audiovisual staging, and a collaborative battlefield imaginary became more common across first-person shooters. It also began a formula that would be copied relentlessly. But in 2003, it first showed that interactive storytelling is not only about letting players “do more”; it is about making a world happen around them with exact rhythm.
-
-This page uses the original 2003 Windows game cover for *Call of Duty*. It directly depicts the title’s World War II battlefield, infantry, and official visual identity. It is the work’s own release art—not a player screenshot, exhibition view, or atmosphere image—and exactly matches the title, story, and software category.`,
-    legacy_en: `• Replaced the lone-superhero war story with multiple national soldier perspectives
-• Unified level design, sound, squad behaviour, and scripted events into a cinematic experience
-• Made the sensation of being caught inside a battlefield a central FPS design goal
-• Helped popularise cooperative multiplayer, rapid encounters, and legible battlefield information
-• Established an action-game narrative template that has been inherited, repeated, and questioned for over two decades`,
-    significance_en: `*Call of Duty* matters not only because of the scale of the franchise it became, but because it rearranged the relationship between player and scene. It makes the battlefield a constantly pressurising environment of image, sound, and action: you do not simply watch a designed spectacle—you move through it with limited control. Great interaction design is not feature accumulation. It uses rhythm and viewpoint to make people feel where they are.`,
+The photograph establishes the exterior waves and transparent enclosure, not every interior route or learning activity. Project documentation supplies that larger account. The sponsor’s name should not carry the design judgement: the object is a campus landscape for moving, reading and meeting.
+Image: Mikado1201; [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rolex_Learning_center.jpg). 2012 exterior night view at native 1024-pixel width; not enlarged. Swiss architectural panorama rights are separate. Original and display copies unchanged.`,
+    legacy_en: `• Gives floor geometry a role in spatial differentiation.
+• Uses courtyard voids to bring light and orientation.
+• Places study and encounter in a continuous environment.
+• Connects structure and form to actual spatial tasks.
+• Makes accessibility a necessary test of an open plan.`,
+    significance_en: `Here the ground becomes an active design element. Movement changes sightlines and distance, creating a particular rhythm. It is a specific experiment rather than a universal library solution. Its value lies in letting us examine what continuity enables and what it demands.`,
   },
   {
     id: '430',
@@ -13738,53 +12780,49 @@ This page uses a 2014 original photograph of One World Trade Center. It clearly 
   {
     id: '435',
     date: '2026-11-04',
-    imageUrl: '/the-daily-object/images/the-man-who-sold-the-world-us-1970.jpg',
-    fullImageUrl: '/the-daily-object/images/full/the-man-who-sold-the-world-us-1970.jpg',
-    title: 'The Man Who Sold the World',
-    title_en: 'The Man Who Sold the World',
-    subtitle: 'Michael J. Weller / David Bowie, 1970',
-    subtitle_en: 'Michael J. Weller / David Bowie, 1970',
-    category: 'music' as const,
-    designer: 'Michael J. Weller',
-    year: '1970',
-    tags: ['重写摇滚视觉身份', '预告性别表达解放', '开启鲍伊经典时期'],
-    tags_en: ['Rewrote Rock Identity', 'Anticipated Gender Freedom', 'Opened Bowie’s Classic Era'],
+    imageUrl: '/the-daily-object/images/tutankhamun-mask-front.jpg',
+    fullImageUrl: '/the-daily-object/images/full/tutankhamun-mask-front.jpg',
+    title: '图坦卡蒙黄金面具',
+    title_en: 'Mask of Tutankhamun',
+    subtitle: '古埃及第十八王朝工匠（个体未确知），约公元前14世纪',
+    subtitle_en: 'Unidentified Eighteenth-Dynasty Egyptian craftspeople, c. 14th century BCE',
+    category: 'art' as const,
+    designer: '古埃及第十八王朝工匠（个体未确知）',
+    year: '约公元前14世纪',
+    tags: ["材质编码身份","对称集中目光","工艺形成永恒面孔"],
+    tags_en: ["Materials Encode Identity","Symmetry Focuses Attention","Crafting an Enduring Face"],
+    dateConnection: '一九二二年十一月四日，图坦卡蒙墓入口的台阶被发现，这只是发现过程的起点；黄金面具到一九二五年才被揭露。今天借同一墓葬的发现史节点看这件物品，不能说面具在十一月四日出土。配图摄于二〇一六年的开罗埃及博物馆，展示原物而非纪念品复制件。',
+    designerBio: `面具由古埃及第十八王朝的工匠制作，具体个人姓名未能确定，年代约为公元前十四世纪。它服务于王室葬仪，将身体保护、身份识别与宗教观念集中在一件覆盖头肩的物品上，不能简单地用现代肖像画的任务理解它。
 
-    dateConnection: `1970 年 11 月 4 日，David Bowie 的第三张录音室专辑《The Man Who Sold the World》在美国由 Mercury Records 正式发行。它比英国发行早五个月到来；这张美国首版的插画封套，也因此是今天最精确的设计对象。`,
-    designerBio: `Michael J. Weller 是英国地下漫画艺术家、政治写作者与插画家，也是唱片封套设计师。1970 年，Bowie 的朋友 Weller 为《The Man Who Sold the World》画出美国版封套：一位持枪的牛仔站在阴森建筑前，像从廉价西部片、哥特小说与地下漫画里拼接出来的角色。它不是后来最为人熟知的“裙装 Bowie”照片，却是这张专辑最初抵达市场时真正的视觉入口。
+工匠需要协调金属成形、表面处理与嵌饰，使不同材料汇成完整面孔。今日的博物馆标签给出一个国王的名字，实物却也保存着许多没有名字的制作者的劳动；署名不应虚构出一个孤立的天才作者。`,
+    story: `正面观看，金色脸部被蓝金相间的头巾条纹围住，眼睛、眉线和嘴部共同形成集中而稳定的表情。条纹把大面积侧翼分成节奏，冠部标志则强化正中的轴线。**材料差异被组织成了身份信息。** 黄金的反光与深色嵌饰的边界，让很少的面部线条获得清楚的重量。
 
-Weller 的图像语言带着手绘线条的粗粝和反主流印刷物的直接性。它没有把摇滚明星修饰成遥不可及的偶像，而是留下一个有些滑稽、又不安的漫画人物。那种不稳定感，恰好与唱片里关于疯狂、宗教、战争、技术与身份分裂的歌词形成呼应。`,
-    story: `1970 年的 Bowie 还不是后来那个闪电脸的全球符号。《The Man Who Sold the World》是一次声音和形象的急转弯：此前《Space Oddity》的民谣气质被更重的吉他、贝斯、鼓和早期 Moog 合成器替代；Mick Ronson 与 Mick Woodmansey 首次出现在 Bowie 的唱片上，之后会成为 Spiders from Mars 的核心成员。**这张唱片不是成熟神话的回顾，而是一个新角色体系刚刚开始长出骨架的现场。**
+对称给观看者一个安定的起点，细部又让注意力继续停留。假须、额上的动物标志和胸前层叠饰带属于一套特定的王权与葬仪表达，不能把它们随意解释成现代装饰风格。物件的比例和材料经过安排，既要覆盖身体，也要呈现超出日常身体的形象；功能与象征在这里没有干净分开的界线。
 
-封面把这种转向画得很具体。Weller 参考 Cane Hill Hospital 的意象，画面中红衣牛仔、旧式建筑和飞散的帽子碎片并置。枪指向画面边缘，像一段没有交代结局的叙事；夸张的轮廓、偏冷的蓝绿背景和不成比例的姿态，则让它更像心理剧而非英雄海报。**它拒绝给听者一个稳定、漂亮、可消费的明星面孔，反而把专辑的陌生感先一步塞进眼睛。**
+这张照片完整收入面具冠部、侧翼和胸饰，底部少量反光仍可见。它提供观察原物的机会，却不代表拍摄者获得了对文物所有使用方式的授权。作品本身的古老年代、照片的开放许可与文化财产规定分别属于不同问题。看清这些边界，也能避免把今日熟悉的博物馆图像错写成发现当时的现场。
+图片：Roland Unger；[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)，来源：[维基共享资源](https://commons.wikimedia.org/wiki/File:CairoEgMuseumTaaMaskMostlyPhotographed.jpg)。二〇一六年开罗埃及博物馆原物实拍，非复制品；古代作品、摄影许可与文化财产限制分别记录，展示版从原图缩放压缩。`,
+    legacy: `• 将面部、头巾和胸饰组织为完整物件，使身份表达拥有明确的物质边界。
+• 用蓝金对比和重复条纹建立观看节奏，让复杂工艺维持清楚的整体。
+• 通过对称与中轴集中视线，使冠饰、眼睛和假须形成可辨的层级关系。
+• 把多种材料和制作技艺协调在同一表面，工艺细节直接承担视觉任务。
+• 为观察仪式性物件提供实例，同时提醒人们区分艺术史地位与具体设计论证。`,
+    significance: `黄金面具的设计关联，应当落在看得见的组织方法上：材料怎样相接，条纹怎样带动视线，面孔怎样从装饰中保持稳定。它首先属于古代葬仪和艺术史，不能仅凭著名就获得现代设计影响的全部称号。保留这个边界后，它仍是一件强有力的物品，让人看到形式如何把身份与信念固定在一个可以被记住的面孔上。`,
+    dateConnection_en: `The entrance steps to Tutankhamun’s tomb were discovered on 4 November 1922. The gold mask was revealed only in 1925. This anniversary marks the beginning of the tomb’s discovery, not the excavation of the mask itself. The 2016 photograph shows the original in Cairo’s Egyptian Museum.`,
+    designerBio_en: `Unidentified craftspeople of Egypt’s Eighteenth Dynasty made the mask around the fourteenth century BCE. A funerary object covering head and shoulders joined bodily protection, royal identity and religious meaning. It should not be assigned the task of a modern portrait alone.
 
-这也是唱片包装如何参与音乐意义的好例子。美国首版没有采用后来著名的 Keith MacMillan 摄影；1971 年英国版才出现 Bowie 身穿 Michael Fish 设计男装裙、斜躺在 Haddon Hall 的封面。后者当然更大胆，也更预言性地挑战了性别规范，但它并非 11 月 4 日的发行版本。今天选用 Weller 的美国原版，不是为了避开更漂亮的图，而是因为**日期、版本与图像必须是同一件事。**
+Metal forming, finishing and inlay had to become one coherent face. A museum label names the king, while the object also records the labour of makers whose individual names are unknown.`,
+    story_en: `The gold face sits within a striped blue-and-gold headdress. Eyes, brows and mouth establish a stable expression; the crown ornaments reinforce the central axis. **Material differences become information about identity.** Reflective gold and dark inlay give a few lines substantial visual weight.
 
-后来 Bowie 的 Ziggy Stardust、Aladdin Sane 与 Thin White Duke 都成为流行文化的视觉坐标；回看这张略显粗粝的封面，能看到一种重要的前史：身份可以被设计、被表演、也可以被推翻。它没有替 Bowie 定义一个永久形象，却给了他不断变形的许可。页面采用的正是 1970 年美国首版封套原图，完整展示 Weller 的红衣牛仔、建筑与标题字样；它是作品本身，不是演出照、展览照或氛围图，与标题、故事和 music 分类严格一致。`,
-    legacy: `• 用插画叙事取代明星肖像，扩大摇滚封套的角色空间
-• 将不安、碎裂与荒诞转化为可见的音乐前导
-• 为 Bowie 此后不断自我重塑的视觉策略打开序幕
-• 证明不同地区版本可以让同一张唱片拥有不同文化入口
-• 留下“发行版本必须与视觉版本对应”的唱片设计范本`,
-    significance: `《The Man Who Sold the World》的美国封套并不完美得像一张海报，这正是它有力量的地方。它在 Bowie 成为品牌之前，先把他呈现成一个可疑、可变、尚未定型的人物。好的封面设计不是替内容贴标签；它能在音乐开始之前，就让听者进入作品自己的心理气候。`,
+Symmetry establishes a clear starting point while details sustain attention. The false beard, forehead emblems and layered collar belong to specific royal and funerary conventions. They cannot be treated as arbitrary modern decoration. Physical coverage and symbolic presence operate together.
 
-    dateConnection_en: `On 4 November 1970, David Bowie’s third studio album, The Man Who Sold the World, was released in the United States by Mercury Records. It arrived five months before the UK edition, making its illustrated American sleeve the most exact design object for this date.`,
-    designerBio_en: `Michael J. Weller is a British underground-comics artist, political writer, illustrator, and record-sleeve designer. In 1970, Bowie’s friend Weller created the American cover for The Man Who Sold the World: a gun-carrying cowboy before an ominous building, assembled from the visual language of B-movie Westerns, Gothic fiction, and underground comics. It is not the later, famous photograph of Bowie in a dress, but it was the visual gateway through which the album first reached the market.
-
-Weller’s language is rough, direct, and resolutely hand-drawn. Rather than polish a rock star into an untouchable idol, it leaves us with a figure who is both comic and unsettling. That instability mirrors the album’s concerns with madness, religion, war, technology, and fractured identity.`,
-    story_en: `In 1970, Bowie was not yet the global lightning-bolt icon. The Man Who Sold the World was a sharp turn in sound and image: the folk character of Space Oddity gave way to heavier guitar, bass, drums, and early Moog synthesis. Mick Ronson and Mick Woodmansey made their first appearances on a Bowie record, before becoming central to the Spiders from Mars. **This is not a retrospective of a finished myth; it is the moment a new system of characters starts to grow its skeleton.**
-
-Weller made that turn visible. Drawing on the idea of Cane Hill Hospital, he placed a red-coated cowboy, an old building, and fragments of a flying hat in one image. The gun points beyond the frame like a story without an ending; exaggerated outlines, cold blue-green ground, and unstable proportions make it a psychological scene rather than a heroic poster. **It refuses to offer a stable, beautiful, consumable celebrity face, placing the album’s strangeness in the eye before the music begins.**
-
-It is also a lesson in how packaging participates in musical meaning. The American first issue did not use the celebrated Keith MacMillan photograph. The 1971 UK edition introduced Bowie reclining at Haddon Hall in a Michael Fish “man’s dress”—a bolder, more prophetic challenge to gender convention, but not the version released on 4 November. This page uses Weller’s American original because **date, edition, and image must describe the same object.**
-
-Ziggy Stardust, Aladdin Sane, and the Thin White Duke would later become cultural visual coordinates. This rougher sleeve reveals an essential prehistory: identity can be designed, performed, and overturned. It did not define a permanent Bowie image; it gave him permission to keep changing. The page uses the original 1970 US sleeve itself, clearly showing Weller’s red-coated cowboy, building, and title lettering—not a concert, exhibition, or lifestyle photograph—and precisely matches the title, story, and music category.`,
-    legacy_en: `• Replaced star portraiture with illustration-driven narrative in a rock sleeve
-• Turned unease, fracture, and absurdity into a visual prelude to sound
-• Opened the visual strategy of Bowie’s continuing self-reinvention
-• Showed how territorial editions can give one album distinct cultural entrances
-• Offers a lasting lesson: release version and visual version must correspond`,
-    significance_en: `The American sleeve of The Man Who Sold the World is not poster-perfect, and that is its strength. Before Bowie became a brand, it presents him as suspicious, mutable, and unresolved. Great cover design does not merely label content; it lets a listener enter a work’s psychological climate before the first note.`,
+The image includes crown, side panels and collar, with some reflection at the bottom. It permits close observation but does not confer every possible right in a cultural object. The ancient work, the openly licensed photograph and cultural-property rules remain distinct. Nor is the image a record of the discovery itself.
+Image: Roland Unger; [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:CairoEgMuseumTaaMaskMostlyPhotographed.jpg). Original mask photographed in Cairo in 2016, not a replica. Ancient-object status, photo licence and cultural-property rules remain distinct. Display resized and compressed from the original; no additional crop.`,
+    legacy_en: `• Organizes face, headdress and collar as one bounded object.
+• Uses blue-gold contrast and stripes to establish rhythm.
+• Focuses attention through symmetry and a central axis.
+• Coordinates material techniques with visual hierarchy.
+• Supports close analysis without equating fame with every design claim.`,
+    significance_en: `The design argument is in observable organization: joined materials, directed stripes and a stable face within ornament. The mask belongs first to ancient funerary and art history. With that boundary preserved, it remains a powerful example of form holding identity and belief in a memorable object.`,
   },
   {
     id: '446',
@@ -14036,39 +13074,36 @@ What matters now is not merely nostalgia for a low-resolution screen. It is an e
   {
     id: '441',
     date: '2026-11-11',
-    imageUrl: '/the-daily-object/images/johannes-itten-color-wheel-1961.jpg',
-    fullImageUrl: '/the-daily-object/images/full/johannes-itten-color-wheel-1961.png',
-    title: 'The Art of Color',
-    title_en: 'The Art of Color',
-    subtitle: 'Johannes Itten，1961',
-    subtitle_en: 'Johannes Itten, 1961',
+    imageUrl: '/the-daily-object/images/itten-twelve-hues-2008.png',
+    fullImageUrl: '/the-daily-object/images/full/itten-twelve-hues-2008.svg',
+    title: '伊顿十二色色相环',
+    title_en: 'Itten’s Twelve-Hue Colour Circle',
+    subtitle: 'Johannes Itten，1961；现代几何再绘，2008',
+    subtitle_en: 'Johannes Itten, 1961; modern geometric redrawing, 2008',
     category: 'graphic' as const,
     designer: 'Johannes Itten（约翰内斯·伊顿）',
-    year: '1961',
-    tags: ['奠定色彩教育语法', '重塑现代设计基础', '让颜色成为关系'],
-    tags_en: ['Set the Grammar of Color Education', 'Reshaped Modern Design Foundations', 'Made Color a Relationship'],
-
-    dateConnection: `1888 年 11 月 11 日，Johannes Itten 出生于瑞士伯尔尼州。今天选他的《The Art of Color》色环，不是因为它提供了一套永远正确的配色公式，而是因为它把“颜色”从直觉性的装饰，变成了设计师可以观察、比较与组织的关系。`,
+    year: '1961体系书写；2008图示再绘',
+    tags: ["奠定色彩教育语法","重塑现代设计基础","让颜色成为关系"],
+    tags_en: ["Set the Grammar of Color Education","Reshaped Modern Design Foundations","Made Color a Relationship"],
+    dateConnection: '一八八八年十一月十一日，约翰内斯·伊顿出生于瑞士伯尔尼州。今天借他的生日看十二色色相环如何把颜色组织成可比较的关系。一九六一年指《色彩的艺术》体系书写年份，配图是二〇〇八年的现代几何再绘，并非原书页。',
     designerBio: `Johannes Itten（1888—1967）是瑞士画家、设计师与教育家，也是魏玛包豪斯最早一批大师之一。1919 年，他受 Walter Gropius 邀请进入包豪斯，负责基础课程。那是一门影响极深的课：学生先不急着学习某一种职业技艺，而从材料、形式、节奏、明暗与色彩开始，训练眼睛和手如何判断。
 
 Itten 的教学从不把色彩当作一张固定答案表。他关心色相之间如何相互改变，明暗如何影响重量感，冷暖如何塑造距离，补色如何制造张力。他在 1961 年出版的《The Art of Color》把长期教学经验整理成系统，随后成为艺术与设计教育里最常被引用的色彩著作之一。`,
-    story: `这张色环看上去几乎像一件人人都见过的基础教具：中央三角形放着黄、红、蓝三原色，外圈依次展开十二种色相，中间用环带把它们组织成一套可比较的秩序。它真正厉害的地方，不是把颜色“命名”出来，而是让颜色开始以**关系**被看见。红色在这里从来不是孤立的红色；它会因为旁边的绿、橙、紫，因为面积、明度和位置，而显得更热、更重、更远或更近。
+    story: `这张色环看上去几乎像一件人人都见过的基础教具：中央三角形放着黄、红、蓝三原色，外圈依次展开十二种色相，中间用环带把它们组织成一套可比较的秩序。这个排列让颜色以**关系**被看见。红色在这里从来不是孤立的红色；它会因为旁边的绿、橙、紫，因为面积、明度和位置，而显得更热、更重、更远或更近。
 
-Itten 把色彩训练从“我喜欢这个颜色”推进到“我知道它为什么在此处起作用”。他的七种色彩对比——色相、明暗、冷暖、补色、同时、饱和、面积——并不是限制创作的法条，而是让直觉可以被复盘的语言。设计师面对海报、界面、空间或服装时，终于可以精确讨论：问题究竟来自对比不够、节奏失衡，还是视觉重量被放错了位置。
+Itten 把色彩训练从“我喜欢这个颜色”推进到“我知道它为什么在此处起作用”。他的七种色彩对比——色相、明暗、冷暖、补色、同时、饱和、面积——并不是限制创作的法条，而是让直觉可以被复盘的语言。面对海报或空间，设计师可以讨论对比、节奏和视觉重量。
 
-**色环也因此是一种界面。** 它把难以言说的感受压缩成一个可以扫视、指向、移动视线的平面系统：相邻色暗示连续，正对色制造冲突，三角形指出混合的起点，环带把变化铺展开。它没有替设计师做决定，却让决定有了可以共享的坐标。许多后来更科学的色彩模型会修正它的颜料逻辑；但在视觉教育中，它仍然有效，因为它首先教会人看见关系，而非背诵数值。
+**色环也因此是一种界面。** 它把难以言说的感受压缩成一个可以扫视、指向、移动视线的平面系统：相邻色暗示连续，正对色制造冲突，三角形指出混合的起点，环带把变化铺展开。其他色彩模型会修正它的颜料逻辑；但在视觉教育中，它仍然有效，因为它首先教会人看见关系，而非背诵数值。
 
-它与包豪斯精神的连接也在这里：基础不是风格模板，而是一种能迁移的思考方法。Itten 的课堂里，色彩从绘画进入材料研究、舞台、织物、产品和版面；今天，它仍出现在品牌系统、UI 状态、数据可视化与空间导视的最底层。**一张简单的圆图之所以耐用，是因为它把审美判断从玄学，变成了可被反复练习的观察。**
-
-页面使用的是 Itten 1961 色环的完整、正面公开领域矢量再现图：没有人物、展览现场、设备或水印干扰。图中十二色环与中央原色结构就是本文讨论的作品本体；方形构图清晰、明亮，适合手机观看，标题、故事与 graphic 分类严格对应。`,
+它与包豪斯精神的连接也在这里：基础训练可以成为能迁移的思考方法。Itten 的课堂里，色彩从绘画进入材料研究、舞台、织物、产品和版面；今天看品牌配色、界面状态或空间导视，仍可借这套语言讨论相邻色、面积与明暗；具体项目是否受伊顿直接影响，则不能仅凭相似就认定。**一张简单的圆图之所以耐用，是因为它让审美判断有了可被反复练习的观察依据。**
+图片：MalteAhrens 原栅格、SidShakal 矢量化，二〇〇八年，[PD-self](https://commons.wikimedia.org/wiki/File:Farbkreis_Itten_1961.svg)，经 Wikimedia Commons。保留原始 SVG，展示版以白底栅格化为一二〇〇像素方图。公版声明属于再绘者贡献，不表示一九六一年原书页已获开放许可。`,
     legacy: `• 把色相、明暗、冷暖与补色组织成现代设计教育的共同语言
 • 让配色从个人偏好转向可观察、可讨论、可修正的视觉关系
 • 影响平面、产品、服装、空间与界面设计的基础训练
 • 以简单图形证明信息结构本身可以成为强有力的视觉工具
 • 为后来的品牌系统、交互状态与视觉规范提供色彩思考框架`,
     significance: `Itten 的色环并不神秘，却足够诚实：颜色从不会独自发生作用。它的价值，是给设计师一套看见相互作用的方式。真正成熟的视觉判断，不是知道某个颜色“高级”，而是知道它在何种邻接、比例、光线与语境里，能够让一个系统变得清楚、有力、并且有人情味。`,
-
-    dateConnection_en: `Johannes Itten was born in the Swiss canton of Bern on 11 November 1888. This page marks that date with the colour wheel from The Art of Color—not because it supplies an eternal recipe for palettes, but because it turns colour from instinctive decoration into relationships a designer can observe, compare, and organise.`,
+    dateConnection_en: `Johannes Itten was born in the Swiss canton of Bern on 11 November 1888. His twelve-hue circle offers a shared way to compare colours. The year 1961 refers to the written system in The Art of Color; the illustration is a modern geometric redrawing from 2008, not a page from the book.`,
     designerBio_en: `Johannes Itten (1888–1967) was a Swiss painter, designer, and educator, and one of the earliest masters at the Weimar Bauhaus. Invited by Walter Gropius in 1919, he led the preliminary course. Rather than starting with a profession’s techniques, students began with material, form, rhythm, value, and colour: training the eye and hand to judge.
 
 Itten did not treat colour as a chart of fixed answers. He studied how hues alter one another, how lightness changes visual weight, how temperature creates distance, and how complements create tension. His 1961 book The Art of Color gathered that teaching into a system that became one of the most cited texts in art and design education.`,
@@ -14078,9 +13113,8 @@ Itten moved colour training beyond “I like this colour” toward “I understa
 
 **The wheel is therefore an interface.** It compresses elusive sensation into a flat system that can be scanned and discussed: neighbouring hues imply continuity, opposites produce friction, the triangle identifies a mixing origin, and the ring distributes change. It does not decide for a designer; it gives decisions shared coordinates. Later, more scientific models refine its pigment logic. Yet it remains useful in visual education because it teaches relationships before numbers.
 
-That is also its Bauhaus connection: foundations are not a style template but a transferable way of thinking. In Itten’s teaching, colour moved from painting into material study, stage work, textiles, products, and layouts. It still underlies brand systems, UI states, data visualisation, and wayfinding. **The diagram endures because it turns aesthetic judgement from mystique into observation that can be practised.**
-
-This page uses a complete frontal public-domain vector rendering of Itten’s 1961 colour wheel. It contains no people, exhibition setting, hardware, or watermark. The twelve-hue ring and central primary-colour structure are the work discussed here; the bright square composition is clear on a phone, and image, title, story, and graphic category precisely correspond.`,
+That is also its Bauhaus connection: foundations are not a style template but a transferable way of thinking. In Itten’s teaching, colour moved from painting into material study, stage work, textiles, products, and layouts. Its vocabulary can help discuss brand palettes, interface states and wayfinding; visual similarity alone does not establish direct influence on any particular project. **The diagram endures because it turns aesthetic judgement from mystique into observation that can be practised.**
+Image: raster by MalteAhrens, vectorization by SidShakal, 2008, [PD-self via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Farbkreis_Itten_1961.svg). Original SVG retained; display rasterized on white at 1200×1200. The contributors released their redrawing, not the copyright of the 1961 book pages.`,
     legacy_en: `• Established hue, value, temperature, and complementary contrast as shared language in design education
 • Shifted palette-making from private preference toward observable, discussable, revisable relationships
 • Influenced foundational training across graphic, product, fashion, spatial, and interface design
@@ -14372,37 +13406,51 @@ Image: Anna Zvereva, CC BY-SA 2.0, via Wikimedia Commons (curid=87549820); displ
     "significance_en": "Its strongest idea is that a public building earns its value through use. A handsome lobby photographs easily; finding a book, sitting without an appointment and feeling comfortable asking for help require many decisions to work together. Seattle's lesson is to separate people's needs carefully, then give them opportunities to meet. Architectural ambition can reside in a ramp, a seat or an unmistakable service desk."
   },
   {
-    "id": "472",
-    "date": "2026-11-18",
-    "imageUrl": "/the-daily-object/images/boulevard-du-temple.jpg",
-    "fullImageUrl": "/the-daily-object/images/full/boulevard-du-temple.jpg",
-    "title": "圣殿大道",
-    "title_en": "Boulevard du Temple",
-    "subtitle": "Louis Daguerre（路易·达盖尔），约 1838",
-    "subtitle_en": "Louis Daguerre, c. 1838",
-    "category": "art" as const,
-    "designer": "Louis Daguerre（路易·达盖尔）",
-    "year": "约 1838",
-    "tags": [
-      "时间筛选可见者",
-      "空白也留下证据",
-      "技术参与构图"
-    ],
-    "tags_en": [
-      "Time Selects the Visible",
-      "Absence Leaves Evidence",
-      "Technology Shapes Composition"
-    ],
-    "dateConnection": "一七八七年十一月十八日，路易·达盖尔出生于法国科尔梅耶，他后来把舞台布景中的光线经验带入摄影实验；《圣殿大道》通常定年为一八三八年，今天借他的生日重看这张让时间决定谁能进入画面的早期照片。",
-    "designerBio": "达盖尔最初从事绘画与剧场布景，熟悉透视如何引导视线，也懂得改变照明便能让一幅静止图景显出不同气氛。他与伙伴经营的透景画剧场，把观看变成随光变化的过程，这种经验使他关心图像怎样被制造，而不只关心它像不像现实。\n\n他随后与尼埃普斯合作研究固定影像的方法，在合作者去世后继续改进银版摄影。摄影在这里仍是一项需要材料、化学与手工共同配合的实验，镜头得到的图景并不会自动成为可保存的照片；让图像留下来，和让图像出现一样重要。",
-    "story": "从高处望去，圣殿大道向远方展开，屋顶、树木、沿街建筑与路面的明暗共同建立纵深。看起来空荡的街道并非真的没有交通，早期银版所需的较长曝光，无法把迅速移动的行人车辆清楚留下；一座忙碌城市因此呈现出近乎停顿的状态。即使暂时忽略摄影史地位，画面也能独立成立：建筑沿街连续排开，树木把近处和远处串在一起，空出的路面给微小人物留下辨认空间。技术限制没有取消构图，反而与构图共同决定了观看的节奏。\n\n画面左下方，一位接受擦鞋的人停留得足够久，身体轮廓得以显现。关于最早人物照片的说法需要保留余地，但这个细小身影足以改变我们对画面的理解：**照片记录的世界，取决于装置能够积累怎样的时间。** 同一条街上，静止与移动获得了不同的可见程度。\n\n这张作品的力量来自整个画面与微小人物之间的距离。先看大道，再发现人，观众会重新阅读刚才认为空白的地方。图像常被定年为一八三八年，也有研究提出一八三七年的可能；这里采用常见馆藏式定年，不把摄影史上的讨论压缩成一个未经说明的绝对日期。\n图片：Louis Daguerre，公版，via Wikimedia Commons（已缩放压缩）。",
-    "legacy": "• 让曝光时间成为理解图像内容的线索，提醒观看者注意技术如何筛选现实。\n• 以街道纵深和屋顶轮廓组织视线，延续绘画中的城市构图经验。\n• 把细小人物放进广阔环境，使局部发现能够改变整张照片的阅读。\n• 为早期摄影留下重要实物见证，让材料实验与视觉文化有了共同入口。\n• 提醒后来的纪实摄影者，机器留下的痕迹并不等于一个完整而中性的瞬间。",
-    "significance": "我们习惯把相机当作及时作证的工具，《圣殿大道》却让时间本身露出形状。看不见的人流与留下来的身影同样构成作品，缺席也包含信息。这种观看方式适用于今天的影像判断：先理解图像的生成条件，再解释它显示的内容。设计一套记录工具，也就在决定什么容易被看见、什么会从记录里消失，细节背后始终存在选择。",
-    "dateConnection_en": "Louis Daguerre was born on 18 November 1787. His birthday offers a way into Boulevard du Temple, usually dated 1838, and a photograph in which exposure time determines who becomes visible.",
-    "designerBio_en": "Daguerre trained as a painter and theatrical scene designer. Perspective directed the eye; changing light could transform the mood of a stationary scene. His diorama theatre made viewing unfold over time, encouraging an interest in how images are produced as well as what they depict.\n\nHe later worked with Nicéphore Niépce on fixing photographic images and continued the research after Niépce’s death. The daguerreotype depended on materials, chemistry and skilled handling. Making an image persist was as consequential as making it appear.",
-    "story_en": "The boulevard stretches into the distance beneath layered roofs and trees. Its apparent emptiness is deceptive. The long exposure required by the early process did not clearly register quickly moving traffic, leaving a busy urban setting with an unexpected stillness. Even without its historical status, the image has a coherent composition. Buildings and trees join near and far, while open pavement gives the small figure room to register. Technical limits and composition jointly determine its pace.\n\nNear the lower left, a man having his shoes cleaned remained in place long enough to leave a recognizable figure. Claims about the very first photograph of a person require qualification, but the small silhouette makes the larger point: **a photograph’s visible world depends on the time its apparatus can accumulate.** Movement and stillness receive different treatment.\n\nThe composition invites a sequence of discoveries: the street first, then the person, then a reconsideration of the empty spaces. The work is commonly dated 1838, although research has also proposed 1837. The conventional date is used here without pretending that the historical discussion is settled.\nImage: Louis Daguerre, public domain, via Wikimedia Commons; resized and compressed.",
-    "legacy_en": "• Makes exposure time a clue to the image’s contents.\n• Carries the spatial organization of city painting into photography.\n• Lets a tiny figure change how the whole composition is read.\n• Provides a surviving connection between material experiment and visual culture.\n• Reminds documentary photographers that a recorded trace is not a complete, neutral instant.",
-    "significance_en": "Boulevard du Temple gives duration a visible form. The people who disappear from the exposure matter alongside the person who remains. It asks us to understand an image’s production before interpreting its evidence. Designing a recording tool also means deciding what it can reveal and what it will tend to leave out."
+    id: '472',
+    date: '2026-11-18',
+    imageUrl: '/the-daily-object/images/mini-morris-621-aok.jpg',
+    fullImageUrl: '/the-daily-object/images/full/mini-morris-621-aok.jpg',
+    title: '初代 Mini：横置发动机的小车布局',
+    title_en: 'The Original Mini',
+    subtitle: 'Alec Issigonis与BMC团队，1959',
+    subtitle_en: 'Alec Issigonis and BMC, 1959',
+    category: 'industrial' as const,
+    designer: 'Alec Issigonis与BMC团队',
+    year: '1959',
+    tags: ["把空间还给乘员","小轮改变整车比例","让经济车拥有性格"],
+    tags_en: ["Space for the Occupants","Small Wheels Change the Package","Character in an Economy Car"],
+    dateConnection: '一九〇六年十一月十八日，亚历克·伊西戈尼斯出生。今天借设计者生日看一九五九年的初代 Mini，图中是车牌六二一 AOK 的 Morris Mini-Minor 保存实物，照片摄于二〇〇七年。它不是二〇〇一年之后的 BMW MINI，也不是一九五九年首发现场。',
+    designerBio: `伊西戈尼斯与英国汽车公司 BMC 的团队要在紧凑车身里安排乘员、行李和动力系统。燃油经济性与可负担性是重要条件，但产品仍须让人愿意坐进去，不能只是把一辆大车各部分平均缩小。
+
+团队采用横置发动机和前轮驱动，将动力集中在车头，并把小车轮放到靠近车身四角的位置。这个布局把汽车设计的问题从外壳大小转向内部空间怎样分配，车身比例由此形成自己的性格。`,
+    story: `初代 Mini 看起来短而直立，圆灯与简洁格栅给前脸一个容易接近的表情。车轮并不抢占太多视觉体积，乘员舱反而显得突出。**小车的尺度是从里面安排出来的。** 车身看似朴素的比例，记录着发动机、车轮和人的位置之间一连串精确取舍。
+
+横置动力总成让车辆不必沿车长方向给发动机和传动轴留下传统布局所需的空间。小轮与紧凑悬挂进一步减少机械部分对乘坐空间的争夺。这样的包装并不表示所有维护或驾驶问题都迎刃而解，它只是把有限资源优先分给了一项清楚的目标：在很短的车身里容纳实际的人和日常活动。
+
+照片中的六二一 AOK 是早期 Morris 标车型，清楚而完整的实物侧前方视角可以比较车顶、车窗、车轮和车身长度。这辆保存于博物馆的车在户外接受拍摄，背景保留围栏与其他车辆，不能装作道路试车照。今天看到的经典形象，来自当时对经济型汽车的具体回答；后来赛事、时尚与品牌经营赋予它更多身份，但那些故事不能替代最初的空间设计。
+图片：DeFacto；[CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/)，来源：[维基共享资源](https://commons.wikimedia.org/wiki/File:Morris_Mini-Minor_1959_(621_AOK).jpg)。英国汽车博物馆保存的早期原车，二〇〇七年拍摄，非首发现场；车牌、车身与车轮完整，摄影许可与产品商标分开，原图与展示版原样复制。`,
+    legacy: `• 用横置发动机与前驱布局改变机械占位，使乘员空间成为整车组织的中心。
+• 以小车轮和紧凑结构协调短车身，外部比例直接反映内部安排。
+• 让经济型汽车拥有独立形象，低成本目标并未要求产品失去可辨性。
+• 为后来小型汽车提供重要包装参照，汽车大小可以从使用需求重新思考。
+• 留下原版与现代品牌延续之间的明确区别，形象相似不等于同一代产品。`,
+    significance: `Mini 的影响来自一个容易理解却难以完成的要求：车要小，人不能跟着缩小。设计把这个矛盾拆成发动机方向、车轮尺寸、车窗和乘员舱的关系，最后得到一件完整产品。它让形式的亲切与空间的效率互相支持。看这种经典，最有价值的动作是把目光从圆灯移向整车比例，再问每一寸空间到底留给了谁。`,
+    dateConnection_en: `Alec Issigonis was born on 18 November 1906. His birthday leads to the original 1959 Mini. The photograph shows the preserved Morris Mini-Minor, registration 621 AOK, in 2007. It is neither the post-2001 BMW MINI nor a photograph of the launch.`,
+    designerBio_en: `Issigonis and BMC’s team had to fit occupants, luggage and a powertrain into a compact, affordable car. Simply shrinking every part of a larger vehicle would not do.
+
+A transverse engine and front-wheel drive concentrated machinery at the front. Small wheels near the corners helped prioritize usable space. Those packaging decisions generated the car’s particular proportions.`,
+    story_en: `The original Mini is short and upright, with round lamps and a straightforward grille. The wheels take comparatively little visual volume, leaving the passenger cabin prominent. **Its small scale was organized from the inside outward.** The apparently simple proportions embody decisions about machinery and people.
+
+A transverse powertrain avoided the lengthwise space demanded by a traditional engine and propeller-shaft arrangement. Small wheels and compact suspension further reduced the machinery’s claim on the body. This did not make every service or driving problem disappear. It prioritized a specific aim: accommodating real people and daily activities within a very short car.
+
+The complete front three-quarter view of 621 AOK lets roof, windows, wheels and body length be compared. The museum’s preserved car is photographed outdoors, with barriers and other vehicles retained in the background rather than passed off as a road test. Later racing, fashion and branding added meanings, but they should not replace the original answer to the economy-car packaging problem.
+Image: DeFacto; [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Morris_Mini-Minor_1959_(621_AOK).jpg). Preserved 621 AOK photographed in 2007, not at launch. Product and trademark rights are separate. Original and display copies unchanged.`,
+    legacy_en: `• Prioritizes occupants through transverse-engine front-wheel-drive packaging.
+• Connects small wheels and compact structure to body proportions.
+• Gives an economy car an independent identity.
+• Provides a significant reference for later small-car packaging.
+• Requires a clear distinction between the original and the modern brand.`,
+    significance_en: `The Mini answers a simple but difficult demand: the car can be small, but its people cannot shrink. Engine orientation, wheel size and cabin proportions divide that conflict into practical choices. Its approachable appearance and spatial economy support each other. Looking beyond the round lamps reveals who each part of the package serves.`,
   },
   {
     "id": "473",
@@ -14471,37 +13519,52 @@ Image: Anna Zvereva, CC BY-SA 2.0, via Wikimedia Commons (curid=87549820); displ
     "significance_en": "This museum offers a lesson in designing a background. Knowing when another object should command attention is as demanding as making a striking shape: excessive emptiness can feel cold, excessive refinement can compete with the art. Taniguchi locates that judgment in relationships between walls, windows and garden. It does not promise a perfect visit, but it makes the conditions for patient looking discussable."
   },
   {
-    "id": "475",
-    "date": "2026-11-21",
-    "imageUrl": "/the-daily-object/images/cybertruck-foundation-series.jpg",
-    "fullImageUrl": "/the-daily-object/images/full/cybertruck-foundation-series.jpg",
-    "title": "Cybertruck：Foundation Series 量产车",
-    "title_en": "Cybertruck: Foundation Series",
-    "subtitle": "Franz von Holzhausen 与 Tesla 设计团队，2024",
-    "subtitle_en": "Franz von Holzhausen & Tesla design team, 2024",
-    "category": "industrial" as const,
-    "designer": "Franz von Holzhausen 与 Tesla 设计团队",
-    "year": "2024",
-    "tags": [
-      "材料成为识别",
-      "折线塑造轮廓",
-      "量产检验概念"
-    ],
-    "tags_en": [
-      "Material Becomes Identity",
-      "A Silhouette of Straight Lines",
-      "Production Tests the Concept"
-    ],
-    "dateConnection": "二〇一九年十一月二十一日，特斯拉公开展示 Cybertruck 原型车，棱面车身让皮卡外形进入激烈争论；本文讨论这一设计在二〇二四年 Foundation Series 量产车上的表现，照片并非发布会原型，也不把原型揭幕日写成量产交付日。",
-    "designerBio": "弗朗茨·冯·霍尔茨豪森在进入特斯拉之前，曾在大众、通用与马自达的设计体系工作，熟悉汽车造型如何同时应对品牌识别、制造条件和乘员空间。他在特斯拉负责的设计工作，逐渐从轿车扩展到更多不同使用场景。\n\nCybertruck 由他领导的团队推进，必须在电动车平台、皮卡需求和非常强烈的视觉主张之间协调。把这件产品理解为一项集体工程更准确：外部轮廓能够表达方向，车身、底盘、控制系统和制造过程则决定这种方向如何成为可以使用的车辆。",
-    "story": "普通皮卡往往用隆起的发动机盖、轮拱和分段车厢解释结构，这辆车用一条陡直的轮廓把前风挡、车顶和货厢连接起来。不锈钢面板保留金属色，大面积平面在光线下形成冷暖变化，车轮周围的深色部分进一步强调几何边界。近看照片，车门与侧板的接缝仍然存在，极简轮廓并没有抹去车辆必须打开、装载与维修的事实。整体形象越统一，这些局部处理越值得检查，它们显示形式主张怎样与具体操作接触，也让图像中的未来感落回可触摸的尺度。\n\n这样的外形容易被当成一张未来主义插画，但它真正值得观察的是材料与视觉语言之间的关系。**平面、折线与裸露金属被组织成了整车的身份。** 它在远处也很容易辨认，同时把修复、表面处理、体量感和公共空间中的接受程度带进设计讨论，鲜明并不自动等于适合所有人。\n\n照片拍摄于二〇二四年的汽车活动，展示完整的 Foundation Series 量产车侧前方，背景没有人群遮挡，车顶、货厢与轮胎都能一起比较。本文不把发布会上的玻璃演示当作性能证明，也不沿用原型阶段的承诺解释量产车；这里关注的是已经落到实物上的形式选择。\n图片：Mr.choppers，CC BY-SA 3.0，via Wikimedia Commons（已缩放压缩）。",
-    "legacy": "• 以强烈的轮廓差异扩大电动皮卡的造型讨论，使动力变化也成为视觉变化。\n• 让不锈钢外表直接参与品牌识别，材料不再只藏在涂层下面。\n• 把远距离辨识度推到突出位置，显示产品轮廓能够承担传播功能。\n• 让概念展示与量产落实之间的差距进入公众视野，提醒人们核对具体版本。\n• 引出大型车辆与街道环境的关系，要求形式创新同时接受日常使用的检验。",
-    "significance": "Cybertruck 是一件很难忽略、也不必一致赞同的设计。它提供了清楚的讨论对象：当轮廓被简化得如此强烈，产品怎样容纳复杂的使用条件，材料特性又怎样改变人的距离感。评价它可以从喜欢或不喜欢开始，却需要继续看体量、工艺与场景。辨识度说明设计建立了形象，是否形成可靠而合宜的体验，仍须回到具体使用。",
-    "dateConnection_en": "Tesla unveiled the Cybertruck prototype on 21 November 2019. This entry examines the design as realized in a 2024 Foundation Series production vehicle; the photograph is not of the unveiling prototype, and unveiling is not treated as the start of deliveries.",
-    "designerBio_en": "Before joining Tesla, Franz von Holzhausen worked within Volkswagen, General Motors and Mazda. His background joined vehicle identity to manufacturing constraints and passenger space. His Tesla work subsequently extended across different vehicle types.\n\nThe Cybertruck team had to reconcile an electric platform, pickup requirements and an unusually forceful visual proposition. Its authorship is collective: the silhouette establishes a direction, while body engineering, chassis, controls and production determine how that direction becomes usable.",
-    "story_en": "Where many pickups explain their structure through a raised hood and separate-looking volumes, this vehicle links windshield, roof and bed through steep straight lines. Unpainted stainless-steel panels change tone with the light, while dark wheel surrounds sharpen the geometric boundaries. The photograph still shows door and panel joints. A unified silhouette cannot remove the need to open, load and service a vehicle. Those local details connect its visual proposition to physical operations.\n\nThe shape can resemble a futuristic illustration, but its more useful design question concerns material and identity. **Flat planes, hard edges and exposed metal become the vehicle’s signature.** Immediate recognition also brings questions of surface care, repair, scale and acceptance in shared space. Distinctiveness does not make a product suitable for everyone.\n\nThe photograph shows a complete 2024 Foundation Series truck at an automotive event, with an unobstructed front three-quarter view. It allows roof, bed and wheels to be read together. Neither the prototype’s glass demonstration nor early promises are used as evidence of production performance.\nImage: Mr.choppers, CC BY-SA 3.0, via Wikimedia Commons; resized and compressed.",
-    "legacy_en": "• Made the transition to electric pickups a question of form as well as power.\n• Turned a visible material surface into a major identity element.\n• Demonstrated how a distant silhouette can carry a product’s public image.\n• Made the distinction between concept presentation and production realization conspicuous.\n• Brought vehicle scale and the shared street into discussion of formal innovation.",
-    "significance_en": "Cybertruck makes a clear object of debate without requiring agreement. Its reduced silhouette must accommodate complicated everyday conditions. Recognition tells us that an image has been established; workmanship, scale and actual use determine the quality of the experience. The design is most productive when examined beyond an immediate reaction of attraction or dislike."
+    id: '475',
+    date: '2026-11-21',
+    imageUrl: '/the-daily-object/images/cybertruck-foundation-series.jpg',
+    fullImageUrl: '/the-daily-object/images/full/cybertruck-foundation-series.jpg',
+    title: 'Cybertruck：折面与不锈钢车身',
+    title_en: 'Cybertruck: Facets and Stainless Steel',
+    subtitle: 'Franz von Holzhausen 与 Tesla 设计团队，2019／2023',
+    subtitle_en: 'Franz von Holzhausen & Tesla design team, 2019 / 2023',
+    category: 'industrial' as const,
+    designer: 'Franz von Holzhausen 与 Tesla 设计团队',
+    year: '2019原型／2023量产',
+    tags: ["材料成为识别","折线塑造轮廓","量产检验概念"],
+    tags_en: ["Material Becomes Identity","A Silhouette of Straight Lines","Production Tests the Concept"],
+    dateConnection: '二〇一九年十一月二十一日，特斯拉公开展示 Cybertruck 原型车，棱面车身让皮卡外形进入激烈争论；本文讨论整车型的材料与折面设计，配图为二〇二四年 Foundation Series 量产车，照片并非发布会原型，也不把原型揭幕日写成量产交付日。',
+    designerBio: `弗朗茨·冯·霍尔茨豪森在进入特斯拉之前，曾在大众、通用与马自达的设计体系工作，熟悉汽车造型如何同时应对品牌识别、制造条件和乘员空间。他在特斯拉负责的设计工作，逐渐从轿车扩展到更多不同使用场景。
+
+Cybertruck 由他领导的团队推进，必须在电动车平台、皮卡需求和非常强烈的视觉主张之间协调。把这件产品理解为一项集体工程更准确：外部轮廓能够表达方向，车身、底盘、控制系统和制造过程则决定这种方向如何成为可以使用的车辆。`,
+    story: `普通皮卡往往用隆起的发动机盖、轮拱和分段车厢解释结构，这辆车用一条陡直的轮廓把前风挡、车顶和货厢连接起来。不锈钢面板保留金属色，大面积平面在光线下形成冷暖变化，车轮周围的深色部分进一步强调几何边界。近看照片，车门与侧板的接缝仍然存在，极简轮廓并没有抹去车辆必须打开、装载与维修的事实。整体形象越统一，这些局部处理越值得检查，它们显示形式主张怎样与具体操作接触，也让图像中的未来感落回可触摸的尺度。
+
+这样的外形容易被当成一张未来主义插画，但它真正值得观察的是材料与视觉语言之间的关系。**平面、折线与裸露金属被组织成了整车的身份。** 它在远处也很容易辨认，同时把修复、表面处理、体量感和公共空间中的接受程度带进设计讨论，鲜明并不自动等于适合所有人。
+
+照片拍摄于二〇二四年的汽车活动，展示完整的 Foundation Series 量产车侧前方；二〇一九年的日期关联指原型揭幕，背景没有人群遮挡，车顶、货厢与轮胎都能一起比较。本文不把发布会上的玻璃演示当作性能证明，也不沿用原型阶段的承诺解释量产车；这里关注的是已经落到实物上的形式选择。
+图片：Mr.choppers，[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)，来源：[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2024_Tesla_Cybertruck_Foundation_Series,_front_left_(Greenwich).jpg)。沿用原图及已缩放压缩的展示版。`,
+    legacy: `• 以强烈的轮廓差异扩大电动皮卡的造型讨论，使动力变化也成为视觉变化。
+• 让不锈钢外表直接参与品牌识别，材料不再只藏在涂层下面。
+• 把远距离辨识度推到突出位置，显示产品轮廓能够承担传播功能。
+• 让概念展示与量产落实之间的差距进入公众视野，提醒人们核对具体版本。
+• 引出大型车辆与街道环境的关系，要求形式创新同时接受日常使用的检验。`,
+    significance: `Cybertruck 是一件很难忽略、也不必一致赞同的设计。它提供了清楚的讨论对象：当轮廓被简化得如此强烈，产品怎样容纳复杂的使用条件，材料特性又怎样改变人的距离感。评价它可以从喜欢或不喜欢开始，却需要继续看体量、工艺与场景。辨识度说明设计建立了形象，是否形成可靠而合宜的体验，仍须回到具体使用。`,
+    dateConnection_en: `Tesla unveiled the Cybertruck prototype on 21 November 2019; production deliveries began in 2023. The subject here is the vehicle’s material and faceted form. The photograph shows a 2024 Foundation Series production truck, not the 2019 prototype or the start of deliveries.`,
+    designerBio_en: `Before joining Tesla, Franz von Holzhausen worked within Volkswagen, General Motors and Mazda. His background joined vehicle identity to manufacturing constraints and passenger space. His Tesla work subsequently extended across different vehicle types.
+
+The Cybertruck team had to reconcile an electric platform, pickup requirements and an unusually forceful visual proposition. Its authorship is collective: the silhouette establishes a direction, while body engineering, chassis, controls and production determine how that direction becomes usable.`,
+    story_en: `Where many pickups explain their structure through a raised hood and separate-looking volumes, this vehicle links windshield, roof and bed through steep straight lines. Unpainted stainless-steel panels change tone with the light, while dark wheel surrounds sharpen the geometric boundaries. The photograph still shows door and panel joints. A unified silhouette cannot remove the need to open, load and service a vehicle. Those local details connect its visual proposition to physical operations.
+
+The shape can resemble a futuristic illustration, but its more useful design question concerns material and identity. **Flat planes, hard edges and exposed metal become the vehicle’s signature.** Immediate recognition also brings questions of surface care, repair, scale and acceptance in shared space. Distinctiveness does not make a product suitable for everyone.
+
+The photograph shows a complete 2024 Foundation Series truck at an automotive event, with an unobstructed front three-quarter view. It allows roof, bed and wheels to be read together. Neither the prototype’s glass demonstration nor early promises are used as evidence of production performance.
+The date commemorates the 2019 prototype unveiling.
+Image: Mr.choppers, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2024_Tesla_Cybertruck_Foundation_Series,_front_left_(Greenwich).jpg). Original and previously resized/compressed display copy retained.`,
+    legacy_en: `• Made the transition to electric pickups a question of form as well as power.
+• Turned a visible material surface into a major identity element.
+• Demonstrated how a distant silhouette can carry a product’s public image.
+• Made the distinction between concept presentation and production realization conspicuous.
+• Brought vehicle scale and the shared street into discussion of formal innovation.`,
+    significance_en: `Cybertruck makes a clear object of debate without requiring agreement. Its reduced silhouette must accommodate complicated everyday conditions. Recognition tells us that an image has been established; workmanship, scale and actual use determine the quality of the experience. The design is most productive when examined beyond an immediate reaction of attraction or dislike.`,
   },
   {
     "id": "476",
@@ -14537,37 +13600,51 @@ Image: Anna Zvereva, CC BY-SA 2.0, via Wikimedia Commons (curid=87549820); displ
     "significance_en": "Start with the controller and look back at the console. The places people actually touch often reveal more care than a promotional view of the entire product. Button positions, status signals and routes to friends recur in everyday use. The red ring also shows that a familiar form cannot establish trust on its own. Appearance, interaction and long-term operation must support one another: a failure in any part can become someone’s memory of the entire system."
   },
   {
-    "id": "477",
-    "date": "2026-11-23",
-    "imageUrl": "/the-daily-object/images/tamagotchi-connection-v1.jpg",
-    "fullImageUrl": "/the-daily-object/images/full/tamagotchi-connection-v1.jpg",
-    "title": "拓麻歌子 Connection 第一版",
-    "title_en": "Tamagotchi Connection V1",
-    "subtitle": "Bandai 产品团队；系列原始构想 Akihiro Yokoi、Aki Maita，2004",
-    "subtitle_en": "Bandai; original concept by Akihiro Yokoi & Aki Maita, 2004",
-    "category": "software" as const,
-    "designer": "Bandai 产品团队；系列原始构想 Akihiro Yokoi、Aki Maita",
-    "year": "2004",
-    "tags": [
-      "照料进入日常",
-      "规则建立依恋",
-      "近处设备相连"
-    ],
-    "tags_en": [
-      "Care Enters Daily Life",
-      "Attachment through Rules",
-      "Connecting Nearby Companions"
-    ],
-    "dateConnection": "一九九六年十一月二十三日，万代在日本推出拓麻歌子，让照料虚拟生命成为可以随身携带的日常活动；本文选择二〇〇四年的 Connection 第一版实机，借系列诞生日观察原有照料机制怎样发展出设备之间的交流，日期并非这款后续版本的上市日。",
-    "designerBio": "拓麻歌子的构想来自横井昭裕与真板亚纪，分别连接玩具开发与万代的产品体系。他们把养育关系压缩进钥匙扣大小的电子设备，使宠物不必拥有逼真的身体，也能通过饥饿、成长和回应引起使用者的持续注意。\n\n二〇〇四年的 Connection 属于万代延续这一构想的产品系列，不能把后续版本的每项功能都归为最初两位构想者独自完成。它继承小屏幕与少量按键的限制，再加入设备间联系，把个人照料延伸为同伴之间可以共享的话题和行动。",
-    "story": "照片里的蛋形外壳带有鲜明的粉红与黄色，屏幕下方只有三个按键，金属链让它能够挂在随身物品上。这个尺寸把游戏带离固定桌面，提示音、查看状态与简单操作可以穿插在日常生活里，照料关系便有了持续出现的机会。外壳醒目的颜色同时承担寻找和辨认的任务，使用者从书包或桌面上发现它，往往早于读清屏幕。一个很小的界面因此借助整个物体争取注意，声音、外形和软件状态共同组成交互，不能只把屏幕上的像素当作全部设计。\n\n使用者需要喂食、清理、玩耍并留意角色的状态，回应与疏忽会参与成长过程。**它用少量规则，让屏幕里的变化成为一种需要惦记的关系。** 角色的意义来自时间和照顾的积累，而不是像素是否逼真；这一点也解释了为什么很简单的画面仍能令人投入。\n\nConnection 第一版把红外联系加入这套机制，附近的设备可以互相交流，使独自养育与现实中的同伴互动连接起来。照片拍摄于二〇〇五年，显示的是这一后续机型及屏幕中的小图形，不冒充一九九六年日本首发外壳，也不把今天重新发行的版本混入早期产品。\n图片：Tomasz Sienicki，CC BY-SA 3.0，via Wikimedia Commons。",
-    "legacy": "• 把虚拟角色的生命过程安排进现实时间，让游戏体验延伸到短暂操作之外。\n• 用少量按键与明确状态降低理解门槛，关系依靠反馈而非复杂操作建立。\n• 让钥匙扣尺寸承担随身陪伴的功能，使电子玩具进入日常携带系统。\n• 通过近距离设备交流连接现实同伴，把个体照料发展为共同话题。\n• 留下关于注意力与责任的讨论，提醒设计者持续提示也会成为使用负担。",
-    "significance": "拓麻歌子把软件规则放进一个有明确边界的小物件里：它不会成为无所不能的工具，却能让一个非常有限的角色被持续记住。这个案例说明情感并不完全依赖写实外观，节奏、回应和等待同样能够建立依恋。Connection 的意义则在于把这种依恋向身边的人打开，同时提醒我们，要求照料的系统也需要考虑使用者真实生活中的时间与自由。",
-    "dateConnection_en": "Bandai launched Tamagotchi in Japan on 23 November 1996. This entry uses the 2004 Connection V1 to examine how the original care system later gained communication between devices. The anniversary belongs to the series, not the release date of this later model.",
-    "designerBio_en": "The original concept came from Akihiro Yokoi and Aki Maita, linking toy development with Bandai’s product organization. Hunger, growth and responses allowed a tiny virtual creature to command attention without a realistic body.\n\nConnection was a later Bandai development, so its individual features should not all be credited to the original pair. It retained a small screen and few buttons while extending solitary care into interactions shared with nearby owners.",
-    "story_en": "The photographed egg-shaped case is pink and yellow, with three buttons and a metal chain. Its scale takes play away from a fixed tabletop. Sounds, status checks and brief actions can recur throughout a day. Bright case colors make the device easy to find before its screen is read. Sound, shell and software state form a combined interaction; the pixels alone do not account for the design.\n\nFeeding, cleaning, playing and monitoring participate in the creature’s development. **A small set of rules turns changes on a screen into a relationship that asks to be remembered.** Attachment grows through repeated attention, not simply through realistic graphics.\n\nConnection V1 added infrared communication between nearby devices, linking personal care to interaction with other owners. The photograph was taken in 2005 and shows this later model with a visible screen symbol. It is not presented as the 1996 Japanese launch shell or a contemporary rerelease.\nImage: Tomasz Sienicki, CC BY-SA 3.0, via Wikimedia Commons.",
-    "legacy_en": "• Extends virtual life into real elapsed time.\n• Builds understandable feedback with few controls.\n• Uses keychain scale to make the object a daily companion.\n• Links private care to interaction between nearby owners.\n• Raises questions about responsibility and the burden of persistent demands.",
-    "significance_en": "Tamagotchi gives software rules a small, bounded physical home. Its emotional effect depends on rhythm, response and waiting as much as on appearance. Connection opened that relationship toward other people. A system that asks for care also needs to respect the owner’s time and freedom."
+    id: '477',
+    date: '2026-11-23',
+    imageUrl: '/the-daily-object/images/tamagotchi-connection-v1.jpg',
+    fullImageUrl: '/the-daily-object/images/full/tamagotchi-connection-v1.jpg',
+    title: '拓麻歌子：三键照料交互',
+    title_en: 'Tamagotchi: Care Through Three Buttons',
+    subtitle: 'Bandai；横井昭裕、真板亚纪原始构想，1996起',
+    subtitle_en: 'Bandai; original concept by Akihiro Yokoi & Aki Maita, from 1996',
+    category: 'software' as const,
+    designer: 'Bandai 产品团队；系列原始构想 Akihiro Yokoi、Aki Maita',
+    year: '1996起；图为2004 Connection V1',
+    tags: ["照料进入日常","规则建立依恋","三键承载情感"],
+    tags_en: ["Care Enters Daily Life","Attachment through Rules","Three Buttons, Lasting Attachment"],
+    dateConnection: '一九九六年十一月二十三日，万代在日本推出拓麻歌子，让照料虚拟生命成为可以随身携带的日常活动；本文以三键照料机制为主线，配图用二〇〇四年的 Connection 第一版实机说明后续发展，日期并非这款后续版本的上市日。',
+    designerBio: `拓麻歌子的构想来自横井昭裕与真板亚纪，分别连接玩具开发与万代的产品体系。他们把养育关系压缩进钥匙扣大小的电子设备，使宠物不必拥有逼真的身体，也能通过饥饿、成长和回应引起使用者的持续注意。
+
+二〇〇四年的 Connection 属于万代延续这一构想的产品系列，不能把后续版本的每项功能都归为最初两位构想者独自完成。它继承小屏幕与少量按键的限制，再加入设备间联系，把个人照料延伸为同伴之间可以共享的话题和行动。`,
+    story: `照片里的蛋形外壳带有鲜明的粉红与黄色，屏幕下方只有三个按键，金属链让它能够挂在随身物品上。这个尺寸把游戏带离固定桌面，提示音、查看状态与简单操作可以穿插在日常生活里，照料关系便有了持续出现的机会。外壳醒目的颜色同时承担寻找和辨认的任务，使用者从书包或桌面上发现它，往往早于读清屏幕。一个很小的界面因此借助整个物体争取注意，声音、外形和软件状态共同组成交互，不能只把屏幕上的像素当作全部设计。
+
+使用者需要喂食、清理、玩耍并留意角色的状态，回应与疏忽会参与成长过程。**它用少量规则，让屏幕里的变化成为一种需要惦记的关系。** 角色的意义来自时间和照顾的积累，而不是像素是否逼真；这一点也解释了为什么很简单的画面仍能令人投入。
+
+作为后续发展的 Connection 第一版把红外联系加入这套机制，初代并没有这项功能，附近的设备可以互相交流，使独自养育与现实中的同伴互动连接起来。照片拍摄于二〇〇五年，显示的是这一后续机型及屏幕中的小图形，不冒充一九九六年日本首发外壳，也不把今天重新发行的版本混入早期产品。
+图片：Tomasz Sienicki，[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)，来源：[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tamagotchi_0124_ubt.jpeg)。二〇〇五年六月二十三日摄；原图与展示版均原样复制。`,
+    legacy: `• 把虚拟角色的生命过程安排进现实时间，让游戏体验延伸到短暂操作之外。
+• 用少量按键与明确状态降低理解门槛，关系依靠反馈而非复杂操作建立。
+• 让钥匙扣尺寸承担随身陪伴的功能，使电子玩具进入日常携带系统。
+• 通过近距离设备交流连接现实同伴，把个体照料发展为共同话题。
+• 留下关于注意力与责任的讨论，提醒设计者持续提示也会成为使用负担。`,
+    significance: `拓麻歌子把软件规则放进一个有明确边界的小物件里：它不会成为无所不能的工具，却能让一个非常有限的角色被持续记住。这个案例说明情感并不完全依赖写实外观，节奏、回应和等待同样能够建立依恋。Connection 的意义则在于把这种依恋向身边的人打开，同时提醒我们，要求照料的系统也需要考虑使用者真实生活中的时间与自由。`,
+    dateConnection_en: `Bandai launched Tamagotchi in Japan on 23 November 1996. This entry follows the three-button care system, illustrated by a 2004 Connection V1. Infrared communication belongs to the later model; the anniversary is the original Japanese launch, not its release date.`,
+    designerBio_en: `The original concept came from Akihiro Yokoi and Aki Maita, linking toy development with Bandai’s product organization. Hunger, growth and responses allowed a tiny virtual creature to command attention without a realistic body.
+
+Connection was a later Bandai development, so its individual features should not all be credited to the original pair. It retained a small screen and few buttons while extending solitary care into interactions shared with nearby owners.`,
+    story_en: `The photographed egg-shaped case is pink and yellow, with three buttons and a metal chain. Its scale takes play away from a fixed tabletop. Sounds, status checks and brief actions can recur throughout a day. Bright case colors make the device easy to find before its screen is read. Sound, shell and software state form a combined interaction; the pixels alone do not account for the design.
+
+Feeding, cleaning, playing and monitoring participate in the creature’s development. **A small set of rules turns changes on a screen into a relationship that asks to be remembered.** Attachment grows through repeated attention, not simply through realistic graphics.
+
+The original model lacked infrared communication; Connection V1 later added it between nearby devices, linking personal care to interaction with other owners. The photograph was taken in 2005 and shows this later model with a visible screen symbol. It is not presented as the 1996 Japanese launch shell or a contemporary rerelease.
+Image: Tomasz Sienicki, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tamagotchi_0124_ubt.jpeg), photographed 23 June 2005. Original and display files copied unchanged.`,
+    legacy_en: `• Extends virtual life into real elapsed time.
+• Builds understandable feedback with few controls.
+• Uses keychain scale to make the object a daily companion.
+• Links private care to interaction between nearby owners.
+• Raises questions about responsibility and the burden of persistent demands.`,
+    significance_en: `Tamagotchi gives software rules a small, bounded physical home. Its emotional effect depends on rhythm, response and waiting as much as on appearance. Connection opened that relationship toward other people. A system that asks for care also needs to respect the owner’s time and freedom.`,
   },
   {
     "id": "478",
@@ -14867,37 +13944,57 @@ Image: Anna Zvereva, CC BY-SA 2.0, via Wikimedia Commons (curid=87549820); displ
     "significance_en": "The painting shows why a successful part does not guarantee a successful whole. A dot works through its neighbours; a figure gains meaning through the space around it. Seurat invites us to move between these scales, examining both how marks create an image and how the image changes our perception of the marks. An enduring composition lets us feel its order before revealing the complexity that sustains it."
   },
   {
-    "id": "487",
-    "date": "2026-12-03",
-    "imageUrl": "/the-daily-object/images/python-3-idle-3107.png",
-    "fullImageUrl": "/the-daily-object/images/full/python-3-idle-3107.png",
-    "title": "Python 3：让代码读起来",
-    "title_en": "Python 3: Code You Can Read",
-    "subtitle": "Guido van Rossum 与 Python 社区，2008；图示 IDLE 3.10.7",
-    "subtitle_en": "Guido van Rossum & the Python community, 2008; pictured: IDLE 3.10.7",
-    "category": "software" as const,
-    "designer": "Guido van Rossum 与 Python 社区",
-    "year": "2008",
-    "tags": [
-      "让代码接近阅读",
-      "把文字放回中心",
-      "用一致减少例外"
-    ],
-    "tags_en": [
-      "Code Made Readable",
-      "Text at the Centre",
-      "Consistency over Exceptions"
-    ],
-    "dateConnection": "二〇〇八年十二月三日，Python 三点零正式发布。这个日期由项目自己的发行页面确认。今天选它，是看一门语言怎样整理已经积累的习惯，让写程序的人少记一些例外。配图展示后来三点十点七版的交互环境，帮助观察这套语言的日常用法，不能当成首发当天的界面。",
-    "designerBio": "吉多·范罗苏姆发起了这门语言，后续发展则依赖许多维护者与使用者。语言的设计对象不只是机器能够执行的指令，也包括人怎样读懂前一个人留下的工作。名称、缩进、错误提示和标准库，都影响这种交接能否顺畅。\n\n到了第三个大版本，团队选择处理一些无法只靠补丁解决的不一致。旧程序需要迁移，这个代价真实存在。发行说明没有把更新包装成完全无痛的替换，而是清楚列出差异。这里的作者因此应写成发起人与社区，不能把长期协作压成一个人的灵光一现。",
-    "story": "先看图里的提示符。输入一句表达式，回车之后就能看到结果，再接着试下一句。交互窗口把写下想法、观察反馈、修正错误放在同一个小循环里。对于刚开始学编程的人，这种即时回应很有用：不用先完成一整套项目，才知道自己的想法能否运行。\n\n第三版最容易看见的调整之一，是把打印输出统一成函数调用。括号让它和其他函数共享相同的语法形状。更深一层的改变发生在文字上：文本字符串采用统一码，字节另有类型。文字的含义与储存、传输时的编码被分开处理，多语言内容不再被默认当成一串单字节字符。\n\n**好的语言设计，会把需要反复解释的例外，变成可以重复使用的规则。** 这并不保证每段程序都优美，却能减少阅读时的猜测。缩进直接表达代码层级，名称与结构一起提供线索。眼睛看到的分组，与程序实际执行的组织方式，尽量靠近。\n\n照片式的怀旧不适合这里。本页使用真实的开源交互环境截图：后来的版本运行于乌班图，设置窗口显示语法高亮的配置。它说明工具如何让不同类别的文字更容易区分；并不证明这些颜色就是三点零的默认外观。版本差异写清楚，语言规则的延续才看得准确。\n\n图片：Максим Пе，[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)；来源：[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Python%27s_IDLE.png)。原图未改。",
-    "legacy": "• 把打印输出统一为函数，减少同类操作在语法外形上的分歧\n• 明确区分文本与字节，让编码问题有可以讨论和检查的位置\n• 通过交互反馈缩短尝试与修正之间的距离，降低学习的起步负担\n• 让缩进承担结构信息，使阅读与执行的层级保持可见的联系\n• 用公开发行说明交代迁移成本，让长期维护成为设计的一部分",
-    "significance": "看这样的软件，很容易只问它能做什么。更值得追问的是，人需要记住多少暗规则，才能把事情做对。语言设计把这种负担分配到每一次输入和每一次阅读里。清楚的规则不能代替判断，却能让注意力留给问题本身。第三版也提醒我们，一致性有时需要付出迁移成本；诚实说明改变的边界，与提出改变同样重要。",
-    "dateConnection_en": "Python 3.0 was released on 3 December 2008, as recorded on the project’s own release page. It offers a way to examine how a language can reduce accumulated exceptions. The image shows the later IDLE 3.10.7 environment, not the interface on launch day.",
-    "designerBio_en": "Guido van Rossum initiated Python; its continuing development depends on a community of maintainers and users. A language is designed for people reading one another’s work as well as for machines executing instructions. Names, indentation, errors and libraries all shape that exchange.\n\nFor the third major version, the team addressed inconsistencies that incremental patches could not fully resolve. Existing programs needed migration. The release documentation described those differences openly. Authorship here belongs to the initiator and the community, rather than to a single moment of inspiration.",
-    "story_en": "Start with the prompt in the image. Enter an expression, see its result, and try another. The interactive shell brings an idea, feedback and correction into a short loop. A beginner can test a thought without first completing an entire project.\n\nOne visible change in Python 3 made print a function. Parentheses gave output the same syntactic shape as other function calls. A deeper change concerned text: strings use Unicode, while bytes have a distinct type. Meaningful text and its encoding for storage or transmission can be handled separately, rather than assuming that text consists of single-byte characters.\n\n**Good language design turns recurring exceptions into reusable rules.** It cannot make every program elegant, but it can reduce the guesswork involved in reading one. Indentation exposes hierarchy; names and structure supply related clues. What the eye sees should help explain how the program is organised.\n\nThe real screenshot shows a later open-source IDLE version running on Ubuntu, with a settings window for syntax highlighting. It demonstrates how a tool can distinguish different kinds of text. These colours are not presented as Python 3.0’s original defaults. Stating the version makes the continuing ideas easier to examine accurately.\n\nImage: Максим Пе, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); source: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Python%27s_IDLE.png). Original screenshot, unchanged.",
-    "legacy_en": "• Made print a function, reducing a syntactic exception\n• Distinguished text from bytes and made encoding boundaries explicit\n• Shortened the loop between an experiment and its feedback\n• Used indentation to expose executable structure\n• Documented migration costs as part of long-term maintenance",
-    "significance_en": "Beyond what a program can do lies another question: how many unwritten rules must a person remember to use it correctly? Language design distributes that burden across every act of writing and reading. Clear rules preserve attention for the problem itself. Python 3 also shows that consistency can carry migration costs; explaining the boundary of a change matters alongside proposing it."
+    id: '487',
+    date: '2026-12-03',
+    imageUrl: '/the-daily-object/images/python-3-idle-3107.png',
+    fullImageUrl: '/the-daily-object/images/full/python-3-idle-3107.png',
+    title: 'Python 3：让代码读起来',
+    title_en: 'Python 3: Code You Can Read',
+    subtitle: 'Guido van Rossum 与 Python 社区，2008；图示 IDLE 3.10.7',
+    subtitle_en: 'Guido van Rossum & the Python community, 2008; pictured: IDLE 3.10.7',
+    category: 'software' as const,
+    designer: 'Guido van Rossum 与 Python 社区',
+    year: '2008',
+    tags: ["让代码接近阅读","把文字放回中心","用一致减少例外"],
+    tags_en: ["Code Made Readable","Text at the Centre","Consistency over Exceptions"],
+    dateConnection: '二〇〇八年十二月三日，Python 三点零正式发布。今天选它，是看一门语言怎样整理已经积累的习惯，让写程序的人少记一些例外。配图展示后来三点十点七版的交互环境，仅示学习环境，不能当成首发当天的界面。',
+    designerBio: `吉多·范罗苏姆发起了这门语言，后续发展则依赖许多维护者与使用者。语言的设计对象不只是机器能够执行的指令，也包括人怎样读懂前一个人留下的工作。名称、缩进、错误提示和标准库，都影响这种交接能否顺畅。
+
+到了第三个大版本，团队选择处理一些无法只靠补丁解决的不一致。旧程序需要迁移，这个代价真实存在。发行说明没有把更新包装成完全无痛的替换，而是清楚列出差异。这里的作者因此应写成发起人与社区，不能把长期协作压成一个人的灵光一现。`,
+    story: `交互式学习可以从一个提示符开始：输入一句表达式，观察结果，再试下一句。图中的前景则是语法着色设置窗口，并没有演示这一操作过程。交互窗口把写下想法、观察反馈、修正错误放在同一个小循环里。对于刚开始学编程的人，这种即时回应很有用：不用先完成一整套项目，才知道自己的想法能否运行。
+
+第三版最容易看见的调整之一，是把打印输出统一成函数调用。括号让它和其他函数共享相同的语法形状。更深一层的改变发生在文字上：文本字符串采用统一码，字节另有类型。文字的含义与储存、传输时的编码被分开处理，多语言内容不再被默认当成一串单字节字符。
+
+**好的语言设计，会把需要反复解释的例外，变成可以重复使用的规则。** 这并不保证每段程序都优美，却能减少阅读时的猜测。缩进沿用语言原有的设计，并非三点零的新发明；它直接表达代码层级，名称与结构一起提供线索。眼睛看到的分组，与程序实际执行的组织方式，尽量靠近。
+
+本页使用真实的开源交互环境截图：后来的版本运行于乌班图，设置窗口显示语法高亮的配置。它仅说明学习环境如何区分文字类别，不是三点零发布截图，未显示文本字符串与字节的变化，也不证明这些颜色就是三点零的默认外观。版本差异写清楚，语言规则的延续才看得准确。
+
+图片：Максим Пе，[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)；来源：[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Python%27s_IDLE.png)。原图未改。`,
+    legacy: `• 把打印输出统一为函数，减少同类操作在语法外形上的分歧
+• 明确区分文本与字节，让编码问题有可以讨论和检查的位置
+• 通过交互反馈缩短尝试与修正之间的距离，降低学习的起步负担
+• 让缩进承担结构信息，使阅读与执行的层级保持可见的联系
+• 用公开发行说明交代迁移成本，让长期维护成为设计的一部分`,
+    significance: `看这样的软件，很容易只问它能做什么。更值得追问的是，人需要记住多少暗规则，才能把事情做对。语言设计把这种负担分配到每一次输入和每一次阅读里。清楚的规则不能代替判断，却能让注意力留给问题本身。第三版也提醒我们，一致性有时需要付出迁移成本；诚实说明改变的边界，与提出改变同样重要。`,
+    dateConnection_en: `Python 3.0 was released on 3 December 2008, as recorded on the project’s own release page. It offers a way to examine how a language can reduce accumulated exceptions. The image shows the later IDLE 3.10.7 environment, not the interface on launch day.`,
+    designerBio_en: `Guido van Rossum initiated Python; its continuing development depends on a community of maintainers and users. A language is designed for people reading one another’s work as well as for machines executing instructions. Names, indentation, errors and libraries all shape that exchange.
+
+For the third major version, the team addressed inconsistencies that incremental patches could not fully resolve. Existing programs needed migration. The release documentation described those differences openly. Authorship here belongs to the initiator and the community, rather than to a single moment of inspiration.`,
+    story_en: `Interactive learning can start at a prompt: enter an expression, inspect its result, and try again. The foreground of this image is a syntax-colour settings window, not a demonstration of that process. The interactive shell brings an idea, feedback and correction into a short loop. A beginner can test a thought without first completing an entire project.
+
+One visible change in Python 3 made print a function. Parentheses gave output the same syntactic shape as other function calls. A deeper change concerned text: strings use Unicode, while bytes have a distinct type. Meaningful text and its encoding for storage or transmission can be handled separately, rather than assuming that text consists of single-byte characters.
+
+**Good language design turns recurring exceptions into reusable rules.** It cannot make every program elegant, but it can reduce the guesswork involved in reading one. Indentation, inherited from earlier Python rather than invented in 3.0, exposes hierarchy; names and structure supply related clues. What the eye sees should help explain how the program is organised.
+
+The real screenshot shows a later open-source IDLE version running on Ubuntu, with a settings window for syntax highlighting. It demonstrates how a tool can distinguish different kinds of text. It is only an illustration of the learning environment, not a Python 3.0 release screenshot, and it does not display the str/bytes change or establish the original colour defaults. Stating the version makes the continuing ideas easier to examine accurately.
+
+Image: Максим Пе, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); source: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Python%27s_IDLE.png). Original screenshot, unchanged.`,
+    legacy_en: `• Made print a function, reducing a syntactic exception
+• Distinguished text from bytes and made encoding boundaries explicit
+• Shortened the loop between an experiment and its feedback
+• Used indentation to expose executable structure
+• Documented migration costs as part of long-term maintenance`,
+    significance_en: `Beyond what a program can do lies another question: how many unwritten rules must a person remember to use it correctly? Language design distributes that burden across every act of writing and reading. Clear rules preserve attention for the problem itself. Python 3 also shows that consistency can carry migration costs; explaining the boundary of a change matters alongside proposing it.`,
   },
   {
     "id": "488",
