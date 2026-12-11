@@ -15568,6 +15568,39 @@ Ziggy Stardust, Aladdin Sane, and the Thin White Duke would later become cultura
     significance_en: `The American sleeve of The Man Who Sold the World is not poster-perfect, and that is its strength. Before Bowie became a brand, it presents him as suspicious, mutable, and unresolved. Great cover design does not merely label content; it lets a listener enter a work’s psychological climate before the first note.`,
   },
   {
+    id: '446',
+    date: '2026-11-05',
+    imageUrl: '/the-daily-object/images/monopoly.jpg',
+    fullImageUrl: '/the-daily-object/images/full/monopoly.jpg',
+    title: 'Monopoly',
+    title_en: 'Monopoly',
+    subtitle: 'Elizabeth Magie、Charles Darrow 与 Parker Brothers，1935',
+    subtitle_en: 'Elizabeth Magie, Charles Darrow & Parker Brothers, 1935',
+    category: 'graphic' as const,
+    designer: 'Elizabeth Magie、Charles Darrow 与 Parker Brothers',
+    year: '1935',
+    tags: ['把城市变成棋盘', '规则即社会模型', '全球桌游视觉语法'],
+    tags_en: ['Turned Cities into Boards', 'Rules as a Social Model', 'A Global Board-Game Grammar'],
+
+    dateConnection: `1935 年 11 月 5 日，Parker Brothers 开始大规模销售《Monopoly》。一块方形棋盘由此从民间流传的地产游戏变成工业化产品，也把一场关于土地、租金与财富集中的争论带进普通家庭。`,
+    designerBio: `《Monopoly》的源头不是大萧条时期的一次灵感闪现。1904 年，速记员、作家与发明者 Elizabeth Magie 为《The Landlord's Game》取得专利。她认同 Henry George 的土地价值税主张，希望玩家亲手经历一个事实：当土地被少数人控制，租金会持续把财富推向地主。\n\n此后三十年，游戏在社区与朋友之间被抄写、改名和增删。Charles Darrow 接触到以大西洋城街道为背景的版本后，将它整理为《Monopoly》并卖给 Parker Brothers；漫画家 F. O. Alexander 参与了商业版视觉设计。它的作者因此不是一个人，而是一条从社会改革、民间再创作到出版工业的链。`,
+    story: `这块棋盘最厉害的地方，是把抽象经济关系压进一条人人看得懂的环路。玩家从 GO 出发，掷骰、买地、交租、进监狱，再领工资继续绕圈。城市没有中心，只有不断重复的边界；每一次经过同一条街，价格与权力关系都可能已经改变。\n\n彩色地段让复杂资产一眼可读。棕、浅蓝、粉、橙、红、黄、绿与深蓝不只是装饰，它们是价格、组合和威胁程度的编码。房屋与酒店把抽象所有权变成桌面上的体积，纸币的面额颜色让财富差距无需计算也能被看见。**《Monopoly》把信息设计、规则设计和戏剧冲突做成了同一件东西。**\n\n反讽也在这里。Magie 想揭露垄断，商业版却奖励玩家成为垄断者；Parker Brothers 发现 Darrow 并非唯一发明者后，以 500 美元买下 Magie 的专利权。1935 年圣诞节前，游戏已售出约二十五万套。它在大萧条中走红，并非因为人们暂时忘记贫困，而是因为棋盘给了他们一个可以亲手操纵财富、也能亲眼看见不平等的微缩世界。\n\n它也改变了家庭桌面的时间感：没有终点格，胜负来自别人逐渐失去选择。玩家越熟悉街道颜色，越能提前感到危险；看似儿童游戏的表面下，是一套持续收紧的现金流模拟。
+
+本页使用 V&A 收藏的 John Waddington 英国早期版实物照：棋盘、盒盖、纸币、地产卡与房屋完整对应本文讨论的视觉系统。
+
+图片：© Victoria and Albert Museum, London（V&A Collections O94289；non-commercial use）。`,
+    legacy: `• 将环形路径、彩色地段与地产组合变成全球桌游都能理解的共同语法\n• 证明规则本身可以表达社会观点，而不只是负责计分、惩罚和决定胜负\n• 以纸币、房屋、酒店和卡牌把抽象资产变成可以触摸、比较和争夺的信息\n• 通过替换街道名称进入不同国家与城市，成为几代人共同的家庭记忆\n• 让 Elizabeth Magie 被商业叙事遮住的发明者身份在近一个世纪后重新被看见\n• 为城市主题、授权版本与数字桌游留下可替换内容而不失效的系统骨架`,
+    significance: `《Monopoly》值得记住，不只因为它卖得久。它提醒设计师，界面从来不中立：你奖励什么、隐藏什么、把什么做得容易，都会悄悄教人一种世界观。一块棋盘可以批评垄断，也可以训练垄断，差别往往只在几条规则。它也说明，优秀的信息设计不一定让系统更公平；它先让系统变得可见，之后人们才有机会追问，这套规则究竟为谁服务。`,
+
+    dateConnection_en: `On 5 November 1935, Parker Brothers began marketing Monopoly on a broad scale. A square board moved from folk circulation into industrial production, carrying an argument about land, rent, and concentrated wealth into ordinary homes.`,
+    designerBio_en: `Monopoly did not begin as a Depression-era flash of inspiration. In 1904, stenographer, writer, and inventor Elizabeth Magie patented The Landlord's Game. Influenced by Henry George's land-value tax ideas, she wanted players to experience a simple fact: when a few people control land, rent keeps moving wealth toward landlords.\n\nFor three decades, communities copied and altered the game. Charles Darrow encountered an Atlantic City version, prepared it as Monopoly, and sold it to Parker Brothers; cartoonist F. O. Alexander contributed to the commercial design. Its authorship is therefore a chain running from social reform through folk redesign to publishing industry.`,
+    story_en: `The board's brilliance lies in compressing an abstract economy into a loop anyone can read. Players leave GO, roll, buy, pay rent, go to jail, collect wages, and circle again. The city has no centre, only a repeating edge. Each time a street returns, its price and power may have changed.\n\nColour groups make complex assets legible at a glance. Brown, pale blue, pink, orange, red, yellow, green, and dark blue encode price, sets, and threat. Houses and hotels give ownership physical volume, while coloured banknotes make inequality visible without arithmetic. **Monopoly makes information design, rules, and drama one object.**\n\nThe irony is built in. Magie wanted to expose monopoly; the commercial game rewards becoming the monopolist. After learning Darrow was not the sole inventor, Parker Brothers bought Magie's patent rights for $500. By Christmas 1935, about a quarter of a million copies had sold. In the Depression, the board offered a miniature world where wealth could be handled, and inequality watched as it formed.\n\nThis page uses the V&A's photograph of an early John Waddington British edition: board, box, money, deeds, and houses show the complete visual system discussed here.
+
+Image: © Victoria and Albert Museum, London (V&A Collections O94289; non-commercial use).`,
+    legacy_en: `• Made the loop, colour groups, and property sets a global board-game grammar\n• Proved that rules can express a social argument, not merely decide a winner\n• Turned abstract assets into touchable information through money, houses, and cards\n• Entered local memory through editions built from familiar streets\n• Returned Elizabeth Magie's inventorship to view almost a century later`,
+    significance_en: `Monopoly matters beyond longevity. It reminds designers that interfaces are never neutral: what a system rewards, hides, or makes easy quietly teaches a worldview. One board can criticise monopoly or train it. Often, only a few rules separate the two.`,
+  },
+  {
     id: '436',
     date: '2026-11-06',
     imageUrl: '/the-daily-object/images/bertoia-diamond-chair-1952.jpg',
@@ -16051,6 +16084,39 @@ The November 1971 advertisement moved the 4004 from project result into a public
 • Established repeatable building blocks for personal computing, embedded control, and digital products
 • Showed that major changes in product form often happen inside what users cannot see`,
     significance_en: `The 4004 matters not because it is faster than today’s chips, but because it rewrote the boundary of how machines could be designed. Once computing became an embeddable general component rather than one fixed machine, products could acquire behaviour, memory, and the possibility of change. Design no longer arranged only an object’s silhouette; it began arranging how that object responds over time.`,
+  },
+  {
+    id: '447',
+    date: '2026-11-16',
+    imageUrl: '/the-daily-object/images/qantas-flying-kangaroo.jpg',
+    fullImageUrl: '/the-daily-object/images/full/qantas-flying-kangaroo.jpg',
+    title: 'Qantas Flying Kangaroo',
+    title_en: 'Qantas Flying Kangaroo',
+    subtitle: 'Qantas、Marc Newson 与 Houston Group，2016',
+    subtitle_en: 'Qantas, Marc Newson & Houston Group, 2016',
+    category: 'graphic' as const,
+    designer: 'Qantas、Marc Newson 与 Houston Group',
+    year: '2016',
+    tags: ['让国家一眼可认', '尾翼即公共界面', '百年品牌持续进化'],
+    tags_en: ['A Nation at a Glance', 'The Tail as Interface', 'A Century in Evolution'],
+
+    dateConnection: `1920 年 11 月 16 日，Qantas 的创办人在布里斯班签署成立文件。这个昆士兰内陆起步的缩写后来走遍世界，一只袋鼠也成为澳大利亚最容易辨认的移动标志。今天回看它，看的是一家公司怎样把地名缩写变成国家图像。`,
+    designerBio: `Qantas 最初只有两架开放式座舱双翼机，基地设在昆士兰内陆小镇 Winton。袋鼠并不是创立当天的标志。1944 年，印度洋航线被命名为“Kangaroo Service”，一只有翼袋鼠才出现在 Liberator 飞机上，形象取自澳大利亚一便士硬币。\n\n此后它经历地球、圆环、去翼与流线化等阶段。2016 年的第五次更新由工业设计师 Marc Newson 与 Houston Group 合作主持，为 Boeing 787 的到来重新梳理尾翼、字体、机腹和发动机标识。设计任务不是发明新符号，而是让一个七十多年的符号在新飞机、机场导视、广告与数字屏幕上继续成立。Newson 长期参与 Qantas 的休息室、客舱与产品设计，因此这次更新也把平面识别与乘客实际接触的空间经验连接起来。`,
+    story: `飞机尾翼是一种很特殊的平面设计。它要在数百米外被认出，要在雨雾、逆光和高速移动中保持轮廓，还要贴合一块弯曲、倾斜、不断变化比例的金属表面。Qantas 的答案足够直接：大面积红色，只留一只白色袋鼠向前跃起。\n\n2016 年版把袋鼠线条收得更干净，并在身后加入阴影，让平面剪影多了一点速度与深度。银色带从尾翼流向后机身，缓和红白交界；Qantas 字体变瘦，机腹也加上名称，使飞机从头顶飞过时仍能被识别。翼尖内侧的小袋鼠，则把标志放进乘客最常拍摄的舷窗画面。**这不是给飞机贴一个 Logo，而是把整架飞机当作界面。**\n\n驾驶舱下方还恢复了曾使用数十年的有翼袋鼠，并与每架飞机的名字结合。远处看，它是国家与航线；走近看，它又保留具体飞机的身份。好的品牌系统正是在这两种距离之间工作：先让人一眼认出，再给愿意靠近的人留下细节。\n\n它还避开了航空品牌常见的复杂渐变与口号堆叠。白色机身负责安静，红色尾翼负责被看见，深色字体负责确认名称；三层信息各做一件事。即使飞机停在拥挤机坪、身后还有其他航空公司的尾翼，视线仍会先落到那块红色。
+
+本页照片中的 Boeing 787-9 完整呈现 2016 年涂装：红尾、白袋鼠、银色过渡带与机身字体均清晰可见。
+
+图片：Anna Zvereva，CC BY-SA 2.0，via Wikimedia Commons（curid=87549820）；display copy recompressed。`,
+    legacy: `• 将一便士硬币上的袋鼠发展为在全球机场都能迅速辨认的澳大利亚符号\n• 证明品牌更新可以保留几代人的共同记忆，而不是用陌生感冒充进步\n• 把尾翼、机腹、翼尖、发动机与机身字体组织成一套统一识别系统\n• 让飞机在拥挤机坪、天空和乘客舷窗照片中都能保持清楚稳定的身份\n• 为百年企业提供跨越印刷品、飞机金属表面与数字屏幕的视觉连续性\n• 在远距离国家识别与近距离单机命名之间建立清楚而克制、也便于长期维护和跨机型复用的信息层级`,
+    significance: `Flying Kangaroo 的力量来自克制。它没有解释澳大利亚的全部，只选择一个无法误认的轮廓，然后用八十年时间不断修整。真正耐久的品牌设计，往往不是每次都重新开始，而是知道什么绝对不能丢。Qantas 每次改变的都是线条、比例和应用方式，留下的始终是向前跃起的动作；人们多年以后记住的，也正是这个动作。`,
+
+    dateConnection_en: `On 16 November 1920, Hudson Fysh, Paul McGinness, Fergus McMaster, and others signed papers in Brisbane to establish Queensland and Northern Territory Aerial Services. The abbreviation Qantas travelled farther than the full name, and a kangaroo became Australia's most recognisable moving mark.`,
+    designerBio_en: `Qantas began with two open-cabin biplanes at Winton, an outback Queensland town. The kangaroo was not there on day one. In 1944, after the Indian Ocean route became the Kangaroo Service, a winged kangaroo appeared on a Liberator, inspired by the Australian one-penny coin.\n\nIt later passed through globes, rings, wingless geometry, and streamlining. The fifth update, in 2016, was overseen by industrial designer Marc Newson with Houston Group, preparing the tail, typography, belly, and engine marks for the Boeing 787. The task was not to invent a new symbol, but to keep a seventy-year-old one working on new aircraft and digital screens.`,
+    story_en: `An aircraft tail is an unusual graphic surface. It must read from hundreds of metres away, survive rain, backlight, and speed, and fit curved metal whose proportions change by model. Qantas answers directly: a field of red, with one white kangaroo leaping forward.\n\nThe 2016 version simplifies the animal and adds shading behind it, giving the silhouette movement and depth. A silver band flows from tail to rear fuselage; the wordmark becomes slimmer; Qantas appears on the belly, so the aircraft can be identified overhead. Small kangaroos inside the wingtips enter the window photographs passengers already take. **This is not a logo applied to an aircraft. The aircraft itself is the interface.**\n\nBelow the cockpit, the classic winged kangaroo returned with each aircraft's individual name. From afar, the design means country and route. Up close, it preserves a particular machine. Strong identity systems work at both distances: instant recognition first, detail for those who come nearer.\n\nThe Boeing 787-9 in this photograph shows the complete 2016 livery: red tail, white kangaroo, silver transition, and fuselage typography.
+
+Image: Anna Zvereva, CC BY-SA 2.0, via Wikimedia Commons (curid=87549820); display copy recompressed.`,
+    legacy_en: `• Developed a kangaroo from a one-penny coin into a globally recognised national symbol\n• Proved that brand renewal can preserve memory instead of chasing novelty\n• Organised tail, belly, wingtips, and engines into one identity system\n• Kept the aircraft identifiable at airports, in the sky, and in passenger photographs\n• Gave a centenary company continuity across print, metal, and digital screens`,
+    significance_en: `The Flying Kangaroo gains strength from restraint. It does not explain all of Australia. It chooses one unmistakable silhouette, then refines it for eighty years. Durable brand design rarely starts again each time. It knows what must never be lost.`,
   },
 
 ]
