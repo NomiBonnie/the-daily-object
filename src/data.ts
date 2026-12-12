@@ -14261,4 +14261,37 @@ Image: Максим Пе, [CC BY-SA 4.0](https://creativecommons.org/licenses/by
     "significance_en": "The original 911 offers more than a retro style to borrow. It demonstrates how to judge change: which parts can be remade, and which relationships sustain an identity? Simplicity requires more than fewer lines. Each remaining line must connect to purpose, proportion and memory. When those connections are precise enough, a product can accompany different generations without having to introduce itself again."
   },
   
+  {
+    "id": "496",
+    "date": "2026-12-12",
+    "imageUrl": "/the-daily-object/images/munch-the-scream-1893.jpg",
+    "fullImageUrl": "/the-daily-object/images/full/munch-the-scream-1893.jpg",
+    "title": "呐喊",
+    "title_en": "The Scream",
+    "subtitle": "Edvard Munch，1893；挪威国家博物馆藏本",
+    "subtitle_en": "Edvard Munch, 1893; National Museum of Norway version",
+    "category": "art" as const,
+    "designer": "Edvard Munch",
+    "year": "1893",
+    "tags": [
+          "让风景承受情绪",
+          "把焦虑画成符号",
+          "从画作走进日常"
+    ],
+    "tags_en": [
+          "A Landscape Carrying Emotion",
+          "Anxiety Given a Form",
+          "An Image in Everyday Life"
+    ],
+    "dateConnection": "1863年12月12日，爱德华·蒙克出生于挪威。今天借他的生日重看1893年的《呐喊》，图示为挪威国家博物馆收藏的绘画版本。它把一个人的惊惧扩展到整片风景，直到天空、水面与身体仿佛都在发抖；生日的关联属于画家，并非作品的完成日。",
+    "designerBio": "蒙克在今天的奥斯陆长大，童年经历母亲与姐姐的离世，也常因病卧床。绘画让他得以观察与表达。他后来往返巴黎和柏林，逐渐把记忆、孤独与恐惧变成创作的材料，成为表现主义的重要先驱。外部景物的形状可以服从情绪，画面不必忠实复制眼前的世界。\n\n他也持续制作版画，反复调整同一母题。《呐喊》便有绘画、粉彩与石版画等版本。重复在这里成为一种试验：同样的姿势，换了线条、颜色与媒介，情绪还能否成立？这让私人经验获得了进入公共传播的形式。",
+    "story": "先看栏杆。它从近处斜切向远方，笔直、坚硬，把两位行人的去路交代得很清楚。前景的人却像站不稳：头部近乎骷髅，双手贴住脸侧，身体弯成一道暗色的波。道路仍然井然有序，人的感受已经失去平衡。栏杆把目光推向深处，弯曲的头与手又将它拉回，让我们在疏远与贴近之间来回。\n\n天空也跟着弯曲。橙红色的长线越过水面，岸线与身体彼此呼应，连空白处都难以安静下来。脸上的细节很少，四周的线条却替它放大了感受。**蒙克让整幅画承担尖叫，表情只是声音经过的一个地方。** 这也是把图片缩小后，它仍然有力的原因。\n\n蒙克曾用文字记下与两位朋友散步的经验：夕阳使天空像在燃烧，自己感到恐惧，仿佛一声巨大的呐喊穿过自然。画面由此留下一个悬念：眼前的人是在喊，还是捂住耳朵承受喊声？博物馆也提醒我们，这个姿势并没有唯一的解释。\n\n他后来把母题制成石版画，红色退场，曲线仍能传递不安。图像于是有了适合印刷传播的生命。今天再看这张熟悉的脸，值得把视线移回周围：两位行人没有回头，风景却仿佛已经听见。\n\n图片：Edvard Munch（画作）、Mark Harden（来源页摄影署名），公版（PD-Art），via [WebMuseum / ibiblio](https://www.ibiblio.org/wm/paint/auth/munch/)。",
+    "legacy": "• 以扭曲的线条与强烈色彩表现内在经验，成为理解表现主义视觉语言的重要入口，使情绪能够通过形式被看见\n• 让人物与风景共同传递情绪，提示创作者把背景也当成叙事中主动发声的部分\n• 同一母题在绘画与版画之间迁移，说明识别力可以来自构图关系，而非某种固定媒介，也不必依赖完整的文字说明\n• 从刊物插图走入广告、电影与表情符号，让私人感受变成许多人能够借用的公共形象\n• 在反复复制中保留鲜明的姿势与轮廓，也提醒观看者回到具体原作，分辨版本、材料和细节的差异",
+    "significance": "《呐喊》值得设计者细看，也值得已经认识它的人再看一次，因为它把难以命名的感受组织成了可以辨认的关系。直线与曲线、远处的平静与近处的惊惧，彼此牵动，少了任何一边，力量都会改变。熟悉的图像也容易被看成一句现成的话；重新观察它的背景，会发现表情之外还有空间、节奏与距离。做视觉表达时，能否让每个部分都参与同一种感受，比替主角再添一个夸张动作更值得推敲。",
+    "dateConnection_en": "Edvard Munch was born in Norway on 12 December 1863. His birthday brings us to The Scream of 1893, shown here in the painted version held by Norway’s National Museum. One person’s alarm seems to spread through sky, water and body. The anniversary is the artist’s birthday, not the painting’s completion date.",
+    "designerBio_en": "Munch grew up in what is now Oslo. His mother and sister died during his childhood, and illness often confined him to bed. Drawing offered a way to observe and express himself. Working in Paris and Berlin, he increasingly made memory, solitude and fear his material, becoming a pioneer of Expressionism. The visible world could take the shape of an emotion rather than follow appearances faithfully.\n\nHe also worked extensively in print, revisiting motifs across media. The Scream exists as paintings, pastel drawings and a lithograph. These variations invite a useful question: how much can line, colour and medium change while the feeling survives? They also gave a private experience a form that could circulate publicly.",
+    "story_en": "Start with the railing. Its rigid diagonal carries the eye towards two distant walkers. The foreground figure seems far less secure: a skull-like head, hands against the face, a body bending into a dark wave. The road remains orderly while the person's experience loses its balance. The railing pushes our attention into the distance; the bending head and hands pull it back, making our gaze move between remoteness and intimacy.\n\nThe sky bends too. Orange-red bands sweep above the water; shore and body echo one another. The face has few details, but surrounding lines amplify its distress. **Munch makes the whole painting carry the scream; the face is one place it passes through.** That helps explain why the image retains its force at a small size.\n\nIn his writing, Munch recalled walking with two friends beneath a sky that seemed to burn. Overwhelmed by anxiety, he sensed a vast scream passing through nature. The picture leaves a question open: is the figure crying out, or covering its ears against what it hears? MUNCH cautions that the gesture has no single interpretation.\n\nWhen he later made a lithograph of the motif, the red disappeared while the curves still conveyed unease. The image gained a life in print. Looking again at this familiar face, it is worth returning to its surroundings: the walkers have not turned around, yet the landscape seems to have heard.\n\nImage: Edvard Munch (artwork), Mark Harden (photography credit on the source page), public domain (PD-Art), via [WebMuseum / ibiblio](https://www.ibiblio.org/wm/paint/auth/munch/).",
+    "legacy_en": "• Made distorted line and intense colour a defining means of making inward experience visible through form\n• Gave the surrounding landscape an active role in carrying the figure’s emotion\n• Moved a recognisable composition between painting and print without depending on one medium or a full verbal explanation\n• Travelled through journals, advertising, film and emoji, turning a private feeling into a shared image\n• Retained its distinctive gesture through repeated reproduction while rewarding attention to each original version",
+    "significance_en": "The Scream rewards both designers and those who think they already know it because it gives an elusive feeling a legible structure. Straight and curved lines, distant calm and immediate alarm depend on one another. A familiar image can become a ready-made phrase; looking back at the landscape restores its space, rhythm and distance. In visual communication, asking every part of a composition to carry a feeling can achieve more than adding another exaggerated gesture to its central character."
+  },
 ]
