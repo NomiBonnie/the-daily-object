@@ -14294,4 +14294,37 @@ Image: Максим Пе, [CC BY-SA 4.0](https://creativecommons.org/licenses/by
     "legacy_en": "• Made distorted line and intense colour a defining means of making inward experience visible through form\n• Gave the surrounding landscape an active role in carrying the figure’s emotion\n• Moved a recognisable composition between painting and print without depending on one medium or a full verbal explanation\n• Travelled through journals, advertising, film and emoji, turning a private feeling into a shared image\n• Retained its distinctive gesture through repeated reproduction while rewarding attention to each original version",
     "significance_en": "The Scream rewards both designers and those who think they already know it because it gives an elusive feeling a legible structure. Straight and curved lines, distant calm and immediate alarm depend on one another. A familiar image can become a ready-made phrase; looking back at the landscape restores its space, rhythm and distance. In visual communication, asking every part of a composition to carry a feeling can achieve more than adding another exaggerated gesture to its central character."
   },
+  {
+    "id": "497",
+    "date": "2026-12-13",
+    "imageUrl": "/the-daily-object/images/beyonce-self-titled-2013.png",
+    "fullImageUrl": "/the-daily-object/images/full/beyonce-self-titled-2013.png",
+    "title": "《碧昂丝》：只留下名字的封面",
+    "title_en": "Beyoncé: A Cover Reduced to a Name",
+    "subtitle": "Todd Tourso 与设计团队，2013",
+    "subtitle_en": "Todd Tourso and design team, 2013",
+    "category": "graphic" as const,
+    "designer": "Todd Tourso 与设计团队 / Beyoncé",
+    "year": "2013",
+    "tags": [
+          "让名字成为图像",
+          "用留白聚拢视线",
+          "把发布变成体验"
+    ],
+    "tags_en": [
+          "A Name Becomes an Image",
+          "Space Directs the Eye",
+          "Release as an Experience"
+    ],
+    "dateConnection": "2013年12月13日，碧昂丝的同名专辑在iTunes全球上线，没有预先公布发行消息。十四首歌曲与十七支影像一起抵达，入口却是一张黑底粉字的封面。今天纪念的是专辑发行日；这个名字骤然出现在商店里，也成为作品体验的一部分。",
+    "designerBio": "托德·图索在2013年加入碧昂丝的创作工作，担任这张视觉专辑的创意总监。他与她一起听歌、推荐导演、梳理影像构想，也亲自执导《Heaven》与《Jealous》。他的工作横跨静态封面与流动影像，需要让不同合作者围绕同一个项目建立联系。\n\n碧昂丝保有整体构想，图索则帮助她把想法推进到拍摄与制作。按他的回忆，有些歌曲还会随着影像粗剪调整。封面由他和设计团队完成，因此署名也应保留这种协作关系：歌手确定表达方向，视觉工作者把它组织成可见的形式。",
+    "story": "看这张封面，视线几乎没有岔路。黑色方形中央，一排粉色大写字母占住位置，四周留下大片空白。字形高而紧，重音符号仍清楚可见。歌手的名字同时充当专辑名称与唯一的主体，读字就是看图，识别和观看发生在同一个动作里。\n\n这份克制来自一个颇有意思的难题：专辑内部已经塞满影像，封面还能增加什么？有关设计过程的报道记载，图索和团队尝试了许多方案，最后回到早期的纯文字想法。他参考过金属乐队的黑色同名专辑，想让封面拥有直接、强硬的存在感。细节的丰富被留给点开以后的内容。\n\n字和颜色承担了不同任务。图索把字形联系到拳击比赛的告示牌；灰粉色则让这份硬朗出现柔软的转折。**封面的力量，来自它敢把一个名字当作完整的画面。** 字母不必铺满方形，周围的黑色让它获得分量。缩成商店里的小图，构图仍有清楚的中心。\n\n这种处理也依赖歌手已有的辨识度。名字能唤起期待，留白才有内容可供想象。突然发行让人先遭遇作品，再开始寻找解释；封面用极少的信息接住这个时刻。我们看到的是2013年原版黑底粉字封面，内部影像的复杂性被安放在一个安静的入口之后。\n\n图片：Columbia Records，公版（PD-textlogo），via Wikimedia Commons。",
+    "legacy": "• 让姓名同时承担标题与主图的任务，展示文字本身怎样构成完整画面，使阅读与识别在一处相遇。\n• 用大面积黑色聚拢视线，让字母周围的空间参与表达，提醒设计者留白同样需要明确安排与判断。\n• 将硬朗字形与柔和粉色放在一起，保留两者之间的张力，使极少的视觉元素也能够表达复杂气质。\n• 为丰富的视听内容设置简洁入口，提供一种封面与内部各司其职的思路，让观看可以逐步展开。\n• 把封面放回发行方式与商店界面中理解，说明作品的第一印象也由出现的时机和观看的尺度塑造。",
+    "significance": "这张封面值得学的，是判断信息该出现在哪里，以及何时交给观众。内容已经很丰盛时，入口可以只给观众一个牢固的落点；等人愿意继续，复杂性再慢慢展开。不过，删减也有条件：名字必须承载足够的记忆，空白才会显得有分量。把同一版式换成陌生的名字，效果未必成立。它让我们看见，简洁的背后有受众经验、内容密度和发布时机共同支撑，不能只靠减少元素来复制。",
+    "dateConnection_en": "On 13 December 2013, Beyoncé’s self-titled album arrived worldwide on iTunes without an advance release announcement. Fourteen songs and seventeen videos appeared behind a remarkably spare cover: pink lettering on black. This anniversary marks the album’s release. Encountering that name unexpectedly in the store was part of the experience.",
+    "designerBio_en": "Todd Tourso joined Beyoncé’s creative operation in 2013 as creative director of the visual album. He listened to songs with her, proposed directors, helped develop concepts, and directed the videos for “Heaven” and “Jealous.” His role connected a static cover with moving images made by different collaborators.\n\nBeyoncé retained the overarching vision; Tourso helped turn ideas into shoots and finished work. In his account, some songs were adjusted in response to rough video edits. He and a design team developed the cover. The credit reflects that collaboration: the artist set the direction, while visual practitioners gave it form.",
+    "story_en": "The cover gives the eye very few places to wander. A line of pink capitals sits at the centre of a black square, surrounded by generous space. The letters are tall and compact, with the acute accent clearly visible. The artist’s name is also the album title and the sole visual subject. Reading the word and recognising the image become one action.\n\nThat restraint answered a particular problem: with so much imagery inside the album, what could the cover add? Reporting on the design process describes Tourso and his team exploring numerous options before returning to an early typographic idea. Metallica’s black self-titled album was a reference for its forceful presence. The abundance of detail could wait until the listener opened the work.\n\nLetterform and colour perform different jobs. Tourso associated the type with boxing placards; the greyish pink introduces a softer inflection. **The cover trusts a name to carry an entire image.** The letters do not need to fill the square: the surrounding black gives them weight. Even at store-thumbnail size, the composition retains a clear centre.\n\nThat economy depends on the artist’s existing recognition. The name activates expectations, giving the empty space something to hold. A surprise release lets the audience encounter the work before searching for an explanation; the cover meets that moment with very little information. The image shown is the original 2013 pink-on-black cover, a quiet entrance to a visually dense album.\n\nImage: Columbia Records, public domain (PD-textlogo), via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Beyonce_album.png).",
+    "legacy_en": "• Makes the name both title and principal image, bringing reading and recognition together.\n• Uses the surrounding black to concentrate attention, treating empty space as a deliberate compositional decision.\n• Holds sturdy lettering and soft pink in tension, giving a small set of elements a complex character.\n• Provides a spare entrance to abundant audiovisual material, allowing the cover and the contents distinct roles.\n• Invites us to consider a cover within its release and retail setting, where timing and viewing scale shape first impressions.",
+    "significance_en": "The useful lesson is deciding where information belongs and when to reveal it. When the contents are abundant, an entrance can offer a single point of focus and let complexity unfold later. But reduction has conditions: a name must already carry memories for the surrounding space to feel substantial. Substitute an unfamiliar name and the same layout may lose its force. This cover’s economy rests on audience knowledge, the density of the work and the timing of its arrival. Removing elements alone cannot reproduce it."
+  },
 ]
