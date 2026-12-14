@@ -14327,4 +14327,37 @@ Image: Максим Пе, [CC BY-SA 4.0](https://creativecommons.org/licenses/by
     "legacy_en": "• Makes the name both title and principal image, bringing reading and recognition together.\n• Uses the surrounding black to concentrate attention, treating empty space as a deliberate compositional decision.\n• Holds sturdy lettering and soft pink in tension, giving a small set of elements a complex character.\n• Provides a spare entrance to abundant audiovisual material, allowing the cover and the contents distinct roles.\n• Invites us to consider a cover within its release and retail setting, where timing and viewing scale shape first impressions.",
     "significance_en": "The useful lesson is deciding where information belongs and when to reveal it. When the contents are abundant, an entrance can offer a single point of focus and let complexity unfold later. But reduction has conditions: a name must already carry memories for the surrounding space to feel substantial. Substitute an unfamiliar name and the same layout may lose its force. This cover’s economy rests on audience knowledge, the density of the work and the timing of its arrival. Removing elements alone cannot reproduce it."
   },
+  {
+    "id": "498",
+    "date": "2026-12-14",
+    "imageUrl": "/the-daily-object/images/hermes-birkin-orange-ostrich.jpg",
+    "fullImageUrl": "/the-daily-object/images/full/hermes-birkin-orange-ostrich.jpg",
+    "title": "爱马仕铂金包：从日常出发",
+    "title_en": "Hermès Birkin: An Everyday Beginning",
+    "subtitle": "Jean-Louis Dumas / Hermès，1984；图示橙色鸵鸟皮款",
+    "subtitle_en": "Jean-Louis Dumas / Hermès, 1984; pictured: an orange ostrich-leather version",
+    "category": "fashion" as const,
+    "designer": "Jean-Louis Dumas / Hermès",
+    "year": "1984",
+    "tags": [
+          "让需求先开口",
+          "把容量变轮廓",
+          "经典仍可日用"
+    ],
+    "tags_en": [
+          "Let the User Speak",
+          "Capacity Shapes the Silhouette",
+          "A Classic Made to Be Used"
+    ],
+    "dateConnection": "1946年12月14日，演员与歌手简·伯金出生。以她命名的爱马仕铂金包在1984年问世；今天借她的生日，回到这件名物最朴素的起点：一位母亲觉得手边的包不够用。这里纪念的是使用者带来的设计契机，并非产品上市日。",
+    "designerBio": "让路易·杜马于1978至2006年执掌爱马仕。品牌的官方记述把铂金包的诞生放在一次巴黎飞往伦敦的航程里：坐在邻座的伯金抱怨，找不到适合年轻母亲使用的包，他随即画出一只柔软、宽敞的手提袋。她提出生活中的麻烦，他把要求转成可以制作的形状。\n\n这段合作值得留意的，是需求与手艺之间的接力。杜马勾画的包带有翻盖与马鞍针法缝线，还考虑了奶瓶的位置。署名属于设计者与品牌，起点却来自使用者的具体经验。读懂他的工作，可以先看他如何听取一句抱怨，再看那句话怎样进入皮革、开口与容量。",
+    "story": "先看照片里的轮廓：宽阔包身上升起弧形提手，横向束带把视线拉回中央扣件，翻盖边缘又切出几处转折。装东西的体积很大，表情却被收拢在上半部。下面留给皮革，上面组织开合，繁简各有位置。\n\n爱马仕讲述它的来历时，强调的是柔软、空间与母亲的随身物品。这个起点很有意思：一个后来极受追捧的包，首先回应了东西放不下的烦恼。容量参与了外形，手提袋不必缩成一枚精巧的装饰，才能进入时装世界。\n\n**铂金包最值得重读的设计动作，是让使用者的麻烦决定物件的尺度。** 不过，看得见的秩序也带来操作步骤。束带、翻盖与扣件层层配合，收拢时很完整，取物时便需要逐一处理。它把实用要求做成鲜明身份，也留下了便利与仪式之间的张力。\n\n图中是橙色鸵鸟皮款，颗粒状纹理、皮套包覆的锁与红白丝巾让这套轮廓变得热闹。它呈现的是设计后来的一种材料与搭配，并非伯金收到的第一只包。熟悉的形状容得下不同性格；我更愿意从这些可以使用、触摸和改变的细节理解它，而不只把它看成一个名字。\n\n图片：Wen-Cheng Liu，[CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)，via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hermes_Ostrich_Birkin_Bag.jpg)。",
+    "legacy": "• 把年轻母亲的携带需求带入奢侈皮具设计，让日常经验有机会改变一件经典产品的尺寸与性格\n• 用提手、翻盖、束带和中央扣件建立稳定的视觉关系，使识别能够落在具体结构而非醒目标志上，也便于反复辨认\n• 以不同皮革与颜色延展同一种轮廓，提示设计的持续生命可以来自材料变化与比例秩序的配合\n• 让使用者的名字留在产品身份里，为理解设计者如何倾听、转译并回应需求提供一个鲜明案例\n• 将装载、开合与装饰放进同一件物品，也留下值得继续讨论的矛盾：仪式感怎样与使用便利相处",
+    "significance": "铂金包值得进入设计讨论，因为它让我们同时看见需求的力量与名物的负担。一个包可以因为空间充裕而诞生，也可以因为太被珍惜而离日常越来越远。评价它时，我更在意提手怎样落在手里、开口是否顺手、物品有没有位置，以及主人敢不敢放心使用。经典若要继续有生命，除了保持轮廓，还应允许生活留下痕迹。把最初那句关于不够用的抱怨重新放回中心，会比单看声望更接近设计本身。",
+    "dateConnection_en": "Jane Birkin, the actress and singer, was born on 14 December 1946. The Hermès bag named after her appeared in 1984. Her birthday takes us back to its practical beginning: a young mother could not find a bag that held what she needed. This is an anniversary of the woman whose experience prompted the design, rather than the bag's launch date.",
+    "designerBio_en": "Jean-Louis Dumas led Hermès from 1978 to 2006. The house's own account locates the Birkin's beginning on a flight from Paris to London. Seated beside him, Jane Birkin complained that she could not find a bag suitable for a young mother. Dumas sketched a supple, spacious holdall, translating a user's problem into a form that could be made.\n\nThe exchange between need and craft is the revealing part. His proposal included a flap, saddle stitching and room for baby bottles. Dumas and Hermès supplied the design and making expertise; Birkin supplied a precise experience of everyday inconvenience. His work becomes easier to understand when we follow that complaint into the bag's material, opening and capacity.",
+    "story_en": "Begin with the silhouette in the photograph. Curved handles rise above a broad body, while horizontal straps draw the eye towards the central fastening. The flap introduces a few crisp changes of direction. A generous volume is given a concentrated expression: leather occupies the lower field, and the work of opening and closing gathers above.\n\nHermès tells its origin story through suppleness, space and a mother's belongings. That is a useful beginning for such a coveted object. The problem was finding room for things. Capacity helped determine the shape; a substantial carryall could belong to fashion without shrinking into a delicate ornament.\n\n**The Birkin's most interesting design move was to let a user's inconvenience set the scale of the object.** Its visible order also entails a sequence of actions. Straps, flap and fastening make a composed front when closed, but require handling when the contents are needed. Practical demands became a distinctive identity, with a tension between convenience and ritual built into it.\n\nThe photograph shows an orange ostrich-leather version. Its dotted texture, leather-covered lock and red-and-white scarf give the familiar outline an exuberant character. This is a later expression of the design, not the first bag made for Birkin. The structure can accommodate different personalities. Its tangible, usable and changeable details offer more to look at than the famous name alone.\n\nImage: Wen-Cheng Liu, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hermes_Ostrich_Birkin_Bag.jpg).",
+    "legacy_en": "• Brought a young mother's carrying needs into luxury leather goods, allowing everyday experience to shape a classic product\n• Built a recognisable identity from handles, flap, straps and fastening rather than a prominent logo, making recognition repeatable\n• Let different leathers and colours extend a stable silhouette through material variation\n• Kept the user's name within the product's identity, making the exchange between listening and designing unusually visible\n• Combined carrying, closure and decoration while leaving an enduring question about the balance between ritual and convenience",
+    "significance_en": "The Birkin makes both the power of a practical brief and the burden of a famous object visible. A bag can begin with a need for more room, then become so precious that it drifts away from daily life. I would judge it by how the handles sit in the hand, how easily it opens, where belongings go and whether its owner feels free to use it. A living classic should accommodate traces of life as well as preserve its outline. Returning to that initial complaint about insufficient space brings us closer to design than reputation alone."
+  },
 ]
