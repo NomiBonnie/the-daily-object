@@ -14426,4 +14426,37 @@ Image: Максим Пе, [CC BY-SA 4.0](https://creativecommons.org/licenses/by
       "legacy_en": "• Makes the title page an entrance to the music: naming, authorship and dedication begin shaping expectations before a sound is heard.\n• Preserves visible evidence of revision, locating a withdrawal in scratches and holes that later readers can inspect.\n• Offers a study in textual hierarchy, with lettering and stave lines establishing an order made especially apparent by its interruption.\n• Encourages comparison between manuscript and printed versions, distinguishing decisions in progress from published names and later accounts.\n• Suggests a way of looking at old objects in which traces of revision carry information worth considering during conservation.",
       "significance_en": "What draws me to this sheet is how tangible it makes a withdrawal. Finished objects can seem like answers their makers possessed from the outset. An erased name preserves hesitation, change and a past that has not disappeared completely. Titles, signatures and dedications arrange a work’s relationship with the world; revising them alters the audience’s route into it. The useful lesson is to pay attention to those small entrances while respecting the limits of the evidence. A hole in the paper invites closer looking. The words supposedly spoken behind it still need their own support."
   },
+  {
+      "id": "501",
+      "date": "2026-12-17",
+      "imageUrl": "/the-daily-object/images/wright-flyer-first-flight-1903.jpg",
+      "fullImageUrl": "/the-daily-object/images/full/wright-flyer-first-flight-1903.jpg",
+      "title": "莱特飞行者一号",
+      "title_en": "Wright Flyer",
+      "subtitle": "Wilbur & Orville Wright，1903",
+      "subtitle_en": "Wilbur & Orville Wright, 1903",
+      "category": "industrial" as const,
+      "designer": "Wilbur & Orville Wright",
+      "year": "1903",
+      "tags": [
+          "让飞行可以操纵",
+          "把身体接入机器",
+          "用实验修正直觉"
+      ],
+      "tags_en": [
+          "Making Flight Controllable",
+          "Connecting Body and Machine",
+          "Testing Beyond Intuition"
+      ],
+      "dateConnection": "1903年12月17日，北卡罗来纳州基蒂霍克附近的杀魔丘，奥维尔·莱特驾驶飞行者一号离地。首次飞行持续12秒，前进120英尺。这次载人、受控、持续的动力飞行，让一架重于空气的机器进入设计史。照片记录的正是这次首飞，右侧站着威尔伯。",
+      "designerBio": "威尔伯与奥维尔在俄亥俄州代顿经营自行车生意，后来把机械经验投入飞行研究。他们从1899年开始系统实验，先做风筝，再造滑翔机，让每一轮试验回答一个更具体的问题。\n\n早期滑翔机的升力低于预期，兄弟俩开始怀疑手中的气动数据。1901年，他们自制风洞，重新测量翼型的升力与阻力。1902年的滑翔机把这些数据带回空中，配合可动的垂直尾舵，让他们练习受控飞行。\n\n飞行者一号的发动机则由他们在车间机械师查尔斯·泰勒协助下制造。整架飞机的诞生，依靠测量、加工与身体练习互相校正。",
+      "story": "看这张照片，先找驾驶员。他俯卧在下层机翼上，身体几乎融进木架与拉线。髋部托架把他的动作传给机翼，扭转两侧翼尖，改变两边的升力，使飞机倾侧；联动的方向舵帮助完成转向。身体在这里成了操纵系统的一部分。\n\n机头前方的小翼负责俯仰，机翼后方的两副推进式螺旋桨由链条带动，朝相反方向旋转，以抵消扭转倾向。莱特兄弟把桨叶理解为旋转的机翼，沿用气动研究来产生推力。每个看似古怪的位置，都能在飞行任务里找到理由。**飞行者一号最值得看的设计，是它怎样让人持续修正飞行。**\n\n首飞并不平顺。奥维尔操纵时修正过度，飞机上下起伏，最后落在沙地。兄弟俩当天轮流飞了四次；最后一次由威尔伯驾驶，持续59秒，飞出852英尺。随后一阵风掀翻飞机，使它再也没有飞行。短暂的成功留下了继续改进的起点，也提醒人们：可以控制，仍需要练习。\n\n图片：约翰·T·丹尼尔斯；公有领域；美国国会图书馆藏，来源：[维基共享资源](https://commons.wikimedia.org/wiki/File:Wrightflyer.jpg)。",
+      "legacy": "• 机翼扭转、前置升降舵与方向舵，共同把空间运动交给驾驶员调节。\n• 风洞测量与实际飞行相互检验，为航空工程建立了可重复的方法。\n• 将螺旋桨看作旋转机翼，让推进与升力共享一套气动思路。\n• 1904年与1905年的后继机持续改进，逐步把实验带向实用。\n• 原机于1948年进入史密森尼学会收藏，保存了这一设计起点。",
+      "significance": "飞行者一号让人重新理解一件产品的完成度。能产生力量，只回答了功能的一部分；使用者怎样辨认状态、做出动作、观察结果，同样决定机器能走多远。俯卧姿态、髋部托架与前置小翼，把这种关系直接摊在眼前。\n\n今天看它，我更在意那套允许人不断介入的安排。一个控制动作引发什么变化，变化之后还能怎样调整，这些问题也属于当代的驾驶界面与日常工具。莱特兄弟留下的启发很具体：在庆祝性能之前，先把使用者的位置想清楚，把试错的过程做扎实。",
+      "dateConnection_en": "On December 17, 1903, Orville Wright lifted the Flyer off the ground at Kill Devil Hills, near Kitty Hawk, North Carolina. The first flight lasted 12 seconds and covered 120 feet. This sustained, controlled, piloted flight under power brought a heavier-than-air machine into design history. The photograph captures that first flight; Wilbur is standing at the right.",
+      "designerBio_en": "Wilbur and Orville Wright ran a bicycle business in Dayton, Ohio, before bringing their mechanical experience to aviation. Their systematic experiments began in 1899, progressing from a kite to full-size gliders. Each round of testing gave them a more specific question to answer.\n\nWhen their early gliders produced less lift than expected, they questioned the aerodynamic data they had inherited. In 1901 they built a wind tunnel to measure lift and drag for themselves. The 1902 glider took those measurements back into the air; a movable vertical tail helped them achieve controlled glides.\n\nTheir shop mechanic, Charles Taylor, helped them build the Flyer's engine. Measurement, fabrication, and practiced bodily skill developed together.",
+      "story_en": "Find the pilot in this photograph. He lies prone on the lower wing, almost absorbed into the framework and bracing wires. A hip cradle transmits his movements to the wings, twisting their tips to create unequal lift and bank the aircraft. The linked rudder helps it turn. His body forms part of the control system.\n\nThe small surfaces ahead of the main wings control pitch. Behind the wings, two chain-driven pusher propellers rotate in opposite directions to counter the aircraft's tendency to twist. The Wrights treated propellers as rotating wings, applying their aerodynamic research to thrust. Each unusual placement answers a flying problem. **The Flyer's most compelling design achievement is the way it lets a person keep correcting its flight.**\n\nThat first flight was rough. Orville overcorrected, the aircraft pitched up and down, and it finally met the sand. The brothers alternated through four flights that day. Wilbur's final effort lasted 59 seconds and covered 852 feet. A gust then overturned the machine, which never flew again. The achievement supplied a starting point for further development, along with a practical lesson: control still takes practice.\n\nImage: John T. Daniels; public domain; Library of Congress collection, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Wrightflyer.jpg).",
+      "legacy_en": "• Wing warping, a forward elevator, and a rudder put the aircraft's motion under the pilot's control.\n• Wind-tunnel measurements and flight trials established a repeatable approach to aeronautical engineering.\n• Treating propellers as rotating wings connected thrust and lift through aerodynamic reasoning.\n• Successive aircraft in 1904 and 1905 developed the experiment into a practical design.\n• The original Flyer entered the Smithsonian's collection in 1948, preserving this starting point.",
+      "significance_en": "The Flyer changes how we judge a finished product. Producing force answers only part of the functional question. How a person reads a machine's behavior, acts on it, and observes the result also determines what that machine can achieve. The prone position, hip cradle, and forward elevator expose this relationship unusually clearly.\n\nWhat holds my attention today is the provision for continual human intervention. What does a control movement change, and what adjustment remains possible afterward? Those questions belong equally to contemporary driving interfaces and everyday tools. The Wrights offer a concrete design lesson: before celebrating performance, work out the user's place in the system and put the process of trial and correction on firm ground."
+  },
 ]
