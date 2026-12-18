@@ -10652,7 +10652,39 @@ Image: John T. Daniels; public domain; Library of Congress collection, via [Wiki
 • Successive aircraft in 1904 and 1905 developed the experiment into a practical design.
 • The original Flyer entered the Smithsonian's collection in 1948, preserving this starting point.`,significance_en:`The Flyer changes how we judge a finished product. Producing force answers only part of the functional question. How a person reads a machine's behavior, acts on it, and observes the result also determines what that machine can achieve. The prone position, hip cradle, and forward elevator expose this relationship unusually clearly.
 
-What holds my attention today is the provision for continual human intervention. What does a control movement change, and what adjustment remains possible afterward? Those questions belong equally to contemporary driving interfaces and everyday tools. The Wrights offer a concrete design lesson: before celebrating performance, work out the user's place in the system and put the process of trial and correction on firm ground.`}];/**
+What holds my attention today is the provision for continual human intervention. What does a control movement change, and what adjustment remains possible afterward? Those questions belong equally to contemporary driving interfaces and everyday tools. The Wrights offer a concrete design lesson: before celebrating performance, work out the user's place in the system and put the process of trial and correction on firm ground.`},{id:"502",date:"2026-12-18",imageUrl:"/the-daily-object/images/paul-klee-senecio-1922.jpg",fullImageUrl:"/the-daily-object/images/full/paul-klee-senecio-1922.jpg",title:"《塞内西奥》：色块也有表情",title_en:"Senecio: Colour Finds a Face",subtitle:"保罗·克利，1922",subtitle_en:"Paul Klee, 1922",category:"art",designer:"保罗·克利 / Paul Klee",year:"1922",tags:["让色块长成表情","用不对称制造神情","把几何变得亲近"],tags_en:["Colour Builds Expression","Asymmetry Gives Character","Geometry Becomes Approachable"],dateConnection:"1879年12月18日，保罗·克利出生于瑞士伯尔尼附近的明兴布赫塞。借他的诞辰，来看1922年的《塞内西奥》：一张由圆形、色块和少数线条搭起的脸，怎样显出复杂的神情。作品创作于他在包豪斯任教期间，如今由巴塞尔艺术博物馆收藏。",designerBio:`克利的父亲是音乐教师，母亲是歌手。他曾在音乐与绘画之间犹豫，1898年前往慕尼黑学画。1914年的突尼斯之行，让他进一步探索抽象与色彩。眼前看似轻松的画面，背后有着长期学习与试探。
+
+1921年至1931年，他在魏玛和德绍的包豪斯任教，留下大量教学手稿。把这张脸放回教学背景中看，很有意思：一条线朝哪里走，一块颜色与谁相邻，都能成为具体的问题。绘画让我们看见关系，也让这些关系有了可以讨论的形状。`,story:`第一眼，你会认出一张脸。再看，脸颊是粉红的色块，眼珠是两个深红的圆，嘴巴缩成两小块紫色。圆脑袋下面，一段拼接般的脖子连着肩膀。熟悉的五官让人愿意靠近，陌生的组合又让目光停下来。
+
+这张脸最妙的地方，是它始终没有完全对齐。两只眼睛一高一低，上方的白色尖角与弯曲眉线也不相同。水平与垂直的分割提供秩序，细小的偏移制造迟疑、机灵，甚至一点疲惫。**几何给了这张脸骨架，不对称让它有了神情。** 你很难替它确定一种情绪，却会继续试着读它。
+
+靠近看，颜色里还露出斑驳的底层和细密纹理。馆方记录的材料是油彩、白垩底、裱在纸板上的纱布。色块因此带着粗粝的触感，边缘也并非处处平整；规整的构成与不均匀的表面，在同一张脸上相遇。
+
+配图是巴塞尔艺术博物馆所藏1922年原作的专业复制摄影，画框未入镜。馆方指出，标题源于植物名，克利另题为“将老者”。这个名字让明亮的脸多了一层时间感，年轻与衰老都可以成为观看它的方向。
+
+图片：原作保罗·克利，摄影 Martin P. Bühler；公有领域；来源：[巴塞尔艺术博物馆](https://sammlung.kunstmuseumbasel.ch/de/collection/item/1207/)。`,legacy:`• 把圆形、直线与色块组织成可辨认的脸，为观察抽象形式怎样承载情绪提供鲜明实例
+• 用眼睛的高低、眉线的差异保留不稳定感，让简化后的形象仍有耐人寻味的性格
+• 将几何分割与粗粝表面放在一起，提醒我们结构与质感能够同时参与表达
+• 留下包豪斯教学手稿，使后人能够继续研究他怎样思考并讲授视觉形式
+• 为今天的角色与图形设计提供观看练习：先减少细节，再检验每一次位置和比例的变化`,significance:`我喜欢这张脸的地方，是它容得下几种互相牵扯的感觉。色彩温暖，眼神却有点游移；形状简单，表情又迟迟不能定下来。看得越久，越能体会到简化需要多么细致的判断。
+
+做一个图标、一个角色，或一张需要让人停留的海报时，我们也会面对类似的选择：留下多少信息，哪里需要一致，哪里可以稍微偏开。克利给我的启发，是先把元素之间的关系调准。让眼睛高一点，让弧线弯一点，整体便可能改变语气。鲜明的性格，常常藏在这些很小的距离里。`,dateConnection_en:"Paul Klee was born on December 18, 1879, in Münchenbuchsee near Bern, Switzerland. His birthday brings us to Senecio, painted in 1922 during his years teaching at the Bauhaus and now in the Kunstmuseum Basel collection. A circle, patches of colour and a few lines are enough to suggest a face with a surprisingly complicated expression.",designerBio_en:`Klee grew up with a music teacher for a father and a singer for a mother. After wavering between music and painting, he went to Munich to study art in 1898. His 1914 journey to Tunisia deepened his exploration of abstraction and colour. The apparent ease of a painting like this sits against years of learning and experiment.
+
+He taught at the Bauhaus in Weimar and Dessau from 1921 to 1931, leaving an extensive body of teaching manuscripts. That context makes the face an intriguing companion to questions of visual form: where does a line lead, and what happens when one colour meets another? Painting gives those relationships a shape we can examine and discuss.`,story_en:`First you recognise a face. Then it breaks into parts: pink blocks for cheeks, two dark red discs for pupils, a mouth reduced to two small patches of purple. A pieced-together neck connects the round head to its shoulders. Familiar features invite you closer; their unfamiliar arrangement holds your attention.
+
+The face never quite lines up. One eye sits higher than the other, while the white points and curved brow above them refuse to match. Horizontal and vertical divisions establish an order; small shifts suggest hesitation, wit, even weariness. **Geometry gives the face a structure; asymmetry gives it an expression.** The mood remains difficult to name, which makes you keep reading it.
+
+Look closer and the colours reveal patches of the ground and a fine surface texture. The museum records oil on a chalk ground over gauze mounted on cardboard. The blocks have a rough physical presence, and their edges are not uniformly neat. An orderly composition meets an uneven surface in the same face.
+
+The image is a professional reproduction photograph of Klee’s original 1922 painting in Kunstmuseum Basel, with its frame outside the photograph. The museum traces Senecio to a plant name and records Klee’s alternative title, translated as “Soon to be Aged.” The name adds a sense of time to the bright face, leaving both youth and ageing available as ways of looking.
+
+Image: artwork by Paul Klee; photograph by Martin P. Bühler. Public domain. Source: [Kunstmuseum Basel](https://sammlung.kunstmuseumbasel.ch/de/collection/item/1207/).`,legacy_en:`• Organises circles, lines and colour into a recognisable face, offering a vivid study of how abstract forms can carry feeling
+• Preserves ambiguity through uneven eye levels and differing brows, giving a simplified figure a persistent character
+• Brings geometric divisions together with a rough surface, showing how structure and texture can both contribute to expression
+• Leaves Bauhaus teaching manuscripts through which later readers can study Klee’s thinking and teaching about visual form
+• Offers an exercise for character and graphic design today: reduce detail, then examine what each change of position and proportion does`,significance_en:`What I like about this face is its capacity to hold conflicting impressions. The colours are warm, the gaze slightly uncertain. The shapes are simple, but the expression will not settle. Spending time with it makes simplification feel like a demanding exercise in judgment.
+
+An icon, a character or a poster meant to hold someone’s attention presents related choices. How much information should remain? Where should things agree, and where might they slip apart? Klee prompts me to attend first to the relationships between the elements. Raise an eye or bend a curve a little further and the whole image can change its tone. A distinctive character often lives in those small distances.`}];/**
  * @license lucide-react v0.563.0 - ISC
  *
  * This source code is licensed under the ISC license.
