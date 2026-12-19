@@ -10684,7 +10684,39 @@ Image: artwork by Paul Klee; photograph by Martin P. Bühler. Public domain. Sou
 • Leaves Bauhaus teaching manuscripts through which later readers can study Klee’s thinking and teaching about visual form
 • Offers an exercise for character and graphic design today: reduce detail, then examine what each change of position and proportion does`,significance_en:`What I like about this face is its capacity to hold conflicting impressions. The colours are warm, the gaze slightly uncertain. The shapes are simple, but the expression will not settle. Spending time with it makes simplification feel like a demanding exercise in judgment.
 
-An icon, a character or a poster meant to hold someone’s attention presents related choices. How much information should remain? Where should things agree, and where might they slip apart? Klee prompts me to attend first to the relationships between the elements. Raise an eye or bend a curve a little further and the whole image can change its tone. A distinctive character often lives in those small distances.`}];/**
+An icon, a character or a poster meant to hold someone’s attention presents related choices. How much information should remain? Where should things agree, and where might they slip apart? Klee prompts me to attend first to the relationships between the elements. Raise an eye or bend a curve a little further and the whole image can change its tone. A distinctive character often lives in those small distances.`},{id:"503",date:"2026-12-19",imageUrl:"/the-daily-object/images/christmas-carol-first-edition-1843.jpg",fullImageUrl:"/the-daily-object/images/full/christmas-carol-first-edition-1843.jpg",title:"《圣诞颂歌》初版：把故事做成礼物",title_en:"A Christmas Carol, First Edition: A Story Made for Giving",subtitle:"查尔斯·狄更斯／约翰·里奇，1843",subtitle_en:"Charles Dickens / John Leech, 1843",category:"graphic",designer:"查尔斯·狄更斯／约翰·里奇 / Charles Dickens / John Leech",year:"1843",tags:["把故事做成礼物","让装帧传递暖意","让善意面对成本"],tags_en:["A Story Made for Giving","Warmth Through Book Design","Generosity Meets Production Costs"],dateConnection:"1843年12月19日，查普曼与霍尔在伦敦出版狄更斯的《圣诞颂歌》。今天看的是这部小说的初版书籍设计，配图为大英图书馆所藏初版的卷首插画与扉页。彩色图画、双色文字和精心安排的装帧，让一则关于慷慨的故事，在翻到正文之前就有了礼物的气息。",designerBio:`狄更斯既是小说家，也是记者。他擅长让中产读者看见贫困者的处境，把社会问题写进人物的遭遇。1843年的童工调查报告触动了他；写《圣诞颂歌》时，他希望读者受到警醒，也能从这本小书里得到快乐。
+
+他把同样的心思用在书的外观上，向出版商提出布面、烫金和书口刷金的要求。约翰·里奇负责插画，查普曼与霍尔出版。把三方放在一起，才能看清这件作品：文字、图像与制作共同决定它如何抵达读者手中。`,story:`先看左页，费齐威格夫妇正在跳舞。裙摆张开，脚尖抬起，围坐的人群把视线送向中央。右页却留出大片空白，红色书名弯成一道弧，蓝色副标题写着圣诞鬼故事。热闹与安静分处两边，翻开的书像同时递来一场聚会和一张请柬。
+
+这张照片记录的是大英图书馆藏本，书架号为Dex.293.(1.)。左侧是里奇的卷首插画，右侧印有作者、插画家、出版商和1843年。书名比署名醒目，细边框把文字收拢；这些可见的层级，让我们先接住节日的情绪，再慢慢辨认书的身份。
+
+外面的装帧同样讲究。馆方文献描述了鲑红棕色细纹布面、金色装饰和刷金书口，书内配有四幅彩色插页与四幅木版插图。**狄更斯把关于慷慨的故事，做成了一件愿意让人捧起、送出的东西。** 材料和色彩先替文字传递暖意，也把制作的成本带进了故事。
+
+这份讲究有价格：书定价五先令，精美制作压低了作者的利润。慷慨的主题与购买的门槛因此挤在同一本书里。今天看它，我喜欢这份没有被抹平的矛盾；一件礼物能多动人，也要看谁负担得起，谁替它付出了代价。
+
+图片：文字查尔斯·狄更斯，插画约翰·里奇；复制摄影由大英图书馆提供，摄影者未署名；公有领域；来源：[大英图书馆](https://www.britishlibrary.cn/en/works/charles-dickenss-christmas-carol/)。`,legacy:`• 把装帧、插画与文字放在同一套表达里，让拿起书的动作也参与阅读
+• 用红蓝双色和字号变化组织扉页，让节日气氛与出版信息各有位置
+• 将热闹的卷首图与疏朗的文字页并置，给进入故事安排清楚的节奏
+• 留下可供查验的初版实物，让后人能够比较故事的内容与物质形式
+• 把制作成本带回设计讨论，提醒我们同时考虑物件的吸引力与购买门槛`,significance:`我喜欢这本书把关怀落实到纸面上的方式。一场舞会、一行红字、一圈细边框，都在试着让读者放松下来，愿意听一个关于改变的故事。设计的说服力可以从这些很小的安排开始，先给人靠近的理由，再让内容慢慢发生作用。
+
+它也让我对精美多问一步。材料越讲究，价格与制作负担就越需要被考虑。今天做一本书、一份节日包装或一张邀请卡，仍然值得问：我们想表达的善意，能否被收到它的人感到，又有多少人被成本挡在门外？把这两个问题一起放上工作台，礼物才值得细看。`,dateConnection_en:"On 19 December 1843, Chapman & Hall published Charles Dickens’s A Christmas Carol in London. Today’s object is the first edition as a piece of book design, shown through the frontispiece and title page of the British Library’s copy. Colour illustration, two-colour typography and carefully chosen binding give a story about generosity the presence of a gift before the reader reaches the text.",designerBio_en:`Dickens was a novelist and journalist who brought the lives of poor people before middle-class readers through sharply drawn characters. An 1843 parliamentary report on child labour helped prompt A Christmas Carol. He wanted this small book to awaken concern while also giving pleasure.
+
+He paid close attention to its physical form, specifying cloth, gold decoration and gilt page edges. John Leech supplied the illustrations, and Chapman & Hall published it. The object emerges from those combined contributions: writing, image-making and production all shape the reader’s encounter.`,story_en:`Start on the left, where Mr and Mrs Fezziwig are dancing. A skirt flares, feet lift, and the surrounding company directs our attention towards the pair. Across the gutter, the title page leaves generous open space. The red title curves overhead; blue lettering promises a ghost story of Christmas. The busy scene and quiet typography offer a party and an invitation in the same opening.
+
+This photograph shows the British Library’s first-edition copy, shelfmark Dex.293.(1.). Leech’s frontispiece faces a title page naming the author, illustrator and publisher, with the date 1843. The title commands more attention than the author’s name, while a fine border gathers the text. Its visible hierarchy lets the festive mood arrive before the publication details.
+
+The binding received comparable care. The library’s account describes brown-salmon ribbed cloth, gold decoration and gilt edges; inside were four colour plates and four wood engravings. **Dickens gave a story about generosity a physical form that invites us to pick it up and give it away.** Material and colour carry warmth ahead of the words, while adding to the cost of making the book.
+
+That care had a price. The book sold for five shillings, and lavish production reduced Dickens’s profit. Generosity and the threshold of purchase occupy the same object. I like the unresolved tension: the appeal of a gift invites us to consider who can afford it and who pays for its making.
+
+Image: text by Charles Dickens; illustration by John Leech. Reproduction photograph supplied by the British Library; individual photographer uncredited. Public domain. Source: [British Library](https://www.britishlibrary.cn/en/works/charles-dickenss-christmas-carol/).`,legacy_en:`• Brings binding, illustration and writing into a shared expression, making the act of picking up the book part of reading
+• Uses red and blue type and changes of scale to give festive atmosphere and publication details distinct places
+• Pairs a crowded frontispiece with a spacious title page to establish a rhythm for entering the story
+• Preserves an inspectable first-edition object through which content and material form can be considered together
+• Brings production costs into the discussion of design, keeping both appeal and the threshold of purchase in view`,significance_en:`What I like is the way this book gives care a visible form. A dance, a line of red lettering and a delicate border try to put the reader at ease, ready to hear a story about change. Persuasion can begin with small decisions like these: offer a reason to come closer, then give the content time to work.
+
+Its refinement also prompts another question. More elaborate materials require us to consider price and the burden of production. A book, seasonal package or invitation designed today can still ask whether its intended kindness reaches the recipient, and how many people its cost leaves outside. Keeping both questions on the worktable makes the gift worth examining.`}];/**
  * @license lucide-react v0.563.0 - ISC
  *
  * This source code is licensed under the ISC license.
