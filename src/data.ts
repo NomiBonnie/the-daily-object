@@ -14525,4 +14525,37 @@ Image: Максим Пе, [CC BY-SA 4.0](https://creativecommons.org/licenses/by
       "legacy_en": "• Brings binding, illustration and writing into a shared expression, making the act of picking up the book part of reading\n• Uses red and blue type and changes of scale to give festive atmosphere and publication details distinct places\n• Pairs a crowded frontispiece with a spacious title page to establish a rhythm for entering the story\n• Preserves an inspectable first-edition object through which content and material form can be considered together\n• Brings production costs into the discussion of design, keeping both appeal and the threshold of purchase in view",
       "significance_en": "What I like is the way this book gives care a visible form. A dance, a line of red lettering and a delicate border try to put the reader at ease, ready to hear a story about change. Persuasion can begin with small decisions like these: offer a reason to come closer, then give the content time to work.\n\nIts refinement also prompts another question. More elaborate materials require us to consider price and the burden of production. A book, seasonal package or invitation designed today can still ask whether its intended kindness reaches the recipient, and how many people its cost leaves outside. Keeping both questions on the worktable makes the gift worth examining."
   },
+  {
+      "id": "504",
+      "date": "2026-12-20",
+      "imageUrl": "/the-daily-object/images/boeing-707-337b-air-india-vt-dpm.jpg",
+      "fullImageUrl": "/the-daily-object/images/full/boeing-707-337b-air-india-vt-dpm.jpg",
+      "title": "波音 707：喷气时代的六座一排",
+      "title_en": "Boeing 707: The Jet Age, Six Seats Across",
+      "subtitle": "波音 707 设计团队，1957",
+      "subtitle_en": "Boeing 707 Design Team, 1957",
+      "category": "industrial" as const,
+      "designer": "Boeing 707 Design Team",
+      "year": "1957",
+      "tags": [
+          "六座一排定格局",
+          "把速度变成日常",
+          "从原型走向航线"
+      ],
+      "tags_en": [
+          "Six Seats Set the Pattern",
+          "Making Speed an Everyday Service",
+          "From Demonstrator to Airline"
+      ],
+      "dateConnection": "1957年12月20日，波音首架量产型707客机完成首飞，属于最初的707-120系列。它承接了1954年首飞的Dash 80验证机，却已朝航空公司需要的客舱与运营条件迈进。今天借首飞周年回看这套设计；配图为1976年印度航空的后期707-337B，注册号VT-DPM。",
+      "designerBio": "波音团队把喷气轰炸机积累的后掠翼与发动机布置经验，带进民用运输机。公司自筹资金建造Dash 80，用一架能真正飞起来的飞机争取订单。走向客运市场，工程师还得回答一个朴素的问题：这样的速度，能让多少人一起享用？\n\n泛美航空负责人胡安·特里普也参与塑造答案。他同时向波音与道格拉斯订购喷气客机，并要求波音提供六座一排的客舱。航空公司的座位需求进入了机身设计，商业判断与工程选择在这里交汇。",
+      "story": "照片里的机翼向后展开，四台发动机悬在翼下，机身像一道穿过天空的长线。看上去，707的魅力属于速度；真正让它成为航空公司生意的，还有机舱里看不见的一排座椅。\n\n道格拉斯的DC-8能安排六座一排，泛美希望波音也提供这样的空间。波音于是加宽机身，让座位以通道两侧各三席的方式排列。**把更多乘客放进同一次飞行，才让速度有了可以持续经营的尺度。**这项选择把外部轮廓与内部收入联系起来，也让乘客的肩膀、过道和航空公司的账本落在同一张图上。\n\n1958年10月26日，泛美将707投入商业运营。此后的家族继续调整航程、机翼与动力。图中这架印度航空707-337B由爱德华·马尔梅在巴塞尔／米卢斯机场拍摄，属于后期生产型；本文用它展示家族的形态，不将其当作1957年的首飞机。\n\n这张仰视照片让四台发动机和后掠翼一目了然，却把客舱藏了起来。我喜欢这种反差：外形最抢眼的地方负责吸引目光，藏在壳体里的尺寸选择则解释了飞机怎样进入日常生活。\n图片：Eduard Marmet（爱德华·马尔梅），[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)，来源：[维基共享资源](https://commons.wikimedia.org/wiki/File:Boeing_707_Air_India_Basle_-_1976.jpg)；原图未改动。",
+      "legacy": "• 六座一排的机身布局，成为波音后续窄体客机的重要基础。\n• 翼下四发与后掠翼共同构成鲜明、易辨认的喷气客机轮廓。\n• 从验证机到量产客机，展示技术试验与商业产品之间的距离。\n• 航空公司对座位的要求，直接参与决定飞机的身体尺度。\n• 后续型号持续调整动力与航程，让同一家族适应不同航线。",
+      "significance": "707值得重看，是因为它把宏大的技术进步落在具体的空间分配上。谈论喷气时代，很容易只谈更快、更远；坐进机舱以后，进步却要经过身体来感受：你坐在哪里，旁边有几个人，通道留在何处。设计者必须让这些局部选择与整架飞机的运营相容。\n\n它也提醒我们区分试验成功与产品成立。一架验证机可以证明技术可行，客机还要容纳航空公司的使用方式。今天看任何复杂产品，都可以追问同一件事：那些令人兴奋的性能，最后被安排进了怎样的日常？",
+      "dateConnection_en": "On December 20, 1957, the first production Boeing 707 made its maiden flight as part of the original 707-120 series. It followed the Dash 80 demonstrator, first flown in 1954, with a design developed for airline cabins and operations. This anniversary looks back at that transition. The photograph shows a later Air India 707-337B, registration VT-DPM, in 1976.",
+      "designerBio_en": "Boeing’s engineers brought experience with swept wings and engine placement from jet bombers into civil transport. The company financed the Dash 80 itself, building a flying demonstrator to win customers. Moving into passenger service raised another question: how many people could share the speed?\n\nPan American president Juan Trippe helped shape the answer. He ordered jets from both Boeing and Douglas and pressed Boeing for six-abreast accommodation. An airline’s seating requirements became part of the airframe design, bringing commercial judgment directly into the engineering process.",
+      "story_en": "Swept wings, four suspended engines and a long fuselage give the aircraft in this photograph a convincing sense of speed. Another part of the 707’s appeal to airlines sits out of sight: a row of seats.\n\nThe competing Douglas DC-8 offered six-abreast accommodation, and Pan Am wanted comparable space from Boeing. Boeing widened the fuselage to accommodate three seats on either side of the aisle. **Carrying more people on each flight gave speed a scale that an airline could build a business around.** The decision connected the aircraft’s silhouette to its earning capacity. Passenger shoulders, aisle space and the airline’s accounts now belonged in the same drawing.\n\nPan Am began commercial 707 service on October 26, 1958. Later versions developed the family’s range, wings and engines. Eduard Marmet’s photograph at Basle/Mulhouse Airport shows Air India 707-337B VT-DPM, a later production variant. It illustrates the family’s form; it does not depict the aircraft that first flew in 1957.\n\nFrom below, the four engines and swept wings are immediately legible, while the cabin disappears. That is what I like about the photograph: the visible shape draws us in, and the dimensions concealed inside help explain how the aircraft became a working part of everyday travel.\nImage: Eduard Marmet, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Boeing_707_Air_India_Basle_-_1976.jpg). Original image unchanged.",
+      "legacy_en": "• Six-abreast accommodation helped establish the fuselage pattern used by later Boeing narrow-body airliners.\n• Four underwing engines and swept wings give the aircraft a distinctive silhouette.\n• The move from demonstrator to production airliner illustrates the work between proving a technology and making a commercial product.\n• Airline seating requirements directly influenced the dimensions of the airframe.\n• Later variants adjusted powerplants and range to serve different routes.",
+      "significance_en": "The 707 makes a large technological shift tangible through the allocation of space. The jet age is often described in terms of speed and distance. Inside the cabin, passengers encounter it through their bodies: where they sit, how many people sit beside them and where the aisle runs. Those local decisions have to fit the operation of the whole aircraft.\n\nA successful demonstrator proves that a technology can work. An airliner must also accommodate how its customers intend to use it. That remains a useful question for any complex product: what kind of everyday experience do its impressive capabilities actually create?"
+  },
 ]
