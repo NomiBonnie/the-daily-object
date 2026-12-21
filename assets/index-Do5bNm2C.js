@@ -10746,7 +10746,37 @@ Image: Eduard Marmet, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/
 • Airline seating requirements directly influenced the dimensions of the airframe.
 • Later variants adjusted powerplants and range to serve different routes.`,significance_en:`The 707 makes a large technological shift tangible through the allocation of space. The jet age is often described in terms of speed and distance. Inside the cabin, passengers encounter it through their bodies: where they sit, how many people sit beside them and where the aisle runs. Those local decisions have to fit the operation of the whole aircraft.
 
-A successful demonstrator proves that a technology can work. An airliner must also accommodate how its customers intend to use it. That remains a useful question for any complex product: what kind of everyday experience do its impressive capabilities actually create?`}];/**
+A successful demonstrator proves that a technology can work. An airliner must also accommodate how its customers intend to use it. That remains a useful question for any complex product: what kind of everyday experience do its impressive capabilities actually create?`},{id:"505",date:"2026-12-21",imageUrl:"/the-daily-object/images/manned-maneuvering-unit-1984.jpg",fullImageUrl:"/the-daily-object/images/full/manned-maneuvering-unit-1984.jpg",title:"载人机动装置 MMU",title_en:"Manned Maneuvering Unit",subtitle:"NASA / 马丁·玛丽埃塔，1984",subtitle_en:"NASA / Martin Marietta, 1984",category:"industrial",designer:"NASA / Martin Marietta Aerospace",year:"1984",tags:["实现无绳太空行走","把飞行控制穿在身上","让冗余支撑自由"],tags_en:["Enabled Untethered Spacewalks","Made Flight Control Wearable","Built Freedom on Redundancy"],dateConnection:"2017年12月21日，布鲁斯·麦坎德利斯二世逝世。他参与研制载人机动装置，并在1984年成为首位不系安全绳、离开航天器自由进行太空行走的人。今天借他的忌日，看看这副把人体变成独立飞行者的背包，也看看那张孤身悬在地球上方的照片背后，设计如何让人敢于松手。",designerBio:`这件装置出自美国国家航空航天局与马丁·玛丽埃塔公司的协作。查尔斯·惠特塞特带来舱外活动系统的研发经验，沃尔特·博伦东克负责承包商的项目，麦坎德利斯则把使用者的经验带进设计与测试。把署名留给团队，才看得见这件作品的真实尺度。
+
+麦坎德利斯于1966年入选宇航员队伍，参与过天空实验室机动装置实验，直到1984年才首次进入太空。他对自由飞行的理解，经过了漫长的地面工作。这种设计关系很动人：将来要把身体交给机器的人，也参与决定机器怎样回应身体。`,story:`照片里，白色宇航服悬在黑色太空与蓝色地球之间，背包两侧伸出扶手，看起来几乎像一把没有座面的椅子。这是挑战者号 STS-41B 任务中麦坎德利斯实际使用的飞行装置。1984年2月7日，他首次无绳试飞，先离开航天飞机约四十六米再返回，随后把距离扩大到约九十八米。
+
+真正值得看的是双手。左手控制前后、左右、上下的平移，右手控制旋转，二十四个氮气喷口把微小指令变成动作。自动姿态保持功能又能接手稳定身体的工作，让双手腾出来。控制靠指尖的轻推完成，不必长时间用力握持，宇航员在厚重的手套里也能持续操作。复杂的空间运动，被整理成了身体可以逐步学习、双手可以分工承担的操作。
+
+**自由飞行的底气，藏在每一次失灵之后仍然可用的设计里。** 推进系统分成两套，每套十二个喷口，单独一套也能完成操纵；航天飞机通常携带第二副装置，还能机动接近以实施救援。这张照片最漂亮的地方，是画面外那些认真准备过的退路，让画面里的人有了行动的余地。
+
+影像作者：NASA；美国政府作品，公有领域；来源：https://images.nasa.gov/details/s84-27017`,legacy:`• 1984年2月7日完成首次无安全绳连接航天器的太空行走，最远离开航天飞机约九十八米。
+• 将平移、旋转与自动姿态保持整合进可穿戴的操作界面，左右手分工明确。
+• 两套独立的氮气推进系统互为备份，任何一套都能单独完成全部操纵。
+• 1984年11月参与回收滞留在轨道上的帕拉帕与西联两颗通信卫星。
+• 只在三次航天飞机任务中服役，留下鲜明而短暂的记录，此后不再使用。
+• 首次试飞使用的三号装置于2001年移交美国国家航空航天博物馆收藏。`,significance:`我喜欢这件背包，因为它把一个很大的愿望拆成了许多很小的动作。扶手放在哪里，两只手如何分工，一套系统故障后还能做什么，都比自由飞行的口号更有说服力。我们在照片里看到孤独的勇气，在装置里读到的却是团队对身体的照顾。
+
+它短暂的服役经历也值得记住。设计的分量可以来自一次清楚的证明：人能在新的环境里获得多少自主，又需要怎样的支持。对于今天任何把复杂能力交给普通操作的产品，这副背包都提供了一个严格的提问：当使用者迈出去时，你替他准备好了哪些返回的办法？`,dateConnection_en:"Bruce McCandless II died on December 21, 2017. He helped develop the Manned Maneuvering Unit and, in 1984, became the first person to make a spacewalk without a safety tether to a spacecraft. His anniversary brings us back to the backpack that let a person fly independently, and to the design work behind that solitary figure suspended above Earth.",designerBio_en:`The MMU was a collaboration between NASA and Martin Marietta. Charles E. Whitsett brought experience in extravehicular systems, Walter W. Bollendonk managed the contractor's program, and McCandless brought the user's perspective into development and testing. Crediting the team gives a truer sense of the work involved.
+
+Selected as an astronaut in 1966, McCandless worked on the Skylab maneuvering-unit experiment before finally reaching space in 1984. His understanding of free flight grew through years of work on the ground. There is something compelling about that relationship: the person who would entrust his body to the machine helped decide how it should respond to him.`,story_en:`A white spacesuit hangs between black space and blue Earth. The backpack's extended control arms make it look almost like a chair without a seat. This is a flight photograph of McCandless using the MMU during Challenger's STS-41B mission. On his first untethered test on February 7, 1984, he ventured about 46 metres from the shuttle and returned, then extended the distance to roughly 98 metres.
+
+Look closely at the hands. The left controlled translation forward and back, sideways, and up and down; the right controlled rotation. Twenty-four nitrogen thrusters turned small commands into movement. Automatic attitude hold could then keep his orientation steady, freeing both hands for work. The controls answered fingertip pressure rather than a tiring grip, so they remained usable inside bulky gloves. Complex movement through space had been arranged into operations a body could learn and two hands could share.
+
+**The confidence to fly freely was built into what would still work after something failed.** Propulsion was divided into two sets of twelve thrusters, either of which could provide full control. The shuttle normally carried a second MMU and could maneuver to recover an astronaut. The beauty of the photograph lies partly outside its frame: carefully prepared ways back made that freedom of movement possible.
+
+Image by NASA; U.S. government work, public domain. Source: https://images.nasa.gov/details/s84-27017`,legacy_en:`• Completed the first spacewalk without a safety tether to a spacecraft on February 7, 1984, reaching about 98 metres from the shuttle.
+• Integrated translation, rotation, and automatic attitude hold into a wearable interface with a clear division of labour between the hands.
+• Carried two independent nitrogen propulsion sets, either of which could provide full control on its own.
+• Helped retrieve the stranded Palapa and Westar communications satellites in November 1984.
+• Served on just three shuttle missions, a brief and distinctive operational career, and was not used again.
+• Unit 3, used for the first free-flight test, entered the National Air and Space Museum's collection in 2001.`,significance_en:`I like this backpack because it breaks an enormous ambition into small, concrete actions. Where the arms sit, how the hands divide the work, and what remains possible after a system failure make a stronger case for freedom than a slogan can. The photograph shows solitary courage; the device reveals a team's care for a human body.
+
+Its short service life matters, too. A design can earn its place through a clear demonstration of how much independence people can gain in an unfamiliar environment, and what support that independence requires. Any product that puts complex capabilities behind simple controls can learn from the MMU's demanding question: when your user ventures out, what ways back have you prepared?`}];/**
  * @license lucide-react v0.563.0 - ISC
  *
  * This source code is licensed under the ISC license.
