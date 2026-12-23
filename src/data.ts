@@ -14624,4 +14624,37 @@ Image: Максим Пе, [CC BY-SA 4.0](https://creativecommons.org/licenses/by
       "legacy_en": "• Uses columns, beams and passages to establish a legible spatial rhythm, making classical order something experienced through movement and sight\n• Provides a concrete place through which to understand urban division: the same gate, inaccessible and then reopened, records a change in the conditions of use\n• Became a public symbol of German unity, showing how shared experience can extend a building’s meaning beyond its original commission\n• Holds memory through restored architecture and a replacement sculpture, inviting viewers to distinguish the date of a design from the fabric in front of them\n• Offers a practical measure for public space: alongside a recognisable outline, consider whether people can approach, pause and pass through",
       "significance_en": "I like this gate because it brings a large question down to our feet: who is allowed to walk through the space ahead? The proportions, stone and roofline reward attention, but a gateway’s value also emerges in the few steps of a person’s encounter with it. Reopening did not give the building a new shape; it changed how people could use it. That offers a concrete lesson for anyone designing a square, a campus or a public entrance today. Give the routes of arrival as much care as the face of the building. The small figures in this photograph make its grandeur approachable."
   },
+  {
+      "id": "507",
+      "date": "2026-12-23",
+      "imageUrl": "/the-daily-object/images/bentley-snow-crystals-plate-xix-1902.jpg",
+      "fullImageUrl": "/the-daily-object/images/full/bentley-snow-crystals-plate-xix-1902.jpg",
+      "title": "本特利雪晶图版：把消融之前留下来",
+      "title_en": "Bentley’s Snow Crystals: Before They Disappear",
+      "subtitle": "威尔逊·本特利，1902",
+      "subtitle_en": "Wilson Alwyn Bentley, 1902",
+      "category": "art" as const,
+      "designer": "Wilson Alwyn Bentley",
+      "year": "1902",
+      "tags": [
+          "让微小结构可见",
+          "用并置读懂差异",
+          "把短暂留给观看"
+      ],
+      "tags_en": [
+          "Making Tiny Structures Visible",
+          "Learning Through Comparison",
+          "Giving the Fleeting Time"
+      ],
+      "dateConnection": "1931年12月23日，摄影者威尔逊·本特利在美国佛蒙特州杰里科去世。今天借他的忌日，重看1902年度《每月天气评论》中的第十九号雪晶图版。十二幅显微照片把转瞬消融的形态排在一起，让我们有时间端详那些平时落在衣袖上、很快便消失的细节。",
+      "designerBio": "本特利生于1865年，是佛蒙特州的一名农民。少年时，他用母亲的显微镜观察雪晶，试着画下眼前的结构，却总觉得手绘追不上所见。后来，他把皮腔相机与显微镜结合，经过反复试验，于1885年1月15日成功拍下雪晶。\n\n他的工作同时朝向观察与分享：记录天气，比较晶体，也把照片和文章交给读者。1931年，他与美国气象局的威廉·汉弗莱斯合作出版《雪晶》。这份长期积累，让家中工作台上的观察进入了可以反复翻看的书页。",
+      "story": "先看最上排：左边与中间的晶体伸出宽阔的瓣，右边更像一枚六角徽章。往下看，枝条变细，分叉增多，轮廓又松散开来。三列四行的黑色画框把它们放在相近的观看位置，白色间隔让眼睛有地方停一下，再移向下一幅。\n\n拍摄时，本特利必须赶在晶体改变形状之前完成操作。他让光穿过晶体，用相机连接显微镜记录细节。留住轮廓需要速度；读懂轮廓却需要时间。这页图版把两种节奏接了起来，读者可以来回比较，不必和融化的速度赛跑。\n\n**并排摆放，让一片雪的漂亮变成了十二次认真比较的机会。** 小小的编号给每幅照片一个位置，黑底托出透明的细部。我们先认出相似的六向结构，再发现枝端、中心与边缘各自的差别；这种观看顺序，也是图版吸引人的地方。\n\n图示采用1902年图版的数字复制，具体为维基共享资源在2010年由用户Kleinstein95修整的版本。它保留了照片的边框、编号和排列。这里展示的是历史图版的传播形态，修整记录也属于我们应当知道的图像来历。\n图片：摄影威尔逊·本特利，数字修整Kleinstein95；公有领域；来源：https://commons.wikimedia.org/wiki/File:SnowflakesWilsonBentley.jpg",
+      "legacy": "• 将显微观察转成可保存、可传播的摄影图像，让细小结构获得观看的时间。\n• 用并置与编号组织阅读，让共同形态和个别差异同时显现。\n• 把天气记录与晶体观察联系起来，留下持续研究的材料。\n• 经由文章、照片与书籍，把个人观察带给更广的读者。\n• 让科学图版成为审美对象，提醒我们留意排列、间距与背景的作用。",
+      "significance": "我喜欢这页图版，因为它把注意力分配得很慷慨。十二个小格都值得停留，眼睛可以选一幅开始，也可以沿着相似的枝端跨格寻找。熟悉的雪花轮廓，于是重新变得具体：有的宽厚，有的纤细，有的边缘并不整齐。\n\n今天做一页图录、一组产品照片或一张标本表，仍能从中借到朴素的方法。让对象清楚出现，给它们稳定的位置，再留出比较的空隙。图像的力量有时来自我们愿意把多少时间交还给观看者，让他亲自发现，而不急着替他宣布答案。",
+      "dateConnection_en": "Wilson Alwyn Bentley died in Jericho, Vermont, on December 23, 1931. His anniversary brings us to Plate XIX in the annual summary of Monthly Weather Review for 1902. Twelve photomicrographs place fleeting ice forms side by side, giving us time to examine details that usually disappear almost as soon as they land on a sleeve.",
+      "designerBio_en": "Born in 1865, Bentley was a Vermont farmer. As a teenager, he studied snow crystals through his mother’s microscope and tried to draw their intricate structures, finding his sketches inadequate to what he could see. He eventually joined a bellows camera to a microscope and, after repeated experiments, successfully photographed a snow crystal on January 15, 1885.\n\nObservation and sharing ran together in his work. He kept weather records, compared crystals, and brought his photographs and writing to readers. In 1931 he collaborated with William J. Humphreys of the U.S. Weather Bureau on Snow Crystals. Years of work at home became pages that others could return to at their own pace.",
+      "story_en": "Start with the top row. The crystals on the left and in the middle extend broad lobes; the one on the right resembles a six-sided badge. Further down, branches become finer, forks multiply and outlines open out. Three columns and four rows of black frames give the specimens comparable positions, while white intervals let the eye pause before moving on.\n\nBentley had to work before a crystal changed shape. He used transmitted light and a camera connected to a microscope to record its detail. Preserving an outline required speed; studying it required time. This plate joins those two rhythms, allowing readers to look back and forth without racing the melting ice.\n\n**Placing the photographs side by side turns one beautiful snow crystal into twelve opportunities to look carefully.** Small numbers locate each image, and dark backgrounds reveal translucent details. We recognize a shared sixfold structure, then notice differences in tips, centres and edges. That sequence of discovery is part of the plate’s appeal.\n\nThe image is a digital reproduction of the 1902 plate, specifically the version retouched by Wikimedia Commons user Kleinstein95 in 2010. It retains the photographs’ frames, numbers and arrangement. We are looking at a circulated reproduction of a historical plate; its retouching history is part of the provenance too.\nImage: photographs by Wilson Alwyn Bentley; digital retouching by Kleinstein95. Public domain. Source: https://commons.wikimedia.org/wiki/File:SnowflakesWilsonBentley.jpg",
+      "legacy_en": "• Turns microscopic observation into photographs that can be kept and shared, giving tiny structures time to be seen.\n• Uses juxtaposition and numbering to make shared forms and individual differences visible together.\n• Connects weather records with observations of crystals, leaving material for continued study.\n• Brings an individual’s observations to wider audiences through articles, photographs and books.\n• Makes a scientific plate an object of aesthetic attention, drawing us to arrangement, spacing and background.",
+      "significance_en": "I like the generosity with which this plate distributes attention. Each of its twelve frames deserves a pause. We can begin anywhere or follow similar branch tips across the page. A familiar snowflake outline becomes particular again: broad or delicate, with edges that are sometimes uneven.\n\nA catalogue spread, a set of product photographs or a specimen chart can still borrow this modest approach. Show each object clearly, give it a stable position, and leave room for comparison. Sometimes an image gains its force from the time it returns to its viewer, allowing discovery without rushing to announce the answer."
+  },
 ]
