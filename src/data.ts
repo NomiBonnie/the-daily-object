@@ -14657,4 +14657,37 @@ Image: Максим Пе, [CC BY-SA 4.0](https://creativecommons.org/licenses/by
       "legacy_en": "• Turns microscopic observation into photographs that can be kept and shared, giving tiny structures time to be seen.\n• Uses juxtaposition and numbering to make shared forms and individual differences visible together.\n• Connects weather records with observations of crystals, leaving material for continued study.\n• Brings an individual’s observations to wider audiences through articles, photographs and books.\n• Makes a scientific plate an object of aesthetic attention, drawing us to arrangement, spacing and background.",
       "significance_en": "I like the generosity with which this plate distributes attention. Each of its twelve frames deserves a pause. We can begin anywhere or follow similar branch tips across the page. A familiar snowflake outline becomes particular again: broad or delicate, with edges that are sometimes uneven.\n\nA catalogue spread, a set of product photographs or a specimen chart can still borrow this modest approach. Show each object clearly, give it a stable position, and leave room for comparison. Sometimes an image gains its force from the time it returns to its viewer, allowing discovery without rushing to announce the answer."
   },
+  {
+      "id": "508",
+      "date": "2026-12-24",
+      "imageUrl": "/the-daily-object/images/earthrise-as08-14-2383.jpg",
+      "fullImageUrl": "/the-daily-object/images/full/earthrise-as08-14-2383.jpg",
+      "title": "地出",
+      "title_en": "Earthrise",
+      "subtitle": "William Anders / NASA, 1968",
+      "subtitle_en": "William Anders / NASA, 1968",
+      "category": "graphic" as const,
+      "designer": "William Anders / NASA",
+      "year": "1968",
+      "tags": [
+          "让地球成为共同的家",
+          "以留白重写观看尺度",
+          "为环保提供视觉象征"
+      ],
+      "tags_en": [
+          "Earth as a shared home",
+          "Negative space changes our scale",
+          "An image for environmental awareness"
+      ],
+      "dateConnection": "1968年12月24日，阿波罗八号绕月飞行时，威廉·安德斯拍下彩色照片《地出》。当飞船转动，蓝白色的地球出现在灰色月面之外，原本朝向月球的任务突然多了一个回望故乡的视角。今天选的是那次拍摄中的经典画格，档案编号为AS08-14-2383，日期直接对应照片诞生的当天。",
+      "designerBio": "威廉·安德斯是美国空军飞行员、工程师，也是阿波罗八号的宇航员。他与弗兰克·博尔曼、吉姆·洛弗尔一起，成为最早绕月飞行的三个人。为照片署名时，安德斯是摄影者，NASA是任务机构与影像来源；这里的作者栏记录这层关系。\n\n这张照片也留下了同伴协作的痕迹。安德斯发现地球后急着寻找彩色胶卷，洛弗尔帮忙寻找能继续拍摄的窗口。我们熟悉的安静画面，来自舱内一阵忙乱。这种反差很动人：一张构图有力的照片，也可以在来不及从容安排时诞生。",
+      "story": "安德斯先拍下一张黑白照片，随后换上彩色胶卷。飞船正在转动，地球短暂离开他的视线；洛弗尔从另一个窗口重新找到它，安德斯随即继续拍摄。彩色画格把灰白月面与蓝色地球放在一起，让那颗小小的星球立刻成为视觉中心。\n\n**整张照片最有力量的地方，是让我们的全部生活缩成黑暗里的一小块颜色。** 月面占住下方，大片黑色留白拉开距离，地球没有填满画幅，却抓住了目光。它给人的亲近感与遥远感同时发生，连熟悉的故乡也显得需要被小心对待。\n\n这里展示的是NASA档案提供的彩色画格，保留源文件月面在下、地球在上的方向，未再旋转或裁切。把它放入平面视觉这一类，是看重它作为传播图像的能力：照片后来成为环保运动的象征，进入《时代》与《生活》的摄影选集封面。读者无须理解航天技术，也能读懂这个有限而孤独的家。\n\n图片：William Anders / NASA；公共领域（美国）；来源：https://images.nasa.gov/details/as08-14-2383",
+      "legacy": "• 为环保运动提供一幅直观的共同家园图像，让遥远的地球变得与每个人有关。\n• 被《时代》与《生活》的摄影选集用于封面，显示它超出任务记录的传播生命。\n• 用极少的颜色和大面积留白集中视线，今天仍值得作为视觉层级的范例细看。\n• 把月面放在前景，让观看者暂时站到熟悉世界之外，重新衡量自身的位置。\n• NASA利用月球勘测轨道飞行器的数据重建拍摄经过，让经典画面也能接受证据检验。\n• 在署名与使用规范下开放传播，使这张任务照片可以继续出现在教育与公共讨论中。",
+      "significance": "我喜欢《地出》保留的那份分寸。地球只占画面很小一部分，情感却几乎全落在那里。对于做视觉的人，这是一堂关于尺度与注意力的课：主体的面积与它的重要性可以相差很远，周围的空白也参与表达。\n\n它还提醒我们，影像可以先改变观看的位置，再改变问题的大小。从这个距离看，日常争执仍然真实，却被放进一个更大的共同处境。把这张照片留在今天，是想给目光一次后退的机会：当我们忙着设计越来越多的东西，也该重新看看，所有东西最终要安放在哪一个家里。",
+      "dateConnection_en": "On December 24, 1968, William Anders photographed Earthrise in colour during Apollo 8's lunar orbit. As the spacecraft turned, the blue-and-white Earth appeared beyond the grey lunar surface, giving a mission directed at the Moon an unexpected view of home. This entry features the celebrated frame AS08-14-2383, so its calendar connection is the day the photograph was taken.",
+      "designerBio_en": "William Anders was a US Air Force pilot, engineer and Apollo 8 astronaut. With Frank Borman and Jim Lovell, he became one of the first three people to orbit the Moon. Anders is credited here as the photographer; NASA identifies the mission institution and image source. The author field preserves that distinction.\n\nThe photograph also records a collaboration. After spotting Earth, Anders urgently asked for colour film, while Lovell helped find a window from which they could keep shooting. The serene image we know emerged from a hurried exchange inside the cabin. There is something moving about that contrast: a powerful composition can arrive before anyone has time to arrange it calmly.",
+      "story_en": "Anders first took a black-and-white photograph, then loaded colour film. The spacecraft was turning, and Earth briefly slipped out of his view. Lovell found it again through another window, allowing Anders to continue photographing. In colour, the grey lunar surface and blue Earth make the small planet the immediate centre of attention.\n\n**The photograph's power lies in compressing all our lives into a small patch of colour in the dark.** The Moon anchors the lower edge; a great expanse of black opens up the distance. Earth occupies little of the frame but holds our gaze. Intimacy and remoteness arrive together, making even our familiar home seem like something to handle with care.\n\nThis is NASA's archived colour frame, retaining the source file's orientation with the lunar surface below and Earth above. It has not been rotated or cropped for this entry. Its place in the graphic category reflects its work as a public image: it became an environmental icon and appeared on the covers of photography anthologies from TIME and LIFE. We need no technical knowledge of spaceflight to recognise this finite, solitary home.\n\nImage: William Anders / NASA; public domain in the United States; source: https://images.nasa.gov/details/as08-14-2383",
+      "legacy_en": "• Gave the environmental movement an immediately legible image of a shared home, making the distant Earth feel personal.\n• Appeared on photography anthology covers from TIME and LIFE, demonstrating a public life beyond the mission record.\n• Concentrates attention through a restrained palette and extensive negative space, remaining a useful example of visual hierarchy.\n• Places the Moon in the foreground, inviting viewers to step outside their familiar world and reconsider their position.\n• NASA used Lunar Reconnaissance Orbiter data to reconstruct the photographic sequence, making an iconic image open to evidence-based scrutiny.\n• NASA's attribution and usage framework allows the mission photograph to keep circulating in education and public discussion.",
+      "significance_en": "What I like about Earthrise is its restraint. Earth takes up very little space, yet carries almost all the emotion. For anyone working with images, it is a lesson in scale and attention: a subject's size need not match its importance, and the space around it contributes to the meaning.\n\nThe photograph also suggests that changing where we look from can change the scale of our questions. Everyday disputes remain real, but fit within a larger shared condition. Keeping this image close today offers our eyes a chance to step back. As we design more and more things, we might look again at the home that must eventually hold them all."
+  },
 ]
