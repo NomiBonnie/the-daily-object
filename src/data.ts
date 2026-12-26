@@ -14723,4 +14723,37 @@ Image: Максим Пе, [CC BY-SA 4.0](https://creativecommons.org/licenses/by
       "legacy_en": "• Combines a segmented mirror with folding structures to fit a large aperture inside a rocket.\n• Lets beryllium and a thin gold coating give material performance a visible form.\n• Uses precise adjustment to make separate mirror segments focus together.\n• Makes the gaps between five sunshield layers part of the thermal design.\n• Turns institutional collaboration into coordination between optics, instruments and launch requirements.",
       "significance_en": "I like Webb because its shape keeps the design process visible. Hexagonal seams, moving mirror wings and separated membranes remind us that an object passes through a sequence of actions before it can work. Its most photogenic, fully deployed moment is only one stage. Stowing, travelling, opening and aligning belong in the same design drawing. Everyday objects invite a similar question: how much space does something occupy on the way, and how does it regain its capabilities at the destination? Webb takes that familiar problem a very long way from home, while drawing attention back to the hinges, gaps and connections we often overlook."
   },
+  {
+      "id": "510",
+      "date": "2026-12-26",
+      "imageUrl": "/the-daily-object/images/norma-scandella-1974.jpg",
+      "fullImageUrl": "/the-daily-object/images/full/norma-scandella-1974.jpg",
+      "title": "诺尔玛",
+      "title_en": "Norma",
+      "subtitle": "文琴佐·贝里尼 / 费利切·罗马尼，1831",
+      "subtitle_en": "Vincenzo Bellini / Felice Romani, 1831",
+      "category": "music" as const,
+      "designer": "Vincenzo Bellini / Felice Romani",
+      "year": "1831",
+      "tags": [
+          "让旋律承载内心冲突",
+          "把公共仪式写进戏剧",
+          "为舞台重释留下空间"
+      ],
+      "tags_en": [
+          "Gives Inner Conflict a Melody",
+          "Makes Public Ritual Dramatic",
+          "Invites New Stage Interpretations"
+      ],
+      "dateConnection": "1831年12月26日，贝里尼与剧作家罗马尼合作的歌剧《诺尔玛》在米兰斯卡拉歌剧院首次上演，由朱迪塔·帕斯塔饰演主角。今天对应的是作品首演日。配图则来自都灵皇家歌剧院的1974年制作，记录了这部歌剧在另一时代获得的舞台面貌。",
+      "designerBio": "文琴佐·贝里尼出生于西西里的卡塔尼亚，后来在那不勒斯学习音乐。他善于用延展的旋律塑造人物，让一句话的情绪在歌声中慢慢展开。《诺尔玛》的难度也在这里：歌者既要维持声音的连贯，又要让听众听见人物不断变化的处境。\n\n费利切·罗马尼是这部两幕歌剧的剧本作者，故事改编自法国作家苏梅的戏剧。他把女祭司的公共身份与秘密家庭放在同一个冲突里。作曲与写作由此紧紧咬合，人物说什么、在谁面前说，以及迟迟无法说出口的内容，都成为音乐可以展开的空间。",
+      "story": "先看这张舞台设计：巨大的树干从左侧伸出，枝条几乎横贯整个画面，后方的块面与前景台阶把森林变成一处带有压迫感的空间。这是米沙·斯坎代拉为都灵皇家歌剧院1974年《诺尔玛》制作绘制的布景草图之黑白照片，由拉夫·瓦洛内执导；图像记录的是设计稿。\n\n歌剧发生在罗马统治下的高卢。身为德鲁伊女祭司，诺尔玛面对族人的战争诉求，却与罗马军官波利奥内育有两个孩子。她的和平主张因此同时承载着公共责任与私人愿望。同一个人站在众人面前，心里还有一个不能公开的世界。\n\n《圣洁的女神》中，她向月亮祈求和平。歌词把平息怒火写成共同的愿望，舒展的旋律让这个请求有了等待的时间。**旋律越能维持平静，我们越能感到人物维持平静的代价。** 回头看伸展的树枝，舞台的包围感也为这种听觉经验提供了一个可见的入口。\n\n到结尾，诺尔玛在众人面前承认自己的违誓，并请求父亲保护孩子。从主持仪式到公开自身处境，作品让同一把声音改变了与群体的关系。我喜欢这个设计：最重要的转折发生在人如何开口之中，布景则给那一刻留下足够沉重的空间。\n\n图片：米沙·斯坎代拉；摄影与馆藏：Teatro Regio Torino；[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)；[来源](https://commons.wikimedia.org/wiki/File:Mischa_Scandella_-_bozzetto_per_Norma_di_Vincenzo_Bellini_(1974)_-_Archivio_Storico_Teatro_Regio_Torino_WIKITRT0144.jpg)。展示版仅缩放与压缩，沿用同一许可。",
+      "legacy": "• 以《圣洁的女神》把祈祷、旋律与人物的内心处境连接起来。\n• 为女高音留下兼具声乐与戏剧要求的主角。\n• 通过诺尔玛与阿达尔吉萨的关系，让女性之间的支持进入悲剧。\n• 从卡拉斯的演绎到新的制作，持续接受不同表演者的理解。\n• 留下可由档案追溯的舞台版本，使音乐与空间的关系能够被重新阅读。",
+      "significance": "《诺尔玛》值得设计爱好者留意，因为它把时间安排得很有分量。一句祈祷可以被拉长，一个秘密可以推迟揭晓，观众便有机会感受人物在语言之外承受的压力。看这张后来制作的草图，也能体会空间怎样参与其中：树枝限制视线，台阶组织层次，空出的场地等待身体进入。对我来说，好的舞台设计会给声音留出位置，也会让人的犹豫有形可见。音乐、文字与布景各自保留表达能力，在同一个时刻汇合。这种合作关系，比照搬某一种古典装饰更值得今天的创作者学习。",
+      "dateConnection_en": "On December 26, 1831, Vincenzo Bellini and librettist Felice Romani’s Norma received its first performance at La Scala in Milan, with Giuditta Pasta in the title role. Today marks the opera’s premiere. The image belongs to Teatro Regio Torino’s 1974 production and shows how a later generation imagined its stage world.",
+      "designerBio_en": "Vincenzo Bellini was born in Catania, Sicily, and studied music in Naples. His extended melodic lines let a character’s feelings unfold within a phrase. Norma asks a singer to sustain that continuity while making the character’s changing circumstances audible.\n\nFelice Romani wrote the libretto for this two-act opera, adapting a play by Alexandre Soumet. He brought a priestess’s public role into conflict with her secret family. Words and music become closely interdependent: what she says, who hears her, and what she cannot yet disclose all create room for musical expression.",
+      "story_en": "Look first at the stage design. A huge trunk rises on the left, its branches reaching almost across the picture. Block-like forms behind it and steps in the foreground turn the forest into an oppressive enclosure. This is an archival black-and-white photograph of Mischa Scandella’s scenic sketch for Teatro Regio Torino’s 1974 Norma, directed by Raf Vallone. It records a design on paper.\n\nThe opera is set in Roman-occupied Gaul. Norma, a Druid priestess, faces her people’s calls for war while secretly raising two children fathered by the Roman officer Pollione. Her advocacy of peace holds both public responsibility and private desire. The figure addressing the crowd has an entire life she cannot reveal.\n\nIn “Casta diva,” she asks the moon goddess for peace. The words make the calming of anger a shared aspiration; the expansive melody gives that appeal time to settle. **The more steadily the melody holds its calm, the more we can sense what that composure costs her.** Returning to the spreading branches, the stage’s enclosing shapes offer a visual way into that experience.\n\nAt the end, Norma publicly acknowledges her broken vows and asks her father to protect her children. The voice that once led the ritual now reveals its own predicament, changing its relationship to the crowd. I love how the decisive transformation happens through the act of speaking, while the scenery gives that moment a space with weight.\n\nImage: Mischa Scandella; photograph and collection: Teatro Regio Torino; [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); [source](https://commons.wikimedia.org/wiki/File:Mischa_Scandella_-_bozzetto_per_Norma_di_Vincenzo_Bellini_(1974)_-_Archivio_Storico_Teatro_Regio_Torino_WIKITRT0144.jpg). Display version resized and JPEG-compressed only, under the same license.",
+      "legacy_en": "• Connects prayer, melody, and a character’s private circumstances in “Casta diva.”\n• Gives the soprano a role demanding both vocal control and dramatic presence.\n• Makes mutual support between women part of the tragedy through Norma and Adalgisa.\n• Continues to invite interpretation, from Maria Callas’s performances to new productions.\n• Leaves an archival record of stage designs through which music’s relationship with space can be reconsidered.",
+      "significance_en": "Norma rewards a designer’s attention because it gives duration such weight. A prayer can expand and a revelation can be delayed, allowing us to feel pressures beyond the words themselves. This later scenic sketch shows how space can contribute: branches constrain the view, steps establish levels, and an open playing area awaits a body. For me, good stage design makes room for a voice and gives hesitation a visible setting. Music, text, and scenery retain their own expressive powers while meeting in the same moment. That collaboration offers contemporary makers more to learn from than the imitation of a historical decorative style."
+  },
 ]
