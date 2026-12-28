@@ -14789,4 +14789,37 @@ Image: Максим Пе, [CC BY-SA 4.0](https://creativecommons.org/licenses/by
         "legacy_en": "• Makes foyers, stairs and lounges part of a complete theatre-going experience.\n• Coordinates murals, furniture, carpets and signage through a shared design approach.\n• Combines industrial materials and precious finishes in an Art Deco interior.\n• Supports spectators through column-free views, shallow mezzanines and adjustable lighting.\n• Received New York City interior-landmark designation in 1978, protecting an ensemble of interior design.",
         "significance_en": "I like this empty photograph because it still lets me imagine walking into the room. The stairs suggest a route, the railing invites a hand, and the chandelier gives us a reason to stop and look up. Attentive public spaces accommodate all these moments: hurrying and waiting, watching a stage and noticing the people beside us. The Music Hall connects them into an experience with a rhythm of its own. When designing a theatre, a gallery or a small shop today, we can walk the route from entrance to seat and ask where light is needed, where someone must turn, and where a pause would be welcome. Grandeur fits inside a photograph; consideration reveals itself through the moving body."
   },
+  {
+    "id": "512",
+    "date": "2026-12-28",
+    "imageUrl": "/the-daily-object/images/vallotton-the-protest-1893.jpg",
+    "fullImageUrl": "/the-daily-object/images/full/vallotton-the-protest-1893.jpg",
+    "title": "示威：让留白跑起来",
+    "title_en": "The Protest: Space in Motion",
+    "subtitle": "Félix Vallotton, 1893",
+    "subtitle_en": "Félix Vallotton, 1893",
+    "category": "art" as const,
+    "designer": "Félix Vallotton",
+    "year": "1893",
+    "tags": [
+      "黑白木刻的复兴",
+      "留白组织动势",
+      "巴黎街头观察"
+    ],
+    "tags_en": [
+      "Black-and-White Woodcut",
+      "Negative Space and Movement",
+      "Observing City Life"
+    ],
+    "dateConnection": "1865年12月28日，费利克斯·瓦洛东出生。法国国家图书馆的人物记录确认了这一天。今天借他的生日，回看这幅完成于1893年的木刻《示威》：巴黎街头奔逃的人群，被压缩成一张黑白相撞的画面。日期关联是艺术家的诞辰，作品的具体创作日并未据此确定。",
+    "designerBio": "瓦洛东出生于瑞士洛桑，十六岁来到巴黎，进入朱利安学院学画。他既画油画，也做木刻，并为《白色评论》等刊物提供插图。他观察城市生活的眼光带着讽刺：体面的衣着、忙乱的动作和人们努力维持的姿态，在他的作品里常常发生微妙冲突。\n\n他与博纳尔、维亚尔交好，也曾参与纳比派的艺术探索。日本木版画的平面空间、装饰纹样和特殊视角，为这一群体提供了启发。瓦洛东把黑墨与纸白的强烈对照用得格外鲜明，在十九世纪末欧洲木刻的复兴中占据重要位置。复杂的街头生活，到了他的手里可以由少数轮廓说清。",
+    "story": "先看右下角，那一大片浅色几乎什么也没画。再看上方，黑衣人群挤成密密的一团。几个人冲向前景，腿脚伸出黑色衣摆，身体的倾斜把视线带向画外。左边建筑的斜线又把街道推向远处，让这张小小的纸同时有了深度和拥挤感。\n\n**空出来的地方，给奔跑留下了去处。** 克利夫兰艺术博物馆指出，右下方的留白约占画面三分之一。它让人物之间的间隔变得可感，也使我们仿佛站在即将被人群穿过的位置。掉落的礼帽、拿伞者的步态又带来一点狼狈的喜感，紧张没有被抹平。\n\n馆方将场景解释为警察驱散政治示威时的人群奔逃。瓦洛东把社会冲突与细小的身体反应放在一起；观看时，我们既能读到群体的恐慌，也会被某个顾不上体面的人吸引。平面化的人形、倾斜的视点和黑白节奏，使这场运动无需细密的明暗塑造也能成立。\n\n配图是馆藏编号1999.323的木刻印本，画心约为20.4乘31.9厘米。保留馆方图像中的纸色、边缘和题字，展示版仅缩放压缩。\n图片：费利克斯·瓦洛东；馆方数字图像，CC0；来源：[克利夫兰艺术博物馆](https://www.clevelandart.org/art/1999.323)。",
+    "legacy": "• 以鲜明的黑白木刻参与十九世纪末版画媒介的复兴。\n• 让大片留白承担运动方向、人物间距和观看位置的组织。\n• 将日本木版画的平面空间与倾斜视角用于巴黎街头题材。\n• 用帽子、雨伞和步态保留群体场景里各不相同的个人。\n• 把社会观察与简洁的视觉语言结合，提供可反复细读的图像。",
+    "significance": "我喜欢这张画让眼睛先奔跑，随后才停下来辨认每个人。黑色决定哪里拥挤，纸白给动作留下余地，几件小道具又让陌生的人有了性格。今天做一张海报、一页插图或一个信息界面，仍可以借它练习：先安排主要形状，再看看空处是否真的在帮助阅读。画面里需要有人带路，也需要留出让目光转弯的地方。缩减颜色与细节之后，情绪依然可以很丰富。瓦洛东把这种判断藏在奔跑的人群里；当我们留意那顶掉落的帽子，一次观看就从整体的冲击，走到了对一个人的关心。",
+    "dateConnection_en": "Félix Vallotton was born on 28 December 1865, a date confirmed by the Bibliothèque nationale de France's authority record. His birthday brings us to The Protest, an 1893 woodcut that compresses a fleeing Parisian crowd into a collision of black and white. The calendar connection is the artist's birth; it does not establish a particular day on which the print was made.",
+    "designerBio_en": "Born in Lausanne, Switzerland, Vallotton moved to Paris at sixteen and studied at the Académie Julian. He painted, made woodcuts and contributed illustrations to journals including La Revue blanche. His observation of city life had a satirical edge: respectable clothes, hurried movements and the effort to preserve appearances often rub awkwardly against one another in his work.\n\nHe became close to Pierre Bonnard and Édouard Vuillard and participated in the artistic experiments of the Nabis. Japanese woodblock prints offered the group flat spaces, decorative patterns and unfamiliar viewpoints. Vallotton made particularly forceful use of black ink against white paper, becoming an important figure in the late nineteenth-century European woodcut revival. A few decisive contours could carry the complexity of street life.",
+    "story_en": "Start in the lower-right corner, where a broad pale area contains almost nothing. Above it, people in dark clothes gather into a dense mass. Several rush toward the foreground, their legs emerging from black coats and their tilted bodies carrying our eyes beyond the frame. The diagonal architecture on the left sends the street into the distance. A small sheet manages to feel both deep and crowded.\n\n**The empty space gives the running figures somewhere to go.** The Cleveland Museum of Art notes that this lower-right blank occupies roughly a third of the picture. It makes the gaps between people palpable and seems to place us in the crowd's path. A fallen top hat and the gait of the umbrella-carrying figure add an awkward comedy without dissolving the tension.\n\nThe museum identifies the scene as a crowd fleeing when police break up a political demonstration. Vallotton brings social conflict and small bodily reactions into the same picture. We register collective fear while noticing someone struggling to retain their dignity. Flattened figures, a tipped viewpoint and the rhythm of black and white make movement legible with little tonal modelling.\n\nThe image shows the museum's woodcut impression, accession 1999.323; its printed image measures approximately 20.4 by 31.9 centimetres. The museum photograph's paper tone, edges and inscriptions are retained. The display copy is only resized and JPEG-compressed.\nImage: Félix Vallotton; museum digital image, CC0; source: [Cleveland Museum of Art](https://www.clevelandart.org/art/1999.323).",
+    "legacy_en": "• Helped revive the woodcut in the late nineteenth century through forceful contrasts of black and white.\n• Made broad areas of negative space organize movement, distance and the viewer's position.\n• Applied the flat spaces and tipped viewpoints of Japanese woodblock prints to Parisian street subjects.\n• Used hats, an umbrella and individual gaits to preserve distinct personalities within a crowd.\n• Joined social observation to an economical visual language that rewards repeated looking.",
+    "significance_en": "I like how this print sets our eyes running before we stop to identify the individuals. Black determines where the crowd thickens; bare paper gives movement room; a few props give strangers character. It offers an exercise for a poster, an illustrated page or an information interface: arrange the main shapes, then ask whether the empty areas help us read. A composition needs something to lead the eye and somewhere for it to turn. Fewer colours and details can still carry a rich emotional range. Vallotton embeds that judgement in a rushing crowd. When we notice the fallen hat, the impact of the whole picture becomes a moment of attention to one person."
+  },
 ]
