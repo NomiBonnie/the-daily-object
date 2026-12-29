@@ -14822,4 +14822,37 @@ Image: Максим Пе, [CC BY-SA 4.0](https://creativecommons.org/licenses/by
     "legacy_en": "• Helped revive the woodcut in the late nineteenth century through forceful contrasts of black and white.\n• Made broad areas of negative space organize movement, distance and the viewer's position.\n• Applied the flat spaces and tipped viewpoints of Japanese woodblock prints to Parisian street subjects.\n• Used hats, an umbrella and individual gaits to preserve distinct personalities within a crowd.\n• Joined social observation to an economical visual language that rewards repeated looking.",
     "significance_en": "I like how this print sets our eyes running before we stop to identify the individuals. Black determines where the crowd thickens; bare paper gives movement room; a few props give strangers character. It offers an exercise for a poster, an illustrated page or an information interface: arrange the main shapes, then ask whether the empty areas help us read. A composition needs something to lead the eye and somewhere for it to turn. Fewer colours and details can still carry a rich emotional range. Vallotton embeds that judgement in a rushing crowd. When we notice the fallen hat, the impact of the whole picture becomes a moment of attention to one person."
   },
+  {
+    "id": "513",
+    "date": "2026-12-29",
+    "imageUrl": "/the-daily-object/images/goodyear-rubber-fabric-patent-model-1844.jpg",
+    "fullImageUrl": "/the-daily-object/images/full/goodyear-rubber-fabric-patent-model-1844.jpg",
+    "title": "橡胶织物专利模型：让弹性留下来",
+    "title_en": "The Rubber-Fabric Patent Model: Keeping Elasticity",
+    "subtitle": "Charles Goodyear, 1844",
+    "subtitle_en": "Charles Goodyear, 1844",
+    "category": "industrial",
+    "designer": "Charles Goodyear",
+    "year": "1844",
+    "tags": [
+      "硫化橡胶的诞生",
+      "专利模型作说明",
+      "弹性走进织物"
+    ],
+    "tags_en": [
+      "Vulcanized Rubber",
+      "Patent Model",
+      "Rubber Fabric"
+    ],
+    "dateConnection": "1800年12月29日，查尔斯·固特异出生于美国康涅狄格州纽黑文，《大英百科全书》与琳达·霍尔图书馆的记录一致。今天借他的生日，看这件1844年的橡胶织物制造专利模型：它把一种容易融化、发黏又开裂的材料，推向可以被制造和使用的状态。",
+    "designerBio": "固特异出身于商人家庭，早年在费城和康涅狄格州诺格塔克经营五金生意。1837年的经济恐慌使他的事业破产，此后他把精力转向天然橡胶，试图解决它夏天融化、冬天开裂的问题。\n\n他尝试过硝酸处理，也买下纳撒尼尔·海沃德用硫黄处理橡胶的方法。1839年，含硫橡胶接触热炉后没有照常融化，边缘焦化，内部却保持弹性。硫化由此成为他反复试验、申请专利并与侵权者诉讼的中心。1860年他在纽约去世，健康与财务状况都很差。",
+    "story": "木架上装着滚筒、弹簧和黄铜齿轮，尺寸只有约三十三厘米见方。它对应1844年3月9日获得的第3462号美国专利，目标是制造波纹状或抽褶的橡胶织物。橡胶条被夹在织物之间，拉伸后送过滚筒压合，形成浸透橡胶的布料。\n\n这件模型出现的时间很微妙。三个多月后，固特异又以第3633号专利保护硫化工艺。**真正改变橡胶命运的，是硫黄与热量让材料内部形成稳定连接。** 天然橡胶受热发黏、遇冷变脆，硫化后能在更宽的温度范围内保持弹性，防水和耐磨性能也随之进入工业生产。\n\n当时美国专利申请需要附上实物模型，模型要把想法变成审查者能转动、能看懂的机器。木头、黄铜和滚筒在这里承担了说明书的工作：张力从哪里来，材料怎样通过，压合发生在哪一刻，都被压缩进一个桌面尺度的装置。\n\n图中的模型由美国国家历史博物馆收藏，编号为AG.003462。它展示的是橡胶织物制造机器，并非硫化专利本身的模型；后者没有留下这样的模型。把两者分开，才能看清1844年的固特异同时在解决材料配方与生产方法两件事。\n\n图片：美国国家历史博物馆，公有领域；[藏品记录](https://americanhistory.si.edu/collections/object/nmah_861150)。",
+    "legacy": "• 硫化使天然橡胶成为可长期使用的工业材料。\n• 橡胶织物把弹性、防水与布料的强度结合起来。\n• 专利模型让抽象工艺变成可检查的实物说明。\n• 轮胎、软管、鞋底与密封件都建立在稳定的橡胶性能上。\n• 固特异的经历也留下发明收益与发明者命运脱节的例子。",
+    "significance": "这件小模型提醒我们，材料创新并不只发生在配方里。硫化解决了橡胶怕热又怕冷的问题，机器还要把这种材料均匀地送进织物、保持张力并完成压合。现代产品常把材料、结构和制造分开讨论，固特异在1844年面对的却是一个连在一起的问题：没有稳定的橡胶，织物做不成；没有可重复的生产方法，稳定的橡胶也走不出实验台。今天的轮胎和密封件离这张木架已经很远，起点仍是让一种不可靠的天然材料变得可预测。",
+    "dateConnection_en": "Charles Goodyear was born on December 29, 1800, in New Haven, Connecticut, as recorded by Britannica and the Linda Hall Library. On his birthday, this 1844 patent model for making rubber fabric shows an unreliable material being pushed toward manufacture and everyday use.",
+    "designerBio_en": "Goodyear came from a merchant family and worked in the hardware business in Philadelphia and Naugatuck, Connecticut. The Panic of 1837 ruined that business, and he turned to natural rubber, trying to stop it melting in summer and cracking in winter.\n\nHe tried a nitric-acid treatment and bought Nathaniel Hayward's sulfur process. In 1839, sulfur-treated rubber that met a hot stove charred at the edge instead of melting, while the interior stayed elastic. Vulcanization became the center of years of experiments, patents and infringement suits. Goodyear died in New York in 1860, in poor health and poor finances.",
+    "story_en": "Rollers, a spring and brass gears sit on a wooden frame about thirty-three centimetres across. The model belongs to U.S. Patent No. 3,462, granted on March 9, 1844, for corrugated or shirred rubber fabric. Rubber strips were sandwiched between layers of cloth, stretched, and pressed between rollers to make rubber-impregnated fabric.\n\nIts timing matters. Just over three months later, Patent No. 3,633 protected Goodyear's vulcanization process. **Sulfur and heat changed rubber from within, giving it a stable internal structure.** Natural rubber turned sticky in heat and brittle in cold; vulcanized rubber kept its elasticity across a wider range of temperatures and could enter industrial production.\n\nAmerican patent applications then required a physical model. It had to turn an idea into a machine an examiner could inspect: where tension came from, how the material travelled, and where pressing happened were all compressed into a tabletop device.\n\nThe model is held by the National Museum of American History as AG.003462. It shows the fabric-making machine, not a model for the vulcanization patent itself, for which no such model survives. Keeping the two apart clarifies Goodyear's twin problem in 1844: a material recipe and a method of production.\n\nImage: National Museum of American History, public domain; [collection record](https://americanhistory.si.edu/collections/object/nmah_861150).",
+    "legacy_en": "• Vulcanization turned natural rubber into a durable industrial material.\n• Rubber fabric combined elasticity and water resistance with the strength of cloth.\n• Patent models turned abstract processes into inspectable physical explanations.\n• Tires, hoses, soles and seals depend on rubber behaving predictably.\n• Goodyear's life also shows how an invention's rewards can bypass its inventor.",
+    "significance_en": "This small model is a reminder that material innovation does not live in a recipe alone. Vulcanization addressed rubber's weakness in heat and cold, but a machine still had to feed that material evenly into cloth, hold its tension and press it together. Goodyear faced material, structure and manufacture as one connected problem in 1844. Modern tires and seals are far from this wooden frame, yet they begin with the same achievement: making an unreliable natural material predictable."
+  },
 ]
