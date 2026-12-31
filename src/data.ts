@@ -14888,4 +14888,37 @@ Image: Максим Пе, [CC BY-SA 4.0](https://creativecommons.org/licenses/by
     "legacy_en": "• Turns angles and curves into characters in an abstract narrative\n• Uses a diagonal composition to convey direction, speed and force\n• Makes the placement of type part of the action\n• Shows Suprematist forms put to work in a political poster\n• Offers a case study in the relationship between persuasion and simplification",
     "significance_en": "What I like about this poster is how each element occupies a place where it has work to do. The triangle advances, the circle takes the pressure, black and white establish opposing zones, and the words draw our gaze back to the conflict. It offers designers a concrete exercise: after removing people and descriptive detail, can a composition still make an action clear? Clarity, however, does not guarantee completeness. Understanding the poster also means noticing what it leaves out. The more quickly a form assigns our allegiance, the more reason we have to pause and distinguish visual inevitability from the complications of reality."
   },
+  {
+      "id": "515",
+      "date": "2026-12-31",
+      "imageUrl": "/the-daily-object/images/taipei-101-2009-angmokio.jpg",
+      "fullImageUrl": "/the-daily-object/images/full/taipei-101-2009-angmokio.jpg",
+      "title": "台北101：把高度分成段落",
+      "title_en": "Taipei 101: Giving Height a Rhythm",
+      "subtitle": "李祖原联合建筑师事务所, 2004",
+      "subtitle_en": "C.Y. Lee & Partners, 2004",
+      "category": "architecture",
+      "designer": "C.Y. Lee & Partners",
+      "year": "2004",
+      "tags": [
+          "让高度有节奏",
+          "竹节转为结构",
+          "城市记忆坐标"
+      ],
+      "tags_en": [
+          "A Rhythm for Height",
+          "Bamboo Becomes Structure",
+          "An Anchor for City Memory"
+      ],
+      "dateConnection": "2004年12月31日，台北101举行正式开幕典礼。这座由李祖原联合建筑师事务所设计的摩天楼，以五百零八米的高度成为当时世界最高建筑。岁末看它，正好把目光从高度纪录移向一个更耐看的问题：一座如此巨大的楼，怎样让远处的人一眼认出来，又愿意多看几眼？",
+      "designerBio": "李祖原在成功大学接受建筑教育，随后赴美国普林斯顿大学深造，1978年创办事务所。团队的项目包括超高层、商业综合体、住宅与文化设施。他们长期关心东方文化意象与现代技术如何进入同一座建筑，让熟悉的形状参与当代城市的生活。\n\n读台北101，可以从事务所反复表达的“建筑是讯息”开始。楼的轮廓会向人传递信息，层层叠起的体量、转角的装饰和玻璃的颜色，都影响我们怎样理解它。李祖原把竹节向上生长的形象放进高楼，也把传统塔身逐层展开的秩序带到了天际线上。",
+      "story": "先沿着照片里的楼身往上看。蓝绿色玻璃没有一直平直地冲向天空，而是走一段、向外张开，再收回去重新出发。每到一个接缝，细密的窗格便有了停顿；视线可以顺着这些停顿慢慢爬升，直到顶部细长的尖塔。\n\n事务所以八层楼为一个单元，把主体叠成八段。它让人想到竹节，也借用了传统塔式建筑逐层展开的节奏。**五百多米的高度，被拆成眼睛能够接住的段落。**远看先认出轮廓，近一点再分辨窗格，同一座楼给两种观看距离安排了不同的信息密度。\n\n这些段落也容纳真实的使用需求。每组单元的顶部设有机械楼层，安置通风、水储存与机电设备。外形上的停顿，因而与楼内维持日常运转的空间相遇。知道这一点，再看那些向外展开的边缘，会发现漂亮的节奏背后还有一栋大楼需要呼吸、供水和维护。\n\n我喜欢这张白天的照片：没有烟火替它制造高潮，重复本身就足够有力量。周围较低的楼房和前景的树木给它一个可比较的尺度，竹节般的轮廓则把目光继续往上带。图摄于2009年，呈现的是2004年落成建筑的日常外观。\n图片：AngMoKio；建筑：李祖原联合建筑师事务所；[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)；[维基共享资源](https://commons.wikimedia.org/wiki/File:Taipei_101_2009_amk.jpg)。显示图仅缩放及压缩。",
+      "legacy": "• 以八层一组的重复体量，让超高层拥有可辨认的轮廓。\n• 将竹节与传统塔式建筑的意象转化为现代楼身的节奏。\n• 让机械楼层进入体量分段，使外形与设备空间相互配合。\n• 留下2004年至2010年间世界最高建筑的高度纪录。\n• 2011年取得既有建筑运营与维护类绿色建筑铂金认证。\n• 成为台北跨年庆典的重要场景，让办公楼进入城市记忆。",
+      "significance": "这座楼值得记住的，是它让“很高”有了具体的读法。八层一组的尺度远大于人的身体，反复出现之后，却形成一种可以预期的节奏。下一段在哪里，目光会先知道。对设计者而言，这提供了一个很实用的提醒：处理庞大的信息或体量时，可以先找到重复的单位，再决定哪里停顿、哪里收束。台北101把这种判断放大到城市尺度。即使高度纪录后来被超过，那副一节节向上展开的轮廓依然成立；我们记住一座建筑，往往也因为它安排了观看的顺序。",
+      "dateConnection_en": "Taipei 101 held its formal inauguration on 31 December 2004. Designed by C.Y. Lee & Partners, the 508-metre tower was then the world's tallest building. The last day of the year is a good moment to look beyond that record and ask a more lasting question: how can something so enormous be recognised at a glance and still reward a longer look?",
+      "designerBio_en": "C.Y. Lee studied architecture at National Cheng Kung University and continued his education at Princeton before founding his practice in 1978. Its work spans supertall towers, mixed-use developments, housing and cultural facilities. The practice has long explored how Eastern cultural imagery and contemporary technology can inhabit the same building, giving familiar forms a place in modern urban life.\n\nIts proposition that “a building is a message” offers a useful way into Taipei 101. A silhouette communicates; stacked volumes, corner ornaments and the colour of glass shape our reading of it. Lee brought the upward growth of jointed bamboo into the tower, alongside the step-by-step order of a traditional pagoda.",
+      "story_en": "Follow the tower upward in the photograph. Its blue-green glass rises for a while, flares outward, then draws in to begin again. At each joint, the fine grid of windows finds a pause. Our eyes can climb those pauses all the way to the slender spire.\n\nThe architects grouped the main body into eight modules of eight storeys each. They evoke bamboo joints and the layered progression of a traditional pagoda. **More than five hundred metres become a sequence the eye can take in.** From far away we read the outline; closer up we distinguish the windows. The same building offers different densities of information at different distances.\n\nThose divisions also accommodate the building's working life. Mechanical floors at the top of each module house ventilation, water storage and building services. A pause in the silhouette meets the space needed to keep the tower running. Once you know this, the flared edges suggest something beyond a pleasing rhythm: a very large building that needs air, water and maintenance.\n\nI like this daylight photograph. Repetition carries the image without a fireworks display. Lower buildings and foreground trees establish a scale of comparison, while the bamboo-like profile keeps drawing our eyes upward. Taken in 2009, the photograph shows the everyday exterior of the building completed in 2004.\nImage: AngMoKio; architecture: C.Y. Lee & Partners; [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/); [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Taipei_101_2009_amk.jpg). Display image resized and JPEG-compressed only.",
+      "legacy_en": "• Gives a supertall building a recognisable outline through repeating eight-storey volumes.\n• Turns bamboo joints and the imagery of a traditional pagoda into a rhythm for a modern tower.\n• Accommodates mechanical floors within its divisions, relating the exterior form to service space.\n• Held the world's tallest-building record from 2004 to 2010.\n• Achieved LEED Platinum for Existing Buildings: Operations and Maintenance in 2011.\n• Became a central setting for Taipei's New Year celebrations, giving an office tower a place in collective memory.",
+      "significance_en": "What makes this tower memorable is the particular way it lets us read height. An eight-storey module is far larger than a human body, yet repetition makes its rhythm predictable. Our eyes anticipate the next section. For a designer handling a great deal of information or a large volume, that suggests a useful starting point: find the repeating unit, then decide where to pause and where to bring the sequence to a close. Taipei 101 applies that judgement at the scale of a city. Its height record was eventually surpassed, but the jointed silhouette still works. We remember buildings partly through the order in which they invite us to look."
+  },
 ]
