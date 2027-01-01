@@ -14921,4 +14921,37 @@ Image: Максим Пе, [CC BY-SA 4.0](https://creativecommons.org/licenses/by
       "legacy_en": "• Gives a supertall building a recognisable outline through repeating eight-storey volumes.\n• Turns bamboo joints and the imagery of a traditional pagoda into a rhythm for a modern tower.\n• Accommodates mechanical floors within its divisions, relating the exterior form to service space.\n• Held the world's tallest-building record from 2004 to 2010.\n• Achieved LEED Platinum for Existing Buildings: Operations and Maintenance in 2011.\n• Became a central setting for Taipei's New Year celebrations, giving an office tower a place in collective memory.",
       "significance_en": "What makes this tower memorable is the particular way it lets us read height. An eight-storey module is far larger than a human body, yet repetition makes its rhythm predictable. Our eyes anticipate the next section. For a designer handling a great deal of information or a large volume, that suggests a useful starting point: find the repeating unit, then decide where to pause and where to bring the sequence to a close. Taipei 101 applies that judgement at the scale of a city. Its height record was eventually surpassed, but the jointed silhouette still works. We remember buildings partly through the order in which they invite us to look."
   },
+  {
+    "id": "516",
+    "date": "2027-01-01",
+    "imageUrl": "/the-daily-object/images/jeanne-lanvin-jolibois-1922-23.jpg",
+    "fullImageUrl": "/the-daily-object/images/full/jeanne-lanvin-jolibois-1922-23.jpg",
+    "title": "《Jolibois》花卉晚礼服",
+    "title_en": "‘Jolibois’ Robe de Style",
+    "subtitle": "Jeanne Lanvin, 1922–1923",
+    "subtitle_en": "Jeanne Lanvin, 1922–1923",
+    "category": "fashion",
+    "designer": "Jeanne Lanvin",
+    "year": "1922–1923",
+    "tags": [
+      "让裙摆重塑比例",
+      "花卉组织视线",
+      "摩登轮廓的另一面"
+    ],
+    "tags_en": [
+      "Volume Reframes Proportion",
+      "Flowers Direct the Eye",
+      "Another Shape of Modernity"
+    ],
+    "dateConnection": "1867年1月1日，让娜·朗万出生于巴黎。借她的生日，来看这件大都会艺术博物馆收藏的《Jolibois》晚礼服，馆方将其定为1922至1923年秋冬作品。元旦纪念的是设计师的出生，礼服并非在这一天发布；它留下了二十年代时装中一种值得细看的宽阔轮廓。",
+    "designerBio": "朗万从女帽制作起步，1889年在巴黎经营自己的店铺。她为女儿制作的衣服吸引了顾客，随后也为母亲们做衣服；1909年加入巴黎高级时装行业组织，正式确立时装设计师的身份。帽子、童装与女装之间的转换，让她的工作始终靠近具体穿衣的人。\n\n她最具代表性的礼服类型之一，是上身简洁、裙摆丰盛的风格裙。二十年代的时髦形象常被直筒裙概括，朗万却保留了另一套比例：低腰与展开的裙摆可以同时存在。看她的设计，需要留意衣服如何分配体积，也要看花卉装饰落在哪里。",
+    "story": "先看腰线。蓝色上身几乎垂直地落下来，到髋部附近才突然散开。聚拢的褶子把丝绸推向两侧，裙摆占据画面的大部分宽度；肩部和领口却很安静，没有同样膨胀的装饰。身体的比例，就在这道转折处被重新安排。\n\n再看花。观者左侧胸前只有一小簇，右侧裙面却垂下一长串粉色、橙色与绿色纹样。它们既不围着领口铺满，也不沿中线排成一列。视线先停在上身，再斜着走向下方；大片蓝色留在两组花之间，使刺绣有了距离，也让人先读到轮廓，再读到细节。\n\n**这件礼服把视觉重心放低，让宽阔的裙摆决定整个人的姿态。**风格裙是朗万的重要设计语言，丰盛裙摆与当时流行的直线轮廓并存。眼前这件的巧处，是上身和裙身没有平均用力：前者收住声音，后者展开，花卉再替这片体积安排观看的路线。\n\n馆藏记录注明材质为丝绸。照片里可以看见褶皱、光泽与不均匀的色泽，这片蓝色始终有着织物的质感。浅灰背景把它托出来，也让下摆的起伏清楚可见。从胸前小花看到下方大花，再回到整个裙形，装饰与结构始终在同一条观看路线上。\n\n图片：大都会艺术博物馆，摄影者未具名；[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)，经[维基共享资源](https://commons.wikimedia.org/wiki/File:%22Jolibois%22_MET_86.71.1_CP3.jpg)。展示版仅缩放压缩。",
+    "legacy": "• 为理解二十年代时装保留了直筒轮廓之外的实例。\n• 用低腰与丰盛裙摆建立鲜明的上下身比例。\n• 让花卉刺绣参与视线组织，而非平均铺满表面。\n• 展示轮廓、材质与装饰可以分层发挥作用。\n• 实物现属大都会艺术博物馆的布鲁克林博物馆服装收藏。",
+    "significance": "如果只记住一个年代最流行的剪影，时装史很容易变成单行道。这件礼服把另一种可能留在眼前：简洁的上身仍能接住丰盛的裙摆，花卉也能与大片空白一起工作。它给今天的设计者一个很具体的提醒，决定气质的往往是各部分之间的比例，以及装饰出现的顺序。看完花朵，再退远一点，观察蓝色裙身怎样展开，便能理解这件衣服为何值得保留。它的说服力来自整体安排，而每一处细节都能在实物上找到落点。",
+    "dateConnection_en": "Jeanne Lanvin was born in Paris on January 1, 1867. Her birthday introduces ‘Jolibois,’ an evening dress in The Metropolitan Museum of Art, dated by the museum to fall/winter 1922–23. January 1 belongs to the designer’s biography, not the dress’s release. The garment preserves a generously shaped alternative within 1920s fashion.",
+    "designerBio_en": "Lanvin began in millinery and established her own Paris shop in 1889. Clothes she made for her daughter attracted customers; she subsequently dressed their mothers too. In 1909 she joined the Paris couture trade organization, formalizing her standing as a couturière. Moving between hats, children’s clothes and womenswear kept her work close to particular people and their wardrobes.\n\nOne of her signature forms was the robe de style: a restrained bodice above a full skirt. The decade is often represented by the straight chemise dress, but Lanvin offered another set of proportions, combining a lowered waist with an expanding skirt. Her work rewards attention to both the distribution of volume and the placement of flowers.",
+    "story_en": "Start with the waist. The blue bodice descends almost vertically, then opens out near the hips. Gathered folds push the silk sideways until the skirt occupies most of the image’s width. The shoulders and neckline stay quiet. This junction rearranges the proportions of the whole figure.\n\nNow follow the flowers. A small cluster sits on the viewer’s left at the chest; a much longer arrangement of pink, orange and green drops down the right side of the skirt. Neither a decorated neckline nor a central stripe controls the composition. The eye pauses above, then travels diagonally downward. Broad blue areas separate the embroidered groups, leaving room to register the silhouette before examining its details.\n\n**The dress lowers its visual centre of gravity, letting the breadth of the skirt set the figure’s stance.** The robe de style became an important part of Lanvin’s vocabulary, its fullness coexisting with the period’s straight silhouettes. Here, bodice and skirt have distinct jobs: one holds back, the other opens out, while flowers guide the eye through the volume.\n\nThe museum records silk as the material. Creases, sheen and variations in colour keep the blue visibly textile. The pale grey background makes both the colour and the uneven hem easy to read. Following the small flowers above to the larger arrangement below, then stepping back to take in the silhouette, brings ornament and structure onto the same viewing path.\n\nImage: The Metropolitan Museum of Art; individual photographer uncredited; [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%22Jolibois%22_MET_86.71.1_CP3.jpg). Display copy resized and compressed only.",
+    "legacy_en": "• Preserves an alternative to the straight silhouette in accounts of 1920s fashion.\n• Combines a lowered waist and full skirt into a distinct set of proportions.\n• Uses floral embroidery to direct attention rather than cover every surface.\n• Shows silhouette, material and ornament working at different scales.\n• Survives in the Brooklyn Museum Costume Collection at The Metropolitan Museum of Art.",
+    "significance_en": "Remembering a decade through only its most popular silhouette can turn fashion history into a single lane. This dress keeps another possibility visible: a quiet bodice supporting a generous skirt, with flowers and open areas working together. Its lesson for designers is concrete. Character emerges from the proportions between parts and the order in which decoration attracts attention. After looking closely at the flowers, step back and watch the blue skirt spread. The garment earns its place through the arrangement of the whole, with each detail grounded in the surviving object."
+  },
 ]
