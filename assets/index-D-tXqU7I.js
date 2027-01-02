@@ -11078,7 +11078,35 @@ Image: The Metropolitan Museum of Art; individual photographer uncredited; [CC0 
 • Combines a lowered waist and full skirt into a distinct set of proportions.
 • Uses floral embroidery to direct attention rather than cover every surface.
 • Shows silhouette, material and ornament working at different scales.
-• Survives in the Brooklyn Museum Costume Collection at The Metropolitan Museum of Art.`,significance_en:"Remembering a decade through only its most popular silhouette can turn fashion history into a single lane. This dress keeps another possibility visible: a quiet bodice supporting a generous skirt, with flowers and open areas working together. Its lesson for designers is concrete. Character emerges from the proportions between parts and the order in which decoration attracts attention. After looking closely at the flowers, step back and watch the blue skirt spread. The garment earns its place through the arrangement of the whole, with each detail grounded in the surviving object."}];/**
+• Survives in the Brooklyn Museum Costume Collection at The Metropolitan Museum of Art.`,significance_en:"Remembering a decade through only its most popular silhouette can turn fashion history into a single lane. This dress keeps another possibility visible: a quiet bodice supporting a generous skirt, with flowers and open areas working together. Its lesson for designers is concrete. Character emerges from the proportions between parts and the order in which decoration attracts attention. After looking closely at the flowers, step back and watch the blue skirt spread. The garment earns its place through the arrangement of the whole, with each detail grounded in the surviving object."},{id:"517",date:"2027-01-02",imageUrl:"/the-daily-object/images/man-with-a-movie-camera-eye.png",fullImageUrl:"/the-daily-object/images/full/man-with-a-movie-camera-eye.png",title:"持摄影机的人",title_en:"Man with a Movie Camera",subtitle:"Dziga Vertov, 1929",subtitle_en:"Dziga Vertov, 1929",category:"film",designer:"Dziga Vertov",year:"1929",tags:["让剪辑成为主角","把城市编成节奏","揭开影像的制作"],tags_en:["Editing Takes Centre Stage","A City Composed in Rhythm","Showing How Images Are Made"],dateConnection:"1896年1月2日，吉加·维尔托夫出生于比亚韦斯托克，按当时使用的旧历记作1895年12月21日。今天借他的生日，回看1929年的《持摄影机的人》。日期属于导演的出生，并非影片首映；银幕上那只嵌进镜头的眼睛，恰好把他一生追问的观看方式变成了形象。",designerBio:`维尔托夫从新闻纪录片起步，把摄影机看作能发现日常生活新关系的工具。他参与制作《电影周报》与《电影真理报》，逐渐发展出重视运动、速度与节奏的电影观。在他看来，街道、劳动和机器都值得细看，电影能够用自身的语言组织这些材料，不必依靠戏剧故事来获得完整性。
+
+这部作品也凝聚着两位合作者的劳动：弟弟米哈伊尔·考夫曼负责摄影，并作为摄影师出现在片中；妻子叶丽扎韦塔·斯维洛娃参与剪辑，也在银幕上展示工作。镜头捕捉与胶片编排，共同塑造了我们看到的城市。`,story:`一只眼睛占据镜头中央，瞳孔与玻璃的圆心几乎重合，周围还能辨认出镜环上的字。这个叠印画面把人的注视与机器的观看压在一起，像是给整部电影画了一枚标志。眼睛望着我们，镜头也望着我们，观看者忽然成了被观看的人。
+
+影片将敖德萨、基辅、哈尔科夫等地的生活组织成一座城市的一天。街道、工厂与休闲场景被接到同一条时间线上，分散的动作获得共同的节拍。**剪辑把彼此陌生的日常，安排成可以一起观看的关系。**摄影机的移动、快慢变化与分屏，让身体和机器不断交换节奏，城市因此有了画面之间的呼吸。
+
+维尔托夫还把制作过程放进作品。我们看到考夫曼带着摄影机寻找位置，也看到斯维洛娃处理胶片。那些看似自然接续的场景，背后有人选择、排列和连接。银幕把这份劳动交还给观众，使每次切换都多了一层可以追问的理由。
+
+回到这只眼睛，它提供了一种很具体的观看提醒：镜头的朝向决定什么被留下，画面的相邻关系决定我们怎样理解。把工具和方法露出来，反而让影像更值得细看。
+
+图片：维尔托夫／考夫曼，公有领域（美国、俄罗斯）；[维基共享资源](https://commons.wikimedia.org/wiki/File:Man_with_a_movie_camera_1929_2.png)。`,legacy:`• 将拍摄与剪辑的劳动纳入影片自身的题材。
+• 用分屏、叠印与速度变化探索电影的表达能力。
+• 把多地素材组织成一座城市的一日节奏。
+• 为讨论纪录影像如何建构现实留下鲜明案例。
+• 在英国电影协会《视与听》2022年影评人影史佳片投票中位列第九。`,significance:"这部电影最值得带进今天的，是它对观看过程的坦诚。设计图像的人总要决定边界、顺序、停顿与重复，连最寻常的街景也会因此获得立场。维尔托夫让这些选择成为作品的内容，观众既能享受速度，也能看见速度怎样被制造。对做版面、界面或影像的人来说，这是一堂关于排列的课：材料之间的距离与先后，能够产生单张图片没有的意义。那只与镜头重合的眼睛，也把责任留在了画面里，提醒我们继续辨认是谁在看、怎样在看。",dateConnection_en:"Dziga Vertov was born in Białystok on January 2, 1896, equivalent to December 21, 1895 in the Old Style calendar then in use. His birthday brings us to his 1929 film Man with a Movie Camera; it is not the film’s premiere anniversary. The eye superimposed inside a lens gives visual form to his enduring interest in how we see.",designerBio_en:`Vertov began in newsreels, treating the camera as a tool for discovering fresh relationships within everyday life. His work on Kino-Week and Kino-Pravda helped develop a cinema of movement, speed and rhythm. Streets, labour and machinery deserved close attention; film could organize them in its own language without depending on a theatrical plot.
+
+Two collaborators were essential to this film. His brother Mikhail Kaufman shot it and appears on screen as the cameraman. His wife, Yelizaveta Svilova, worked on the editing and is also shown at work. Recording images and arranging film together shaped the city we see.`,story_en:`An eye fills the centre of a camera lens. Pupil and glass almost share a centre, while lettering remains visible around the lens ring. The superimposition compresses human attention and mechanical vision into something like an emblem for the whole film. Both eye and camera look back at us: the viewer becomes someone being watched.
+
+The film assembles life in places including Odesa, Kyiv and Kharkiv into a single city’s day. Streets, factories and leisure scenes share a constructed timeline; separate actions acquire a common pulse. **Editing arranges unfamiliar fragments of everyday life into relationships we can see together.** Camera movement, changes of speed and split screens let bodies and machines exchange rhythms. The city seems to breathe between shots.
+
+Vertov includes the making of the film within it. We watch Kaufman finding positions for his camera and Svilova handling film. Sequences that feel continuous depend on someone choosing, ordering and connecting their parts. Showing that labour gives the audience another reason to question each transition.
+
+Return to the eye and its reminder becomes quite practical. Where a lens points determines what is retained; which images become neighbours shapes how we understand them. Making the tools and methods visible invites closer attention.
+
+Image: Dziga Vertov / Mikhail Kaufman; public domain in the United States and Russia; [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Man_with_a_movie_camera_1929_2.png).`,legacy_en:`• Makes filming and editing part of the film’s own subject.
+• Explores cinematic expression through split screens, superimposition and changes of speed.
+• Organizes footage from multiple places into the rhythm of one city’s day.
+• Offers a vivid case for discussing how documentary images construct reality.
+• Placed ninth in the BFI’s 2022 Sight and Sound critics’ poll of the greatest films of all time.`,significance_en:"What feels especially useful today is the film’s openness about the act of looking. Anyone designing images decides on boundaries, sequence, pauses and repetition; even an ordinary street view gains a point of view through those choices. Vertov makes such decisions part of the work. We can enjoy its speed while seeing how that speed is produced. For people working with pages, interfaces or moving images, it is a lesson in arrangement: spacing and sequence generate meanings no single image contains. The eye inside the lens leaves responsibility within the frame, prompting us to keep asking who is looking, and how."}];/**
  * @license lucide-react v0.563.0 - ISC
  *
  * This source code is licensed under the ISC license.
